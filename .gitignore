@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.env.local
+._*
+.DS_Store
+data/work/
+data/backups/
+data/logs/
+web/dev-dist/
+web/test-results/
+web/playwright-report/

@@ -1,0 +1,128 @@
+@import 'tailwindcss' source('../src');
+@source not '../src/**/._*';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+@custom-variant desk (@media (min-width: 900px));
+
+:root {
+  color-scheme: light;
+  --c-paper: #f6f2e9;
+  --c-raised: #fffdf8;
+  --c-sunk: #ece6d9;
+  --c-ink: #1e1c19;
+  --c-ink2: #5d574e;
+  --c-line: #d9d1c1;
+  --c-accent: #c8371b;
+  --c-on-accent: #ffffff;
+  --c-open: #2f6b3c;
+  --sheet: 0px;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --c-paper: #191816;
+  --c-raised: #24211d;
+  --c-sunk: #100f0e;
+  --c-ink: #f1ece1;
+  --c-ink2: #b5ad9f;
+  --c-line: #3b3731;
+  --c-accent: #ff7d5e;
+  --c-on-accent: #191816;
+  --c-open: #8ccb95;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-paper: var(--c-paper);
+  --color-raised: var(--c-raised);
+  --color-sunk: var(--c-sunk);
+  --color-ink: var(--c-ink);
+  --color-ink2: var(--c-ink2);
+  --color-line: var(--c-line);
+  --color-accent: var(--c-accent);
+  --color-on-accent: var(--c-on-accent);
+  --color-open: var(--c-open);
+  --font-sans: 'PingFang TC', 'Hiragino Sans', 'Noto Sans TC', 'Noto Sans CJK TC', 'Microsoft JhengHei', system-ui, sans-serif;
+  --shadow-float: 0 1px 2px rgb(30 28 25 / 0.12), 0 4px 14px rgb(30 28 25 / 0.1);
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body {
+    overflow: hidden;
+    overscroll-behavior: none;
+    background: var(--c-paper);
+    color: var(--c-ink);
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+  :lang(ja) { font-family: 'Hiragino Sans', 'Noto Sans JP', 'Noto Sans CJK JP', 'Yu Gothic', Meiryo, system-ui, sans-serif; }
+  :lang(en) { font-family: 'Helvetica Neue', system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif; }
+  button, select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  /* 16px stops iOS zooming into the page when a field takes focus. */
+  input, textarea, select { font-size: 16px; }
+  :focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+  h1, h2, h3, h4 { text-wrap: balance; }
+}
+
+@utility tnum { font-variant-numeric: tabular-nums; }
+@utility no-bar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@layer components {
+  /* The button is 44px tall for fingers; the visible plate inside is 34px. */
+  .chip { display: inline-flex; min-height: 44px; flex: none; align-items: center; }
+  .chip > span {
+    display: inline-flex; height: 34px; align-items: center; gap: 6px; padding: 0 11px; white-space: nowrap;
+    border: 1px solid var(--c-line); border-radius: 6px; background: var(--c-raised); color: var(--c-ink); font-size: 14px; font-weight: 500;
+  }
+  .chip:hover:not(:disabled) > span { border-color: var(--c-ink2); }
+  .chip[aria-pressed='true'] > span, .chip[aria-checked='true'] > span {
+    border-color: var(--c-ink); background: var(--c-ink); color: var(--c-paper);
+  }
+  .chip:disabled > span { border-style: dashed; background: transparent; color: var(--c-ink2); }
+  .chip:focus-visible { outline: none; }
+  .chip:focus-visible > span { outline: 3px solid var(--c-accent); outline-offset: 2px; }
+
+  .btn {
+    display: inline-flex; min-height: 44px; align-items: center; justify-content: center; gap: 8px; padding: 0 16px;
+    border: 1px solid var(--c-line); border-radius: 6px; background: var(--c-raised); font-weight: 600; font-size: 14px; text-align: center;
+  }
+  .btn:hover { border-color: var(--c-ink2); }
+  .btn-main { border-color: var(--c-accent); background: var(--c-accent); color: var(--c-on-accent); }
+  .btn-main:hover { border-color: var(--c-accent); filter: brightness(0.94); }
+  .icon-btn { display: inline-flex; width: 44px; height: 44px; flex: none; align-items: center; justify-content: center; border-radius: 6px; }
+  .icon-btn:hover { background: var(--c-sunk); }
+  .link { color: var(--c-ink); text-decoration: underline; text-decoration-color: var(--c-accent); text-underline-offset: 3px; }
+  .field { width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--c-line); border-radius: 6px; background: var(--c-raised); }
+  .h-sec { font-size: 13px; font-weight: 700; letter-spacing: 0.04em; }
+
+  dialog.modal {
+    position: fixed; inset: auto 0 0; width: 100%; max-width: none; max-height: 88dvh; margin: 0; padding: 0; overflow: hidden;
+    border: 0; border-radius: 12px 12px 0 0; background: var(--c-paper); color: var(--c-ink);
+  }
+  dialog.modal[open] { display: flex; flex-direction: column; animation: rise 0.22s ease-out; }
+  dialog.modal::backdrop { background: rgb(20 18 16 / 0.45); }
+  @media (min-width: 900px) {
+    dialog.modal { inset: 0; width: 520px; max-height: min(760px, 88dvh); height: fit-content; margin: auto; border-radius: 10px; }
+  }
+}
+@keyframes rise { from { transform: translateY(16px); opacity: 0; } }
+
+/* MapLibre */
+.maplibregl-map.maplibregl-map { font: inherit; background: var(--c-sunk); }
+.maplibregl-canvas:focus-visible { outline: 3px solid var(--c-accent); outline-offset: -3px; }
+.maplibregl-map .maplibregl-ctrl-bottom-right { bottom: calc(var(--sheet) + 2px); z-index: 1; }
+.maplibregl-map .maplibregl-ctrl.maplibregl-ctrl-attrib { margin: 0; padding: 1px 6px; background: var(--c-paper); color: var(--c-ink2); font-size: 11px; line-height: 1.5; }
+.maplibregl-map .maplibregl-ctrl-attrib a { color: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
