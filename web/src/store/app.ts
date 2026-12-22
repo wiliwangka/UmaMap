@@ -31,8 +31,8 @@ interface AppState {
   dialog: 'filters' | 'menu' | 'about' | null
   heatmap: boolean
   toast: Toast | null
-  /** A shared link named a place that is not in the data, or that could not be checked. */
-  badLink: 'missing' | 'unchecked' | null
+  /** State of a shared link whose place is not in the data on screen. */
+  link: 'checking' | 'missing' | 'unchecked' | null
 
   user: LatLng | null
   geo: GeoStatus
@@ -44,10 +44,12 @@ interface AppState {
 
   load: () => Promise<void>
   set: (patch: Partial<Pick<AppState,
-    'tab' | 'savedOnMap' | 'hovered' | 'snap' | 'dialog' | 'heatmap' | 'online' | 'pendingBounds' | 'badLink'>>) => void
+    'tab' | 'savedOnMap' | 'hovered' | 'snap' | 'dialog' | 'heatmap' | 'online' | 'pendingBounds' | 'link'>>) => void
   setFilters: (patch: Partial<Filters>) => void
   clearFilters: () => void
   clearOrigin: () => void
+  /** Looks again for the place named in the address, if it is still not known. */
+  checkAddress: () => void
   select: (id: string | null, opts?: { fly?: boolean; history?: boolean }) => void
   goTo: (origin: Origin, at: LatLng, zoom: number) => void
   move: (to: Camera) => void
@@ -57,34 +59,37 @@ interface AppState {
   dismissToast: () => void
 }
 
+let linkCheck = 0
 let toastTimer: ReturnType<typeof setTimeout> | undefined
 
 export const useApp = create<AppState>((set, get) => {
   /** The data on screen may be an old cached copy, so ask the network before calling a link bad. */
   const checkLink = async (id: string) => {
-    const waiting = () => new URLSearchParams(location.search).get('r') === id
-    let badLink: AppState['badLink'] = 'unchecked'
+    const mine = ++linkCheck
+    // Opening or searching for anything else changes the address, which ends the wait.
+    const waiting = () => mine === linkCheck && get().selected === null && new URLSearchParams(location.search).get('r') === id
+    set({ link: 'checking' })
     try {
       const { dataset, skipped } = await loadDataset(true)
-      const ix = indexDataset(dataset)
       if (!waiting()) return
+      const ix = indexDataset(dataset)
       if (ix.branches.has(id)) {
         set({ ix, skipped })
         get().select(id, { history: false })
-        return
+      } else {
+        set({ link: 'missing' })
+        window.history.replaceState(null, '', '/')
       }
-      badLink = 'missing'
     } catch {
-      if (!waiting()) return
+      // Not knowing is not the same as missing: keep the address so it can be tried again.
+      if (waiting()) set({ link: 'unchecked' })
     }
-    set({ badLink })
-    window.history.replaceState(null, '', '/')
   }
 
   return {
   status: 'loading', ix: null, skipped: 0, online: typeof navigator === 'undefined' || navigator.onLine,
   filters: EMPTY_FILTERS, tab: 'discover', savedOnMap: true, selected: null, hovered: null, snap: 'half', dialog: null,
-  heatmap: false, toast: null, badLink: null, user: null, geo: 'idle', origin: null, pendingBounds: null, camera: null,
+  heatmap: false, toast: null, link: null, user: null, geo: 'idle', origin: null, pendingBounds: null, camera: null,
 
   load: async () => {
     set({ status: 'loading' })
@@ -96,7 +101,7 @@ export const useApp = create<AppState>((set, get) => {
       if (asked && ix.branches.has(asked)) get().select(asked, { history: false })
       else {
         get().move({ kind: 'all' })
-        if (asked) void checkLink(asked)
+        get().checkAddress()
       }
     } catch {
       set({ status: 'error' })
@@ -106,11 +111,15 @@ export const useApp = create<AppState>((set, get) => {
   setFilters: (patch) => set((s) => ({ filters: { ...s.filters, ...patch } })),
   clearFilters: () => set((s) => ({ filters: { ...EMPTY_FILTERS, sort: s.filters.sort }, pendingBounds: null })),
 
+  checkAddress: () => {
+    const id = new URLSearchParams(location.search).get('r')
+    if (id && get().ix && !get().ix?.branches.has(id)) void checkLink(id)
+  },
   clearOrigin: () => set((s) => ({ origin: null, filters: { ...s.filters, radius: null, sort: 'recommended' } })),
 
   select: (id, { fly = true, history = true } = {}) => {
     const before = get().selected
-    set((s) => ({ selected: id, hovered: null, snap: id ? 'half' : s.snap === 'full' ? 'half' : s.snap }))
+    set((s) => ({ selected: id, ...(id && { link: null }), hovered: null, snap: id ? 'half' : s.snap === 'full' ? 'half' : s.snap }))
     if (history && before !== id) {
       const url = id ? `/?r=${encodeURIComponent(id)}` : '/'
       if (id && !before) window.history.pushState(null, '', url)
@@ -121,7 +130,7 @@ export const useApp = create<AppState>((set, get) => {
   move: (to) => set((s) => ({ camera: { n: (s.camera?.n ?? 0) + 1, to } })),
   goTo: (origin, at, zoom) => {
     set((s) => ({
-      origin, selected: null, tab: 'discover', pendingBounds: null,
+      origin, selected: null, link: null, tab: 'discover', pendingBounds: null,
       filters: { ...s.filters, text: '', bounds: null, sort: 'distance' },
     }))
     if (new URLSearchParams(location.search).has('r')) window.history.replaceState(null, '', '/')

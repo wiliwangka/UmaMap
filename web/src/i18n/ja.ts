@@ -43,7 +43,7 @@ export const ja: Messages = {
   straight: '直線距離 {d}', straightShort: '直線 {d}', recommendedBy: '{n}人のクリエイターが紹介',
   open: '営業中', closed: '営業時間外', opensAt: '{t}に開店', closesAt: '{t}まで', open24: '24時間営業',
 
-  saved: '保存済み', savePlace: '「{name}」を保存', unsavePlace: '「{name}」の保存を解除', removedToast: '「{name}」の保存を解除しました',
+  savePlace: '「{name}」を保存', unsavePlace: '「{name}」の保存を解除', removedToast: '「{name}」の保存を解除しました',
   share: '共有', shareCopied: 'リンクをコピーしました', shareFailed: 'リンクをコピーできませんでした',
   directionsGoogle: 'Google マップ', directionsApple: 'Apple マップ', directions: '徒歩ルート', directionsHint: '実際の徒歩ルートと所要時間は地図アプリで確認してください。',
   nearestStation: '最寄り駅', area: 'エリア',
@@ -70,7 +70,7 @@ export const ja: Messages = {
   exportSaved: '書き出す', importSaved: '読み込む', importDone: '{n}件を読み込みました',
   importErrorJson: '有効なJSONファイルではありません。', importErrorFormat: 'UmaMapの保存ファイルではありません。', importErrorVersion: '対応していないバージョンのファイルです。',
   importErrorEntry: '{n}件目のデータに誤りがあります。何も読み込んでいません。', importErrorSize: 'ファイルが大きすぎます（上限2 MB）。',
-  storageFailed: 'このブラウザでは保存できません。ページを閉じると消えるため、書き出してください。',
+  storageFailed: '現在、保存した店を端末に残せません。ページを閉じると消えます。自動で再試行しますが、書き出しもできます。',
 
   language: '言語', theme: '外観', themeSystem: 'システム', themeLight: 'ライト', themeDark: 'ダーク',
   currency: '通貨換算', currencyHint: '調べたレートを入力すると、価格の横におおよその金額を表示します。未入力の場合は円のみです。', currencyRate: '100円は何{c}', currencyInvalid: '0より大きい数字を入力してください。',
@@ -80,7 +80,8 @@ export const ja: Messages = {
   aboutRank: '並び順', aboutRankText: 'おすすめ度は、紹介したクリエイターの人数、最新の紹介時期、データの新しさで決まります。Googleや食べログの評価、再生数、いいね数は使いません。',
   aboutPrivacy: 'プライバシー', aboutPrivacyText: '登録は不要です。位置情報も保存した店も、この端末の中だけで使います。地図の表示時は、見ている範囲のタイル要求がOpenFreeMapに送られます。',
   aboutNumbers: '掲載中', aboutCreators: 'クリエイター{n}人', aboutPosts: '情報源{n}件', aboutUpdated: 'データ作成日 {d}', aboutAttribution: 'データとソフトウェアのライセンス',
-  linkMissing: 'リンク先の店が見つかりません。データから削除された可能性があります。', linkUnchecked: '接続できません。リンク先の店は前回のデータになく、新しく追加された店かどうか確認できません。',
+  linkMissing: 'リンク先の店が見つかりません。データから削除された可能性があります。', linkUnchecked: 'リンク先の店を今は確認できません。',
+  linkChecking: 'リンクを確認しています', unsavedTitle: '保存した店がまだ端末に残っていません', unsavedText: '現在この端末に保存できないため、再読み込みすると保存した店が消えます。先に書き出しておくと、あとで読み込めます。', reloadAnyway: 'それでも再読み込み',
   mapFailed: '地図を読み込めませんでした', reloadPage: 'ページを再読み込み', creatorUnnamed: '{p}のクリエイター', untitledYoutube: 'YouTube動画',
   unknownAudience: 'ほかに{n}件が条件に合いますが、紹介者の視聴者層が不明のため表示していません。', importShortened: '結合したメモ{n}件が2,000文字を超えたため、短くしました。',
 

@@ -81,11 +81,15 @@ export function App() {
     const { load, set, select } = useApp.getState()
     void load()
     void useSaved.getState().init()
-    const online = () => set({ online: navigator.onLine })
+    const online = () => {
+      set({ online: navigator.onLine })
+      if (useApp.getState().link === 'unchecked') useApp.getState().checkAddress()
+    }
     const back = () => {
       const id = new URLSearchParams(location.search).get('r')
       const known = id && useApp.getState().ix?.branches.has(id) ? id : null
       select(known, { history: false })
+      useApp.getState().checkAddress()
     }
     window.addEventListener('online', online)
     window.addEventListener('offline', online)
@@ -164,7 +168,13 @@ export function App() {
   const notices = (
     <>
       {!app.online && <Notice>{t('offline')}</Notice>}
-      {app.badLink && <Notice onClose={() => app.set({ badLink: null })}>{t(app.badLink === 'missing' ? 'linkMissing' : 'linkUnchecked')}</Notice>}
+      {app.link === 'checking' && <Notice>{t('linkChecking')}</Notice>}
+      {app.link === 'missing' && <Notice onClose={() => app.set({ link: null })}>{t('linkMissing')}</Notice>}
+      {app.link === 'unchecked' && (
+        <Notice onClose={() => app.set({ link: null })}>
+          {t('linkUnchecked')} <button type="button" className="link -my-2.5 min-h-11 font-semibold" onClick={app.checkAddress}>{t('retry')}</button>
+        </Notice>
+      )}
       {geoKey && geoSeen !== geo && <Notice onClose={() => setGeoSeen(geo)}>{t(geoKey)}</Notice>}
       {tilesFailed && app.online && <Notice onClose={() => setTilesFailed(false)}>{t('mapTilesFailed')}</Notice>}
     </>

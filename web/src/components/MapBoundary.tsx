@@ -1,6 +1,9 @@
-import { Component, lazy, Suspense, type ComponentType, type ReactNode } from 'react'
+import { Component, lazy, Suspense, useState, type ComponentType, type ReactNode } from 'react'
+import { downloadSaved } from '../lib/download'
+import { wouldLoseSaved } from '../lib/reload'
 import type { MapViewProps } from '../map/MapView'
 import { useT } from '../store/prefs'
+import { Dialog } from './Dialog'
 
 const fresh = (): ComponentType<MapViewProps> => lazy(() => import('../map/MapView'))
 
@@ -16,10 +19,28 @@ export function MapMessage({ title, hint, children }: { title: string; hint: str
 
 function Failed({ again, onRetry }: { again: boolean; onRetry: () => void }) {
   const { t } = useT()
+  const [warning, setWarning] = useState(false)
   return (
-    <MapMessage title={t('mapFailed')} hint={t('mapNoWebglHint')}>
-      <button type="button" className="btn btn-main" onClick={onRetry}>{t(again ? 'reloadPage' : 'retry')}</button>
-    </MapMessage>
+    <>
+      <MapMessage title={t('mapFailed')} hint={t('mapNoWebglHint')}>
+        <button type="button" className="btn btn-main" onClick={(e) => {
+          e.currentTarget.focus()
+          if (again && wouldLoseSaved()) setWarning(true)
+          else onRetry()
+        }}>{t(again ? 'reloadPage' : 'retry')}</button>
+      </MapMessage>
+      {warning && (
+        <Dialog title={t('unsavedTitle')} onClose={() => setWarning(false)} footer={
+          <div className="flex w-full flex-wrap gap-2">
+            <button type="button" className="btn btn-main w-full" onClick={downloadSaved}>{t('exportSaved')}</button>
+            <button type="button" className="btn flex-1" onClick={() => setWarning(false)}>{t('cancel')}</button>
+            <button type="button" className="btn flex-1" onClick={onRetry}>{t('reloadAnyway')}</button>
+          </div>
+        }>
+          <p>{t('unsavedText')}</p>
+        </Dialog>
+      )}
+    </>
   )
 }
 

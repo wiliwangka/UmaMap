@@ -1,6 +1,7 @@
 import { useRef, useState, type ChangeEvent } from 'react'
+import { downloadSaved } from '../lib/download'
 import type { Result } from '../lib/filters'
-import { exportSaved, ImportError, MAX_IMPORT_BYTES, type ImportProblem, type SavedPlace } from '../lib/saved'
+import { ImportError, MAX_IMPORT_BYTES, type ImportProblem, type SavedPlace } from '../lib/saved'
 import { useApp } from '../store/app'
 import { useT } from '../store/prefs'
 import { useSaved } from '../store/saved'
@@ -45,14 +46,6 @@ export function Saved() {
   const missing = ix ? shown.filter((p) => !ix.branches.has(p.branchId)) : []
   const current = typeof show === 'object' ? lists.find((l) => l.id === show.list) : undefined
 
-  const download = () => {
-    const url = URL.createObjectURL(new Blob([exportSaved({ places: all, lists })], { type: 'application/json' }))
-    const a = document.createElement('a')
-    a.href = url
-    a.download = `umamap-saved-${new Date().toISOString().slice(0, 10)}.json`
-    a.click()
-    setTimeout(() => URL.revokeObjectURL(url), 1000)
-  }
   const upload = async (e: ChangeEvent<HTMLInputElement>) => {
     const f = e.target.files?.[0]
     e.target.value = ''
@@ -128,7 +121,7 @@ export function Saved() {
       )}
       <div className="border-t border-line px-4 py-4 desk:px-5">
         <div className="flex gap-2">
-          <button type="button" className="btn flex-1" disabled={all.length === 0} onClick={download}>{t('exportSaved')}</button>
+          <button type="button" className="btn flex-1" disabled={all.length === 0} onClick={downloadSaved}>{t('exportSaved')}</button>
           <button type="button" className="btn flex-1" onClick={() => file.current?.click()}>{t('importSaved')}</button>
           <input ref={file} type="file" accept="application/json,.json" className="hidden" aria-label={t('importSaved')} onChange={(e) => void upload(e)} />
         </div>

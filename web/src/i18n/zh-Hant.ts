@@ -45,7 +45,7 @@ export const zhHant = {
   straight: '直線距離 {d}', straightShort: '直線 {d}', recommendedBy: '{n} 位創作者推薦',
   open: '營業中', closed: '休息中', opensAt: '{t} 開始營業', closesAt: '營業至 {t}', open24: '24 小時營業',
 
-  saved: '已收藏', savePlace: '收藏「{name}」', unsavePlace: '取消收藏「{name}」', removedToast: '已取消收藏「{name}」',
+  savePlace: '收藏「{name}」', unsavePlace: '取消收藏「{name}」', removedToast: '已取消收藏「{name}」',
   share: '分享', shareCopied: '已複製連結', shareFailed: '無法複製連結',
   directionsGoogle: 'Google 地圖', directionsApple: 'Apple 地圖', directions: '步行路線', directionsHint: '實際步行路線與時間請以地圖 App 為準。',
   nearestStation: '最近車站', area: '地區',
@@ -72,7 +72,7 @@ export const zhHant = {
   exportSaved: '匯出收藏', importSaved: '匯入收藏', importDone: '已匯入 {n} 間餐廳',
   importErrorJson: '這個檔案不是有效的 JSON。', importErrorFormat: '這不是 UmaMap 的收藏檔案。', importErrorVersion: '這個檔案來自不支援的版本。',
   importErrorEntry: '第 {n} 筆餐廳資料格式錯誤，沒有匯入任何內容。', importErrorSize: '檔案太大（上限 2 MB）。',
-  storageFailed: '這個瀏覽器無法儲存收藏，關閉頁面後會消失。請匯出備份。',
+  storageFailed: '目前無法儲存收藏，關閉頁面後會消失。系統會自動再試，也可以先匯出備份。',
 
   language: '語言', theme: '外觀', themeSystem: '跟隨系統', themeLight: '淺色', themeDark: '深色',
   currency: '匯率換算', currencyHint: '輸入你查到的匯率後，價格旁會顯示約略金額。未輸入時只顯示日圓。', currencyRate: '100 日圓等於多少 {c}', currencyInvalid: '請輸入大於 0 的數字。',
@@ -82,7 +82,8 @@ export const zhHant = {
   aboutRank: '排序方式', aboutRankText: '推薦程度依不同創作者的人數、最近推薦時間與資料新舊計算。不使用 Google、Tabelog 評分，也不使用觀看數或按讚數。',
   aboutPrivacy: '隱私', aboutPrivacyText: '不需要註冊。你的位置只在這個裝置上使用，收藏也只存在這個裝置。載入地圖時，OpenFreeMap 會收到你所看區域的圖磚請求。',
   aboutNumbers: '目前收錄', aboutCreators: '{n} 位創作者', aboutPosts: '{n} 則來源', aboutUpdated: '資料更新於 {d}', aboutAttribution: '資料與軟體授權',
-  linkMissing: '找不到連結中的餐廳，可能已從資料中移除。', linkUnchecked: '目前無法連線，這間餐廳不在上次下載的資料中，無法確認是否為新加入的餐廳。',
+  linkMissing: '找不到連結中的餐廳，可能已從資料中移除。', linkUnchecked: '目前無法確認連結中的餐廳。',
+  linkChecking: '正在確認連結', unsavedTitle: '收藏還沒儲存', unsavedText: '目前無法儲存到這個裝置，重新載入後這些收藏會消失。請先匯出備份，之後可以再匯入。', reloadAnyway: '仍要重新載入',
   mapFailed: '地圖載入失敗', reloadPage: '重新載入頁面', creatorUnnamed: '{p} 創作者', untitledYoutube: 'YouTube 影片',
   unknownAudience: '另有 {n} 間符合條件，但推薦人的觀眾未知，未列出。', importShortened: '有 {n} 則筆記合併後超過 2,000 字，已截短。',
 

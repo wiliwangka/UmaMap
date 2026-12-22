@@ -88,13 +88,15 @@ export function mergeSaved(current: SavedData, incoming: SavedData): { merged: S
       continue
     }
     const extra = p.note.trim() !== '' && !mine.note.includes(p.note) ? p.note : ''
-    const note = [mine.note, extra].filter(Boolean).join('\n')
-    if (note.length > MAX_NOTE) shortened++
+    const joined = extra ? [mine.note, extra].filter(Boolean).join('\n') : mine.note
+    // Only what the file adds may be cut, never what was already here.
+    const note = joined.slice(0, Math.max(MAX_NOTE, mine.note.length))
+    if (note !== joined) shortened++
     places.set(p.branchId, {
       ...mine,
       visited: mine.visited || p.visited,
       lists: [...new Set([...mine.lists, ...inLists])],
-      note: note.slice(0, MAX_NOTE),
+      note,
     })
   }
   return { merged: { places: [...places.values()], lists }, shortened }

@@ -44,7 +44,7 @@ export const en: Messages = {
   straight: '{d} in a straight line', straightShort: '{d} straight line', recommendedBy: '{n} {n|creator recommends|creators recommend} this',
   open: 'Open', closed: 'Closed', opensAt: 'opens {t}', closesAt: 'until {t}', open24: 'Open 24 hours',
 
-  saved: 'Saved', savePlace: 'Save {name}', unsavePlace: 'Remove {name} from saved', removedToast: 'Removed {name}',
+  savePlace: 'Save {name}', unsavePlace: 'Remove {name} from saved', removedToast: 'Removed {name}',
   share: 'Share', shareCopied: 'Link copied', shareFailed: 'The link could not be copied',
   directionsGoogle: 'Google Maps', directionsApple: 'Apple Maps', directions: 'Walking directions', directionsHint: 'The map app gives the real walking route and time.',
   nearestStation: 'Nearest station', area: 'Area',
@@ -71,7 +71,7 @@ export const en: Messages = {
   exportSaved: 'Export saved', importSaved: 'Import saved', importDone: 'Imported {n} {n|place|places}',
   importErrorJson: 'This file is not valid JSON.', importErrorFormat: 'This is not an UmaMap saved-places file.', importErrorVersion: 'This file comes from an unsupported version.',
   importErrorEntry: 'Place number {n} in the file is malformed. Nothing was imported.', importErrorSize: 'The file is too large (limit 2 MB).',
-  storageFailed: 'This browser cannot store saved places. They will be lost when you close the page, so export a backup.',
+  storageFailed: 'Saved places cannot be stored right now and will be lost if you close the page. We keep trying; you can also export a backup.',
 
   language: 'Language', theme: 'Appearance', themeSystem: 'System', themeLight: 'Light', themeDark: 'Dark',
   currency: 'Currency conversion', currencyHint: 'Enter a rate you looked up to show approximate amounts beside prices. Without one, prices are in yen only.', currencyRate: '100 yen in {c}', currencyInvalid: 'Enter a number above 0.',
@@ -81,7 +81,8 @@ export const en: Messages = {
   aboutRank: 'How it is ordered', aboutRankText: 'Recommendation order uses the number of different creators, how recent the latest one is, and how fresh our data is. Google and Tabelog ratings, views and likes are not used.',
   aboutPrivacy: 'Privacy', aboutPrivacyText: 'No account needed. Your location is used only on this device, and saved places stay on this device. OpenFreeMap receives tile requests for the map area you view.',
   aboutNumbers: 'In the map now', aboutCreators: '{n} {n|creator|creators}', aboutPosts: '{n} {n|source|sources}', aboutUpdated: 'Data generated {d}', aboutAttribution: 'Data and software licences',
-  linkMissing: 'The place in this link was not found. It may have been removed from the data.', linkUnchecked: 'You seem to be offline. The place in this link is not in the last downloaded data, so we cannot tell if it is new.',
+  linkMissing: 'The place in this link was not found. It may have been removed from the data.', linkUnchecked: 'The place in this link could not be checked right now.',
+  linkChecking: 'Checking this link', unsavedTitle: 'Your saved places are not stored', unsavedText: 'Saving to this device is not working right now, and reloading will lose these places. Export a backup first; you can import it later.', reloadAnyway: 'Reload anyway',
   mapFailed: 'The map did not load', reloadPage: 'Reload page', creatorUnnamed: '{p} creator', untitledYoutube: 'YouTube video',
   unknownAudience: "{n} more {n|place matches|places match} but the recommender's audience is unknown, so {n|it is|they are} not listed.", importShortened: '{n} merged {n|note was|notes were} over 2,000 characters and had to be shortened.',
 

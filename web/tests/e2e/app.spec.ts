@@ -288,11 +288,46 @@ test.describe('a shared link to a place we do not have', () => {
     release()
     await expect(page.getByRole('heading', { level: 2 })).toHaveText('試験食堂 20号')
   })
-  test('says so when it cannot check offline', async ({ page }) => {
+  test('is kept and tried again when it could not be checked', async ({ page }) => {
     await page.route('https://tiles.openfreemap.org/**', (r) => r.fulfill({ json: blank }))
-    await page.route('**/data/umamap.json*', (r) => (r.request().url().includes('?fresh') ? r.abort() : r.fulfill({ json: fixture })))
-    await page.goto('/?r=fixture-gone')
-    await expect(page.getByText('無法確認是否為新加入的餐廳', { exact: false })).toBeVisible()
+    let down = true
+    const some = { ...fixture, branches: fixture.branches.slice(0, 5) }
+    await page.route('**/data/umamap.json*', (r) => {
+      if (!r.request().url().includes('?fresh')) return r.fulfill({ json: some })
+      return down ? r.abort() : r.fulfill({ json: fixture })
+    })
+    await page.goto('/?r=fixture-branch-20')
+    const notice = page.getByText('目前無法確認連結中的餐廳', { exact: false })
+    await expect(notice).toBeVisible()
+    await expect(notice).not.toContainText('離線')
+    await expect(page).toHaveURL(/\?r=fixture-branch-20$/)
+    await page.getByRole('button', { name: '重試' }).click()
+    await expect(notice).toBeVisible()
+    down = false
+    await page.evaluate(() => window.dispatchEvent(new Event('online')))
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('試験食堂 20号')
+    await expect(notice).toHaveCount(0)
+  })
+  test('shows that it is checking and does not interrupt a place opened meanwhile', async ({ page }) => {
+    await page.route('https://tiles.openfreemap.org/**', (r) => r.fulfill({ json: blank }))
+    let release = () => {}
+    const held = new Promise<void>((done) => { release = done })
+    await page.route('**/data/umamap.json*', async (r) => {
+      if (!r.request().url().includes('?fresh')) return r.fulfill({ json: { ...fixture, branches: fixture.branches.slice(0, 5) } })
+      await held
+      return r.fulfill({ json: fixture })
+    })
+    await page.goto('/?r=fixture-branch-20')
+    await expect(page.getByText('正在確認連結')).toBeVisible()
+    await page.getByText('試験食堂 0号').click()
+    await expect(page.getByText('正在確認連結')).toHaveCount(0)
+    const answered = page.waitForResponse('**/data/umamap.json?fresh=1')
+    release()
+    await answered
+    await page.waitForTimeout(300)
+    await expect(page.getByRole('heading', { level: 2 })).toHaveText('試験食堂 0号')
+    await expect(page).toHaveURL(/fixture-branch-0$/)
+    await expect(page.getByText('找不到連結中的餐廳', { exact: false })).toHaveCount(0)
   })
 })
 
@@ -309,6 +344,38 @@ test.describe('when things fail', () => {
     await page.getByRole('combobox', { name: /搜尋/ }).press('Escape')
     await page.unroute('**/assets/MapView-*.js')
     await page.getByRole('button', { name: '重試' }).click()
+    await mapReady(page)
+    await expect(page.getByRole('tab', { name: '收藏 1' })).toBeVisible()
+  })
+  test('reloading for the map warns first when saved places are only in memory', async ({ page }) => {
+    await page.addInitScript(() => {
+      IDBFactory.prototype.open = () => {
+        throw new DOMException('blocked', 'SecurityError')
+      }
+    })
+    await page.route('**/assets/MapView-*.js', (r) => r.abort())
+    await open(page)
+    await page.getByRole('button', { name: '收藏「試験食堂 0号」', exact: true }).click()
+    await page.getByRole('button', { name: '重試' }).click()
+    await page.getByRole('button', { name: '重新載入頁面' }).click()
+    const dialog = page.getByRole('dialog', { name: '收藏還沒儲存' })
+    await expect(dialog).toBeVisible()
+    const saved = page.waitForEvent('download')
+    await dialog.getByRole('button', { name: '匯出收藏' }).click()
+    await saved
+    await dialog.getByRole('button', { name: '取消' }).click()
+    await expect(page.getByRole('tab', { name: '收藏 1' })).toBeVisible()
+    await page.getByRole('button', { name: '重新載入頁面' }).click()
+    await dialog.getByRole('button', { name: '仍要重新載入' }).click()
+    await expect(page.getByRole('tab', { name: '收藏', exact: true })).toBeVisible()
+  })
+  test('reloads for the map at once when nothing would be lost', async ({ page }) => {
+    await page.route('**/assets/MapView-*.js', (r) => r.abort())
+    await open(page)
+    await page.getByRole('button', { name: '收藏「試験食堂 0号」', exact: true }).click()
+    await page.getByRole('button', { name: '重試' }).click()
+    await page.unroute('**/assets/MapView-*.js')
+    await page.getByRole('button', { name: '重新載入頁面' }).click()
     await mapReady(page)
     await expect(page.getByRole('tab', { name: '收藏 1' })).toBeVisible()
   })
@@ -338,7 +405,7 @@ test.describe('when things fail', () => {
     await open(page, '/?r=fixture-branch-0')
     await page.getByRole('button', { name: '收藏「試験食堂 0号」', exact: true }).last().click()
     await page.getByLabel('筆記').fill('靠窗')
-    await expect(page.getByRole('article').getByText('這個瀏覽器無法儲存收藏', { exact: false })).toBeVisible()
+    await expect(page.getByRole('article').getByText('目前無法儲存收藏', { exact: false })).toBeVisible()
     await expect(page.getByText('自動儲存在這個裝置')).toHaveCount(0)
   })
   test('the tile host is down: pins and list still work', async ({ page }) => {
