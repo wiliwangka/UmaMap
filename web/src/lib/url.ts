@@ -1,3 +1,5 @@
+import type { Platform } from '../types'
+
 /** Dataset URLs are untrusted input: only http(s) survives. */
 export function safeUrl(value: unknown): string | null {
   if (typeof value !== 'string') return null
@@ -31,11 +33,11 @@ export function postLink(url: string, seconds: number | null): string {
   return u.href
 }
 
-export function embedUrl(url: string, seconds: number | null): string | null {
-  const id = youtubeId(url)
-  if (!id) return null
-  const start = seconds ? `&start=${Math.floor(seconds)}` : ''
-  return `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0${start}`
+/** Whether a post is surely a video. An Instagram /p/ link can also be a photo, so it does not count. */
+export function isVideo(platform: Platform, url: string): boolean {
+  const path = url.replace(/[?#].*/, '')
+  if (platform === 'tiktok') return !path.includes('/photo/')
+  return platform === 'youtube' || (platform === 'instagram' && /\/reels?\//.test(path))
 }
 
 export function googleWalkUrl(lat: number, lng: number): string {

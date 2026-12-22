@@ -34,7 +34,8 @@ test.describe('published dataset', () => {
       await page.locator(`#places [data-branch="${b.id}"]`).click()
       const detail = page.getByRole('article')
       await expect(detail.getByRole('heading', { level: 2 })).toHaveText(b.nameJa)
-      await expect(detail.getByRole('link', { name: /開啟原文|開始看/ })).toHaveCount(b.mentions.length)
+      await expect(detail.getByRole('link', { name: /開啟原文|^在 .+(觀看|開啟|開始看)$/ })).toHaveCount(b.mentions.length)
+      await expect(page.locator('iframe')).toHaveCount(0)
       await expect(detail).not.toContainText(/undefined|null|NaN|Invalid Date/)
       await page.getByRole('button', { name: '返回清單' }).click()
     }

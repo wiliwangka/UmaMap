@@ -1,4 +1,4 @@
-import type { Branch, Category, Dataset } from '../../src/types'
+import type { Branch, Category, Dataset, Platform, Post } from '../../src/types'
 
 /**
  * SYNTHETIC test data. No real restaurant, creator or post appears here, and every id starts
@@ -54,4 +54,30 @@ export const fixture: Dataset = {
     { id: 'fixture-post-1', platform: 'blog', url: 'https://example.com/post', title: null, creatorId: 'fixture-creator-1', language: 'ja', publishedAt: null, checkedAt: NOW, embeddable: false },
   ],
   branches: Array.from({ length: 24 }, (_, i) => branch(i)),
+}
+
+const source = (id: string, platform: Platform, url: string): Post => ({
+  id: `fixture-post-${id}`, platform, url, title: null, creatorId: `fixture-creator-${platform}`, language: null, publishedAt: null, checkedAt: NOW, embeddable: false,
+})
+/** The same synthetic data, with a first place recommended on several platforms. The ids are made up. */
+export const sourcesFixture: Dataset = {
+  ...fixture,
+  creators: [
+    ...fixture.creators,
+    { id: 'fixture-creator-tiktok', name: 'Fixture Creator T', platform: 'tiktok', url: null, audience: null },
+    { id: 'fixture-creator-instagram', name: 'Fixture Creator I', platform: 'instagram', url: null, audience: null },
+    { id: 'fixture-creator-youtube', name: 'Fixture Creator Y', platform: 'youtube', url: null, audience: null },
+  ],
+  posts: [
+    ...fixture.posts,
+    source('tt', 'tiktok', 'https://www.tiktok.com/@fixture/video/1234567890123456789?lang=ja'),
+    source('tt-short', 'tiktok', 'https://vm.tiktok.com/ZMfixture/'),
+    source('reel', 'instagram', 'https://www.instagram.com/fixture/reel/AAAAAAAAAAA/?igsh=x'),
+    source('photo', 'instagram', 'https://www.instagram.com/p/BBBBBBBBBBB/'),
+    source('short', 'youtube', 'https://www.youtube.com/shorts/CCCCCCCCCCC'),
+  ],
+  branches: fixture.branches.map((b, i) => (i !== 0 ? b : {
+    ...b,
+    mentions: ['tt', 'tt-short', 'reel', 'photo', 'short', '0', '1'].map((id) => ({ postId: `fixture-post-${id}`, timestampSeconds: id === '0' ? 95 : null })),
+  })),
 }

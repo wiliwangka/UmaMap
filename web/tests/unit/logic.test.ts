@@ -1,4 +1,6 @@
 import * as openingHours from 'opening_hours'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { indexDataset } from '../../src/data'
 import { validateDataset } from '../../src/data/validate'
@@ -6,7 +8,7 @@ import { applyFilters, availableModes, EMPTY_FILTERS, mixedScore } from '../../s
 import { circleRing, distanceM, inTokyo } from '../../src/lib/geo'
 import { clock, closingClock, hoursInfo, openState, tokyoWallClock, type OpenState } from '../../src/lib/hours'
 import { normalize, suggest } from '../../src/lib/search'
-import { embedUrl, googleWalkUrl, postLink, safeUrl, youtubeId } from '../../src/lib/url'
+import { googleWalkUrl, isVideo, postLink, safeUrl, youtubeId } from '../../src/lib/url'
 import { fixture } from '../fixtures/dataset'
 
 const ix = indexDataset(fixture)
@@ -197,10 +199,35 @@ describe('links', () => {
   it('adds timestamps', () => {
     expect(postLink('https://www.youtube.com/watch?v=AAAAAAAAAAA', 95.6)).toBe('https://www.youtube.com/watch?v=AAAAAAAAAAA&t=95')
     expect(postLink('https://example.com/a', 95)).toBe('https://example.com/a')
-    expect(embedUrl('https://youtu.be/AAAAAAAAAAA', 95)).toMatch(/^https:\/\/www\.youtube-nocookie\.com\/embed\/AAAAAAAAAAA\?.*start=95$/)
+    expect(postLink('https://youtu.be/AAAAAAAAAAA?si=x', 95)).toBe('https://youtu.be/AAAAAAAAAAA?si=x&t=95')
+    expect(postLink('https://vm.tiktok.com/ZMfixture/', 95)).toBe('https://vm.tiktok.com/ZMfixture/')
   })
   it('builds walking directions and rejects other schemes', () => {
     expect(googleWalkUrl(35.1, 139.2)).toContain('travelmode=walking')
     expect(safeUrl('javascript:alert(1)')).toBeNull()
+  })
+})
+
+describe('video platforms', () => {
+  it('knows which posts are videos', () => {
+    expect(isVideo('youtube', 'https://youtu.be/AAAAAAAAAAA')).toBe(true)
+    expect(isVideo('tiktok', 'https://www.tiktok.com/@fixture/video/1234567890123456789')).toBe(true)
+    expect(isVideo('tiktok', 'https://vm.tiktok.com/ZMfixture/')).toBe(true)
+    expect(isVideo('tiktok', 'https://www.tiktok.com/@fixture/photo/1234567890123456789')).toBe(false)
+    expect(isVideo('instagram', 'https://www.instagram.com/fixture/reel/AAAAAAAAAAA/')).toBe(true)
+    expect(isVideo('instagram', 'https://www.instagram.com/reels/AAAAAAAAAAA/')).toBe(true)
+    // A /p/ link can just as well be a photo.
+    expect(isVideo('instagram', 'https://www.instagram.com/p/AAAAAAAAAAA/?next=/reel/x')).toBe(false)
+    expect(isVideo('blog', 'https://example.com/reel/1')).toBe(false)
+  })
+
+  it('cannot be framed or contacted by the page', () => {
+    const headers = readFileSync(join(import.meta.dirname, '../../public/_headers'), 'utf8')
+    const policies = headers.match(/Content-Security-Policy: .*/g) ?? []
+    expect(policies).toHaveLength(1)
+    const rules = (policies[0] ?? '').replace('Content-Security-Policy: ', '').split(';').map((r) => r.trim())
+    expect(rules).toContain("default-src 'none'")
+    expect(rules.filter((r) => /^(frame|child)-src/.test(r))).toEqual(["frame-src 'none'"])
+    expect(headers).not.toMatch(/youtube|ytimg|tiktok|instagram/)
   })
 })

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, type ReactNode } from 'react'
 import { categoryColor } from '../config'
 import {
   dishName, formatDate, formatDistance, formatSeconds, formatYen, PAYMENT_KEY, RESERVATION_KEY, secondaryName, type Key,
@@ -6,11 +6,11 @@ import {
 import { distanceM } from '../lib/geo'
 import { useHours, useNow } from '../lib/hooks'
 import { clock, closingClock, hoursInfo, type HoursInfo } from '../lib/hours'
-import { appleWalkUrl, embedUrl, googleWalkUrl, postLink, shareUrl } from '../lib/url'
+import { appleWalkUrl, googleWalkUrl, isVideo, postLink, shareUrl } from '../lib/url'
 import { originPoint, useApp } from '../store/app'
 import { CURRENCIES, usePrefs, useT } from '../store/prefs'
 import { useSaved } from '../store/saved'
-import type { Branch, Lang } from '../types'
+import type { Branch, Lang, Platform } from '../types'
 import { SaveButton } from './BranchList'
 import { CategoryRing, Icon } from './Icon'
 import { SavedFields } from './SavedFields'
@@ -80,10 +80,12 @@ function HoursBlock({ branch, info }: { branch: Branch; info: HoursInfo | null |
   )
 }
 
+/** These say what kind of source it is, not which site to open. */
+const UNNAMED: readonly Platform[] = ['blog', 'official', 'user']
+
 function Sources({ branch }: { branch: Branch }) {
   const { t, lang } = useT()
   const ix = useApp((s) => s.ix)
-  const [playing, setPlaying] = useState<string | null>(null)
   if (!ix) return null
   return (
     <Block title={t('sources')}>
@@ -93,30 +95,21 @@ function Sources({ branch }: { branch: Branch }) {
           const creator = post && ix.creators.get(post.creatorId)
           if (!post || !creator) return null
           const by = creator.name || t('creatorUnnamed', { p: t(`plat_${creator.platform}`) })
-          const key = `${m.postId}-${i}`
-          const embed = post.embeddable && post.platform === 'youtube' ? embedUrl(post.url, m.timestampSeconds) : null
+          const p = t(`plat_${post.platform}`)
+          const named = !UNNAMED.includes(post.platform)
+          const video = isVideo(post.platform, post.url)
           const at = post.platform === 'youtube' ? m.timestampSeconds : null
           return (
-            <li key={key} className="border-l-2 border-line pl-3">
-              <p className="font-bold">{creator.url ? <Out href={creator.url}>{by}</Out> : by}
-                <span className="ml-2 text-[13px] font-medium text-ink2">{t(`plat_${post.platform}`)}</span></p>
-              <p lang={post.title ? (post.language ?? undefined) : undefined} className="text-[14px]">{post.title ?? <span className="text-ink2">{t(post.platform === 'youtube' ? 'untitledYoutube' : 'untitled')}</span>}</p>
+            <li key={`${m.postId}-${i}`} className="border-l-2 border-line pl-3">
+              <p className="flex flex-wrap items-center gap-x-2 font-bold">{creator.url ? <Out href={creator.url}>{by}</Out> : by}
+                <span data-testid="platform" className="relative inline-flex items-center gap-1 rounded border border-line bg-raised px-1.5 text-[12px] font-medium">
+                  {video && <Icon name="play" size={10} fill />}{p}{video && <span className="sr-only">{t('isVideo')}</span>}
+                </span></p>
+              <p lang={post.title ? (post.language ?? undefined) : undefined} className="text-[14px]">{post.title ?? <span className="text-ink2">{t(video ? 'untitledVideo' : named ? 'untitledPost' : 'untitled', { p })}</span>}</p>
               <p className="text-[13px] text-ink2">{post.publishedAt ? t('publishedOn', { d: formatDate(post.publishedAt, lang) }) : t('publishedUnknown')}</p>
-              {playing === key && embed && (
-                <iframe className="mt-2 aspect-video w-full border-0 bg-sunk" src={embed} title={t('playerTitle', { name: branch.nameJa })}
-                  allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerPolicy="strict-origin-when-cross-origin" />
-              )}
-              <div className="mt-1.5 flex flex-wrap items-center gap-2">
-                {embed && (
-                  <button type="button" className="btn" aria-expanded={playing === key} onClick={() => setPlaying(playing === key ? null : key)}>
-                    <Icon name={playing === key ? 'close' : 'play'} size={16} />{t(playing === key ? 'closePlayer' : 'watch')}
-                  </button>
-                )}
-                <Out href={postLink(post.url, at)} className="btn">
-                  {at !== null ? t('openAt', { t: formatSeconds(at) }) : t('openPost')}<Icon name="external" size={16} />
-                </Out>
-              </div>
-              {embed && playing !== key && <p className="mt-1 text-[12px] text-ink2">{t('watchNote')}</p>}
+              <Out href={postLink(post.url, at)} className="btn mt-1.5">
+                {at !== null ? t('openAt', { p, t: formatSeconds(at) }) : t(video ? 'watchOn' : named ? 'openOn' : 'openPost', { p })}<Icon name="external" size={16} />
+              </Out>
             </li>
           )
         })}

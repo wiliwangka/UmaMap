@@ -1,6 +1,6 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test as base, type Page } from '@playwright/test'
-import { fixture } from '../fixtures/dataset'
+import { fixture, sourcesFixture } from '../fixtures/dataset'
 
 /** Synthetic data, and a stub in place of the tile host so tests do not lean on a public service. */
 const blank = { version: 8, sources: {}, layers: [{ id: 'background', type: 'background', paint: { 'background-color': '#eee' } }] }
@@ -131,18 +131,118 @@ test('saves places with notes and lists that survive a reload, then exports and 
   await expect(page.getByText('靠窗的位子')).toBeVisible()
 })
 
-test('loads YouTube only after a click', async ({ page }) => {
-  const calls: string[] = []
-  await page.route(/youtube|ytimg/, (r) => {
-    calls.push(r.request().url())
-    return r.fulfill({ contentType: 'text/html', body: 'player' })
+test.describe('links to the original posts', () => {
+  const sourceList = (page: Page) => page.getByRole('article').locator('section').filter({ has: page.locator('h3', { hasText: /推薦來源|Who recommended it|紹介元/ }) }).getByRole('listitem')
+  const expected = [
+    ['TikTok', 'https://www.tiktok.com/@fixture/video/1234567890123456789?lang=ja', { 'zh-Hant': '在 TikTok 觀看', en: 'Watch on TikTok', ja: 'TikTokで見る' }],
+    ['a TikTok short link', 'https://vm.tiktok.com/ZMfixture/', { 'zh-Hant': '在 TikTok 觀看', en: 'Watch on TikTok', ja: 'TikTokで見る' }],
+    ['an Instagram reel', 'https://www.instagram.com/fixture/reel/AAAAAAAAAAA/?igsh=x', { 'zh-Hant': '在 Instagram 觀看', en: 'Watch on Instagram', ja: 'Instagramで見る' }],
+    ['an Instagram post', 'https://www.instagram.com/p/BBBBBBBBBBB/', { 'zh-Hant': '在 Instagram 開啟', en: 'Open on Instagram', ja: 'Instagramで開く' }],
+    ['YouTube Shorts', 'https://www.youtube.com/shorts/CCCCCCCCCCC', { 'zh-Hant': '在 YouTube 觀看', en: 'Watch on YouTube', ja: 'YouTubeで見る' }],
+    ['YouTube with a time', 'https://www.youtube.com/watch?v=AAAAAAAAAAA&t=95', { 'zh-Hant': '在 YouTube 從 1:35 開始看', en: 'Watch on YouTube from 1:35', ja: 'YouTubeで1:35から見る' }],
+    ['a blog', 'https://example.com/post', { 'zh-Hant': '開啟原文', en: 'Open original', ja: '元の投稿を開く' }],
+  ] as const
+
+  for (const lang of ['zh-Hant', 'en', 'ja'] as const) {
+    test(`name the platform and open safely in ${lang}`, async ({ page }) => {
+      const hosts = new Set<string>()
+      page.on('request', (r) => {
+        const { protocol, hostname } = new URL(r.url())
+        if (protocol.startsWith('http')) hosts.add(hostname)
+      })
+      await page.addInitScript((l) => localStorage.setItem('umamap.prefs', JSON.stringify({ lang: l })), lang)
+      await open(page, '/?r=fixture-branch-0', sourcesFixture)
+      await mapReady(page)
+      const items = sourceList(page)
+      await expect(items).toHaveCount(expected.length)
+      for (const [i, [what, href, names]] of expected.entries()) {
+        const button = items.nth(i).locator('a.btn')
+        await expect(button, what).toHaveCount(1)
+        await expect(button, what).toHaveAccessibleName(names[lang])
+        await expect(button, what).toHaveAttribute('href', href)
+        await expect(button, what).toHaveAttribute('target', '_blank')
+        await expect(button, what).toHaveAttribute('rel', 'noopener noreferrer')
+        await expect(items.nth(i).getByRole('button'), what).toHaveCount(0)
+      }
+      await page.waitForTimeout(500)
+      await expect(page.locator('iframe, video, embed, object')).toHaveCount(0)
+      expect([...hosts].sort()).toEqual(['localhost', 'tiles.openfreemap.org'])
+    })
+  }
+
+  test('open the post in a new tab and leave the map where it was', async ({ page, context }) => {
+    await context.route(/tiktok/, (r) => r.fulfill({ contentType: 'text/html', body: 'stub' }))
+    await open(page, '/?r=fixture-branch-0', sourcesFixture)
+    const tab = context.waitForEvent('page')
+    await sourceList(page).nth(1).getByRole('link', { name: '在 TikTok 觀看' }).click()
+    await expect(await tab).toHaveURL('https://vm.tiktok.com/ZMfixture/')
+    await expect(page).toHaveURL(/\?r=fixture-branch-0$/)
+    await expect(page.getByRole('article')).toBeVisible()
   })
-  await open(page, '/?r=fixture-branch-1')
-  await expect(page.getByRole('link', { name: '從 1:35 開始看' })).toHaveAttribute('href', /[?&]t=95/)
-  expect(calls).toEqual([])
-  await page.getByRole('button', { name: '在這裡播放' }).click()
-  await expect(page.locator('iframe')).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\/.*start=95/)
-  await expect.poll(() => calls.length).toBe(1)
+
+  test('never come from an address that is not http(s)', async ({ page }) => {
+    const bad = { 'fixture-post-tt': 'javascript:alert(1)//https://www.tiktok.com/', 'fixture-post-reel': 'data:text/html,x', 'fixture-post-short': 'not a link' } as Record<string, string>
+    await open(page, '/?r=fixture-branch-0', {
+      ...sourcesFixture,
+      creators: sourcesFixture.creators.map((c) => (c.id === 'fixture-creator-tiktok' ? { ...c, url: 'javascript:alert(2)' } : c)),
+      posts: sourcesFixture.posts.map((p) => ({ ...p, url: bad[p.id] ?? p.url })),
+    })
+    await expect(sourceList(page)).toHaveCount(expected.length - 3)
+    await expect(sourceList(page).first().getByText('Fixture Creator T')).toBeVisible()
+    await expect(sourceList(page).first().getByRole('link')).toHaveCount(1)
+    const schemes = await page.locator('article a').evaluateAll((all) => all.map((a) => (a as HTMLAnchorElement).protocol))
+    expect(schemes.filter((s) => s !== 'https:' && s !== 'http:')).toEqual([])
+  })
+
+  test('say which are videos and invent no title', async ({ page }) => {
+    await open(page, '/?r=fixture-branch-0', sourcesFixture)
+    const items = sourceList(page)
+    for (const [i, label, title] of [[0, 'TikTok（影片）', 'TikTok 影片'], [2, 'Instagram（影片）', 'Instagram 影片'], [3, 'Instagram', 'Instagram 貼文'], [5, 'YouTube（影片）', 'Fixture video'], [6, '部落格', '（標題未知）']] as const) {
+      await expect(items.nth(i).getByTestId('platform')).toHaveText(label)
+      await expect(items.nth(i).getByText(title, { exact: true })).toBeVisible()
+    }
+    const { violations } = await new AxeBuilder({ page }).include('article').analyze()
+    expect(violations).toEqual([])
+  })
+
+  test('fit the panel without sideways scrolling', async ({ page }) => {
+    const sizes = isPhone(page) ? [{ width: 375, height: 667 }, { width: 320, height: 568 }] : [{ width: 1440, height: 900 }]
+    for (const lang of ['zh-Hant', 'en', 'ja']) {
+      await page.addInitScript((l) => localStorage.setItem('umamap.prefs', JSON.stringify({ lang: l })), lang)
+      for (const size of sizes) {
+        await page.setViewportSize(size)
+        await open(page, '/?r=fixture-branch-0', sourcesFixture)
+        await expect(page.locator('html')).toHaveAttribute('lang', lang)
+        await expect(sourceList(page)).toHaveCount(expected.length)
+        const panel = page.locator('[data-scroller]').filter({ has: page.getByRole('article') })
+        const { left, right } = await panel.evaluate((el) => el.getBoundingClientRect())
+        expect(await panel.evaluate((el) => el.scrollWidth - el.clientWidth)).toBe(0)
+        for (const box of await sourceList(page).locator('a.btn').evaluateAll((all) => all.map((a) => a.getBoundingClientRect().toJSON() as DOMRect))) {
+          expect(box.left).toBeGreaterThanOrEqual(left)
+          expect(box.right).toBeLessThanOrEqual(right)
+          expect(box.height).toBeGreaterThanOrEqual(44)
+        }
+        // Text meant for screen readers must not stretch the page behind the panel.
+        expect(await page.evaluate(() => [document.documentElement.scrollWidth - innerWidth, document.documentElement.scrollHeight - innerHeight])).toEqual([0, 0])
+      }
+    }
+  })
+
+  test('mark places that have a video in the list', async ({ page }) => {
+    const [, blog] = fixture.posts
+    await open(page, '/', { ...fixture, branches: fixture.branches.map((b, i) => (i === 2 && blog ? { ...b, mentions: [{ postId: blog.id, timestampSeconds: null }] } : b)) })
+    const row = (id: number) => page.locator(`#places [data-branch="fixture-branch-${id}"]`)
+    await expect(row(0)).toContainText('有影片')
+    await expect(row(2)).toBeAttached()
+    await expect(row(2)).not.toContainText('有影片')
+  })
+})
+
+test('the privacy text says who is contacted and when', async ({ page }) => {
+  await open(page)
+  await page.getByRole('button', { name: '選單' }).click()
+  await page.getByRole('button', { name: '關於 UmaMap' }).click()
+  await expect(page.getByRole('dialog')).toContainText('這個 App 不會連線到影片平台')
 })
 
 test('switches language and theme and remembers both', async ({ page }) => {

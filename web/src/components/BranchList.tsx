@@ -37,7 +37,7 @@ const Row = memo(function Row({ result: { branch: b, distance }, state, selected
   const { select, set } = useApp.getState()
   const local = secondaryName(b, lang)
   const area = b.areaId ? ix?.areas.get(b.areaId)?.names[lang] : null
-  const people = ix?.recommenders.get(b.id)?.creators.length ?? 0
+  const from = ix?.recommenders.get(b.id)
 
   useEffect(() => {
     if (selected) ref.current?.scrollIntoView({ block: 'nearest' })
@@ -61,7 +61,7 @@ const Row = memo(function Row({ result: { branch: b, distance }, state, selected
             {area && <span>{area}</span>}
             {b.price && <span>{t('priceFrom', { a: formatYen(b.price.minJpy) })}</span>}
             {state && state !== 'unknown' && <span className={state === 'open' ? 'font-semibold text-open' : ''}>{t(state)}</span>}
-            <span>{t('recommendedBy', { n: people })}</span>
+            <span>{from?.video && <><span className="mr-1 inline-block"><Icon name="play" size={10} fill /></span><span className="sr-only">{t('hasVideo')} </span></>}{t('recommendedBy', { n: from?.creators.length ?? 0 })}</span>
           </span>
           {note && <span className="mt-1.5 block border-l-2 border-accent pl-2 text-[13px] whitespace-pre-line">{note}</span>}
         </span>

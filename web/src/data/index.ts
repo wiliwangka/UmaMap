@@ -1,3 +1,4 @@
+import { isVideo } from '../lib/url'
 import type { Area, Audience, Branch, Creator, Dataset, Platform, Post, Station } from '../types'
 
 /** Lookup tables derived once per dataset. */
@@ -9,7 +10,7 @@ export interface Indexed {
   posts: Map<string, Post>
   creators: Map<string, Creator>
   /** Distinct facts about who recommended a branch. */
-  recommenders: Map<string, { creators: Creator[]; audiences: Set<Audience>; platforms: Set<Platform>; newest: string | null }>
+  recommenders: Map<string, { creators: Creator[]; audiences: Set<Audience>; platforms: Set<Platform>; video: boolean; newest: string | null }>
 }
 
 const byId = <T extends { id: string }>(items: T[]) => new Map(items.map((i) => [i.id, i]))
@@ -22,12 +23,14 @@ export function indexDataset(data: Dataset): Indexed {
     const found = new Map<string, Creator>()
     const platforms = new Set<Platform>()
     let newest: string | null = null
+    let video = false
     for (const m of b.mentions) {
       const post = posts.get(m.postId)
       const creator = post && creators.get(post.creatorId)
       if (!creator) continue
       found.set(creator.id, creator)
       platforms.add(post.platform)
+      video ||= isVideo(post.platform, post.url)
       if (post.publishedAt && (!newest || Date.parse(post.publishedAt) > Date.parse(newest))) newest = post.publishedAt
     }
     const list = [...found.values()]
@@ -35,6 +38,7 @@ export function indexDataset(data: Dataset): Indexed {
       creators: list,
       audiences: new Set(list.flatMap((c) => c.audience ?? [])),
       platforms,
+      video,
       newest,
     })
   }
