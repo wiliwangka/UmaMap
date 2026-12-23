@@ -5,7 +5,7 @@ Checked 2026-12-22 and 2026-12-23. "Search summary" means the finding came from 
 ## Reels (the only source of recommendations)
 | Platform | How reels are found | How each one is checked |
 |---|---|---|
-| TikTok | web search results | the public page is opened: caption, creator, location tag, ad and paid-partnership labels |
+| TikTok | web search results. **Paused for Claude since 2026-12-23:** [robots.txt](https://www.tiktok.com/robots.txt) (read directly that day, for the first time) disallows the whole site for Claude's agents by name | until then the public page was opened by Claude: caption, creator, location tag, ad and paid-partnership labels. From now on the owner opens the page |
 | YouTube Shorts | web search results | the public page is opened for the description and paid label. oEmbed answers with a portrait size for a Short and landscape for a normal video |
 | Instagram Reels, Facebook Reels | **not found.** About ten searches returned only profile and restaurant pages. Searching inside the platforms needs a login, and their APIs need Meta's approval | links pasted by the owner can be added once opened and read |
 
