@@ -1,0 +1,19 @@
+[
+  {"id": "shibuya", "station": "渋谷", "ja": "渋谷", "en": "Shibuya", "zh": "澀谷", "zoom": 15, "priority": 1},
+  {"id": "shinjuku", "station": "新宿", "ja": "新宿", "en": "Shinjuku", "zh": "新宿", "zoom": 15, "priority": 1},
+  {"id": "harajuku", "station": "原宿", "ja": "原宿", "en": "Harajuku", "zh": "原宿", "zoom": 15, "priority": 1},
+  {"id": "omotesando", "station": "表参道", "ja": "表参道", "en": "Omotesando", "zh": "表參道", "zoom": 15, "priority": 1},
+  {"id": "ueno", "station": "上野", "ja": "上野", "en": "Ueno", "zh": "上野", "zoom": 15, "priority": 1},
+  {"id": "asakusa", "station": "浅草", "ja": "浅草", "en": "Asakusa", "zh": "淺草", "zoom": 15, "priority": 1},
+  {"id": "akihabara", "station": "秋葉原", "ja": "秋葉原", "en": "Akihabara", "zh": "秋葉原", "zoom": 15, "priority": 1},
+  {"id": "ikebukuro", "station": "池袋", "ja": "池袋", "en": "Ikebukuro", "zh": "池袋", "zoom": 15, "priority": 1},
+  {"id": "ginza", "station": "銀座", "ja": "銀座", "en": "Ginza", "zh": "銀座", "zoom": 15, "priority": 1},
+  {"id": "tokyo-station", "station": "東京", "ja": "東京駅", "en": "Tokyo Station", "zh": "東京車站", "zoom": 15, "priority": 1},
+  {"id": "tsukiji", "station": "築地", "ja": "築地", "en": "Tsukiji", "zh": "築地", "zoom": 15, "priority": 0},
+  {"id": "toyosu", "station": "豊洲", "ja": "豊洲", "en": "Toyosu", "zh": "豐洲", "zoom": 15, "priority": 0},
+  {"id": "oshiage", "station": "押上〈スカイツリー前〉", "ja": "押上", "en": "Oshiage (Skytree)", "zh": "押上（晴空塔）", "zoom": 15, "priority": 0},
+  {"id": "roppongi", "station": "六本木", "ja": "六本木", "en": "Roppongi", "zh": "六本木", "zoom": 15, "priority": 0},
+  {"id": "daimon", "station": "大門", "ja": "大門・浜松町", "en": "Daimon / Hamamatsucho", "zh": "大門・濱松町", "zoom": 15, "priority": 0},
+  {"id": "odaiba", "station": "お台場海浜公園", "ja": "お台場", "en": "Odaiba", "zh": "台場", "zoom": 15, "priority": 0},
+  {"id": "kichijoji", "station": "吉祥寺", "ja": "吉祥寺", "en": "Kichijoji", "zh": "吉祥寺", "zoom": 15, "priority": 0}
+]

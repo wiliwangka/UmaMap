@@ -1,0 +1,22 @@
+# Decisions
+
+- **2026-12-22 Own folder.** The repository already held another project (Between Hours). UmaMap lives in `umamap/` and does not touch it.
+- **Static JSON, no backend.** A few hundred branches fit in one small file. Revisit past about 5,000 branches.
+- **OpenFreeMap tiles.** Free, no key, commercial use allowed, but no SLA. The style URL is one constant so self-hosted PMTiles can replace it.
+- **Two independent sources before publishing.** A creator's address must geocode (GSI) and match a named OpenStreetMap place nearby. Otherwise a person decides in the review queue.
+- **No YouTube scraping.** YouTube's robots.txt disallows `/results`, `/feeds/videos.xml` and `/youtubei/`. Discovery needs the official Data API key; links added by hand are checked with oEmbed.
+- **No ratings or engagement numbers.** YouTube policy restricts combining its metrics with other data, and Google/Tabelog scores are not ours to republish.
+- **Sites that refuse us are skipped.** letsgojp.com and bring-you.info returned 403 and are not used.
+- **Conflicting hours are shown as unknown.** When a reel and OpenStreetMap disagree, neither is shown. Sending someone to a closed door is worse than saying "unknown".
+- **Videos are links, not players.** The owner's decision. TikTok's player also refused to play in our tests.
+- **Reels are the only source.** The owner's decision: TikTok videos, Instagram Reels, YouTube Shorts and Facebook Reels. Blogs and full-length videos were removed, and eight places that no usable reel names left the map. The old seed files are kept in `data/inputs/retired/`.
+- **A reel can outlive its restaurant.** Before adding a place we search the web for signs that it closed, moved or changed its name. The first check removed four: ごはん処あだち, らーめん三吉 and とらそば have closed, and とんかつ七井戸 now runs under a new name with a different menu. A search can miss a closure, so repeat it from time to time.
+- **Hours from a caption are dropped when a current source contradicts them.** Showing "unknown" is safer than showing old hours.
+- **Reels are read by hand, one page at a time.** Someone opens each reel, reads its caption and location tag, and writes the facts to `pipeline/seeds/reels.json`. We do not copy captions, view counts or likes.
+- **No advertising.** Reels marked as an ad or paid partnership, reels that say PR, and restaurants' own accounts are left out. An advert without any label cannot be recognised.
+- **Raw offal is not listed as a dish.** Some reels promote it. We name the cooked items instead, for food safety.
+- **Dish and restaurant names in three languages are our translations** unless the restaurant uses that name itself. No native speaker has checked the English or Japanese.
+- **Shorter map names are given as aliases.** ANDRA for アメリカンダイナーアンドラ, for example. The address and distance checks still decide.
+- **All places in an area come from OpenStreetMap.** The owner asked for every restaurant around Ueno Station through Tabelog's private API. Its terms do not allow that, so we list OpenStreetMap places instead, in their own file and marked as not recommended. The publishing gate still applies to recommended places.
+- **`gyukatsu` category added.** The most recommended launch place would otherwise be "Other".
+- **`opening_hours` library (LGPL-3.0-only).** Used unmodified in its own lazy chunk and credited in About. The owner has been told and can ask for a replacement.

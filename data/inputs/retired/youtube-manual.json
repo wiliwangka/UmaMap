@@ -1,0 +1,371 @@
+{
+  "collection": "youtube-manual",
+  "posts": [
+    {
+      "platform": "youtube",
+      "id": "yt-ypUuTVtssE8",
+      "url": "https://www.youtube.com/watch?v=ypUuTVtssE8",
+      "creator": {
+        "url": "https://www.youtube.com/@mayuki1717"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "mutekiya",
+          "nameJa": "無敵家",
+          "category": "ramen"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-d5TWHIe58p8",
+      "url": "https://www.youtube.com/watch?v=d5TWHIe58p8",
+      "creator": {
+        "url": "https://www.youtube.com/@GouNoShima"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "mutekiya",
+          "nameJa": "無敵家",
+          "category": "ramen"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-p34RR_b0HEY",
+      "url": "https://www.youtube.com/watch?v=p34RR_b0HEY",
+      "creator": {
+        "url": "https://www.youtube.com/@%E7%83%88retsu",
+        "audience": "hongkong"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "mutekiya",
+          "nameJa": "無敵家",
+          "category": "ramen"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-gHbnuz9VjhA",
+      "url": "https://www.youtube.com/watch?v=gHbnuz9VjhA",
+      "creator": {
+        "url": "https://www.youtube.com/@%E7%83%88retsu",
+        "audience": "hongkong"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "menya-sho",
+          "branchSlug": "honten",
+          "nameJa": "麺屋翔",
+          "branchJa": "本店",
+          "category": "ramen"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-n9bY8FdHa5s",
+      "url": "https://www.youtube.com/watch?v=n9bY8FdHa5s",
+      "creator": {
+        "url": "https://www.youtube.com/@10donburi46",
+        "audience": "japan"
+      },
+      "language": "ja",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "menya-sho",
+          "branchSlug": "honten",
+          "nameJa": "麺屋翔",
+          "branchJa": "本店",
+          "category": "ramen"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-54bS19--vpY",
+      "url": "https://www.youtube.com/watch?v=54bS19--vpY",
+      "creator": {
+        "url": "https://www.youtube.com/@%E4%BE%86%E4%B8%80%E7%90%83%E5%8F%AD%E5%99%97"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "gyukatsu-ichinisan",
+          "nameJa": "牛かつ壱弐参",
+          "category": "gyukatsu"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-ZgwagtC8m_Q",
+      "url": "https://www.youtube.com/watch?v=ZgwagtC8m_Q",
+      "creator": {
+        "url": "https://www.youtube.com/@WEIBA"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "gyukatsu-ichinisan",
+          "nameJa": "牛かつ壱弐参",
+          "category": "gyukatsu"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-sliRwwm0PGg",
+      "url": "https://www.youtube.com/watch?v=sliRwwm0PGg",
+      "creator": {
+        "url": "https://www.youtube.com/@%E8%8A%A5%E6%9C%AB%E9%86%AC-k2c"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "gyukatsu-ichinisan",
+          "nameJa": "牛かつ壱弐参",
+          "category": "gyukatsu"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-syHvw1amywA",
+      "url": "https://www.youtube.com/watch?v=syHvw1amywA",
+      "creator": {
+        "url": "https://www.youtube.com/@travelandeatinbeautifuljap2830",
+        "audience": "japan"
+      },
+      "language": "ja",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "tonkatsu-yamabe",
+          "branchSlug": "ueno",
+          "nameJa": "とんかつ山家",
+          "branchJa": "上野店",
+          "category": "tonkatsu"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-CvU5KMmwgfU",
+      "url": "https://www.youtube.com/watch?v=CvU5KMmwgfU",
+      "creator": {
+        "url": "https://www.youtube.com/@bunzo64",
+        "audience": "japan"
+      },
+      "language": "ja",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "tonkatsu-yamabe",
+          "branchSlug": "ueno",
+          "nameJa": "とんかつ山家",
+          "branchJa": "上野店",
+          "category": "tonkatsu"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-yIIv-OjEki4",
+      "url": "https://www.youtube.com/watch?v=yIIv-OjEki4",
+      "creator": {
+        "url": "https://www.youtube.com/@amysbyamy6255"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "kissa-you",
+          "nameJa": "喫茶YOU",
+          "category": "cafe"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-Kd5nZUiadJE",
+      "url": "https://www.youtube.com/watch?v=Kd5nZUiadJE",
+      "creator": {
+        "url": "https://www.youtube.com/@yumichillout"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "hanayama-udon",
+          "branchSlug": "ginza",
+          "nameZh": "五代目 花山烏冬",
+          "branchJa": "銀座店",
+          "category": "udon"
+        },
+        {
+          "restaurantSlug": "umegaoka-midori",
+          "branchSlug": "ginza",
+          "nameZh": "梅丘壽司美登利",
+          "branchJa": "銀座店",
+          "category": "sushi"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-3eI2CLJVcCo",
+      "url": "https://www.youtube.com/watch?v=3eI2CLJVcCo",
+      "creator": {
+        "url": "https://www.youtube.com/@wasako3",
+        "audience": "japan"
+      },
+      "language": "ja",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "hanayama-udon",
+          "nameJa": "五代目花山うどん",
+          "category": "udon",
+          "reviewNote": "標題只寫【東銀座】，沒有分店名稱"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-PvW0Kxo0j20",
+      "url": "https://www.youtube.com/watch?v=PvW0Kxo0j20",
+      "creator": {
+        "url": "https://www.youtube.com/@painlabo",
+        "audience": "japan"
+      },
+      "language": "ja",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "pelican-cafe",
+          "nameJa": "ペリカンカフェ",
+          "category": "cafe",
+          "reviewNote": "標題寫淺草藏前，來源未說明是否只有一間"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-13FAcVULsMg",
+      "url": "https://www.youtube.com/watch?v=13FAcVULsMg",
+      "creator": {
+        "url": "https://www.youtube.com/@tokyorestaurantstory6771",
+        "audience": "international"
+      },
+      "language": "en",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "menchirashi",
+          "nameJa": "麺散",
+          "category": "udon",
+          "aliases": [
+            "Menchirashi"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-dOergaVT3Tk",
+      "url": "https://www.youtube.com/watch?v=dOergaVT3Tk",
+      "creator": {
+        "url": "https://www.youtube.com/@DJTommyLin",
+        "audience": "international"
+      },
+      "language": "en",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "menchirashi",
+          "category": "udon",
+          "aliases": [
+            "Menchirashi"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-A0nRQNcQtPE",
+      "url": "https://www.youtube.com/watch?v=A0nRQNcQtPE",
+      "creator": {
+        "url": "https://www.youtube.com/@JimmyVisitsWorld",
+        "audience": "international"
+      },
+      "language": "en",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "menchirashi",
+          "category": "udon",
+          "aliases": [
+            "Menchirashi"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-CCRS411co40",
+      "url": "https://www.youtube.com/watch?v=CCRS411co40",
+      "creator": {
+        "url": "https://www.youtube.com/@yuniquecc"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "hikiniku-to-come",
+          "branchSlug": "shibuya",
+          "nameZh": "挽肉與米",
+          "branchJa": "渋谷店",
+          "category": "hamburg_steak"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "id": "yt-tMNe9VXqJgg",
+      "url": "https://www.youtube.com/watch?v=tMNe9VXqJgg",
+      "creator": {
+        "url": "https://www.youtube.com/@ridge.hayashi",
+        "audience": "international"
+      },
+      "language": "en",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "hikiniku-to-come",
+          "branchSlug": "shibuya",
+          "branchJa": "渋谷店",
+          "category": "hamburg_steak",
+          "aliases": [
+            "hikiniku to come"
+          ]
+        }
+      ]
+    }
+  ]
+}

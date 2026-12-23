@@ -1,0 +1,953 @@
+{
+  "$defs": {
+    "Area": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "names": {
+          "$ref": "#/$defs/Names"
+        },
+        "lat": {
+          "title": "Lat",
+          "type": "number"
+        },
+        "lng": {
+          "title": "Lng",
+          "type": "number"
+        },
+        "zoom": {
+          "title": "Zoom",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "names",
+        "lat",
+        "lng",
+        "zoom"
+      ],
+      "title": "Area",
+      "type": "object"
+    },
+    "Attribution": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "url": {
+          "maxLength": 2000,
+          "title": "Url",
+          "type": "string"
+        },
+        "license": {
+          "title": "License",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "url",
+        "license"
+      ],
+      "title": "Attribution",
+      "type": "object"
+    },
+    "Branch": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "restaurantId": {
+          "title": "Restaurantid",
+          "type": "string"
+        },
+        "nameJa": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Nameja",
+          "type": "string"
+        },
+        "nameZh": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Namezh"
+        },
+        "nameEn": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nameen"
+        },
+        "branchJa": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Branchja"
+        },
+        "category": {
+          "enum": [
+            "ramen",
+            "sushi",
+            "yakiniku",
+            "wagyu",
+            "tonkatsu",
+            "gyukatsu",
+            "hamburg_steak",
+            "curry",
+            "udon",
+            "soba",
+            "tempura",
+            "unagi",
+            "yakitori",
+            "izakaya",
+            "kaisendon",
+            "gyoza",
+            "matcha",
+            "dessert",
+            "cafe",
+            "bakery",
+            "street_food",
+            "other"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "secondaryCategories": {
+          "items": {
+            "enum": [
+              "ramen",
+              "sushi",
+              "yakiniku",
+              "wagyu",
+              "tonkatsu",
+              "gyukatsu",
+              "hamburg_steak",
+              "curry",
+              "udon",
+              "soba",
+              "tempura",
+              "unagi",
+              "yakitori",
+              "izakaya",
+              "kaisendon",
+              "gyoza",
+              "matcha",
+              "dessert",
+              "cafe",
+              "bakery",
+              "street_food",
+              "other"
+            ],
+            "type": "string"
+          },
+          "title": "Secondarycategories",
+          "type": "array"
+        },
+        "address": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Address",
+          "type": "string"
+        },
+        "lat": {
+          "maximum": 46,
+          "minimum": 24,
+          "title": "Lat",
+          "type": "number"
+        },
+        "lng": {
+          "maximum": 154,
+          "minimum": 122,
+          "title": "Lng",
+          "type": "number"
+        },
+        "areaId": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Areaid"
+        },
+        "nearestStation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NearestStation"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dishes": {
+          "items": {
+            "$ref": "#/$defs/PublicDish"
+          },
+          "title": "Dishes",
+          "type": "array"
+        },
+        "price": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Price"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "openingHours": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OpeningHours"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lastOrder": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Lastorder"
+        },
+        "walkIn": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Walkin"
+        },
+        "reservation": {
+          "anyOf": [
+            {
+              "enum": [
+                "required",
+                "recommended",
+                "accepted",
+                "not_accepted"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reservation"
+        },
+        "payment": {
+          "anyOf": [
+            {
+              "items": {
+                "enum": [
+                  "cash_only",
+                  "cash",
+                  "card",
+                  "ic",
+                  "qr"
+                ],
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Payment"
+        },
+        "soloFriendly": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Solofriendly"
+        },
+        "ticketMachine": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Ticketmachine"
+        },
+        "website": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Website"
+        },
+        "reservationUrl": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reservationurl"
+        },
+        "mentions": {
+          "items": {
+            "$ref": "#/$defs/PublicMention"
+          },
+          "minItems": 1,
+          "title": "Mentions",
+          "type": "array"
+        },
+        "verification": {
+          "$ref": "#/$defs/Verification"
+        },
+        "addedAt": {
+          "title": "Addedat",
+          "type": "string"
+        },
+        "ranking": {
+          "$ref": "#/$defs/Ranking"
+        }
+      },
+      "required": [
+        "id",
+        "restaurantId",
+        "nameJa",
+        "nameZh",
+        "nameEn",
+        "branchJa",
+        "category",
+        "secondaryCategories",
+        "address",
+        "lat",
+        "lng",
+        "areaId",
+        "nearestStation",
+        "dishes",
+        "price",
+        "openingHours",
+        "lastOrder",
+        "walkIn",
+        "reservation",
+        "payment",
+        "soloFriendly",
+        "ticketMachine",
+        "website",
+        "reservationUrl",
+        "mentions",
+        "verification",
+        "addedAt",
+        "ranking"
+      ],
+      "title": "Branch",
+      "type": "object"
+    },
+    "Names": {
+      "additionalProperties": false,
+      "properties": {
+        "zh-Hant": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Zh-Hant",
+          "type": "string"
+        },
+        "en": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "En",
+          "type": "string"
+        },
+        "ja": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Ja",
+          "type": "string"
+        }
+      },
+      "required": [
+        "zh-Hant",
+        "en",
+        "ja"
+      ],
+      "title": "Names",
+      "type": "object"
+    },
+    "NearestStation": {
+      "additionalProperties": false,
+      "properties": {
+        "stationId": {
+          "title": "Stationid",
+          "type": "string"
+        },
+        "distanceM": {
+          "minimum": 0,
+          "title": "Distancem",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "stationId",
+        "distanceM"
+      ],
+      "title": "NearestStation",
+      "type": "object"
+    },
+    "OpeningHours": {
+      "additionalProperties": false,
+      "properties": {
+        "osm": {
+          "title": "Osm",
+          "type": "string"
+        },
+        "source": {
+          "enum": [
+            "osm",
+            "post",
+            "official"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "checkedAt": {
+          "title": "Checkedat",
+          "type": "string"
+        }
+      },
+      "required": [
+        "osm",
+        "source",
+        "checkedAt"
+      ],
+      "title": "OpeningHours",
+      "type": "object"
+    },
+    "Price": {
+      "additionalProperties": false,
+      "properties": {
+        "minJpy": {
+          "title": "Minjpy",
+          "type": "integer"
+        },
+        "maxJpy": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Maxjpy"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Note"
+        },
+        "postId": {
+          "title": "Postid",
+          "type": "string"
+        }
+      },
+      "required": [
+        "minJpy",
+        "maxJpy",
+        "note",
+        "postId"
+      ],
+      "title": "Price",
+      "type": "object"
+    },
+    "PublicCreator": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "platform": {
+          "enum": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "xiaohongshu",
+            "facebook",
+            "threads",
+            "blog",
+            "official",
+            "user"
+          ],
+          "title": "Platform",
+          "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Url"
+        },
+        "audience": {
+          "anyOf": [
+            {
+              "enum": [
+                "taiwan",
+                "hongkong",
+                "japan",
+                "international"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Audience"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "platform",
+        "url",
+        "audience"
+      ],
+      "title": "PublicCreator",
+      "type": "object"
+    },
+    "PublicDish": {
+      "additionalProperties": false,
+      "properties": {
+        "nameJa": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nameja"
+        },
+        "nameZh": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Namezh"
+        },
+        "nameEn": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nameen"
+        }
+      },
+      "required": [
+        "nameJa",
+        "nameZh",
+        "nameEn"
+      ],
+      "title": "PublicDish",
+      "type": "object"
+    },
+    "PublicMention": {
+      "additionalProperties": false,
+      "properties": {
+        "postId": {
+          "title": "Postid",
+          "type": "string"
+        },
+        "timestampSeconds": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Timestampseconds"
+        }
+      },
+      "required": [
+        "postId",
+        "timestampSeconds"
+      ],
+      "title": "PublicMention",
+      "type": "object"
+    },
+    "PublicPost": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "platform": {
+          "enum": [
+            "youtube",
+            "instagram",
+            "tiktok",
+            "xiaohongshu",
+            "facebook",
+            "threads",
+            "blog",
+            "official",
+            "user"
+          ],
+          "title": "Platform",
+          "type": "string"
+        },
+        "url": {
+          "maxLength": 2000,
+          "title": "Url",
+          "type": "string"
+        },
+        "title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Title"
+        },
+        "creatorId": {
+          "title": "Creatorid",
+          "type": "string"
+        },
+        "language": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Language"
+        },
+        "publishedAt": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Publishedat"
+        },
+        "checkedAt": {
+          "title": "Checkedat",
+          "type": "string"
+        },
+        "embeddable": {
+          "title": "Embeddable",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "platform",
+        "url",
+        "title",
+        "creatorId",
+        "language",
+        "publishedAt",
+        "checkedAt",
+        "embeddable"
+      ],
+      "title": "PublicPost",
+      "type": "object"
+    },
+    "Ranking": {
+      "additionalProperties": false,
+      "properties": {
+        "score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Score",
+          "type": "number"
+        },
+        "reasons": {
+          "items": {
+            "$ref": "#/$defs/Reason"
+          },
+          "title": "Reasons",
+          "type": "array"
+        }
+      },
+      "required": [
+        "score",
+        "reasons"
+      ],
+      "title": "Ranking",
+      "type": "object"
+    },
+    "Reason": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "enum": [
+            "creators",
+            "platforms",
+            "recent",
+            "verified",
+            "single_source"
+          ],
+          "title": "Code",
+          "type": "string"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        }
+      },
+      "required": [
+        "code",
+        "value"
+      ],
+      "title": "Reason",
+      "type": "object"
+    },
+    "Station": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "nameJa": {
+          "title": "Nameja",
+          "type": "string"
+        },
+        "nameEn": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Nameen"
+        },
+        "nameZh": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Namezh"
+        },
+        "lat": {
+          "title": "Lat",
+          "type": "number"
+        },
+        "lng": {
+          "title": "Lng",
+          "type": "number"
+        }
+      },
+      "required": [
+        "id",
+        "nameJa",
+        "nameEn",
+        "nameZh",
+        "lat",
+        "lng"
+      ],
+      "title": "Station",
+      "type": "object"
+    },
+    "Verification": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "two_sources",
+            "human_reviewed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "checkedAt": {
+          "title": "Checkedat",
+          "type": "string"
+        },
+        "osmUrl": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Osmurl"
+        }
+      },
+      "required": [
+        "status",
+        "checkedAt",
+        "osmUrl"
+      ],
+      "title": "Verification",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1,
+      "title": "Schemaversion",
+      "type": "integer"
+    },
+    "generatedAt": {
+      "title": "Generatedat",
+      "type": "string"
+    },
+    "attributions": {
+      "items": {
+        "$ref": "#/$defs/Attribution"
+      },
+      "title": "Attributions",
+      "type": "array"
+    },
+    "areas": {
+      "items": {
+        "$ref": "#/$defs/Area"
+      },
+      "title": "Areas",
+      "type": "array"
+    },
+    "stations": {
+      "items": {
+        "$ref": "#/$defs/Station"
+      },
+      "title": "Stations",
+      "type": "array"
+    },
+    "creators": {
+      "items": {
+        "$ref": "#/$defs/PublicCreator"
+      },
+      "title": "Creators",
+      "type": "array"
+    },
+    "posts": {
+      "items": {
+        "$ref": "#/$defs/PublicPost"
+      },
+      "title": "Posts",
+      "type": "array"
+    },
+    "branches": {
+      "items": {
+        "$ref": "#/$defs/Branch"
+      },
+      "title": "Branches",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "attributions",
+    "areas",
+    "stations",
+    "creators",
+    "posts",
+    "branches"
+  ],
+  "title": "Dataset",
+  "type": "object"
+}

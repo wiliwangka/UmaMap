@@ -1,0 +1,83 @@
+{
+  "area": "ueno",
+  "videos": [
+    {
+      "url": "https://www.tiktok.com/@1996ramen/video/7486023733363100935",
+      "places": [
+        {
+          "name": "俺の生きる道 上野店",
+          "address": "東京都台東区上野3-23-3"
+        }
+      ],
+      "checkedAt": "2026-12-22T23:37:32Z"
+    },
+    {
+      "url": "https://www.tiktok.com/@tokyo_foods/video/7516878554668305665",
+      "places": [
+        {
+          "name": "ご縁もん 上野本店",
+          "address": "東京都台東区上野4-2-4"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tiktok.com/@yaokiya_78/video/7314972059094797586",
+      "places": [
+        {
+          "name": "ほていちゃん 上野店",
+          "address": "東京都台東区上野6-10-13"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tiktok.com/@tabelog/video/7558766366325493010",
+      "places": [
+        {
+          "name": "おにやんま エキュート上野",
+          "address": "東京都台東区上野7-1-1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tiktok.com/@lilitappi/video/7379901890621869319",
+      "places": [
+        {
+          "name": "浜ちゃん",
+          "address": "台東区上野6-9-13"
+        },
+        {
+          "name": "肉の大山",
+          "address": "台東区上野6-13-2"
+        },
+        {
+          "name": "もつ焼き大統領",
+          "address": "台東区上野6-10-14"
+        }
+      ],
+      "checkedAt": "2026-12-22T23:37:32Z"
+    },
+    {
+      "url": "https://www.tiktok.com/@japanbyfood/video/7446715178110029073",
+      "places": [
+        {
+          "name": "肉の大山 上野店",
+          "address": "台東区上野6-13-2"
+        },
+        {
+          "name": "百果園 上野本店",
+          "address": "台東区上野6-10-12"
+        }
+      ],
+      "checkedAt": "2026-12-22T23:37:32Z"
+    },
+    {
+      "url": "https://www.tiktok.com/@tokyo_gourmet_guide/video/7491120734090071304",
+      "places": [
+        {
+          "name": "酒場たなぼた",
+          "address": "東京都台東区上野2-8-4"
+        }
+      ]
+    }
+  ]
+}

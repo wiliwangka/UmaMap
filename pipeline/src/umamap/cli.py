@@ -1,0 +1,84 @@
+"""Command line: uv run umamap <command>."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from . import db as database
+from . import osm
+from .area import run_area
+from .config import Config
+from .export import ExportRefused, export
+from .http import FetchError, Http, SourceBlocked
+from .report import write_report
+from .run import Busy, JsonLog, ingest, lock, resolve, run
+
+
+def _parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog="umamap", description="UmaMap data pipeline")
+    sub = parser.add_subparsers(dest="command", required=True)
+    for name, text in (("run", "run everything"), ("export", "write the public dataset")):
+        p = sub.add_parser(name, help=text)
+        p.add_argument("--force", action="store_true", help="replace the dataset even if it shrinks by over half")
+    sub.add_parser("ingest", help="read all sources into the database")
+    sub.add_parser("resolve", help="locate, merge and check restaurants")
+    sub.add_parser("refresh-osm", help="download new OpenStreetMap extracts")
+    sub.add_parser("report", help="write a Markdown report")
+    sub.add_parser("backup", help="copy the database to data/backups")
+    area = sub.add_parser("area", help="list every OpenStreetMap food place around a station")
+    area.add_argument("id", help="an area id from areas.json, such as ueno")
+    area.add_argument("--force", action="store_true", help="replace the file even if videos or branch ids are lost")
+    review = sub.add_parser("review", help="open the local review page")
+    review.add_argument("--port", type=int, default=8765)
+    review.add_argument("--reviewer", help="name stored with your decisions (default: your login name)")
+    return parser
+
+
+def _step(cfg: Config, args: argparse.Namespace) -> object:
+    http = Http()
+    if args.command == "refresh-osm":
+        with lock(cfg):
+            return osm.refresh(cfg.osm_dir, http)
+    if args.command == "area":
+        with lock(cfg):
+            return run_area(cfg, http, args.id, args.force)
+    with lock(cfg):
+        db = database.connect(cfg)
+        try:
+            log = JsonLog(cfg)
+            match args.command:
+                case "ingest":
+                    return ingest(db, cfg, http, log)
+                case "resolve":
+                    return resolve(db, cfg, http, log).as_dict()
+                case "export":
+                    return export(db, cfg, args.force)
+                case "report":
+                    return str(write_report(db, cfg))
+                case "backup":
+                    return str(database.backup(cfg, db))
+        finally:
+            db.close()
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = _parser().parse_args(argv)
+    cfg = Config()
+    try:
+        if args.command == "review":
+            from .review import serve
+
+            serve(cfg, args.port, args.reviewer)
+            return 0
+        result = run(cfg, Http(), args.force) if args.command == "run" else _step(cfg, args)
+    except (Busy, ExportRefused, SourceBlocked, FetchError, FileNotFoundError, OSError) as exc:
+        print(f"umamap: {exc}", file=sys.stderr)
+        return 1
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 1 if isinstance(result, dict) and result.get("status") == "failed" else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

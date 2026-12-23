@@ -1,0 +1,63 @@
+# Data sources
+
+Checked 2026-12-22 and 2026-12-23. "Search summary" means the finding came from a search result about the official page, and the full legal text was not read. Read the linked page before relying on it.
+
+## Reels (the only source of recommendations)
+| Platform | How reels are found | How each one is checked |
+|---|---|---|
+| TikTok | web search results | the public page is opened: caption, creator, location tag, ad and paid-partnership labels |
+| YouTube Shorts | web search results | the public page is opened for the description and paid label. oEmbed answers with a portrait size for a Short and landscape for a normal video |
+| Instagram Reels, Facebook Reels | **not found.** About ten searches returned only profile and restaurant pages. Searching inside the platforms needs a login, and their APIs need Meta's approval | links pasted by the owner can be added once opened and read |
+
+Four places are named in a reel that gives no address. Their addresses were confirmed elsewhere: うなぎ色川 on [its own page](https://gexc200.gorp.jp/), and 牛かつ壱弐参, 浅草メンチ and みなとや from an earlier published address that OpenStreetMap agrees with. 牛かつもと村 新宿本店 was also checked on [its own page](https://www.gyukatsu-motomura.com/store/Shinjuku-Main_Store).
+
+**Posting dates on TikTok** are worked out from the video number, whose first 32 bits are the upload time. TikTok does not document this. On 2026-12-23 three videos were compared with the timestamp in their own page, and all three matched.
+
+## Other sources we looked at
+| Source | Class | How | Limits and rules |
+|---|---|---|---|
+| YouTube Data API v3 | Official API, **not used** since the switch to reels | needs the owner's free API key | 10,000 units/day by default; `search.list` 100 units, `videos.list` and `playlistItems.list` 1 unit. Some official pages also mention a separate 100-calls/day cap on search. [Quota costs](https://developers.google.com/youtube/v3/determine_quota_cost) (search summary) |
+| YouTube oEmbed | Official endpoint, no key | checks a known link, returns title and channel | Tested, works. No description or publish date |
+| TikTok oEmbed | Official endpoint, no key | same | Worked early on 2026-12-22. Later that day it answered without a title or creator, even for an invented video, so links must be opened by hand |
+| Instagram, Facebook, Threads oEmbed | Official endpoint | embeds a known public post | Meta announced tokenless access in June 2026, but its reference page still says a token is needed. Untested. [Announcement](https://developers.facebook.com/blog/post/2026/06/15/tokenless-access-to-meta-oembed-apis/) (search summary) |
+| Blogs | **Not used** since the switch to reels | the code is kept but not run | |
+| Creator feeds, creator JSON | Creator authorization | creator supplies the data | none signed up yet |
+| Instagram / TikTok content APIs | Creator authorization | stub adapters only | needs app review and each creator's consent |
+| Xiaohongshu, private Facebook posts | Manual only | paste a link by hand | no automated collection |
+
+## Not available
+- YouTube search pages, `/feeds/videos.xml` and `/youtubei/`: disallowed by [robots.txt](https://www.youtube.com/robots.txt) (read directly).
+- Discovering Instagram, TikTok or Xiaohongshu posts by place without authorization.
+- letsgojp.com and bring-you.info: returned 403 to our client.
+- Google and Tabelog ratings: not collected.
+- Tabelog listings: its [terms](https://tabelog.com/help/rules/) (articles 8 and 9, read directly) prohibit copying or storing them without consent, and its site shows a bot check. We never contact it. A few places link to their Tabelog page because OpenStreetMap lists it as their website.
+- Instagram, Facebook and TikTok search: needs a login, so nothing is collected from it. The site only offers visitors a search link.
+
+YouTube policy also requires API data to be refreshed or deleted within 30 days and restricts combining its metrics with other data ([developer policies](https://developers.google.com/youtube/terms/developer-policies), search summary). UmaMap stores no view or like counts.
+
+## Location data
+| Source | Use | Terms |
+|---|---|---|
+| OpenStreetMap through Overpass | place matching, stations, opening hours | ODbL: attribution required, and a public database derived from it must be offered under ODbL. Our dataset is treated as such |
+| GSI address search | Japanese address to coordinates | public endpoint with no published service guarantee; 1 request/second, cached |
+| OpenFreeMap | map tiles | free, commercial use allowed, no SLA. [Terms](https://openfreemap.org/tos/) (search summary) |
+
+The public Overpass servers were overloaded during setup (502/504). For heavier use, download a Geofabrik extract instead.
+
+## Dataset
+`pipeline/seeds/reels.json`: 68 reels (57 TikTok, 11 YouTube Shorts) naming 63 places. 62 are in Japanese, 4 in English and 2 in Traditional Chinese. The first dataset came from two blogs and individual videos; it is retired.
+
+## Competitors
+| Product | What it does | Gap UmaMap targets |
+|---|---|---|
+| Google Maps, Tabelog | complete listings and reviews | no view by creator recommendation |
+| [Popdish](https://apps.apple.com/jp/app/popdish/id1618467447) | short food videos on a map, ad-free, users post inside the app | Japanese app with its own content only |
+| [Sanders Guide](https://sandersguide.com/) | restaurant maps for 42 cities, turns named restaurants in videos into lists | broad and global. The closest competitor; check its Tokyo depth |
+| SASSY | swipe to build a trip list, linked to Google Maps | planning tool, Japanese audience |
+| [Mapstr](https://apps.apple.com/us/app/mapstr-save-follow-places/id917288465) | personal saved map, 300 places free | empty until you fill it |
+| [Beli](https://en.wikipedia.org/wiki/Beli_(app)) | rank places you have eaten at | needs an account and your own history |
+| Reel importers (Pintra, ReelsMap, Eat List) | turn a shared reel into a pin | you must do the saving |
+
+No reliable information was found on Whooods, ぐるレポ, 推しメシ or Map the Reel. Google Maps and Tabelog are described from general knowledge, not new research.
+
+**Takeaway:** import apps start empty. UmaMap's difference is a map that is already filled, in Traditional Chinese, with every source shown.

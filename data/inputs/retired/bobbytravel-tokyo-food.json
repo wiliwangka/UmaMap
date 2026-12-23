@@ -1,0 +1,687 @@
+{
+  "collection": "bobbytravel-tokyo-food",
+  "posts": [
+    {
+      "platform": "blog",
+      "id": "blog-bobbytravel-tokyo-food",
+      "url": "https://bobbytravel.tw/tokyo-food/",
+      "title": "【2026東京美食】Top42必吃推薦！新宿、上野、淺草、銀座好吃餐廳彙整",
+      "creator": {
+        "id": "bobbytravel",
+        "name": "波比看世界",
+        "url": "https://bobbytravel.tw/",
+        "audience": "taiwan"
+      },
+      "language": "zh-Hant",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "rokkasen",
+          "nameJa": "燒肉亭 六歌仙",
+          "nameZh": "六歌仙燒肉",
+          "address": "東京都新宿區西新宿1-10-2 110 ビル 10F",
+          "category": "yakiniku",
+          "dishes": [
+            {
+              "nameZh": "雪之宴（和牛烤肉／壽喜鍋吃到飽）"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-23:00",
+          "secondaryCategories": [
+            "wagyu"
+          ],
+          "price": {
+            "minJpy": 12100,
+            "note": "雪之宴吃到飽"
+          }
+        },
+        {
+          "restaurantSlug": "afuri",
+          "branchSlug": "lumine-shinjuku",
+          "nameJa": "AFURI",
+          "nameZh": "阿夫利拉麵",
+          "branchJa": "新宿LUMINE店",
+          "address": "東京都新宿區西新宿1-1-5ルミネ新宿店ルミネ1 B2F",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "柚子鹽拉麵"
+            },
+            {
+              "nameZh": "柚子醬油拉麵"
+            }
+          ],
+          "openingHours": "Mo-Su 10:00-22:00"
+        },
+        {
+          "restaurantSlug": "menya-sho",
+          "branchSlug": "honten",
+          "nameZh": "麵屋翔",
+          "branchJa": "本店",
+          "address": "東京都新宿區西新宿7-22-34",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameJa": "軍鶏特製塩ラーメン"
+            },
+            {
+              "nameZh": "沾麵"
+            }
+          ],
+          "openingHours": "Mo-Fr 11:00-15:00,18:00-22:00; Sa 11:00-15:00,17:00-22:00; Su 11:00-15:00,17:00-21:00"
+        },
+        {
+          "restaurantSlug": "menya-kaijin",
+          "branchSlug": "shinjuku",
+          "nameZh": "麵屋海神",
+          "address": "東京都新宿區新宿3-35−7 さんらくビル2F",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "鮮魚湯底拉麵"
+            }
+          ],
+          "openingHours": "Mo-Fr 11:00-15:00,16:30-22:00; Sa,Su 11:00-22:00"
+        },
+        {
+          "restaurantSlug": "gyukatsu-motomura",
+          "branchSlug": "shinjuku-minamiguchi",
+          "nameJa": "牛かつもと村",
+          "nameZh": "炸牛排元村",
+          "branchJa": "新宿南口店",
+          "address": "東京都新宿區新宿3-32-2 MOTOビル B1F",
+          "category": "gyukatsu",
+          "dishes": [
+            {
+              "nameZh": "炸牛排"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-23:00"
+        },
+        {
+          "restaurantSlug": "rikyu",
+          "branchSlug": "lumine-est-shinjuku",
+          "nameZh": "利久牛舌",
+          "branchJa": "LUMINE EST新宿店",
+          "address": "東京都新宿區新宿3-38-1 ルミネエスト新宿店 7F",
+          "category": "other",
+          "dishes": [
+            {
+              "nameZh": "炭烤牛舌"
+            },
+            {
+              "nameZh": "炸牡蠣"
+            }
+          ],
+          "openingHours": "Mo-Fr 11:00-21:00; Sa,Su 11:00-22:00"
+        },
+        {
+          "restaurantSlug": "harbs",
+          "branchSlug": "lumine-est-shinjuku",
+          "nameJa": "HARBS",
+          "nameZh": "HARBS蛋糕",
+          "branchJa": "LUMINE EST新宿店",
+          "address": "東京都新宿區新宿3-38−1 ルミネエスト新宿B2F",
+          "category": "dessert",
+          "dishes": [
+            {
+              "nameZh": "水果千層蛋糕"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-20:00",
+          "secondaryCategories": [
+            "cafe"
+          ]
+        },
+        {
+          "restaurantSlug": "mutekiya",
+          "nameJa": "無敵家",
+          "nameZh": "無敵家拉麵",
+          "address": "東京都豊島區南池袋1−17−1 崎本ビル1F",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "無敵家拉麵"
+            }
+          ],
+          "openingHours": "Mo-Su 10:30-04:00",
+          "aliases": [
+            "麵創房無敵家"
+          ],
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "menchirashi",
+          "nameZh": "麵散烏龍麵",
+          "address": "東京都澀谷區神宮前6-13-7",
+          "category": "udon",
+          "dishes": [
+            {
+              "nameZh": "奶油培根烏龍麵"
+            }
+          ],
+          "openingHours": "We-Mo 11:30-22:00; Tu 11:30-17:30",
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "lukes-lobster",
+          "branchSlug": "omotesando",
+          "nameJa": "Luke’s Lobster",
+          "nameZh": "Luke’s Lobster龍蝦堡",
+          "branchJa": "表參道店",
+          "address": "東京都澀谷區神宮前5-25-4 BARCAビル1",
+          "category": "street_food",
+          "dishes": [
+            {
+              "nameZh": "龍蝦堡"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-20:00"
+        },
+        {
+          "restaurantSlug": "tonkatsu-yamabe",
+          "branchSlug": "ueno",
+          "nameJa": "とんかつ山家",
+          "nameZh": "山家炸豬排",
+          "branchJa": "上野店",
+          "address": "東京都台東區上野4−5−1",
+          "category": "tonkatsu",
+          "dishes": [
+            {
+              "nameZh": "炸豬腰里肌套餐"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-15:00,17:00-21:00"
+        },
+        {
+          "restaurantSlug": "unatoto",
+          "branchSlug": "ueno",
+          "nameJa": "名代 宇奈とと",
+          "nameZh": "名代宇奈とと鰻魚飯",
+          "address": "東京都台東區上野6-11−15",
+          "category": "unagi",
+          "dishes": [
+            {
+              "nameZh": "鰻魚飯"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-22:30",
+          "price": {
+            "minJpy": 590,
+            "note": "最便宜一碗鰻魚飯"
+          }
+        },
+        {
+          "restaurantSlug": "niku-no-ohyama",
+          "branchSlug": "ueno",
+          "nameJa": "肉の大山",
+          "nameZh": "肉的大山炸肉餅",
+          "branchJa": "上野店",
+          "address": "東京都台東區上野6-13-2",
+          "category": "street_food",
+          "dishes": [
+            {
+              "nameZh": "大山和牛炸肉餅"
+            },
+            {
+              "nameZh": "可樂餅"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-22:00"
+        },
+        {
+          "restaurantSlug": "minatoya-takoyaki",
+          "nameJa": "みなとや",
+          "nameZh": "大章魚燒みなとや",
+          "address": "東京都台東區上野4-1−9",
+          "category": "street_food",
+          "dishes": [
+            {
+              "nameZh": "章魚燒"
+            }
+          ],
+          "openingHours": "Mo-Fr 07:00-19:00; Sa,Su 07:00-19:30",
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "ichiran",
+          "branchSlug": "ueno-yamashitaguchi",
+          "nameJa": "一蘭",
+          "nameZh": "一蘭拉麵",
+          "branchJa": "上野山下口店",
+          "address": "東京都台東區上野7-1-1アトレ上野1F",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "豚骨拉麵"
+            }
+          ],
+          "openingHours": "Mo-Su 10:00-06:00"
+        },
+        {
+          "restaurantSlug": "gyukatsu-ichinisan",
+          "nameJa": "牛かつ壱弐参",
+          "nameZh": "炸牛排壱弐参",
+          "address": "東京都千代田區外神田3-8-17 渡辺ビルB1F",
+          "category": "gyukatsu",
+          "dishes": [
+            {
+              "nameZh": "炸牛排"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-21:30",
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "roast-beef-ohno",
+          "branchSlug": "akihabara",
+          "nameJa": "Roast Beef 大野",
+          "nameZh": "Roast Beef大野",
+          "branchJa": "秋葉原店",
+          "address": "東京都千代田區外神田1-2-3 土屋ビル B1F",
+          "category": "other",
+          "dishes": [
+            {
+              "nameZh": "烤牛肉丼"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-22:00"
+        },
+        {
+          "restaurantSlug": "kanda-daruma",
+          "branchSlug": "akihabara",
+          "nameZh": "神田達磨鯛魚燒",
+          "address": "東京都千代田區外神田6-14-2",
+          "category": "dessert",
+          "dishes": [
+            {
+              "nameZh": "紅豆鯛魚燒"
+            }
+          ],
+          "openingHours": "Mo-Fr 12:00-20:00; Sa,Su 11:00-20:00",
+          "secondaryCategories": [
+            "street_food"
+          ]
+        },
+        {
+          "restaurantSlug": "asakusa-imahan",
+          "branchSlug": "kokusai-dori",
+          "nameJa": "浅草今半",
+          "nameZh": "淺草今半壽喜燒",
+          "branchJa": "国際通り本店",
+          "address": "東京都台東區西浅草3-1−12",
+          "category": "wagyu",
+          "dishes": [
+            {
+              "nameZh": "壽喜燒"
+            }
+          ],
+          "openingHours": "Mo-Su 11:30-21:30"
+        },
+        {
+          "restaurantSlug": "asakusa-menchi",
+          "nameZh": "淺草炸肉餅",
+          "address": "東京都台東區浅草2-3-3",
+          "category": "street_food",
+          "dishes": [
+            {
+              "nameZh": "炸肉餅"
+            }
+          ],
+          "openingHours": "Mo-Su 10:00-19:00",
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "asakusa-kagetsudo",
+          "branchSlug": "kaminarimon",
+          "nameZh": "淺草花月堂菠蘿麵包",
+          "branchJa": "雷門店",
+          "address": "東京都台東區浅草1-18-11",
+          "category": "bakery",
+          "dishes": [
+            {
+              "nameZh": "菠蘿麵包"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-17:00",
+          "aliases": [
+            "淺草花月堂"
+          ]
+        },
+        {
+          "restaurantSlug": "irokawa",
+          "nameJa": "色川",
+          "nameZh": "色川鰻魚飯",
+          "address": "東京都台東區雷門2-6-11",
+          "category": "unagi",
+          "dishes": [
+            {
+              "nameZh": "鰻魚飯"
+            }
+          ],
+          "openingHours": "Mo-Sa 11:30-14:00; Su off",
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "kibi-dango-asakusa",
+          "nameZh": "吉備糰子",
+          "address": "東京都台東區浅草1-18-11",
+          "category": "dessert",
+          "dishes": [
+            {
+              "nameZh": "吉備糰子"
+            },
+            {
+              "nameZh": "冰抹茶"
+            }
+          ],
+          "openingHours": "Mo-We,Fr-Su 11:00-18:00; Th off",
+          "secondaryCategories": [
+            "street_food"
+          ],
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "rokurinsha",
+          "branchSlug": "skytree",
+          "nameZh": "六厘舍沾麵",
+          "branchJa": "晴空塔店",
+          "address": "東京都東京都墨田區押上1-1-2",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "豚骨魚介沾麵"
+            }
+          ],
+          "openingHours": "Mo-Su 10:30-23:00",
+          "aliases": [
+            "六厘舍"
+          ]
+        },
+        {
+          "restaurantSlug": "jojoen",
+          "branchSlug": "solamachi",
+          "nameJa": "叙叙苑",
+          "nameZh": "敘敘苑燒肉",
+          "branchJa": "東京Skytreetown Solamachi店",
+          "address": "東京都墨田區押上1-1-2 Skytreetown Solamachi 30F",
+          "category": "yakiniku",
+          "openingHours": "Mo-Su 10:30-23:00",
+          "secondaryCategories": [
+            "wagyu"
+          ]
+        },
+        {
+          "restaurantSlug": "hanayama-udon",
+          "branchSlug": "ginza",
+          "nameZh": "五代目花山烏冬",
+          "branchJa": "銀座店",
+          "address": "東京都中央區銀座4-13-17",
+          "category": "udon",
+          "dishes": [
+            {
+              "nameZh": "鬼ひも川烏龍麵"
+            },
+            {
+              "nameZh": "天婦羅"
+            }
+          ],
+          "openingHours": "Mo-Fr 11:00-16:00,18:00-22:00; Sa,Su 11:00-16:00"
+        },
+        {
+          "restaurantSlug": "kissa-you",
+          "nameJa": "喫茶YOU",
+          "nameZh": "喫茶You",
+          "address": "東京都中央區銀座4-13-17",
+          "category": "cafe",
+          "dishes": [
+            {
+              "nameZh": "蛋包飯"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-16:30",
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "renga-tei",
+          "nameJa": "煉瓦亭",
+          "nameZh": "煉瓦亭蛋包飯",
+          "address": "東京都中央區銀座3-5-16",
+          "category": "other",
+          "dishes": [
+            {
+              "nameZh": "蛋包飯"
+            },
+            {
+              "nameZh": "炸豬排"
+            }
+          ],
+          "openingHours": "Mo-Sa 11:15-14:30,16:40-20:30; Su off",
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "kimuraya",
+          "branchSlug": "ginza-honten",
+          "nameJa": "木村家",
+          "nameZh": "木村家紅豆麵包",
+          "branchJa": "本店",
+          "address": "東京都中央區銀座4-5-7",
+          "category": "bakery",
+          "dishes": [
+            {
+              "nameZh": "紅豆麵包"
+            },
+            {
+              "nameZh": "紅豆奶油麵包"
+            }
+          ],
+          "openingHours": "Mo-Su 10:00-20:00"
+        },
+        {
+          "restaurantSlug": "ikaruga",
+          "branchSlug": "tokyo-station",
+          "nameJa": "斑鳩",
+          "nameZh": "斑鳩拉麵",
+          "address": "東京都千代田區丸之内1-9-1 東京駅一番街B1F",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "豚骨魚介拉麵"
+            }
+          ],
+          "openingHours": "Mo-Su 10:00-22:30",
+          "aliases": [
+            "東京站斑鳩"
+          ]
+        },
+        {
+          "restaurantSlug": "soranoiro",
+          "branchSlug": "tokyo-station",
+          "nameZh": "空之色拉麵",
+          "address": "東京都千代田區丸之内1-9-1 東京駅一番街B1F",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "蔬食拉麵"
+            }
+          ],
+          "openingHours": "Mo-Su 09:00-22:30"
+        },
+        {
+          "restaurantSlug": "honke-abeya",
+          "branchSlug": "kitte",
+          "nameJa": "本家あべや",
+          "nameZh": "本家あべや親子丼",
+          "branchJa": "KITTE GRANCHE店",
+          "address": "東京都千代田區丸之内2-7-2 Jpタワー kitte B1",
+          "category": "other",
+          "dishes": [
+            {
+              "nameZh": "比內地雞親子丼"
+            }
+          ],
+          "openingHours": "Mo-Su 11:00-22:00"
+        },
+        {
+          "restaurantSlug": "sushizanmai",
+          "branchSlug": "honten",
+          "nameZh": "壽司三昧",
+          "branchJa": "本店",
+          "address": "東京都中央區築地4-11-9",
+          "category": "sushi",
+          "dishes": [
+            {
+              "nameZh": "鮪魚大腹肉"
+            }
+          ],
+          "openingHours": "24/7"
+        },
+        {
+          "restaurantSlug": "torito",
+          "branchSlug": "tsukiji-shop",
+          "nameJa": "鳥藤",
+          "nameZh": "鳥藤親子丼",
+          "address": "東京都中央區築地4-8-6",
+          "category": "other",
+          "dishes": [
+            {
+              "nameZh": "親子丼"
+            },
+            {
+              "nameZh": "雞湯"
+            }
+          ],
+          "openingHours": "Mo,Tu,Th-Sa 07:30-14:00; We,Su off",
+          "reviewNote": "來源只寫「鳥藤分店」，沒有分店名稱"
+        },
+        {
+          "restaurantSlug": "tsukiji-shouro",
+          "branchSlug": "honten",
+          "nameJa": "つきぢ松露",
+          "nameZh": "松露玉子燒",
+          "branchJa": "本店",
+          "address": "東京都中央區築地4-13-13",
+          "category": "street_food",
+          "dishes": [
+            {
+              "nameZh": "玉子燒"
+            }
+          ],
+          "openingHours": "Mo-Sa 06:00-15:00; Su 07:00-15:00"
+        },
+        {
+          "restaurantSlug": "marutake",
+          "branchSlug": "tsukiji",
+          "nameZh": "丸武玉子燒",
+          "address": "東京都中央區築地4-10-10",
+          "category": "street_food",
+          "dishes": [
+            {
+              "nameZh": "玉子燒三明治"
+            },
+            {
+              "nameZh": "玉子燒"
+            }
+          ],
+          "openingHours": "Mo-Sa 05:00-14:00; Su 08:00-14:00"
+        },
+        {
+          "restaurantSlug": "daiwa-sushi",
+          "nameZh": "大和壽司",
+          "address": "東京都江東區豊洲丁6-3-2 5街區 青果棟1階",
+          "category": "sushi",
+          "dishes": [
+            {
+              "nameZh": "無菜單壽司套餐"
+            }
+          ],
+          "openingHours": "Mo-Sa 06:00-13:00; Su off",
+          "singleBranch": true
+        },
+        {
+          "restaurantSlug": "odayasu",
+          "branchSlug": "toyosu",
+          "nameJa": "とんかつ 小田保",
+          "nameZh": "小田保炸豬排",
+          "address": "東京都江東區豐洲6-5-1 豐洲市場內水產仲介批發大樓",
+          "category": "tonkatsu",
+          "dishes": [
+            {
+              "nameZh": "牡蠣定食"
+            },
+            {
+              "nameZh": "炸豬排"
+            }
+          ],
+          "openingHours": "Mo,Tu,Th-Sa 06:00-14:00; We,Su off"
+        },
+        {
+          "restaurantSlug": "mosuke-dango",
+          "branchSlug": "toyosu",
+          "nameJa": "茂助だんご",
+          "nameZh": "茂助糰子",
+          "address": "東京都江東區豐洲6-6−1 豐洲市場內管理施設棟302",
+          "category": "dessert",
+          "dishes": [
+            {
+              "nameZh": "紅豆泥糰子"
+            },
+            {
+              "nameZh": "醬油糰子"
+            },
+            {
+              "nameZh": "草餅"
+            }
+          ],
+          "openingHours": "Mo,Tu,Th-Sa 06:30-15:00; We,Su off"
+        },
+        {
+          "restaurantSlug": "bills",
+          "branchSlug": "odaiba",
+          "nameJa": "bills",
+          "nameZh": "Bills鬆餅",
+          "branchJa": "台場店",
+          "address": "東京都港區台場1-6-1 DECKS 3F",
+          "category": "cafe",
+          "dishes": [
+            {
+              "nameZh": "鬆餅"
+            },
+            {
+              "nameZh": "炒蛋"
+            }
+          ],
+          "openingHours": "Mo-Su 09:00-22:00"
+        },
+        {
+          "restaurantSlug": "enji",
+          "branchSlug": "kichijoji",
+          "nameJa": "えん寺",
+          "nameZh": "沾麵えん寺",
+          "address": "東京都武藏野市吉祥寺南町1-1-1",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "極太胚芽麵沾麵"
+            }
+          ],
+          "openingHours": "Mo-Fr 11:00-16:00,17:30-22:00; Sa,Su 11:00-22:00"
+        },
+        {
+          "restaurantSlug": "satou",
+          "branchSlug": "kichijoji",
+          "nameJa": "Satou",
+          "nameZh": "Satou炸牛肉丸",
+          "address": "東京都武藏野市吉祥寺本町1−1−8",
+          "category": "street_food",
+          "dishes": [
+            {
+              "nameJa": "元祖丸メッチカツ"
+            }
+          ],
+          "openingHours": "Mo-Su 10:00-19:00"
+        }
+      ]
+    }
+  ]
+}

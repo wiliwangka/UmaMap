@@ -1,0 +1,342 @@
+{
+  "collection": "feitravel-tabelog-best",
+  "posts": [
+    {
+      "platform": "blog",
+      "id": "blog-feitravel-tokyo-tabelog-best",
+      "url": "https://feitravel.tw/tokyo-tabelog-best-restaurants/",
+      "title": "2026–2027東京美食推薦｜19間必吃東京Tabelog百名店懶人包！銀座高級燒肉/上野平價豬排.高級燒鳥/東京車站御好燒/新宿百年日式甜點/淺草喫茶店.六本木人氣早午餐/百年親子丼全攻略！",
+      "creator": {
+        "id": "feitravel",
+        "name": "加小菲愛碎碎唸",
+        "url": "https://feitravel.tw/",
+        "audience": "taiwan"
+      },
+      "language": "zh-Hant",
+      "publishedAt": "2026-10-30",
+      "checkedAt": "2026-12-22T00:00:00Z",
+      "candidates": [
+        {
+          "restaurantSlug": "oiwake-dango",
+          "nameJa": "追分だんご本舗",
+          "nameZh": "追分糰子本舖",
+          "address": "東京都新宿区新宿3-1-22 ＮＳＯビル 1Ｆ",
+          "category": "dessert",
+          "dishes": [
+            {
+              "nameZh": "醬油糰子"
+            }
+          ],
+          "website": "https://oiwakedango.co.jp/menu/"
+        },
+        {
+          "restaurantSlug": "cha-no-ikedaya",
+          "branchSlug": "shinjuku",
+          "nameJa": "茶の池田や",
+          "nameZh": "茶之池田屋",
+          "address": "東京都新宿区西新宿1-1 小田急エース 南館",
+          "category": "matcha",
+          "dishes": [
+            {
+              "nameZh": "抹茶霜淇淋"
+            }
+          ],
+          "secondaryCategories": [
+            "dessert"
+          ],
+          "price": {
+            "minJpy": 300,
+            "note": "抹茶霜淇淋"
+          },
+          "reviewNote": "來源同時寫小田急エース南館與京王地下街，位置需確認"
+        },
+        {
+          "restaurantSlug": "pretty-pork-factory",
+          "branchSlug": "harakado",
+          "nameJa": "Pretty Pork Factory & Katsu Puripo",
+          "branchJa": "原宿店",
+          "address": "東京都渋谷区神宮前6-31-21 東急プラザ原宿ハラカド 506",
+          "category": "tonkatsu",
+          "dishes": [
+            {
+              "nameZh": "炸豬排"
+            }
+          ],
+          "website": "https://prettyporkfactory.com/"
+        },
+        {
+          "restaurantSlug": "bricolage-bread",
+          "nameJa": "Bricolage Bread & Co.",
+          "address": "東京都港區六本木6-15-1 六本木ヒルズ けやき坂テラス 1F",
+          "category": "bakery",
+          "dishes": [
+            {
+              "nameZh": "麵包"
+            },
+            {
+              "nameZh": "咖啡"
+            }
+          ],
+          "openingHours": "Tu-Su 07:00-19:00; Mo off",
+          "secondaryCategories": [
+            "cafe"
+          ]
+        },
+        {
+          "restaurantSlug": "french-toast-factory",
+          "branchSlug": "yodobashi-akiba",
+          "nameJa": "The French Toast Factory",
+          "branchJa": "YodobashiAkiba店",
+          "address": "東京都千代田区神田花岡町1-1 ヨドバシAkiba 8F",
+          "category": "cafe",
+          "dishes": [
+            {
+              "nameZh": "法式吐司"
+            },
+            {
+              "nameZh": "舒芙蕾鬆餅"
+            }
+          ],
+          "secondaryCategories": [
+            "dessert"
+          ]
+        },
+        {
+          "restaurantSlug": "menya-honda",
+          "branchSlug": "akihabara",
+          "nameJa": "麺処 ほん田",
+          "nameZh": "麵處 Honda",
+          "branchJa": "秋葉原本店",
+          "address": "東京都千代田區神田花岡町1-19（JR 高架橋下）",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "醬油拉麵"
+            },
+            {
+              "nameZh": "鹽味拉麵"
+            }
+          ],
+          "openingHours": "Mo,Tu,Th-Su 11:30-15:00,18:00-21:00; We off",
+          "ticketMachine": true
+        },
+        {
+          "restaurantSlug": "toritsune",
+          "branchSlug": "shizendo",
+          "nameJa": "鳥つね",
+          "branchJa": "自然洞",
+          "address": "東京都千代田区外神田5-5-2",
+          "category": "other",
+          "dishes": [
+            {
+              "nameZh": "特上親子丼"
+            }
+          ],
+          "openingHours": "Mo-Sa 11:30-13:30,17:00-21:00; Su,PH off"
+        },
+        {
+          "restaurantSlug": "motenashi-kuroki",
+          "nameJa": "饗 くろ㐂",
+          "nameZh": "饗黑㐂",
+          "address": "東京都台東区浅草橋1-28-9 ROJI ASAKUSABASHI 1F",
+          "category": "ramen",
+          "dishes": [
+            {
+              "nameZh": "鹽味拉麵"
+            }
+          ],
+          "openingHours": "Mo-Sa 11:00-15:00; Su off"
+        },
+        {
+          "restaurantSlug": "hontosaya",
+          "nameJa": "本とさや",
+          "address": "東京都台東區西淺草 3-1-9",
+          "category": "yakiniku",
+          "dishes": [
+            {
+              "nameZh": "厚切牛舌"
+            },
+            {
+              "nameZh": "和牛拼盤"
+            }
+          ],
+          "openingHours": "Mo-Sa 12:00-15:00,17:00-23:00; Su,PH 12:00-22:00",
+          "secondaryCategories": [
+            "wagyu"
+          ]
+        },
+        {
+          "restaurantSlug": "pelican-cafe",
+          "nameJa": "ペリカンカフェ",
+          "nameZh": "Pelican CAFE",
+          "address": "東京都台東区寿3-9-11 1F",
+          "category": "cafe",
+          "dishes": [
+            {
+              "nameZh": "水果奶油吐司"
+            },
+            {
+              "nameZh": "炸火腿三明治"
+            }
+          ],
+          "openingHours": "Mo-Sa 09:00-17:00; Su off"
+        },
+        {
+          "restaurantSlug": "royal-coffee",
+          "branchSlug": "asakusa-honten",
+          "nameJa": "ローヤル珈琲店",
+          "nameZh": "Royal Coffee Shop",
+          "branchJa": "本店",
+          "address": "東京都台東區淺草1-39-7",
+          "category": "cafe",
+          "dishes": [
+            {
+              "nameZh": "厚片烤吐司早餐"
+            },
+            {
+              "nameZh": "咖啡"
+            }
+          ]
+        },
+        {
+          "restaurantSlug": "february-cafe",
+          "nameJa": "FEBRUARY CAFE",
+          "address": "東京都台東区駒形1-9-8 川尻ビル 1F",
+          "category": "cafe",
+          "dishes": [
+            {
+              "nameZh": "蛋沙拉三明治"
+            },
+            {
+              "nameZh": "奶油烤吐司"
+            },
+            {
+              "nameZh": "布丁"
+            }
+          ],
+          "price": {
+            "minJpy": 800,
+            "note": "早餐套餐起價"
+          }
+        },
+        {
+          "restaurantSlug": "namiki-yabusoba",
+          "nameJa": "並木藪蕎麦",
+          "nameZh": "並木藪蕎麦麵",
+          "address": "東京都檯東區雷門2-11-9",
+          "category": "soba",
+          "dishes": [
+            {
+              "nameZh": "蕎麥麵"
+            }
+          ],
+          "lastOrder": "19:00"
+        },
+        {
+          "restaurantSlug": "torikei",
+          "branchSlug": "ueno-hirokoji",
+          "nameZh": "鳥惠",
+          "branchJa": "上野廣小路店",
+          "address": "東京都文京区湯島3-40-8 栗田ビル 1F",
+          "category": "yakitori",
+          "dishes": [
+            {
+              "nameZh": "提燈"
+            }
+          ],
+          "openingHours": "Mo-Fr 17:30-22:30; Sa,PH 17:00-22:30",
+          "reservation": "required"
+        },
+        {
+          "restaurantSlug": "tonkatsu-yamabe",
+          "branchSlug": "okachimachi",
+          "nameJa": "とんかつ山家",
+          "branchJa": "御徒町店",
+          "address": "東京都台東区上野6-2-6 胡同ビル 1F",
+          "category": "tonkatsu",
+          "dishes": [
+            {
+              "nameZh": "炸里肌豬排定食"
+            },
+            {
+              "nameZh": "炸牡蠣"
+            },
+            {
+              "nameZh": "炸蝦"
+            }
+          ],
+          "lastOrder": "21:00",
+          "price": {
+            "minJpy": 950,
+            "note": "炸里肌豬排定食起價"
+          }
+        },
+        {
+          "restaurantSlug": "ushigoro",
+          "branchSlug": "ginza",
+          "nameJa": "焼肉うしごろ",
+          "nameZh": "烤肉牛五郎",
+          "branchJa": "銀座店",
+          "address": "東京都中央區銀座1-8-19 Kirarito Ginz 7F",
+          "category": "yakiniku",
+          "dishes": [
+            {
+              "nameZh": "黑毛和牛燒肉"
+            }
+          ],
+          "openingHours": "Mo 17:00-23:30; Tu-Fr 11:30-15:00,17:00-23:30; Sa,Su,PH 11:30-23:30",
+          "secondaryCategories": [
+            "wagyu"
+          ],
+          "lastOrder": "22:30",
+          "reservation": "accepted",
+          "website": "https://ushigoro.com/"
+        },
+        {
+          "restaurantSlug": "tonkatsu-hasegawa",
+          "branchSlug": "higashi-ginza",
+          "nameJa": "とんかつ はせ川",
+          "nameZh": "炸豬排長谷川",
+          "branchJa": "東銀座店",
+          "address": "東京都中央区築地1-13-11 高橋ビル 1F",
+          "category": "tonkatsu",
+          "dishes": [
+            {
+              "nameZh": "平牧三元豬炸豬排"
+            }
+          ]
+        },
+        {
+          "restaurantSlug": "tonkatsu-aoki",
+          "branchSlug": "daimon",
+          "nameJa": "とんかつ 檍",
+          "nameZh": "炸豬排檍",
+          "branchJa": "大門店",
+          "address": "東京都港区浜松町1-11-12 KMビル 1F",
+          "category": "tonkatsu",
+          "dishes": [
+            {
+              "nameZh": "林SPF豬炸豬排"
+            }
+          ],
+          "openingHours": "Mo-Sa 11:00-15:00,17:00-21:00; Su off"
+        },
+        {
+          "restaurantSlug": "denko-sekka",
+          "branchSlug": "tokyo-station",
+          "nameJa": "電光石火",
+          "branchJa": "東京駅店",
+          "address": "東京都 千代田区 丸の内 1-9-1 東京駅一番街 B1F",
+          "category": "other",
+          "dishes": [
+            {
+              "nameZh": "廣島燒"
+            }
+          ],
+          "lastOrder": "22:00",
+          "reservation": "accepted"
+        }
+      ]
+    }
+  ]
+}
