@@ -17,7 +17,7 @@ Every area below has been searched with the queries in "Method", and the last tw
 Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). TikTok pages are opened one at a time in the built-in browser, not fetched by a script. On 2026-12-23 47 pages were fetched in a row with a two-second pause; none was refused, but do not repeat it. The page's own data gives the creator, date, location tag and ad label.
 
 ## Progress
-2026-12-23: 168 places on the map, 268 waiting for the owner.
+2026-12-23: 173 places on the map, 271 waiting for the owner.
 
 What works best:
 - Round-up reels name five or more places with addresses. Good accounts: `tokyooishii` and `kinnikuchiwawa` (Tokyo), `mitsuyocchi` (Noge, Yokohama), `komasi`, `saitamannsai` and `saitamagourmet1` (Saitama), `chiba.2021`, `chiba.drive` and `yuma__gourmet` (Chiba), `machida1gourmet` (Machida), `wolf.0313` and `joker_gourmet`.
@@ -37,6 +37,8 @@ What works best:
 - 豊島屋菓寮 八十小路 (Kamakura) is closed for repairs until late December 2026: check it again in January 2027.
 - Two shops at one address both go to review, also when one of them is on the map already: check the "lost" line after each run.
 - OpenStreetMap sometimes has only the English name (ENOSHIMA PUDDING, PICO). Add it as an alias when a listing uses it for the same address.
+- Tripnote pages carry a notice "2026年3月31日をもちましてサービスの提供を終了". It is about the travel site, not the shop. Pathee and Miil have similar ones.
+- English reels by visitors (example: `imma_eat_this`, `biteswithlily`) name shops that OpenStreetMap has: 5 of 7 new places were confirmed at once.
 - The helper scripts are kept outside git in `data/work/tools`.
 - More good accounts: `salty_gourmets` (often with the exact location tag) and `bassy_gurume` (full addresses, some #PR).
 - A reel can be paid without #PR in its text: TikTok shows a "Paid partnership" label on the page (example: dacō 御茶ノ水). Check for both.

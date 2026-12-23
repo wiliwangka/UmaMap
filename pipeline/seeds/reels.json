@@ -11666,6 +11666,26 @@
      ],
      "address": "神奈川県鎌倉市小町1-7-8 TAK鎌倉ビル 1F",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "mont-blanc-stand-kamakura",
+     "nameJa": "モンブラン スタンド",
+     "nameZh": "蒙布朗 Stand",
+     "nameEn": "Mont Blanc Stand",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "モンブラン",
+       "nameZh": "蒙布朗",
+       "nameEn": "Mont Blanc"
+      }
+     ],
+     "aliases": [
+      "Mont Blanc Stand",
+      "Mont Blanc Stand kamakura"
+     ],
+     "address": "神奈川県鎌倉市大町1-1-12 WALK大町 II-A",
+     "singleBranch": true
     }
    ]
   },
@@ -12059,6 +12079,304 @@
       }
      ],
      "address": "東京都台東区浅草2-3-3",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@biteswithlily/video/7357343711623122183",
+   "creator": {
+    "name": "biteswithlily",
+    "url": "https://www.tiktok.com/@biteswithlily"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:03:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "udon-shin",
+     "nameJa": "うどん 慎",
+     "nameZh": "烏龍麵 慎",
+     "nameEn": "Udon Shin",
+     "category": "udon",
+     "dishes": [],
+     "aliases": [
+      "慎",
+      "うどん慎"
+     ],
+     "address": "東京都渋谷区代々木2-20-16 相馬ビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "zuicho-shibuya",
+     "nameJa": "瑞兆",
+     "nameZh": "瑞兆",
+     "nameEn": "Katsudon-ya Zuicho",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "かつ丼",
+       "nameZh": "炸豬排丼",
+       "nameEn": "Katsudon"
+      }
+     ],
+     "aliases": [
+      "かつどん屋 瑞兆"
+     ],
+     "address": "東京都渋谷区宇田川町41-26 パピエビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "maguro-mart",
+     "nameJa": "マグロマート",
+     "nameZh": "Maguro Mart",
+     "nameEn": "Maguro Mart",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "マグロ",
+       "nameZh": "鮪魚",
+       "nameEn": "Tuna"
+      }
+     ],
+     "address": "東京都中野区中野5-50-3",
+     "reviewNote": "The OpenStreetMap entry is 108 m from the address. A local guide of November 2026 confirms the address and says older pages show an earlier one.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@imma_eat_this/video/7470295327631805742",
+   "creator": {
+    "name": "imma_eat_this",
+    "url": "https://www.tiktok.com/@imma_eat_this"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:03:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tsukiji-yamacho",
+     "nameJa": "築地 山長",
+     "nameZh": "築地 山長",
+     "nameEn": "Tsukiji Yamacho",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "玉子焼き",
+       "nameZh": "玉子燒",
+       "nameEn": "Tamagoyaki"
+      }
+     ],
+     "aliases": [
+      "山長",
+      "Yamacho"
+     ],
+     "address": "東京都中央区築地4-10-10",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ginza-sand",
+     "nameJa": "銀座サンド",
+     "nameZh": "銀座三明治",
+     "nameEn": "Ginza Sand",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "カツサンド",
+       "nameZh": "炸肉排三明治",
+       "nameEn": "Cutlet sandwich"
+      }
+     ],
+     "aliases": [
+      "GINZA SAND"
+     ],
+     "address": "東京都中央区銀座7-6-4 フィーラ銀座ビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "menchirashi",
+     "nameJa": "麺散",
+     "nameZh": "麵散",
+     "nameEn": "Menchirashi",
+     "category": "udon",
+     "dishes": [],
+     "address": "東京都渋谷区神宮前6-13-7 グランドオム 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@timeouttokyo/video/7286779371367484673",
+   "creator": {
+    "name": "Time Out Tokyo",
+    "url": "https://www.tiktok.com/@timeouttokyo"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:03:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tsurutontan-shibuya",
+     "nameJa": "つるとんたん UDON NOODLE Brasserie",
+     "nameZh": "TsuruTonTan 烏龍麵 Brasserie",
+     "nameEn": "TsuruTonTan UDON NOODLE Brasserie",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "うどん",
+       "nameZh": "烏龍麵",
+       "nameEn": "Udon"
+      }
+     ],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷",
+     "aliases": [
+      "つるとんたん"
+     ],
+     "address": "東京都渋谷区渋谷2-24-12 渋谷スクランブルスクエア 13F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@penchan_vlog/video/7450079892433030408",
+   "creator": {
+    "name": "penchan",
+    "url": "https://www.tiktok.com/@penchan_vlog"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:03:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "viron-shibuya",
+     "nameJa": "ブラッスリー・ヴィロン",
+     "nameZh": "Brasserie VIRON",
+     "nameEn": "Brasserie VIRON",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "クレープ シュクルブール",
+       "nameZh": "奶油砂糖可麗餅",
+       "nameEn": "Butter and sugar crepe"
+      }
+     ],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷店",
+     "aliases": [
+      "VIRON",
+      "ヴィロン"
+     ],
+     "address": "東京都渋谷区宇田川町33-8",
+     "price": {
+      "minJpy": 840,
+      "maxJpy": 900
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@penchan_vlog/video/7408151550566075666",
+   "creator": {
+    "name": "penchan",
+    "url": "https://www.tiktok.com/@penchan_vlog"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:03:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "eteco-bread",
+     "nameJa": "eteco bread",
+     "nameZh": "eteco bread",
+     "nameEn": "eteco bread",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "クリームパン",
+       "nameZh": "奶油麵包",
+       "nameEn": "Custard bun"
+      }
+     ],
+     "aliases": [
+      "エテコ ブレッド"
+     ],
+     "address": "東京都世田谷区代沢2-42-7",
+     "price": {
+      "minJpy": 420,
+      "maxJpy": 950
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@takuyajapanesefood0788/video/7467502016705645842",
+   "creator": {
+    "name": "毎日東京カフェ＆グルメ",
+    "url": "https://www.tiktok.com/@takuyajapanesefood0788"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:03:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "eteco-bread",
+     "nameJa": "eteco bread",
+     "nameZh": "eteco bread",
+     "nameEn": "eteco bread",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "クリームクロワッサン",
+       "nameZh": "奶油可頌",
+       "nameEn": "Cream croissant"
+      }
+     ],
+     "aliases": [
+      "エテコ ブレッド"
+     ],
+     "address": "東京都世田谷区代沢2-42-7",
+     "price": {
+      "minJpy": 450,
+      "maxJpy": 980
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@qk0501/video/7518000286183607560",
+   "creator": {
+    "name": "qk東京グルメ/東京ビュッフェ食べ放題",
+    "url": "https://www.tiktok.com/@qk0501"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:03:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "les-joues-de-bebe-meguro",
+     "nameJa": "les joues de BeBe",
+     "nameZh": "les joues de BeBe",
+     "nameEn": "les joues de BeBe",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "4種のパンセット",
+       "nameZh": "四種麵包套餐",
+       "nameEn": "Set of four breads"
+      },
+      {
+       "nameJa": "あんバタートースト",
+       "nameZh": "紅豆奶油吐司",
+       "nameEn": "Red bean butter toast"
+      }
+     ],
+     "address": "東京都目黒区目黒1-3-15 リードシー目黒ウエストビル 1F",
+     "price": {
+      "minJpy": 800
+     },
      "singleBranch": true
     }
    ]
