@@ -21,5 +21,6 @@
 - **`gyukatsu` category added.** The most recommended launch place would otherwise be "Other".
 - **`opening_hours` library (LGPL-3.0-only).** Used unmodified in its own lazy chunk and credited in About. The owner has been told and can ask for a replacement.
 - **2026-12-23 The owner approved 34 places as a group.** Their addresses were found by GSI, but OpenStreetMap does not list them. The stored note says they were not checked one by one, the site says "approved" and not "checked", and it warns that a pin may be off by a block.
+- **2026-12-23 The owner approved 302 more places as a group.** The rule was: the address is exact to the building, the place has no note, and the only open point is that OpenStreetMap does not list it. Places with a note, a block-level pin or a conflict still wait. The stored note says they were not checked one by one.
 - **Pins at one address are drawn 12 m apart** so that they do not hide each other. Distances and directions use the real position.
 - **2026-12-23 The area is the whole region, not only Tokyo.** The owner asked for Yokohama and the nearby cities. An address outside Tokyo must name its prefecture, because town names repeat across prefectures.

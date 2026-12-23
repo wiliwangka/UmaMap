@@ -143,3 +143,4 @@ Not in use. On 2026-12-23 the dashboard said the project was disconnected from t
 ## 8. History
 - 2026-12-23: first deployment, by direct upload from commit `c08a04f`, approved by the owner. 29 places and 35 reels. The checks in section 5 passed, and the site was tried in Chrome's and Safari's engines at phone size.
 - 2026-12-23: second deployment (`dc6c2794`) from commit `1806af1`, approved by the owner. 63 places and 68 reels.
+- 2026-12-23: third deployment (`4b71c70d`) from commit `9738a3b`, approved by the owner. 550 places and 448 reels. A browser that opened the site about ten seconds after the upload got the home page instead of the map file and kept it: "The map did not load". New visitors were fine a few minutes later. Wait a few minutes before opening the site after an upload.
