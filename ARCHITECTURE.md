@@ -15,7 +15,7 @@ sources -> adapters -> extraction -> normalization -> branch resolution (GSI + O
 | Favourites | IndexedDB (`idb`) | no accounts | $0 |
 | Pipeline | Python 3.12 (uv), Pydantic, RapidFuzz, httpx, stdlib sqlite3 | runs on the Mac; no ORM or pandas needed at this size | $0 |
 | AI extraction | rule-based by default; optional Ollama adapter; paid adapter interface, disabled | works with nothing installed | $0 |
-| Hosting | Cloudflare Pages (not deployed; needs approval) | static | $0 expected |
+| Hosting | Cloudflare Pages, uploaded from the Mac (see DEPLOY.md) | static | $0 expected |
 
 No backend service. PostgreSQL/PostGIS and PMTiles are later options, see ROADMAP.md.
 

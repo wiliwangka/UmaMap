@@ -8,7 +8,7 @@ For the next coding session. Read ARCHITECTURE.md first, then this file.
 - **Review queue:** 34 places wait because OpenStreetMap does not list them. Only the owner decides them.
 - **Interface:** Traditional Chinese, English and Japanese, switched in the header. Reels are links; nothing plays in the site.
 - **Branch names read from free text are paused** after four failed reviews and wait for the owner's decision. A branch with a facility word in front (架空亭 ルミネ 仮町店) is read only partly but trusted as certain, and a branch followed by other text (架空亭 仮町店 2F) is missed. Reel entries state their branch in `branchSlug`, so they are not affected. Do not bring blogs back before this is fixed. `umamap area` uses `NameMatcher.own_branch` from this work, so keep it whatever is decided.
-- Not deployed. Nightly schedule not installed.
+- **Live** at https://umamap.pages.dev since 2026-12-23, uploaded from this Mac. New data goes live only after another deployment; see DEPLOY.md. Nightly schedule not installed.
 
 ## Never run live yet
 `refresh-osm`, blog and RSS fetching, the YouTube Data API, Ollama. All are tested with simulated responses only.
@@ -29,4 +29,4 @@ For the next coding session. Read ARCHITECTURE.md first, then this file.
 - Decide the review queue.
 - Paste Instagram or Facebook reel links to add.
 - A native reader for the English and Japanese texts.
-- Approval before any deployment or push.
+- Approval before every deployment or push.

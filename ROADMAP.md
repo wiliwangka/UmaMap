@@ -7,7 +7,7 @@
 2. Add more reels, above all from Taiwan and Hong Kong creators and from Instagram and Facebook (links pasted by the owner), to grow toward 500 restaurants and 2,000 references. Reading each reel by hand will not reach that size, so agree a permitted way to find them first.
 3. Install Ollama and measure extraction accuracy on a labelled sample before trusting it.
 4. Turn on trending, hidden gems, walk-in, solo and low-Japanese modes once enough verified data exists.
-5. Deploy to Cloudflare Pages (needs approval).
+5. Add a `404.html`, so that unknown addresses do not show the home page.
 
 **Before listing all places in another area**
 - Check places that only a brand name shows to be an internet café, such as マンボー (node/1669670230) and メディアカフェポパイ (node/5260255022).

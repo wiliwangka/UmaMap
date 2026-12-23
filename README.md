@@ -4,7 +4,7 @@
 
 A map of Tokyo restaurants that food creators show in short videos: TikTok, YouTube Shorts, Instagram Reels and Facebook Reels. It is already filled in when you open it, in Traditional Chinese, English and Japanese. Every place links to its reels, and its location is checked against a second source. No account, no ads, no ratings copied from other sites.
 
-**Status:** working locally, not deployed. The launch dataset is small and leans toward Ueno, Asakusa and Shinjuku.
+**Status:** live at https://umamap.pages.dev. The launch dataset is small and leans toward Ueno, Asakusa and Shinjuku.
 
 ## Run the site
 ```bash
@@ -32,6 +32,6 @@ Open the reel, read it, and add the link to `data/inputs/manual_links.json` with
 Optional keys go in `.env`, copied from `.env.example`. Nothing requires one.
 
 ## Documents
-[Architecture](ARCHITECTURE.md) · [Data sources](DATA_SOURCES.md) · [Decisions](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Handover](HANDOVER.md)
+[Deployment](DEPLOY.md) · [Architecture](ARCHITECTURE.md) · [Data sources](DATA_SOURCES.md) · [Decisions](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Handover](HANDOVER.md)
 
 Contains data © OpenStreetMap contributors, available under the ODbL.
