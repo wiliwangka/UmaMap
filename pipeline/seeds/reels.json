@@ -9997,6 +9997,80 @@
      ],
      "address": "東京都台東区花川戸1-2-8 コーポ花川戸 101",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kotobuki-seian",
+     "nameJa": "寿清庵",
+     "nameZh": "壽清庵",
+     "nameEn": "Kotobuki Seian",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶ティラミスクレープ",
+       "nameZh": "抹茶提拉米蘇可麗餅",
+       "nameEn": "Matcha tiramisu crepe"
+      }
+     ],
+     "address": "東京都台東区浅草2-7-21",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "shan-asakusa",
+     "nameJa": "しゃん",
+     "nameZh": "珈琲 Shan",
+     "nameEn": "Shan",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "アイスカフェラテ",
+       "nameZh": "冰拿鐵",
+       "nameEn": "Iced cafe latte poured from high up"
+      }
+     ],
+     "aliases": [
+      "シャン",
+      "喫茶しゃん"
+     ],
+     "address": "東京都台東区浅草4-36-2",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "asakusa-anshinya",
+     "nameJa": "浅草 安心や",
+     "nameZh": "淺草 安心Ya",
+     "nameEn": "Asakusa Anshinya",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "巨大台湾から揚げ",
+       "nameZh": "巨大台式炸雞排",
+       "nameEn": "Giant Taiwanese fried chicken"
+      }
+     ],
+     "aliases": [
+      "安心や"
+     ],
+     "address": "東京都台東区浅草1-37-11",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "hatoya-asakusa",
+     "nameJa": "八十八 浅草",
+     "nameZh": "八十八 淺草",
+     "nameEn": "Hatoya Asakusa",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶エスプーマラテ",
+       "nameZh": "抹茶泡沫拿鐵",
+       "nameEn": "Matcha espuma latte"
+      }
+     ],
+     "aliases": [
+      "八十八浅草"
+     ],
+     "address": "東京都台東区花川戸2-14-3",
+     "singleBranch": true
     }
    ]
   },
@@ -10061,6 +10135,140 @@
      "branchSlug": "takadanobaba",
      "branchJa": "高田馬場店",
      "address": "東京都新宿区高田馬場2-19-8"
+    },
+    {
+     "restaurantSlug": "meisei-shuzo",
+     "nameJa": "名西酒蔵",
+     "nameZh": "名西酒藏",
+     "nameEn": "Meisei Shuzo",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "すだちパッチョ",
+       "nameZh": "酢橘薄切生魚片",
+       "nameEn": "Sudachi carpaccio"
+      }
+     ],
+     "branchSlug": "sangenjaya",
+     "branchJa": "三軒茶屋店",
+     "address": "東京都世田谷区三軒茶屋2-10-10 1F"
+    },
+    {
+     "restaurantSlug": "ikkaku-hibiya",
+     "nameJa": "一角",
+     "nameZh": "一角",
+     "nameEn": "Ikkaku",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "から揚げ",
+       "nameZh": "炸雞塊",
+       "nameEn": "Fried chicken"
+      }
+     ],
+     "branchSlug": "hibiya",
+     "branchJa": "HIBIYA CENTRAL MARKET",
+     "address": "東京都千代田区有楽町1-1-2 東京ミッドタウン日比谷 3F"
+    },
+    {
+     "restaurantSlug": "soten-purapura",
+     "nameJa": "創天 ぷらぷら",
+     "nameZh": "創天 Purapura",
+     "nameEn": "Soten Purapura",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "創作天ぷら",
+       "nameZh": "創意天婦羅",
+       "nameEn": "Creative tempura"
+      }
+     ],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷店",
+     "address": "東京都渋谷区道玄坂2-20-4 インターリンク百軒店ビル B1F"
+    },
+    {
+     "restaurantSlug": "machinaka-shimokitazawa",
+     "nameJa": "まちなか",
+     "nameZh": "Machinaka",
+     "nameEn": "Machinaka",
+     "category": "other",
+     "dishes": [],
+     "branchSlug": "shimokitazawa",
+     "branchJa": "下北沢店",
+     "address": "東京都世田谷区北沢2-13-5 2F"
+    },
+    {
+     "restaurantSlug": "yasuke-shinozaki",
+     "nameJa": "弥助",
+     "nameZh": "彌助",
+     "nameEn": "Yasuke",
+     "category": "izakaya",
+     "dishes": [],
+     "branchSlug": "shinozaki",
+     "branchJa": "篠崎店",
+     "address": "東京都江戸川区篠崎町7-29-11"
+    },
+    {
+     "restaurantSlug": "mejirooshi",
+     "nameJa": "メジロオシ",
+     "nameZh": "Mejirooshi",
+     "nameEn": "Mejirooshi",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "生肉盛り",
+       "nameZh": "生肉拼盤",
+       "nameEn": "Raw meat platter"
+      }
+     ],
+     "branchSlug": "sangenjaya",
+     "branchJa": "三軒茶屋店",
+     "address": "東京都世田谷区太子堂4-22-12 平成ビル 1F"
+    },
+    {
+     "restaurantSlug": "toriton-shibuya",
+     "nameJa": "渋谷っ子居酒屋 とりとん",
+     "nameZh": "澀谷子居酒屋 Toriton",
+     "nameEn": "Shibuyakko Izakaya Toriton",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "とりとん"
+     ],
+     "address": "東京都渋谷区渋谷1-24-2 渋谷朱ビル 3F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@manpuku_gourmet24/video/7390394552089070849",
+   "creator": {
+    "name": "まんぷく東京グルメ",
+    "url": "https://www.tiktok.com/@manpuku_gourmet24"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:20:38Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tachigui-umeboshiya",
+     "nameJa": "立ち喰い梅干し屋",
+     "nameZh": "立食梅干屋",
+     "nameEn": "Tachigui Umeboshiya",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "三粒とほうじ茶",
+       "nameZh": "三顆梅干配焙茶",
+       "nameEn": "Three pickled plums with roasted tea"
+      }
+     ],
+     "address": "東京都墨田区押上1-1-2 東京ソラマチ 4F",
+     "price": {
+      "minJpy": 990
+     },
+     "singleBranch": true
     }
    ]
   }

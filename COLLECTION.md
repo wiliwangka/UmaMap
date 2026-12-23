@@ -17,7 +17,7 @@ Every area below has been searched with the queries in "Method", and the last tw
 Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). TikTok pages are opened one at a time in the built-in browser, not fetched by a script. On 2026-12-23 47 pages were fetched in a row with a two-second pause; none was refused, but do not repeat it. The page's own data gives the creator, date, location tag and ad label.
 
 ## Progress
-2026-12-23: 153 places on the map, 207 waiting for the owner.
+2026-12-23: 153 places on the map, 219 waiting for the owner.
 
 What works best:
 - Round-up reels name five or more places with addresses. Good accounts: `tokyooishii` and `kinnikuchiwawa` (Tokyo), `mitsuyocchi` (Noge, Yokohama), `komasi`, `saitamannsai` and `saitamagourmet1` (Saitama), `chiba.2021`, `chiba.drive` and `yuma__gourmet` (Chiba), `machida1gourmet` (Machida), `wolf.0313` and `joker_gourmet`.
@@ -31,6 +31,9 @@ What works best:
 - Searches that name several famous shops of one district find reels about those shops (example: "浅草 グリル佐久良 まさる"). `kannainanka` covers Kannai and Isezakicho with full addresses.
 - The official address service knows most of Naka-ku, Yokohama, only to the block, so places there always wait for the owner.
 - Two more closures that OpenStreetMap still lists: 天浜 (May 2026) and 麺庵 利休 (December 2026).
+- Searching for several long-established shops by name in one query finds more places that OpenStreetMap also has, so more of them can be confirmed without waiting for the owner.
+- Other good accounts: `gourmet_lab_jp`, `wagyu_journal`, `yuuuuto38`, `umaimise`, `highcosper_gourmet` (some #PR).
+- The helper scripts are kept outside git in `data/work/tools`.
 - More good accounts: `salty_gourmets` (often with the exact location tag) and `bassy_gurume` (full addresses, some #PR).
 - A reel can be paid without #PR in its text: TikTok shows a "Paid partnership" label on the page (example: dacō 御茶ノ水). Check for both.
 - A shop can move after the reel (example: いちり, November 2025). Use the new address and say so in `reviewNote`.
@@ -42,7 +45,7 @@ What works best:
 |---|---|
 | Shibuya, Ebisu, Daikanyama, Nakameguro | in progress |
 | Shinjuku, Shin-Okubo, Yoyogi, Kagurazaka, Takadanobaba | in progress |
-| Harajuku, Omotesando, Aoyama | first pass |
+| Harajuku, Omotesando, Aoyama | in progress |
 | Ikebukuro, Otsuka, Sugamo | in progress |
 | Ueno, Okachimachi, Yanaka, Nippori | in progress |
 | Asakusa, Kuramae, Oshiage | in progress |
