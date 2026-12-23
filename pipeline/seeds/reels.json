@@ -4292,6 +4292,25 @@
      ],
      "address": "千葉県船橋市本町4-20-17",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "shoronpo-shin",
+     "nameJa": "小籠包 真",
+     "nameZh": "小籠包 真",
+     "nameEn": "Shoronpo Shin",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "小籠包",
+       "nameZh": "小籠包",
+       "nameEn": "Xiaolongbao"
+      }
+     ],
+     "aliases": [
+      "小籠包真"
+     ],
+     "address": "千葉県柏市中原1-7-2",
+     "singleBranch": true
     }
    ]
   },
@@ -4827,6 +4846,22 @@
       "minJpy": 1837
      },
      "address": "神奈川県藤沢市江の島2-3-38 江の島サムエル・コッキング苑内"
+    },
+    {
+     "restaurantSlug": "asahi-honten-enoshima",
+     "nameJa": "あさひ本店",
+     "nameZh": "朝日本店 Asahi Honten",
+     "nameEn": "Asahi Honten",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "丸焼きたこせんべい",
+       "nameZh": "整隻章魚仙貝",
+       "nameEn": "Whole octopus senbei"
+      }
+     ],
+     "address": "神奈川県藤沢市江の島1-4-8",
+     "singleBranch": true
     }
    ]
   },
@@ -4981,6 +5016,46 @@
       "maxJpy": 980
      },
      "address": "東京都墨田区錦糸4-1-7"
+    },
+    {
+     "restaurantSlug": "fufu-hanten",
+     "nameJa": "フーフー飯店",
+     "nameZh": "Fufu 飯店",
+     "nameEn": "Fufu Hanten",
+     "category": "other",
+     "dishes": [],
+     "branchSlug": "kameari",
+     "branchJa": "亀有",
+     "address": "東京都葛飾区亀有3-25-1"
+    },
+    {
+     "restaurantSlug": "oreryu-gyozaro",
+     "nameJa": "俺流餃子楼",
+     "nameZh": "俺流餃子樓",
+     "nameEn": "Oreryu Gyozaro",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      }
+     ],
+     "address": "東京都渋谷区道玄坂2-23-1 小池ビル 2F",
+     "reviewNote": "Its Uber Eats page ended on 2026-08-14. No page says the shop itself closed. Please check that it is open."
+    },
+    {
+     "restaurantSlug": "taishu-sakaba-karakaze",
+     "nameJa": "大衆酒場 カラカゼ",
+     "nameZh": "大眾酒場 Karakaze",
+     "nameEn": "Taishu Sakaba Karakaze",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "大衆酒場カラカゼ"
+     ],
+     "address": "東京都目黒区祐天寺1-23-20 シティハイツ第2祐天寺 1F",
+     "singleBranch": true
     }
    ]
   },
@@ -5190,6 +5265,20 @@
      },
      "address": "東京都台東区上野3-18-13 パークリーガル上野",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "akamaruya",
+     "nameJa": "アカマル屋",
+     "nameZh": "Akamaruya",
+     "nameEn": "Akamaruya",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "大衆酒場 アカマル屋"
+     ],
+     "branchSlug": "asagaya",
+     "branchJa": "阿佐ヶ谷店",
+     "address": "東京都杉並区阿佐谷南2-16-9"
     }
    ]
   },
@@ -5320,6 +5409,16 @@
      },
      "address": "千葉県柏市若柴350-1",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "sakaba-marugori",
+     "nameJa": "酒場マルゴリ。",
+     "nameZh": "酒場 Marugori",
+     "nameEn": "Sakaba Marugori",
+     "category": "izakaya",
+     "dishes": [],
+     "address": "千葉県船橋市本町4-5-26 船福ビル 5F",
+     "singleBranch": true
     }
    ]
   },
@@ -5341,6 +5440,55 @@
      "category": "yakiniku",
      "dishes": [],
      "address": "千葉県松戸市根本89",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "seikoen-chiba",
+     "nameJa": "清香園",
+     "nameZh": "清香園",
+     "nameEn": "Seikoen",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "address": "千葉県千葉市中央区院内1-11-2",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "boshuen",
+     "nameJa": "房州園",
+     "nameZh": "房州園",
+     "nameEn": "Boshuen",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "address": "千葉県千葉市中央区都町2-26-2",
+     "reviewNote": "The reel says 2-26-1. Several listings say 2-26-2.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "shogetsuen",
+     "nameJa": "照月苑",
+     "nameZh": "照月苑",
+     "nameEn": "Shogetsuen",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "address": "千葉県船橋市西船4-16-1",
      "singleBranch": true
     }
    ]
@@ -5408,6 +5556,23 @@
       "東魁楼 上海麻辣湯"
      ],
      "address": "千葉県船橋市本町4-44-25 TKRビル 1F"
+    },
+    {
+     "restaurantSlug": "chipao-malatang",
+     "nameJa": "七宝麻辣湯",
+     "nameZh": "七寶麻辣湯",
+     "nameEn": "Chipao Malatang",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "麻辣湯",
+       "nameZh": "麻辣湯",
+       "nameEn": "Malatang"
+      }
+     ],
+     "branchSlug": "kashiwa",
+     "branchJa": "柏店",
+     "address": "千葉県柏市柏2-5-1 岩田屋ビル 1F"
     }
    ]
   },
@@ -5559,6 +5724,19 @@
      "category": "yakitori",
      "dishes": [],
      "address": "東京都武蔵野市吉祥寺本町2-7-13",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "jagajaga",
+     "nameJa": "JAGAJAGA",
+     "nameZh": "JAGAJAGA",
+     "nameEn": "JAGAJAGA",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "ジャガジャガ"
+     ],
+     "address": "東京都渋谷区道玄坂2-18-2",
      "singleBranch": true
     }
    ]
@@ -5824,6 +6002,22 @@
      "dishes": [],
      "address": "東京都豊島区上池袋1-9-5 ブリリアンス上池袋",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "toriyaki-onitsune",
+     "nameJa": "鳥焼き 鬼つね",
+     "nameZh": "烤雞 鬼狐 Onitsune",
+     "nameEn": "Toriyaki Onitsune",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "鳥焼き",
+       "nameZh": "烤雞肉",
+       "nameEn": "Grilled chicken"
+      }
+     ],
+     "address": "東京都豊島区池袋2-30-15 SunShinyビル 1F",
+     "singleBranch": true
     }
    ]
   },
@@ -5861,6 +6055,62 @@
       "下北沢カレー食堂 茄子おやじ"
      ],
      "address": "東京都世田谷区代沢5-36-8 アルファビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "shimokitazawa-zeroya",
+     "nameJa": "串焼きと煮野菜 下北沢の零や",
+     "nameZh": "串燒與燉蔬菜 下北澤 Zeroya",
+     "nameEn": "Shimokitazawa Zeroya",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "串焼き",
+       "nameZh": "串燒",
+       "nameEn": "Grilled skewers"
+      },
+      {
+       "nameJa": "煮野菜",
+       "nameZh": "燉蔬菜",
+       "nameEn": "Simmered vegetables"
+      }
+     ],
+     "aliases": [
+      "下北沢の零や"
+     ],
+     "address": "東京都世田谷区北沢2-34-8 北沢KMビル 2F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "shimokita-hall",
+     "nameJa": "野菜巻き串 下北ホール",
+     "nameZh": "蔬菜捲串 下北 Hall",
+     "nameEn": "Yasai Maki Kushi Shimokita Hall",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "野菜巻き串",
+       "nameZh": "蔬菜捲串",
+       "nameEn": "Vegetable roll skewers"
+      }
+     ],
+     "aliases": [
+      "下北ホール"
+     ],
+     "address": "東京都世田谷区北沢2-12-13 細沢ビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "latte-shimokitazawa",
+     "nameJa": "latte",
+     "nameZh": "latte",
+     "nameEn": "latte",
+     "category": "cafe",
+     "dishes": [],
+     "aliases": [
+      "latte 下北沢"
+     ],
+     "address": "東京都世田谷区代田5-10-6 イーストコート代田 1F",
      "singleBranch": true
     }
    ]
@@ -6595,6 +6845,31 @@
       "minJpy": 1380
      },
      "address": "東京都渋谷区神南1-19-3 ハイマンテン神南ビル 2F"
+    },
+    {
+     "restaurantSlug": "craft-cheese-market",
+     "nameJa": "CRAFT CHEESE MARKET",
+     "nameZh": "CRAFT CHEESE MARKET",
+     "nameEn": "CRAFT CHEESE MARKET",
+     "category": "other",
+     "dishes": [],
+     "aliases": [
+      "クラフトチーズマーケット"
+     ],
+     "branchSlug": "shibuya-ekimae",
+     "branchJa": "渋谷駅前店",
+     "address": "東京都渋谷区宇田川町25-4 ダッキープラザ B1F"
+    },
+    {
+     "restaurantSlug": "jinsei-pocha",
+     "nameJa": "人生ポチャ",
+     "nameZh": "人生布帳馬車 Jinsei Pocha",
+     "nameEn": "Jinsei Pocha",
+     "category": "other",
+     "dishes": [],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷店",
+     "address": "東京都渋谷区宇田川町26-3 サンルイビル 7F"
     }
    ]
   },
@@ -8383,6 +8658,109 @@
      "address": "千葉県船橋市薬円台4-13-7",
      "reviewNote": "The reel is from before the move from Okubo in Narashino. The shop reopened here on 2026-06-27.",
      "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wagyu_journal/video/7381041445261544705",
+   "creator": {
+    "name": "WAGYU JOURNAL【和牛ジャーナル】",
+    "url": "https://www.tiktok.com/@wagyu_journal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edo-yakiniku",
+     "nameJa": "江戸焼肉",
+     "nameZh": "江戶燒肉",
+     "nameEn": "Edo Yakiniku",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "address": "東京都中央区銀座6-6-5 HULIC &New GINZA NAMIKI6 4F",
+     "reviewNote": "One booking page showed this shop as resting in June 2026, but no page says it closed. Please check that it is open.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitamagourmet1/video/7407759212157160711",
+   "creator": {
+    "name": "埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitamagourmet1"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "iroha-sushi-higashiryoke",
+     "nameJa": "いろは寿司",
+     "nameZh": "Iroha 壽司",
+     "nameEn": "Iroha Sushi",
+     "category": "kaisendon",
+     "dishes": [
+      {
+       "nameJa": "海鮮丼",
+       "nameZh": "海鮮丼",
+       "nameEn": "Seafood rice bowl"
+      }
+     ],
+     "reviewNote": "Open only on the second and fourth weekends of the month, by phone reservation. Another shop called いろは寿司 exists in Kawaguchi.",
+     "address": "埼玉県川口市東領家2-15-18",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@komasi/video/7454873744410955015",
+   "creator": {
+    "name": "食べて埼玉",
+    "url": "https://www.tiktok.com/@komasi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shiawase-no-chahan",
+     "nameJa": "幸せの炒飯",
+     "nameZh": "幸福的炒飯",
+     "nameEn": "Shiawase no Chahan",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "炒飯",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "address": "埼玉県さいたま市浦和区常盤9-34-10",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "steak-yarujan",
+     "nameJa": "ステーキやるじゃん",
+     "nameZh": "牛排 Yarujan",
+     "nameEn": "Steak Yarujan",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ステーキ",
+       "nameZh": "牛排",
+       "nameEn": "Steak"
+      }
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "埼玉県川口市川口1-5-2"
     }
    ]
   }
