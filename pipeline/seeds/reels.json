@@ -4820,6 +4820,21 @@
      ],
      "address": "埼玉県川越市幸町15-21",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yamabu-kawagoe",
+     "nameJa": "新井武平商店 ヤマブ",
+     "nameZh": "新井武平商店 Yamabu（味噌小吃）",
+     "nameEn": "Arai Buhei Shoten Yamabu",
+     "category": "street_food",
+     "dishes": [],
+     "branchSlug": "kawagoe",
+     "branchJa": "川越",
+     "aliases": [
+      "新井武平商店（ヤマブ）",
+      "新井武平商店"
+     ],
+     "address": "埼玉県川越市幸町7-22"
     }
    ]
   },
@@ -4851,6 +4866,925 @@
      "price": {
       "minJpy": 1100
      },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@panda._.gourmett/video/7373264114048716050",
+   "creator": {
+    "name": "グルメ旅🐼ぱんだ",
+    "url": "https://www.tiktok.com/@panda._.gourmett"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:19:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "fufu-hanten",
+     "nameJa": "フーフー飯店",
+     "nameZh": "Fufu 飯店",
+     "nameEn": "Fufu Hanten",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "フーフー飯焼餃子",
+       "nameZh": "招牌煎餃",
+       "nameEn": "Pan-fried gyoza"
+      },
+      {
+       "nameJa": "骨なしスペアリブの黒酢豚",
+       "nameZh": "黑醋無骨排骨",
+       "nameEn": "Boneless spare ribs in black vinegar"
+      }
+     ],
+     "branchSlug": "kinshicho",
+     "branchJa": "錦糸町",
+     "price": {
+      "minJpy": 480,
+      "maxJpy": 980
+     },
+     "address": "東京都墨田区錦糸4-1-7"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@harapeko_kc/video/7405559746113162517",
+   "creator": {
+    "name": "はらぺこグルメ日記(ぺこグルメ)",
+    "url": "https://www.tiktok.com/@harapeko_kc"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:19:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kogaiken",
+     "nameJa": "笄軒",
+     "nameZh": "麻布笄軒",
+     "nameEn": "Azabu Kogaiken",
+     "category": "hamburg_steak",
+     "dishes": [
+      {
+       "nameJa": "オムリバーグ",
+       "nameZh": "漢堡排蛋包飯",
+       "nameEn": "Omelette rice with hamburg steak"
+      }
+     ],
+     "branchSlug": "nakameguro",
+     "branchJa": "中目黒店",
+     "aliases": [
+      "麻布笄軒",
+      "麻布笄軒 中目黒店"
+     ],
+     "price": {
+      "minJpy": 2000
+     },
+     "address": "東京都目黒区上目黒1-8-29"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hashigo_sake_mt/video/7193095677281422594",
+   "creator": {
+    "name": "hashigo_sake_mt",
+    "url": "https://www.tiktok.com/@hashigo_sake_mt"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:19:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "motsuyaki-yamapi",
+     "nameJa": "もつ焼き やまぴー",
+     "nameZh": "烤內臟串 Yamapi",
+     "nameEn": "Motsuyaki Yamapi",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "カシラ",
+       "nameZh": "豬頭肉串",
+       "nameEn": "Pork cheek skewer"
+      },
+      {
+       "nameJa": "レバー",
+       "nameZh": "豬肝串",
+       "nameEn": "Pork liver skewer"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "aliases": [
+      "やまぴー"
+     ],
+     "address": "東京都足立区千住旭町22-4",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7551736789568998663",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:19:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tachinomi-kandaya",
+     "nameJa": "立呑み神田屋",
+     "nameZh": "立飲 神田屋",
+     "nameEn": "Tachinomi Kandaya",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "せんべろセット",
+       "nameZh": "千圓暢飲套餐",
+       "nameEn": "1,000-yen drink and snack set"
+      }
+     ],
+     "branchSlug": "kanda-ekimae",
+     "branchJa": "神田駅前店",
+     "aliases": [
+      "神田屋"
+     ],
+     "price": {
+      "minJpy": 1100
+     },
+     "address": "東京都千代田区鍛冶町1-2-11"
+    },
+    {
+     "restaurantSlug": "motsuyaki-genki",
+     "nameJa": "もつ焼 元希",
+     "nameZh": "烤內臟串 元希",
+     "nameEn": "Motsuyaki Genki",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "れば",
+       "nameZh": "豬肝串",
+       "nameEn": "Pork liver skewer"
+      },
+      {
+       "nameJa": "つくね",
+       "nameZh": "雞肉丸串",
+       "nameEn": "Chicken meatball skewer"
+      }
+     ],
+     "aliases": [
+      "元希"
+     ],
+     "price": {
+      "minJpy": 160
+     },
+     "address": "東京都千代田区神田鍛冶町3-5-4",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7555805324628987154",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:19:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "entenka",
+     "nameJa": "炎天下",
+     "nameZh": "炎天下（立飲）",
+     "nameEn": "Entenka",
+     "category": "izakaya",
+     "dishes": [],
+     "address": "東京都新宿区高田馬場3-4-18",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "nikumori-horumon",
+     "nameJa": "肉盛ホルモン",
+     "nameZh": "肉盛 Horumon（燒肉）",
+     "nameEn": "Nikumori Horumon",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "国産シマチョウ",
+       "nameZh": "日本國產牛大腸",
+       "nameEn": "Beef large intestine"
+      },
+      {
+       "nameJa": "上ミノ",
+       "nameZh": "上等牛肚",
+       "nameEn": "Premium beef tripe"
+      }
+     ],
+     "price": {
+      "minJpy": 770,
+      "maxJpy": 825
+     },
+     "address": "東京都千代田区神田三崎町2-21-11 ゑびすビル B1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "harukoya",
+     "nameJa": "串焼きと天ぷら 春子屋",
+     "nameZh": "串燒與天婦羅 春子屋",
+     "nameEn": "Harukoya",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "黒毛和牛レバー刺",
+       "nameZh": "低溫黑毛和牛肝",
+       "nameEn": "Low-temperature-cooked wagyu liver"
+      },
+      {
+       "nameJa": "大山鶏レバー",
+       "nameZh": "大山雞肝串",
+       "nameEn": "Daisen chicken liver skewer"
+      }
+     ],
+     "price": {
+      "minJpy": 299,
+      "maxJpy": 1499
+     },
+     "address": "東京都台東区上野3-18-13 パークリーガル上野",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@user2070501707325/video/7523161852981808391",
+   "creator": {
+    "name": "ホダち▶︎東京コスパグルメ旅",
+    "url": "https://www.tiktok.com/@user2070501707325"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:23:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kinchanya",
+     "nameJa": "きんちゃん家",
+     "nameZh": "Kinchan 家（串燒居酒屋）",
+     "nameEn": "Kinchan-ya",
+     "category": "izakaya",
+     "dishes": [],
+     "branchSlug": "kitasenju",
+     "branchJa": "北千住",
+     "address": "東京都足立区千住2-62-17",
+     "aliases": [
+      "50えん焼とり きんちゃん家"
+     ]
+    },
+    {
+     "restaurantSlug": "senju-menchikan",
+     "nameJa": "千住メンチ館",
+     "nameZh": "千住 Menchi 館",
+     "nameEn": "Senju Menchikan",
+     "category": "izakaya",
+     "dishes": [],
+     "address": "東京都足立区千住2-65",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7467578529249496328",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sendai-jimbocho",
+     "nameJa": "仙臺",
+     "nameZh": "仙臺",
+     "nameEn": "Sendai",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "牛タンカレー",
+       "nameZh": "牛舌咖哩",
+       "nameEn": "Beef tongue curry"
+      }
+     ],
+     "aliases": [
+      "仙臺 (せんだい)"
+     ],
+     "address": "東京都千代田区神田神保町1-64-1",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@oneperson_gourmet/video/7347296147289034002",
+   "creator": {
+    "name": "東京激ウマグルメ/お一人様グルメ",
+    "url": "https://www.tiktok.com/@oneperson_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gavial",
+     "nameJa": "ガヴィアル",
+     "nameZh": "Gavial 歐風咖哩",
+     "nameEn": "Gavial",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "欧風カレー",
+       "nameZh": "歐風咖哩",
+       "nameEn": "European-style curry"
+      }
+     ],
+     "address": "東京都千代田区神田神保町1-9 稲垣ビル 2F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.drive/video/7435954548012764434",
+   "creator": {
+    "name": "ちばドライブ",
+    "url": "https://www.tiktok.com/@chiba.drive"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kamahei",
+     "nameJa": "Restaurant カマヘイ",
+     "nameZh": "Kamahei 洋食",
+     "nameEn": "Restaurant Kamahei",
+     "category": "hamburg_steak",
+     "dishes": [
+      {
+       "nameJa": "ハンバーグ",
+       "nameZh": "漢堡排",
+       "nameEn": "Hamburg steak"
+      }
+     ],
+     "aliases": [
+      "カマヘイ"
+     ],
+     "price": {
+      "minJpy": 715,
+      "maxJpy": 880
+     },
+     "address": "千葉県柏市若柴350-1",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yuma__gourmet/video/7583279588667575559",
+   "creator": {
+    "name": "ゆまグルメ【千葉グルメ】",
+    "url": "https://www.tiktok.com/@yuma__gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sanmien",
+     "nameJa": "三味園",
+     "nameZh": "三味園",
+     "nameEn": "Sanmien",
+     "category": "yakiniku",
+     "dishes": [],
+     "address": "千葉県松戸市根本89",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitamannsai/video/7522797970878680338",
+   "creator": {
+    "name": "タク|埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitamannsai"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sushimasa-omiya",
+     "nameJa": "鮨政",
+     "nameZh": "鮨政",
+     "nameEn": "Sushimasa",
+     "category": "sushi",
+     "dishes": [],
+     "branchSlug": "higashiguchi-2",
+     "branchJa": "東口二号店",
+     "address": "埼玉県さいたま市大宮区大門町1-11-2"
+    },
+    {
+     "restaurantSlug": "ikanosumi",
+     "nameJa": "いかの墨",
+     "nameZh": "Ikanosumi（新潟料理）",
+     "nameEn": "Ikanosumi",
+     "category": "izakaya",
+     "dishes": [],
+     "branchSlug": "omiya",
+     "branchJa": "大宮",
+     "address": "埼玉県さいたま市大宮区大門町1-48"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chii.gourmet.kiroku/video/7451520209678011666",
+   "creator": {
+    "name": "ちい / 市川市民の食べ歩き日記。",
+    "url": "https://www.tiktok.com/@chii.gourmet.kiroku"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shanghai-malatang-funabashi",
+     "nameJa": "上海麻辣湯",
+     "nameZh": "上海麻辣燙",
+     "nameEn": "Shanghai Malatang",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "麻辣湯",
+       "nameZh": "麻辣燙",
+       "nameEn": "Malatang"
+      }
+     ],
+     "branchSlug": "funabashi",
+     "branchJa": "船橋",
+     "aliases": [
+      "東魁楼 上海麻辣湯"
+     ],
+     "address": "千葉県船橋市本町4-44-25 TKRビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@joker_gourmet/video/7390665104796290312",
+   "creator": {
+    "name": "ジョーカーグルメ【Japan Food Travel】",
+    "url": "https://www.tiktok.com/@joker_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tsukiji-shouro",
+     "nameJa": "つきぢ松露",
+     "nameZh": "築地松露",
+     "nameEn": "Tsukiji Shouro",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "玉子焼 7種盛り",
+       "nameZh": "玉子燒七種拼盤",
+       "nameEn": "Assortment of seven rolled omelettes"
+      }
+     ],
+     "branchSlug": "tsukiji-honten",
+     "branchJa": "築地本店",
+     "address": "東京都中央区築地4-13-13",
+     "aliases": [
+      "玉子焼専門店 つきぢ松露"
+     ]
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@akane0726/video/7481640515314732295",
+   "creator": {
+    "name": "あかねちゃんねる⋆東京おしゃれグルメ⋆",
+    "url": "https://www.tiktok.com/@akane0726"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:27:35Z",
+   "candidates": [
+    {
+     "restaurantSlug": "junkissa-oka",
+     "nameJa": "丘",
+     "nameZh": "純喫茶 丘",
+     "nameEn": "Junkissa Oka",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ピラフ",
+       "nameZh": "西式炒飯",
+       "nameEn": "Pilaf"
+      },
+      {
+       "nameJa": "ナポリタン",
+       "nameZh": "拿坡里義大利麵",
+       "nameEn": "Napolitan spaghetti"
+      }
+     ],
+     "address": "東京都台東区上野6-5-3 尾中ビル B1F",
+     "aliases": [
+      "純喫茶 丘"
+     ],
+     "branchSlug": "ueno",
+     "branchJa": "上野",
+     "price": {
+      "minJpy": 750
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yaokiya_78/video/7354292900114615560",
+   "creator": {
+    "name": "7 8",
+    "url": "https://www.tiktok.com/@yaokiya_78"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:27:35Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nanten-shiinamachi",
+     "nameJa": "南天",
+     "nameZh": "南天（立食蕎麥）",
+     "nameEn": "Nanten",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "肉そば",
+       "nameZh": "豬肉蕎麥麵",
+       "nameEn": "Soba with pork"
+      }
+     ],
+     "address": "東京都豊島区長崎1-2-2 アクティスビル 1F",
+     "branchSlug": "honten",
+     "branchJa": "椎名町",
+     "aliases": [
+      "南天 本店"
+     ]
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7375085157683825938",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:27:35Z",
+   "candidates": [
+    {
+     "restaurantSlug": "chidoriashi-hakusan",
+     "nameJa": "千鳥足",
+     "nameZh": "炭火燒鳥 千鳥足",
+     "nameEn": "Chidoriashi",
+     "category": "yakitori",
+     "dishes": [],
+     "aliases": [
+      "炭火焼鳥 千鳥足"
+     ],
+     "address": "東京都文京区白山5-2-4 栗田ビル 1階",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "torikei-kinshicho",
+     "nameJa": "鳥けい",
+     "nameZh": "鳥 Kei（燒鳥）",
+     "nameEn": "Torikei",
+     "category": "yakitori",
+     "dishes": [],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都墨田区錦糸4-1-9",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yakitori-okawa",
+     "nameJa": "やき鶏 おお川",
+     "nameZh": "燒雞 大川",
+     "nameEn": "Yakitori Okawa",
+     "category": "yakitori",
+     "dishes": [],
+     "address": "東京都武蔵野市吉祥寺本町2-7-13",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_uni_japan_/video/7486290519174270226",
+   "creator": {
+    "name": "グルメ大学【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_uni_japan_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:28:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "onigiri-bongo",
+     "nameJa": "おにぎり ぼんご",
+     "nameZh": "飯糰 Bongo",
+     "nameEn": "Onigiri Bongo",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "すじこ+しゃけ",
+       "nameZh": "鮭魚卵＋鮭魚飯糰",
+       "nameEn": "Salmon roe and salmon rice ball"
+      },
+      {
+       "nameJa": "卵黄の醤油漬け+肉そぼろ",
+       "nameZh": "醬油漬蛋黃＋肉燥飯糰",
+       "nameEn": "Soy-cured egg yolk and minced meat rice ball"
+      }
+     ],
+     "price": {
+      "minJpy": 400,
+      "maxJpy": 650
+     },
+     "address": "東京都豊島区北大塚2-27-5",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_foods/video/7254123453396077826",
+   "creator": {
+    "name": "東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo_foods"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:28:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "suzakumon-akihabara",
+     "nameJa": "朱雀門",
+     "nameZh": "朱雀門（燒肉）",
+     "nameEn": "Suzakumon",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉コース",
+       "nameZh": "燒肉套餐",
+       "nameEn": "Yakiniku course"
+      }
+     ],
+     "price": {
+      "minJpy": 2000
+     },
+     "address": "東京都千代田区神田佐久間町3-21",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mj_cafegram/video/7327288370332175617",
+   "creator": {
+    "name": "MJ",
+    "url": "https://www.tiktok.com/@mj_cafegram"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:28:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "coffee-elementary-school",
+     "nameJa": "私立珈琲小学校",
+     "nameZh": "私立珈琲小學校",
+     "nameEn": "Coffee Elementary School",
+     "category": "cafe",
+     "dishes": [],
+     "branchSlug": "kinshicho",
+     "branchJa": "錦糸町",
+     "address": "東京都墨田区錦糸4-9-9 宮本マンション2 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@araretan_24/video/7584775282788273415",
+   "creator": {
+    "name": "ぼっちのアラレちゃん",
+    "url": "https://www.tiktok.com/@araretan_24"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:28:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kamepan-cafe",
+     "nameJa": "かめぱんカフェ",
+     "nameZh": "Kamepan Café",
+     "nameEn": "Kamepan Cafe",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "明太マシマシ明太マドンナセット",
+       "nameZh": "明太子法國麵包套餐",
+       "nameEn": "Mentaiko baguette set"
+      }
+     ],
+     "price": {
+      "minJpy": 1078
+     },
+     "address": "東京都墨田区向島3-38-9",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mj_cafegram/video/7340213470677208322",
+   "creator": {
+    "name": "MJ",
+    "url": "https://www.tiktok.com/@mj_cafegram"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:27:35Z",
+   "candidates": [
+    {
+     "restaurantSlug": "route-books",
+     "nameJa": "ROUTE BOOKS",
+     "nameZh": "ROUTE BOOKS（書店咖啡）",
+     "nameEn": "Route Books",
+     "category": "cafe",
+     "dishes": [],
+     "aliases": [
+      "Route books",
+      "ルートブックス"
+     ],
+     "address": "東京都台東区東上野4-14-3",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7461566819120205063",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:23:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiton-hachigo",
+     "nameJa": "やきとん 八十五",
+     "nameZh": "烤豬串 八十五",
+     "nameEn": "Yakiton Hachigo",
+     "category": "yakitori",
+     "dishes": [],
+     "address": "東京都中央区日本橋人形町2-6-11",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "motsuyaki-nonki",
+     "nameJa": "もつ焼のんき",
+     "nameZh": "淺草 烤內臟串 Nonki",
+     "nameEn": "Motsuyaki Nonki",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "はつ刺",
+       "nameZh": "豬心刺身風",
+       "nameEn": "Lightly cooked heart slices"
+      },
+      {
+       "nameJa": "もつ煮込み",
+       "nameZh": "燉內臟",
+       "nameEn": "Offal stew"
+      }
+     ],
+     "price": {
+      "minJpy": 280,
+      "maxJpy": 590
+     },
+     "address": "東京都台東区雷門2-18-15 丸屋ビル1F",
+     "branchSlug": "asakusa",
+     "branchJa": "浅草"
+    },
+    {
+     "restaurantSlug": "motsuyaki-den",
+     "nameJa": "もつ焼 でん",
+     "nameZh": "烤內臟串 Den",
+     "nameEn": "Motsuyaki Den",
+     "category": "yakitori",
+     "dishes": [],
+     "branchSlug": "nakameguro",
+     "branchJa": "中目黒店",
+     "address": "東京都目黒区青葉台1-30-14",
+     "reviewNote": "The reel gives 1-30-4. The shop's own website gives 1-30-14, which is used here."
+    },
+    {
+     "restaurantSlug": "gotanda-fujiya",
+     "nameJa": "もつ焼き 五反田 ふじ屋",
+     "nameZh": "烤內臟串 五反田 Fujiya",
+     "nameEn": "Motsuyaki Gotanda Fujiya",
+     "category": "yakitori",
+     "dishes": [],
+     "address": "東京都品川区西五反田1-26-2 五反田サンハイツ 101",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yakiton-young",
+     "nameJa": "やきとん やんぐ",
+     "nameZh": "烤豬串 Young",
+     "nameEn": "Yakiton Young",
+     "category": "yakitori",
+     "dishes": [],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "東京都板橋区板橋1-20-1 大橋ビル 101"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7414062190321356039",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:23:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nantaisan",
+     "nameJa": "男体山",
+     "nameZh": "男體山（烤內臟串）",
+     "nameEn": "Nantaisan",
+     "category": "yakitori",
+     "dishes": [],
+     "aliases": [
+      "もつ焼 男体山"
+     ],
+     "address": "東京都豊島区東池袋1-41-14",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "morizou-ikebukuro",
+     "nameJa": "盛蔵",
+     "nameZh": "盛藏（串燒居酒屋）",
+     "nameEn": "Morizou",
+     "category": "izakaya",
+     "dishes": [],
+     "address": "東京都豊島区上池袋1-9-5 ブリリアンス上池袋",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyooishii/video/7482318612452166920",
+   "creator": {
+    "name": "だいき編集長の東京グルメ",
+    "url": "https://www.tiktok.com/@tokyooishii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:23:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "men-to-mirai",
+     "nameJa": "純手打ち 麺と未来",
+     "nameZh": "純手打 麵與未來",
+     "nameEn": "Men to Mirai",
+     "category": "ramen",
+     "dishes": [],
+     "aliases": [
+      "麺と未来"
+     ],
+     "address": "東京都世田谷区北沢3-25-1 シャトルヒエイ 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "nasu-oyaji",
+     "nameJa": "茄子おやじ",
+     "nameZh": "茄子老爹咖哩",
+     "nameEn": "Nasu Oyaji",
+     "category": "curry",
+     "dishes": [],
+     "aliases": [
+      "下北沢カレー食堂 茄子おやじ"
+     ],
+     "address": "東京都世田谷区代沢5-36-8 アルファビル 1F",
      "singleBranch": true
     }
    ]
