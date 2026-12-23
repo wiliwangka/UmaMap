@@ -8725,6 +8725,19 @@
      "address": "東京都中央区銀座6-6-5 HULIC &New GINZA NAMIKI6 4F",
      "reviewNote": "One booking page showed this shop as resting in June 2026, but no page says it closed. Please check that it is open.",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "t-nakameguro",
+     "nameJa": "T",
+     "nameZh": "T",
+     "nameEn": "T",
+     "category": "wagyu",
+     "dishes": [],
+     "aliases": [
+      "T nakameguro"
+     ],
+     "address": "東京都目黒区上目黒2-37-12 コンフォート中目黒 1F",
+     "singleBranch": true
     }
    ]
   },
@@ -10839,7 +10852,8 @@
      "branchSlug": "honten",
      "branchJa": "本店",
      "aliases": [
-      "中華まるしん"
+      "中華まるしん",
+      "中華長崎ちゃんぽん まるしん"
      ],
      "address": "東京都新宿区西新宿7-22-46",
      "reviewNote": "An article from 2020 marks a main shop at 7-22-6 as closed; the reel is from 2024 and gives 7-22-46.",
@@ -10911,6 +10925,443 @@
       "maxJpy": 550
      },
      "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_foods/video/7320579598314409224",
+   "creator": {
+    "name": "東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo_foods"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tsukishima-monja-dagashiya",
+     "nameJa": "月島もんじゃ駄菓子屋",
+     "nameZh": "月島文字燒 駄菓子屋",
+     "nameEn": "Tsukishima Monja Dagashiya",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "明太餅もんじゃ",
+       "nameZh": "明太子麻糬文字燒",
+       "nameEn": "Mentaiko mochi monjayaki"
+      }
+     ],
+     "address": "東京都中央区月島3-8-7",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yopi5563/video/7375832891340770577",
+   "creator": {
+    "name": "YOPi【東京カフェ＆グルメ】",
+    "url": "https://www.tiktok.com/@yopi5563"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "think-ueno-sakuragi",
+     "nameJa": "Think",
+     "nameZh": "Think",
+     "nameEn": "Think",
+     "category": "bakery",
+     "dishes": [],
+     "address": "東京都台東区上野桜木2-15-6 上野桜木あたり 2号棟 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@harapeko_kc/video/7373978275195964689",
+   "creator": {
+    "name": "はらぺこグルメ日記(ぺこグルメ)",
+    "url": "https://www.tiktok.com/@harapeko_kc"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ikura-omurice",
+     "nameJa": "はんばーぐ&おむらいすのお店 いくら",
+     "nameZh": "漢堡排與蛋包飯 Ikura",
+     "nameEn": "Hamburg & Omurice Ikura",
+     "category": "hamburg_steak",
+     "dishes": [
+      {
+       "nameJa": "ハンバーグオムライス",
+       "nameZh": "漢堡排蛋包飯",
+       "nameEn": "Hamburg steak omurice"
+      }
+     ],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷店",
+     "aliases": [
+      "はんばーぐとおむらいすのお店 いくら"
+     ],
+     "address": "東京都渋谷区円山町5-3 MIEUX渋谷 1F",
+     "price": {
+      "minJpy": 2000
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tatsuya_tokyo_taipei/video/7518009976502340882",
+   "creator": {
+    "name": "Tatsuya",
+    "url": "https://www.tiktok.com/@tatsuya_tokyo_taipei"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tsukiji-sushi-yamaharu",
+     "nameJa": "築地 鮨 山治",
+     "nameZh": "築地 鮨 山治",
+     "nameEn": "Tsukiji Sushi Yamaharu",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "おまかせコース",
+       "nameZh": "主廚發辦套餐",
+       "nameEn": "Omakase course"
+      }
+     ],
+     "aliases": [
+      "鮨 山治"
+     ],
+     "address": "東京都中央区築地4-9-11 2F",
+     "price": {
+      "minJpy": 5500
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kissa_memory/video/7504968364591238418",
+   "creator": {
+    "name": "りん | 純喫茶備忘録",
+    "url": "https://www.tiktok.com/@kissa_memory"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ethel-no-nakaniwa",
+     "nameJa": "エセルの中庭",
+     "nameZh": "Ethel 的中庭",
+     "nameEn": "Ethel no Nakaniwa",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "レディ・グレイ",
+       "nameZh": "仕女伯爵茶",
+       "nameEn": "Lady Grey tea"
+      }
+     ],
+     "address": "東京都杉並区高円寺南3-57-6 3F",
+     "price": {
+      "minJpy": 1000,
+      "maxJpy": 1500
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@_dora8ki_/video/7614810751152262418",
+   "creator": {
+    "name": "𝕐𝕦 𓍯 推し活カフェグルメ",
+    "url": "https://www.tiktok.com/@_dora8ki_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "cha-note-nakameguro",
+     "nameJa": "茶ノ音",
+     "nameZh": "茶之音",
+     "nameEn": "Cha Note",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶コース",
+       "nameZh": "抹茶套餐",
+       "nameEn": "Matcha course"
+      }
+     ],
+     "address": "東京都目黒区青葉台1-16-11 3F",
+     "reviewNote": "The reel shows it as a matcha cafe; booking pages now list it mainly as a wagyu and matcha course restaurant.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_cafe_kou/video/7552470199572729096",
+   "creator": {
+    "name": "Kou│無機質カフェ紹介",
+    "url": "https://www.tiktok.com/@tokyo_cafe_kou"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ill-cafe-higashikomagata",
+     "nameJa": "I'll",
+     "nameZh": "I'll",
+     "nameEn": "I'll",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ブルーベリーパイ",
+       "nameZh": "藍莓派",
+       "nameEn": "Blueberry pie"
+      }
+     ],
+     "aliases": [
+      "I'll coffee"
+     ],
+     "address": "東京都墨田区東駒形1-1-9",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@_dora8ki_/video/7434081417463647495",
+   "creator": {
+    "name": "𝕐𝕦 𓍯 推し活カフェグルメ",
+    "url": "https://www.tiktok.com/@_dora8ki_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "retopo-shibuya",
+     "nameJa": "平成レトロカフェ RETOPO",
+     "nameZh": "平成復古咖啡廳 RETOPO",
+     "nameEn": "Heisei Retro Cafe RETOPO",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "クリームソーダ",
+       "nameZh": "冰淇淋蘇打",
+       "nameEn": "Cream soda"
+      }
+     ],
+     "aliases": [
+      "RETOPO"
+     ],
+     "address": "東京都渋谷区渋谷3-1-10 THE HORIZON渋谷 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@_dora8ki_/video/7471196167896927496",
+   "creator": {
+    "name": "𝕐𝕦 𓍯 推し活カフェグルメ",
+    "url": "https://www.tiktok.com/@_dora8ki_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "imillee-cafe",
+     "nameJa": "imillee cafe",
+     "nameZh": "imillee cafe",
+     "nameEn": "imillee cafe",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "クリームソーダ",
+       "nameZh": "冰淇淋蘇打",
+       "nameEn": "Cream soda"
+      }
+     ],
+     "aliases": [
+      "imillee"
+     ],
+     "address": "東京都墨田区亀沢1-10-7",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@muni_gurume_japan/video/7461208175274970376",
+   "creator": {
+    "name": "むにぐるめ（唯一無二の絶品グルメ）",
+    "url": "https://www.tiktok.com/@muni_gurume_japan"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edw-yellow",
+     "nameJa": "ESPRESSO D WORKS yellow",
+     "nameZh": "ESPRESSO D WORKS yellow",
+     "nameEn": "ESPRESSO D WORKS yellow",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ダブルチーズハンバーグオムライス",
+       "nameZh": "雙層起司漢堡排蛋包飯",
+       "nameEn": "Double cheese hamburg omurice"
+      }
+     ],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷",
+     "aliases": [
+      "EDW yellow"
+     ],
+     "address": "東京都渋谷区宇田川町26-5 育真ビル B1F",
+     "price": {
+      "minJpy": 2288
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_foods/video/7506476075321511184",
+   "creator": {
+    "name": "東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo_foods"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yaoya-ba",
+     "nameJa": "YAOYA Ba",
+     "nameZh": "YAOYA Ba",
+     "nameEn": "YAOYA Ba",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "つくね",
+       "nameZh": "雞肉丸串",
+       "nameEn": "Chicken meatball skewer"
+      }
+     ],
+     "address": "東京都渋谷区円山町10-7 リーフ渋谷 1F",
+     "reviewNote": "The reel says that guests aged 25 or under are not admitted.",
+     "price": {
+      "minJpy": 6000,
+      "maxJpy": 7999
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ka___sn8_yokohama/video/7448199997490760977",
+   "creator": {
+    "name": "横浜グルメ",
+    "url": "https://www.tiktok.com/@ka___sn8_yokohama"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "eburitei-yokohama",
+     "nameJa": "ヨコハマ笑店 ゑぶり亭",
+     "nameZh": "橫濱笑店 Eburi 亭",
+     "nameEn": "Yokohama Shoten Eburitei",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "牛とろ煮込み",
+       "nameZh": "燉牛肉",
+       "nameEn": "Simmered beef"
+      },
+      {
+       "nameJa": "おでん",
+       "nameZh": "關東煮",
+       "nameEn": "Oden"
+      }
+     ],
+     "address": "神奈川県横浜市西区岡野1-8-3 ミックビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7378035895636675847",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sanzoku-kaizoku",
+     "nameJa": "山賊海賊",
+     "nameZh": "山賊海賊",
+     "nameEn": "Sanzoku Kaizoku",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "イカ焼き",
+       "nameZh": "烤魷魚",
+       "nameEn": "Grilled squid"
+      }
+     ],
+     "branchSlug": "ameyoko-center",
+     "branchJa": "アメ横センタービル店",
+     "address": "東京都台東区上野4-7-8 アメ横センタービル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7240300052235799826",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yasuzawaya",
+     "nameJa": "Heart Restaurant 安ざわ家",
+     "nameZh": "Heart Restaurant 安澤家",
+     "nameEn": "Heart Restaurant Yasuzawaya",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チャーシュー丼",
+       "nameZh": "叉燒丼",
+       "nameEn": "Char siu rice bowl"
+      }
+     ],
+     "branchSlug": "nerima",
+     "branchJa": "練馬店",
+     "aliases": [
+      "安ざわや",
+      "安ざわ家"
+     ],
+     "address": "東京都練馬区豊玉北5-4-9",
+     "reviewNote": "No closure report, but also no listing dated 2026 was found."
     }
    ]
   }
