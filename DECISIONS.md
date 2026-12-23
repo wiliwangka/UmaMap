@@ -4,7 +4,7 @@
 - **Static JSON, no backend.** A few hundred branches fit in one small file. Revisit past about 5,000 branches.
 - **OpenFreeMap tiles.** Free, no key, commercial use allowed, but no SLA. The style URL is one constant so self-hosted PMTiles can replace it.
 - **Two independent sources before publishing.** A creator's address must geocode (GSI) and match a named OpenStreetMap place nearby. Otherwise a person decides in the review queue.
-- **No YouTube scraping.** YouTube's robots.txt disallows `/results`, `/feeds/videos.xml` and `/youtubei/`. Discovery needs the official Data API key; links added by hand are checked with oEmbed.
+- **No YouTube scraping.** YouTube's robots.txt disallows `/results`, `/feeds/videos.xml` and `/youtubei/`. Discovery needs the official Data API key; links added by hand are checked with oEmbed. The terms also forbid automated access to normal pages, so Shorts pages are not opened by a script either (since 2026-12-23).
 - **No ratings or engagement numbers.** YouTube policy restricts combining its metrics with other data, and Google/Tabelog scores are not ours to republish.
 - **Sites that refuse us are skipped.** letsgojp.com and bring-you.info returned 403 and are not used.
 - **Conflicting hours are shown as unknown.** When a reel and OpenStreetMap disagree, neither is shown. Sending someone to a closed door is worse than saying "unknown".

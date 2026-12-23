@@ -7,7 +7,7 @@ Every area below has been searched with the queries in "Method", and the last tw
 
 ## Method
 1. Search the web for reels only: `<area> グルメ`, `<area> ラーメン`, `<area> ランチ`, `<area> 居酒屋`, `<area> カフェ`, with tiktok.com or youtube.com (Shorts) as the allowed site. Add English and Chinese searches for areas that visitors go to. Never contact Tabelog. Do not use the platforms' own search, sign in, or get round a block or a rate limit.
-2. Open each reel's public page. **Claude does not open TikTok pages** (see below), so a TikTok reel waits until the owner has opened it. Skip ads, paid partnerships, giveaways, reels without a named branch, and full-length videos.
+2. Open each reel's public page. **Claude does not open TikTok or YouTube pages** (see below), so a reel waits until the owner has opened it or, for YouTube, the official API has answered. Skip ads, paid partnerships, giveaways, reels without a named branch, and full-length videos.
 3. Take the address from the reel. If it has none, confirm it on the restaurant's own page or in a second source.
 4. Search for a closure or a move before adding the place.
 5. Add an entry to `pipeline/seeds/reels.json`. No YouTube titles or channel names. Set `checkedAt` only after opening the link.
@@ -16,7 +16,7 @@ Every area below has been searched with the queries in "Method", and the last tw
 
 Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). **TikTok: collecting by Claude is paused since 2026-12-23.** [TikTok's robots.txt](https://www.tiktok.com/robots.txt), first read that day, disallows the whole site for Claude's agents by name (`ClaudeBot`, `Claude-User`, `Claude-SearchBot`, `anthropic-ai`). The project brief says to respect robots rules. The TikTok reels already in the seeds were read before that, one page at a time in the built-in browser and 47 by a script. Do not open TikTok video, tag, topic or profile pages with Claude's tools, whatever the browser. The owner decides how to go on: the owner opens links, or YouTube Shorts are found through the official YouTube API.
 
-YouTube Shorts are the source for now. Search `<area> グルメ #shorts 【住所】東京都<ward> 【店名】` on youtube.com; many descriptions give the shop's name and address. Skip a Short with a paid label or `#PR`. A description can be copied from a longer video, so link only shops that the Short itself names or shows.
+**YouTube: opening Shorts pages by Claude is stopped since 2026-12-23.** [YouTube's terms](https://www.youtube.com/t/terms), first read that day, forbid access "using any automated means" without written permission. Its robots.txt allows `/shorts/`, but that exception is for public search engines. The 21 Shorts already listed were opened by Claude before that; whether they stay is the owner's decision. The permitted way to find more is the official YouTube Data API with the owner's free key. A description can be copied from a longer video, so link only shops that the Short itself names or shows. Until there is a key, new reels come only from links the owner has opened.
 
 ## Progress
 2026-12-23: 565 places on the map, 387 waiting for the owner.
