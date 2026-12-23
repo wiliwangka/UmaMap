@@ -29131,6 +29131,81 @@
      "address": "東京都中央区銀座3-14-13 第一厚生館ビル 1F"
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@araretan_24/video/7591793609096137992",
+   "creator": {
+    "name": "ぼっちのアラレちゃん",
+    "url": "https://www.tiktok.com/@araretan_24"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:23:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "uohide",
+     "nameJa": "魚秀",
+     "nameZh": "魚秀（海鮮）",
+     "nameEn": "Tokyo Fisherman's Wharf Uohide",
+     "category": "kaisendon",
+     "dishes": [
+      {
+       "nameJa": "おちょこ丼と手巻きの8種セット",
+       "nameZh": "迷你海鮮丼與手卷8種套餐",
+       "nameEn": "Set of eight mini bowls and hand rolls"
+      }
+     ],
+     "aliases": [
+      "TOKYO FISHERMAN'S WHARF 魚秀",
+      "UOHIDE"
+     ],
+     "branchSlug": "udagawacho",
+     "branchJa": "宇田川町店",
+     "address": "東京都渋谷区宇田川町35-6 下田ビル B1F",
+     "price": {
+      "minJpy": 2180
+     }
+    },
+    {
+     "restaurantSlug": "damena-rinjin",
+     "nameJa": "駄目な隣人",
+     "nameZh": "駄目な隣人（酸辣湯麵）",
+     "nameEn": "Damena Rinjin",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "駄目な酸辣湯麺",
+       "nameZh": "招牌酸辣湯麵",
+       "nameEn": "Hot and sour noodle soup"
+      }
+     ],
+     "branchSlug": "shinjuku",
+     "branchJa": "新宿店",
+     "address": "東京都新宿区歌舞伎町1-27-2 1F",
+     "price": {
+      "minJpy": 1300
+     }
+    },
+    {
+     "restaurantSlug": "toyoda-cheesesteak",
+     "nameJa": "トヨダチーズステーキ",
+     "nameZh": "Toyoda 起司牛排三明治",
+     "nameEn": "Toyoda Cheesesteak",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "プルドポークサンドイッチ",
+       "nameZh": "手撕豬肉三明治",
+       "nameEn": "Pulled pork sandwich"
+      }
+     ],
+     "address": "東京都渋谷区幡ヶ谷1-4-1 花ビル 1F",
+     "price": {
+      "minJpy": 1800
+     },
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
