@@ -82,8 +82,8 @@ def find_shorts(db: sqlite3.Connection, cfg: Config, http: Http, query: str) -> 
     _write(_path(cfg), saved)
     return {
         "status": "ok", "query": query, "new": len(saved.keys() - before.keys()),
-        "withAddress": sum(v.get("hasAddress", False) for v in saved.values()), "inFile": len(saved), "skipped": skipped,
-        "file": str(_path(cfg)),
+        "withAddress": sum(v.get("hasAddress", False) for v in saved.values()), "inFile": len(saved),
+        "skipped": skipped, "file": str(_path(cfg)),
     }  # fmt: skip
 
 
