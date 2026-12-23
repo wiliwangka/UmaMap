@@ -1,12 +1,13 @@
-import type { FeatureCollection, Point, Polygon } from 'geojson'
+import type { FeatureCollection, LineString, Point, Polygon } from 'geojson'
 import type { ExpressionSpecification, GeoJSONSource, LayerSpecification, Map as MapLibreMap, StyleSpecification } from 'maplibre-gl'
 import { stationLabel, type T } from '../i18n'
 import { circleRing } from '../lib/geo'
-import type { Branch, Lang, LatLng, Station } from '../types'
+import type { AreaPlace, Branch, Lang, LatLng, Station } from '../types'
 import { addPinImages, clusterImage } from './images'
 
-export const HIT_LAYERS = ['selected', 'hovered', 'pins', 'clusters']
+export const HIT_LAYERS = ['selected', 'hovered', 'pins', 'clusters', 'area']
 const ACCENT = '#C8371B'
+const AREA_MIN_ZOOM = 12
 
 /** Used when the remote style cannot be reached: pins still have a surface to sit on. */
 export const blankStyle = (dark: boolean): StyleSpecification => ({
@@ -51,11 +52,14 @@ export function calmStyle(style: StyleSpecification, dark: boolean): StyleSpecif
   return { ...style, layers }
 }
 
+/** A place drawn as a large marker. */
+export interface Spot extends LatLng { id: string; icon: string }
+
 export interface OverlayData {
   branches: Branch[]
   stations: Station[]
-  selected: Branch | null
-  hovered: Branch | null
+  selected: Spot | null
+  hovered: Spot | null
   origin: LatLng | null
   radius: number | null
   user: LatLng | null
@@ -69,6 +73,7 @@ const points = <P extends object>(items: (LatLng & { properties: P })[]): Featur
   features: items.map((i) => ({ type: 'Feature', properties: i.properties, geometry: { type: 'Point', coordinates: [i.lng, i.lat] } })),
 })
 const pin = (b: Branch) => ({ lat: b.lat, lng: b.lng, properties: { id: b.id, category: b.category, score: b.ranking.score } })
+const spot = (s: Spot) => points([{ lat: s.lat, lng: s.lng, properties: { id: s.id, icon: s.icon } }])
 const EMPTY = points([])
 
 /** Returns false if the style changed while images were being prepared. */
@@ -78,10 +83,12 @@ export async function addOverlays(map: MapLibreMap, dark: boolean, hasGlyphs: bo
     const image = clusterImage(id.slice(8), dark)
     if (image && !map.hasImage(id)) map.addImage(id, image, { pixelRatio: 3 })
   })
-  await addPinImages(map, dark)
+  await addPinImages(map, dark, current)
   if (!current() || map.getSource('places')) return false
 
   map.addSource('radius', { type: 'geojson', data: EMPTY })
+  map.addSource('area', { type: 'geojson', data: EMPTY })
+  map.addSource('area-edge', { type: 'geojson', data: EMPTY })
   map.addSource('stations', { type: 'geojson', data: EMPTY })
   map.addSource('heat', { type: 'geojson', data: EMPTY })
   map.addSource('places', { type: 'geojson', data: EMPTY, cluster: true, clusterRadius: 42, clusterMaxZoom: 15 })
@@ -105,7 +112,31 @@ export async function addOverlays(map: MapLibreMap, dark: boolean, hasGlyphs: bo
         0, 'rgba(200,55,27,0)', 0.2, 'rgba(226,150,120,.45)', 0.5, 'rgba(214,96,62,.7)', 1, 'rgba(168,36,12,.95)'],
     },
   })
+  // Places nobody recommended: plain dots, never rings, so they cannot be taken for recommendations.
+  const quiet = dark ? '#A39A8B' : '#857C6E'
+  map.addLayer({
+    id: 'area-edge', type: 'line', source: 'area-edge',
+    paint: { 'line-color': quiet, 'line-width': 1, 'line-dasharray': [2, 3] },
+  })
+  map.addLayer({
+    id: 'area', type: 'circle', source: 'area', minzoom: AREA_MIN_ZOOM,
+    paint: {
+      'circle-color': quiet,
+      'circle-radius': ['interpolate', ['linear'], ['zoom'], 12, 1.2, 14, 2, 16, 3.5, 18, 6.5],
+      'circle-opacity': ['interpolate', ['linear'], ['zoom'], 14, 0.7, 16, 1],
+      'circle-stroke-color': dark ? '#191816' : '#FFFFFF',
+      'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 14.5, 0, 16, 1.5],
+    },
+  })
   if (hasGlyphs) {
+    map.addLayer({
+      id: 'area-names', type: 'symbol', source: 'area', minzoom: 17,
+      layout: {
+        'text-field': ['get', 'name'], 'text-font': ['Noto Sans Regular'], 'text-size': 11, 'text-max-width': 8,
+        'text-variable-anchor': ['top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.8, 'text-justify': 'auto', 'text-padding': 4,
+      },
+      paint: { 'text-color': dark ? '#B5AD9F' : '#5D574E', 'text-halo-color': dark ? '#191816' : '#FFFFFF', 'text-halo-width': 1.5 },
+    })
     map.addLayer({
       id: 'stations', type: 'symbol', source: 'stations', minzoom: 13,
       layout: {
@@ -140,14 +171,14 @@ export async function addOverlays(map: MapLibreMap, dark: boolean, hasGlyphs: bo
   map.addLayer({
     id: 'hovered', type: 'symbol', source: 'hovered',
     layout: {
-      'icon-image': ['concat', 'sel-', ['get', 'category']], 'icon-allow-overlap': true, 'icon-ignore-placement': true,
+      'icon-image': ['get', 'icon'], 'icon-allow-overlap': true, 'icon-ignore-placement': true,
       'icon-anchor': 'bottom', 'icon-size': 0.8,
     },
   })
   map.addLayer({
     id: 'selected', type: 'symbol', source: 'selected',
     layout: {
-      'icon-image': ['concat', 'sel-', ['get', 'category']], 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-anchor': 'bottom',
+      'icon-image': ['get', 'icon'], 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-anchor': 'bottom',
     },
   })
   return true
@@ -161,9 +192,21 @@ export function syncPlaces(map: MapLibreMap, d: Pick<OverlayData, 'branches'>) {
   setData(map, 'heat', fc)
 }
 
+export interface AreaOverlay { places: AreaPlace[]; center: LatLng; radiusM: number }
+export function syncArea(map: MapLibreMap, area: AreaOverlay | null, lang: Lang) {
+  setData(map, 'area', area ? points(area.places.map((p) => ({
+    lat: p.lat, lng: p.lng, properties: { id: p.id, name: lang === 'en' ? (p.nameEn ?? p.nameJa) : p.nameJa },
+  }))) : EMPTY)
+  const edge: FeatureCollection<LineString> = {
+    type: 'FeatureCollection',
+    features: area ? [{ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: circleRing(area.center, area.radiusM) } }] : [],
+  }
+  setData(map, 'area-edge', edge)
+}
+
 export function syncMarks(map: MapLibreMap, d: Omit<OverlayData, 'branches' | 'stations' | 'lang' | 't'>) {
-  setData(map, 'selected', d.selected ? points([pin(d.selected)]) : EMPTY)
-  setData(map, 'hovered', d.hovered && d.hovered !== d.selected ? points([pin(d.hovered)]) : EMPTY)
+  setData(map, 'selected', d.selected ? spot(d.selected) : EMPTY)
+  setData(map, 'hovered', d.hovered && d.hovered.id !== d.selected?.id ? spot(d.hovered) : EMPTY)
   setData(map, 'user', d.user ? points([{ ...d.user, properties: {} }]) : EMPTY)
   const area: FeatureCollection<Polygon> = {
     type: 'FeatureCollection',
@@ -189,7 +232,9 @@ export function syncLabels(map: MapLibreMap, d: Pick<OverlayData, 'stations' | '
   const name: ExpressionSpecification = d.lang === 'en'
     ? ['coalesce', ['get', 'name:latin'], ['get', 'name_en'], ['get', 'name']]
     : ['coalesce', ['get', 'name:ja'], ['get', 'name']]
-  for (const layer of map.getStyle().layers) {
+  // MapLibre returns nothing here while a style is loading. This runs again once it has loaded.
+  const style = map.getStyle() as StyleSpecification | undefined
+  for (const layer of style?.layers ?? []) {
     if (layer.type !== 'symbol' || !('source' in layer) || layer.source !== 'openmaptiles') continue
     const field = layer.layout?.['text-field']
     if (field && JSON.stringify(field).includes('name')) map.setLayoutProperty(layer.id, 'text-field', name)

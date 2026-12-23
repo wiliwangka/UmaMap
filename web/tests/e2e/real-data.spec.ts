@@ -4,6 +4,7 @@ import { join } from 'node:path'
 import type { Dataset } from '../../src/types'
 
 const published = join(import.meta.dirname, '../../public/data/umamap.json')
+const publishedArea = join(import.meta.dirname, '../../public/data/areas/ueno.json')
 
 test.describe('published dataset', () => {
   test.skip(!existsSync(published), 'the pipeline has not produced a dataset yet')
@@ -42,6 +43,33 @@ test.describe('published dataset', () => {
     expect(errors).toEqual([])
   })
 
+  test('lists every published area place once, and repeats no recommended one', async ({ page }) => {
+    test.skip(!existsSync(publishedArea), 'the pipeline has not produced an area file yet')
+    const errors: string[] = []
+    page.on('pageerror', (e) => errors.push(e.message))
+    const response = page.waitForResponse('**/data/areas/ueno.json')
+    await page.goto('/')
+    await page.getByRole('switch').click()
+    const raw = (await (await response).json()) as { places: { id: string; branchId: string | null }[] }
+    expect(raw.places.filter((p) => p.id.startsWith('fixture-'))).toEqual([])
+    const branches = await page.locator('#places [data-branch]').evaluateAll((all) => all.map((r) => r.getAttribute('data-branch')))
+    const expected = raw.places.filter((p) => !p.branchId || !branches.includes(p.branchId)).length
+    await expect(page.getByText(`推薦 ${branches.length} 間，其他 ${expected} 間`)).toBeVisible()
+    await expect(page.getByText('資料格式錯誤', { exact: false })).toHaveCount(0)
+    const rows = page.locator('#places [data-place]')
+    const more = page.getByRole('button', { name: /^再顯示/ })
+    while (await more.count()) await more.click()
+    await expect(rows).toHaveCount(expected)
+    await expect(page.locator('#places')).not.toContainText(/undefined|null|NaN/)
+    for (const i of [0, Math.floor(expected / 2), expected - 1]) {
+      await rows.nth(i).click()
+      await expect(page.getByRole('article').getByRole('note')).toBeVisible()
+      await expect(page.getByRole('article')).not.toContainText(/undefined|null|NaN|Invalid Date/)
+      await page.getByRole('button', { name: '返回清單' }).click()
+    }
+    expect(errors).toEqual([])
+  })
+
   test('opens again offline after one visit', async ({ page, context }) => {
     await page.goto('/')
     await page.evaluate(() => navigator.serviceWorker.ready)
@@ -54,5 +82,23 @@ test.describe('published dataset', () => {
     await expect(page.getByText('目前離線', { exact: false })).toBeVisible()
     const tiles = await page.evaluate(async () => (await Promise.all((await caches.keys()).map(async (k) => (await (await caches.open(k)).keys()).map((r) => r.url)))).flat())
     expect(tiles.filter((u) => u.includes('openfreemap') || u.includes('/._'))).toEqual([])
+  })
+
+  test('keeps the area list for offline use once it has been opened', async ({ page, context }) => {
+    test.skip(!existsSync(publishedArea), 'the pipeline has not produced an area file yet')
+    const kept = () => page.evaluate(async () => (await caches.match('/data/areas/ueno.json')) !== undefined)
+    await page.goto('/')
+    await page.waitForFunction(() => navigator.serviceWorker.controller !== null)
+    await expect(page.locator('#places [data-branch]')).not.toHaveCount(0)
+    expect(await kept()).toBe(false)
+    await page.getByRole('switch').click()
+    await expect(page.locator('#places [data-place]')).not.toHaveCount(0)
+    const count = (await page.getByText(/^推薦 \d+ 間，其他 \d+ 間$/).textContent()) ?? ''
+    await expect.poll(kept).toBe(true)
+    await context.setOffline(true)
+    await page.reload()
+    await page.getByRole('switch').click()
+    await expect(page.getByText(count, { exact: true })).toBeVisible()
+    await expect(page.locator('#places [data-place]')).not.toHaveCount(0)
   })
 })

@@ -1,31 +1,17 @@
 import AxeBuilder from '@axe-core/playwright'
-import { expect, test as base, type Page } from '@playwright/test'
+import type { Page } from '@playwright/test'
 import { fixture, sourcesFixture } from '../fixtures/dataset'
+import { blank, expect, isPhone, mapReady, open, rows, test } from './helpers'
 
-/** Synthetic data, and a stub in place of the tile host so tests do not lean on a public service. */
-const blank = { version: 8, sources: {}, layers: [{ id: 'background', type: 'background', paint: { 'background-color': '#eee' } }] }
-
-const test = base.extend<{ errors: string[] }>({
-  errors: [async ({ page }, use) => {
-    const errors: string[] = []
-    page.on('pageerror', (e) => errors.push(e.message))
-    page.on('console', (m) => {
-      if (/Content Security Policy/i.test(m.text())) errors.push(m.text())
-    })
-    await use(errors)
-    expect(errors).toEqual([])
-  }, { auto: true }],
+/** Lets a test hold back animation frames, on which MapLibre finishes loading a style. */
+const holdFrames = (page: Page) => page.addInitScript(() => {
+  const real = window.requestAnimationFrame.bind(window)
+  const held: FrameRequestCallback[] = []
+  const w = window as unknown as { hold: boolean; release: () => void }
+  w.hold = false
+  w.release = () => { w.hold = false; held.splice(0).forEach((f) => real(f)) }
+  window.requestAnimationFrame = (f) => (w.hold ? held.push(f) : real(f))
 })
-test.use({ serviceWorkers: 'block' })
-
-async function open(page: Page, path = '/', data: unknown = fixture) {
-  await page.route('https://tiles.openfreemap.org/**', (r) => r.fulfill({ json: blank }))
-  await page.route('**/data/umamap.json*', (r) => r.fulfill({ json: data }))
-  await page.goto(path)
-}
-const isPhone = (page: Page) => (page.viewportSize()?.width ?? 0) < 900
-const rows = (page: Page) => page.locator('#places li [lang=ja]')
-const mapReady = (page: Page) => expect(page.getByTestId('map')).toHaveAttribute('data-ready', 'true')
 
 test('opens straight on a populated map in Traditional Chinese', async ({ page }) => {
   await open(page)
@@ -495,6 +481,63 @@ test.describe('when things fail', () => {
     await page.evaluate(() => window.dispatchEvent(new Event('online')))
     await expect(page.getByText('底圖載入失敗', { exact: false })).toHaveCount(0)
     expect(served).toBe(1)
+  })
+  test('marker images prepared for a replaced base map are not put on the new one', async ({ page }) => {
+    await holdFrames(page)
+    await page.addInitScript(() => {
+      const w = window as unknown as { pictures: (() => void)[] | null; paint: () => void }
+      const decode = HTMLImageElement.prototype.decode
+      w.pictures = []
+      w.paint = () => { const all = w.pictures; w.pictures = null; all?.forEach((go) => go()) }
+      HTMLImageElement.prototype.decode = function () {
+        return w.pictures ? new Promise<void>((go) => w.pictures?.push(go)).then(() => decode.call(this)) : decode.call(this)
+      }
+    })
+    await open(page)
+    await page.unroute('https://tiles.openfreemap.org/**')
+    let down = true
+    await page.route('https://tiles.openfreemap.org/**', (r) => (down ? r.abort() : r.fulfill({ json: blank })))
+    await page.reload()
+    await expect(page.getByText('底圖載入失敗', { exact: false })).toBeVisible()
+    // The stand-in map has loaded and waits for its images. Now the real one starts to load, and only then do they arrive.
+    await page.waitForFunction(() => ((window as unknown as { pictures: unknown[] | null }).pictures?.length ?? 0) > 0)
+    down = false
+    const answered = page.waitForResponse('https://tiles.openfreemap.org/**')
+    await page.evaluate(() => { (window as unknown as { hold: boolean }).hold = true; window.dispatchEvent(new Event('online')) })
+    await answered
+    await page.waitForTimeout(200)
+    await page.evaluate(() => (window as unknown as { paint: () => void }).paint())
+    await page.waitForTimeout(500)
+    expect(await page.getByTestId('map').getAttribute('data-ready')).toBe('false')
+    await page.evaluate(() => (window as unknown as { release: () => void }).release())
+    await expect(page.getByText('底圖載入失敗', { exact: false })).toHaveCount(0)
+    await mapReady(page)
+  })
+  test('the map survives a change that arrives while the base map is being replaced', async ({ page }) => {
+    await holdFrames(page)
+    await open(page)
+    await page.unroute('https://tiles.openfreemap.org/**')
+    let down = true
+    await page.route('https://tiles.openfreemap.org/**', (r) => (down ? r.abort() : r.fulfill({ json: blank })))
+    await page.reload()
+    await expect(page.getByText('底圖載入失敗', { exact: false })).toBeVisible()
+    await mapReady(page)
+    await page.getByRole('button', { name: '選單' }).click()
+    await expect(page.getByRole('dialog')).toBeVisible()
+    down = false
+    // MapLibre finishes a new style on the next frame. Holding frames keeps it half loaded.
+    const answered = page.waitForResponse('https://tiles.openfreemap.org/**')
+    await page.evaluate(() => { (window as unknown as { hold: boolean }).hold = true; window.dispatchEvent(new Event('online')) })
+    await answered
+    await page.waitForTimeout(200)
+    await page.evaluate(() => [...document.querySelectorAll<HTMLElement>('dialog label, dialog button')].find((el) => el.textContent?.trim() === 'English')?.click())
+    await page.waitForTimeout(200)
+    await page.evaluate(() => (window as unknown as { release: () => void }).release())
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+    await page.keyboard.press('Escape')
+    await expect(page.getByTestId('map')).toBeVisible()
+    await expect(page.getByText('base map', { exact: false })).toHaveCount(0)
+    await mapReady(page)
   })
   test('storage is blocked: notes are not claimed to be saved', async ({ page }) => {
     await page.addInitScript(() => {

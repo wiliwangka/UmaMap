@@ -3,12 +3,13 @@ import {
 } from 'maplibre-gl'
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { useEffect, useRef, useState } from 'react'
+import { goToAreaList } from '../components/Area'
 import { MAP_STYLES, TOKYO_CENTER } from '../config'
 import { circleRing } from '../lib/geo'
 import { useT } from '../store/prefs'
 import { originPoint, useApp } from '../store/app'
 import type { Branch } from '../types'
-import { addOverlays, blankStyle, calmStyle, HIT_LAYERS, syncLabels, syncMarks, syncPlaces } from './overlays'
+import { addOverlays, blankStyle, calmStyle, HIT_LAYERS, syncArea, syncLabels, syncMarks, syncPlaces, type AreaOverlay, type Spot } from './overlays'
 
 setWorkerUrl(workerUrl)
 
@@ -25,15 +26,19 @@ function visiblePadding(el: HTMLElement, detailOpen: boolean): Required<PaddingO
   return { top, bottom: Math.max(24, Math.min(sheet + 28, el.clientHeight - top - 120)), left: 28, right: 28 }
 }
 
-export interface MapViewProps { branches: Branch[]; dark: boolean; onFailed: () => void; onTiles: (failed: boolean) => void }
+/** An offset, unlike easeTo's own padding, does not stay on the map afterwards. */
+const offsetFor = (p: Required<PaddingOptions>): [number, number] => [(p.left - p.right) / 2, (p.top - p.bottom) / 2]
 
-export default function MapView({ branches, dark, onFailed, onTiles }: MapViewProps) {
+export interface MapViewProps { branches: Branch[]; area: AreaOverlay | null; dark: boolean; onFailed: () => void; onTiles: (failed: boolean) => void }
+
+export default function MapView({ branches, area, dark, onFailed, onTiles }: MapViewProps) {
   const { t, lang } = useT()
   const el = useRef<HTMLDivElement>(null)
   const [map, setMap] = useState<MapLibreMap | null>(null)
   /** Increases every time overlays exist on a fresh style, which re-runs the sync effects. */
   const [epoch, setEpoch] = useState(0)
   const ix = useApp((s) => s.ix)
+  const areaIx = useApp((s) => s.area)
   const selected = useApp((s) => s.selected)
   const hovered = useApp((s) => s.hovered)
   const heatmap = useApp((s) => s.heatmap)
@@ -74,21 +79,35 @@ export default function MapView({ branches, dark, onFailed, onTiles }: MapViewPr
 
     m.on('click', (e) => {
       const r = 14
+      const offset = offsetFor(visiblePadding(m.getContainer(), useApp.getState().selected !== null))
       const layers = HIT_LAYERS.filter((id) => m.getLayer(id))
       const hits = m.queryRenderedFeatures([[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]], { layers })
+      const point = (f: (typeof hits)[number]) => (f.geometry.type === 'Point' ? f.geometry.coordinates : [0, 0]) as [number, number]
       const at = (f: (typeof hits)[number]) => {
-        const [lng = 0, lat = 0] = f.geometry.type === 'Point' ? f.geometry.coordinates : []
-        const p = m.project([lng, lat])
+        const p = m.project(point(f))
         return Math.hypot(p.x - e.point.x, p.y - e.point.y)
       }
-      const hit = hits.sort((a, b) => at(a) - at(b))[0]
-      if (!hit) return
+      const near = hits.map((f) => ({ f, away: at(f) })).sort((a, b) => a.away - b.away)
+      const hit = near.find(({ f }) => f.layer.id !== 'area')?.f
+      if (!hit) {
+        const [first, second] = near
+        if (!first) return
+        // Dots stand a few metres apart, so come closer first, then list the ones a finger cannot tell apart.
+        if (m.getZoom() < 16.5) m.easeTo({ center: point(first.f), zoom: 17.5, offset })
+        else if (second && second.away - first.away < 8) {
+          const nw = m.unproject([e.point.x - r, e.point.y - r])
+          const se = m.unproject([e.point.x + r, e.point.y + r])
+          useApp.getState().listWithin({ north: nw.lat, west: nw.lng, south: se.lat, east: se.lng })
+          requestAnimationFrame(goToAreaList)
+        } else useApp.getState().select((first.f.properties as { id: string }).id)
+        return
+      }
       const props = hit.properties as { id?: string; cluster_id?: number }
       if (props.id) useApp.getState().select(props.id)
-      else if (props.cluster_id !== undefined && hit.geometry.type === 'Point') {
-        const center = hit.geometry.coordinates as [number, number]
+      else if (props.cluster_id !== undefined) {
+        const center = point(hit)
         const source = m.getSource<GeoJSONSource>('places')
-        void source?.getClusterExpansionZoom(props.cluster_id).then((zoom) => m.easeTo({ center, zoom: zoom + 0.3 }))
+        void source?.getClusterExpansionZoom(props.cluster_id).then((zoom) => m.easeTo({ center, zoom: zoom + 0.3, offset }))
       }
     })
     m.on('mousemove', (e) => {
@@ -118,17 +137,25 @@ export default function MapView({ branches, dark, onFailed, onTiles }: MapViewPr
     let fellBack = false
     let ready = false
     let tileErrors = 0
-    const build = (hasGlyphs: boolean) => {
-      void addOverlays(map, dark, hasGlyphs, () => live).then((ok) => {
-        if (ok) setEpoch((n) => n + 1)
+    let latest = 0
+    /** Styles can be replaced before they have loaded, so whatever belongs to an older one must give up. */
+    const show = (style: StyleSpecification, hasGlyphs: boolean, loaded?: () => void) => {
+      const mine = ++latest
+      const current = () => live && mine === latest
+      map.once('style.load', () => {
+        if (!current()) return
+        loaded?.()
+        void addOverlays(map, dark, hasGlyphs, current).then((ok) => {
+          if (ok) setEpoch((n) => n + 1)
+        })
       })
+      map.setStyle(style, { diff: false })
     }
     const fallBack = () => {
       if (!live || fellBack) return
       fellBack = true
       tiles.current(true)
-      map.once('style.load', () => live && build(false))
-      map.setStyle(blankStyle(dark), { diff: false })
+      show(blankStyle(dark), false)
     }
     const onError = (e: ErrorEvent) => {
       if (!ready) return
@@ -143,13 +170,10 @@ export default function MapView({ branches, dark, onFailed, onTiles }: MapViewPr
       })
       .then((style) => {
         if (!live) return
-        map.once('style.load', () => {
-          if (!live) return
+        show(calmStyle(style, dark), true, () => {
           ready = true
           tiles.current(false)
-          build(true)
         })
-        map.setStyle(calmStyle(style, dark), { diff: false })
       })
       .catch(fallBack)
     void start()
@@ -173,10 +197,19 @@ export default function MapView({ branches, dark, onFailed, onTiles }: MapViewPr
   }, [map, epoch, branches])
 
   useEffect(() => {
+    if (map && epoch) syncArea(map, area, lang)
+  }, [map, epoch, area, lang])
+
+  useEffect(() => {
     if (!map || !epoch) return
-    const find = (id: string | null) => (id ? (ix?.branches.get(id) ?? null) : null)
+    const find = (id: string | null): Spot | null => {
+      const branch = id ? ix?.branches.get(id) : undefined
+      if (branch) return { id: branch.id, lat: branch.lat, lng: branch.lng, icon: `sel-${branch.category}` }
+      const place = id ? areaIx?.places.get(id) : undefined
+      return place ? { id: place.id, lat: place.lat, lng: place.lng, icon: 'sel-area' } : null
+    }
     syncMarks(map, { selected: find(selected), hovered: find(hovered), origin, radius, user, heatmap })
-  }, [map, epoch, ix, selected, hovered, origin, radius, user, heatmap])
+  }, [map, epoch, ix, areaIx, selected, hovered, origin, radius, user, heatmap])
 
   useEffect(() => {
     if (!map) return
@@ -188,17 +221,15 @@ export default function MapView({ branches, dark, onFailed, onTiles }: MapViewPr
     if (!map || !camera || !el.current || !ix) return
     const { to } = camera
     const padding = visiblePadding(el.current, useApp.getState().selected !== null)
-    // An offset, unlike easeTo's own padding, does not stay on the map afterwards.
-    const offset: [number, number] = [(padding.left - padding.right) / 2, (padding.top - padding.bottom) / 2]
+    const offset = offsetFor(padding)
     if (to.kind === 'zoom') map.easeTo({ zoom: map.getZoom() + to.by, duration: 250 })
     else if (to.kind === 'point') map.easeTo({ center: to.at, zoom: to.zoom, offset, duration: 700 })
     else if (to.kind === 'radius') {
       const ring = circleRing(to.at, to.metres, 4)
       const [e, n, w, s] = ring
       if (e && n && w && s) map.fitBounds([[w[0], s[1]], [e[0], n[1]]], { padding, duration: 700 })
-    } else if (to.kind === 'branch') {
-      const b = ix.branches.get(to.id)
-      if (b) map.easeTo({ center: b, zoom: Math.max(map.getZoom(), 15), offset, duration: 700 })
+    } else if (to.kind === 'spot') {
+      map.easeTo({ center: to.at, zoom: Math.max(map.getZoom(), to.minZoom), offset, duration: 700 })
     } else if (ix.data.branches.length > 0) {
       const lats = ix.data.branches.map((b) => b.lat)
       const lngs = ix.data.branches.map((b) => b.lng)

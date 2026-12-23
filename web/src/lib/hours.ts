@@ -49,8 +49,8 @@ export function openState(mod: Module, osm: string | undefined, now: Date): Open
   return oh.getState(at) ? 'open' : 'closed'
 }
 
-export function openStates(mod: Module, branches: Branch[], now: Date): Map<string, OpenState> {
-  return new Map(branches.map((b) => [b.id, openState(mod, b.openingHours?.osm, now)]))
+export function openStates(mod: Module, places: Pick<Branch, 'id' | 'openingHours'>[], now: Date): Map<string, OpenState> {
+  return new Map(places.map((b) => [b.id, openState(mod, b.openingHours?.osm, now)]))
 }
 
 const HOUR = 3_600_000

@@ -1,6 +1,13 @@
-import type { Category } from './types'
+import type { Category, Lang } from './types'
 
 export const DATA_URL = '/data/umamap.json'
+
+/** The area with a list of every food place. Its file loads only when the visitor asks for it. */
+export const AREA: { id: string; names: Record<Lang, string>; searchName: string } = {
+  id: 'ueno', names: { 'zh-Hant': '上野站', en: 'Ueno Station', ja: '上野駅' }, searchName: '上野',
+}
+/** Rows shown at first, and added by each press of "show more". */
+export const AREA_PAGE = 50
 
 /** The only place that names a map provider. Self-hosted PMTiles can replace these. */
 export const MAP_STYLES = {

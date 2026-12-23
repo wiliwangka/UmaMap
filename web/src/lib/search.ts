@@ -1,5 +1,5 @@
 import type { Indexed } from '../data'
-import type { Area, Branch, Dish, Station } from '../types'
+import type { Area, AreaPlace, Branch, Dish, Station } from '../types'
 
 /** Shinjitai to traditional forms, so 澀谷 finds 渋谷 and 拉麵 finds 拉麺. */
 const VARIANTS: Record<string, string> = {
@@ -19,18 +19,19 @@ export function normalize(s: string): string {
     .replace(/[\u4e00-\u9fff]/g, (c) => VARIANTS[c] ?? c)
 }
 
-const cache = new WeakMap<Branch, string[]>()
-function haystack(b: Branch): string[] {
+type Named = Pick<Branch, 'nameJa' | 'nameZh' | 'nameEn' | 'branchJa'> & { dishes?: Dish[] }
+const cache = new WeakMap<Named, string[]>()
+function haystack(b: Named): string[] {
   let h = cache.get(b)
   if (!h) {
-    h = [b.nameJa, b.nameJa + (b.branchJa ?? ''), b.nameZh, b.nameEn, ...b.dishes.flatMap((d) => [d.nameJa, d.nameZh, d.nameEn])]
+    h = [b.nameJa, b.nameJa + (b.branchJa ?? ''), b.nameZh, b.nameEn, ...(b.dishes ?? []).flatMap((d) => [d.nameJa, d.nameZh, d.nameEn])]
       .flatMap((s) => (s ? [normalize(s)] : []))
     cache.set(b, h)
   }
   return h
 }
 
-export function matchesText(b: Branch, text: string): boolean {
+export function matchesText(b: Named, text: string): boolean {
   const q = normalize(text)
   return q === '' || haystack(b).some((h) => h.includes(q))
 }
@@ -40,27 +41,29 @@ export type Suggestion =
   | { kind: 'dish'; id: string; dish: Dish; label: string; count: number }
   | { kind: 'area'; id: string; area: Area }
   | { kind: 'station'; id: string; station: Station }
+  | { kind: 'place'; id: string; place: AreaPlace }
 
-/** Lower is better; null means no match. */
-function rank(names: (string | null)[], q: string): number | null {
+/** Compares normalized names. Lower is better; null means no match. */
+function rank(names: string[], q: string): number | null {
   let best: number | null = null
   for (const n of names) {
-    if (!n) continue
-    const at = normalize(n).indexOf(q)
+    const at = n.indexOf(q)
     if (at < 0) continue
-    const r = (at === 0 ? 0 : 10) + Math.min(9, normalize(n).length - q.length)
+    const r = (at === 0 ? 0 : 10) + Math.min(9, n.length - q.length)
     if (best === null || r < best) best = r
   }
   return best
 }
 
-export function suggest(ix: Indexed, text: string): Suggestion[] {
+/** `places` are the area's other places, when the visitor has switched them on. */
+export function suggest(ix: Indexed, text: string, places: Iterable<AreaPlace> = []): Suggestion[] {
   // A trailing 駅/站/station is a hint, not part of the stored name.
   const stripped = text.trim().replace(/(駅|站|車站|\s+station)$/i, '')
   const q = normalize(stripped || text)
   if (!q) return []
 
-  const pick = <T,>(items: T[], names: (t: T) => (string | null)[], limit: number): T[] =>
+  const plain = (names: (string | null)[]) => names.flatMap((n) => (n ? [normalize(n)] : []))
+  const pick = <T,>(items: T[], names: (t: T) => string[], limit: number): T[] =>
     items
       .flatMap((item) => {
         const r = rank(names(item), q)
@@ -70,9 +73,10 @@ export function suggest(ix: Indexed, text: string): Suggestion[] {
       .slice(0, limit)
       .map((x) => x.item)
 
-  const areas = pick(ix.data.areas, (a) => Object.values(a.names), 3)
-  const stations = pick(ix.data.stations, (s) => [s.nameJa, s.nameZh, s.nameEn], 4)
-  const branches = pick(ix.data.branches, (b) => [b.nameJa, b.nameJa + (b.branchJa ?? ''), b.nameZh, b.nameEn], 6)
+  const areas = pick(ix.data.areas, (a) => plain(Object.values(a.names)), 3)
+  const stations = pick(ix.data.stations, (s) => plain([s.nameJa, s.nameZh, s.nameEn]), 4)
+  const branches = pick(ix.data.branches, (b) => plain([b.nameJa, b.nameJa + (b.branchJa ?? ''), b.nameZh, b.nameEn]), 6)
+  const others = pick([...places], haystack, 6)
 
   const dishes = new Map<string, { dish: Dish; branches: Set<string> }>()
   for (const b of ix.data.branches) {
@@ -83,7 +87,7 @@ export function suggest(ix: Indexed, text: string): Suggestion[] {
       dishes.set(key, entry)
     }
   }
-  const dishHits = pick([...dishes.values()], (d) => [d.dish.nameJa, d.dish.nameZh, d.dish.nameEn], 4)
+  const dishHits = pick([...dishes.values()], (d) => plain([d.dish.nameJa, d.dish.nameZh, d.dish.nameEn]), 4)
 
   return [
     ...areas.map((area): Suggestion => ({ kind: 'area', id: `area-${area.id}`, area })),
@@ -93,5 +97,6 @@ export function suggest(ix: Indexed, text: string): Suggestion[] {
       const label = dish.nameJa ?? dish.nameZh ?? dish.nameEn ?? ''
       return { kind: 'dish', id: `dish-${i}`, dish, label, count: ix.data.branches.filter((b) => matchesText(b, label)).length }
     }),
+    ...others.map((place): Suggestion => ({ kind: 'place', id: `place-${place.id}`, place })),
   ]
 }

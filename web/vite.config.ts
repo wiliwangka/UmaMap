@@ -84,7 +84,7 @@ export default defineConfig({
         // Map tiles are deliberately not cached here.
         runtimeCaching: [
           {
-            urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname === '/data/umamap.json' && url.search === '',
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && /^\/data\/(umamap|areas\/[\w-]+)\.json$/.test(url.pathname) && url.search === '',
             handler: 'NetworkFirst',
             options: {
               cacheName: 'umamap-data',

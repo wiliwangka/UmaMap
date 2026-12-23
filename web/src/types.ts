@@ -76,4 +76,34 @@ export interface Dataset {
   branches: Branch[]
 }
 
+/** `areas/{id}.json`: every food place in an area, from OpenStreetMap, whether or not a creator recommended it. */
+export const KINDS = ['restaurant', 'cafe', 'fast_food', 'pub', 'bar', 'ice_cream', 'food_court'] as const
+export type Kind = (typeof KINDS)[number]
+
+export interface AreaVideo {
+  platform: Platform; url: string; title: string | null; creator: string | null; creatorUrl: string | null; checkedAt: string
+}
+export interface AreaPlace {
+  id: string
+  nameJa: string; nameZh: string | null; nameEn: string | null
+  branchJa: string | null
+  kind: Kind | null; category: Category | null
+  lat: number; lng: number
+  /** From the middle of the area. */
+  distanceM: number
+  address: string | null
+  openingHours: Branch['openingHours']
+  website: string | null; instagram: string | null; facebook: string | null
+  /** The same place in `umamap.json`, when a creator recommended it. */
+  branchId: string | null
+  videos: AreaVideo[]
+}
+export interface AreaData {
+  id: string
+  center: LatLng; radiusM: number
+  /** Date of the OpenStreetMap data. */
+  sourceDate: string
+  places: AreaPlace[]
+}
+
 export interface LatLng { lat: number; lng: number }

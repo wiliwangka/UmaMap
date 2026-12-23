@@ -5,12 +5,13 @@ import { Discover } from './components/Discover'
 import { FilterDialog } from './components/FilterDialog'
 import { Icon, type IconName } from './components/Icon'
 import { MapBoundary, MapMessage } from './components/MapBoundary'
+import { PlaceDetail } from './components/PlaceDetail'
 import { QuickChips } from './components/Chips'
 import { Saved } from './components/Saved'
 import { SearchBox } from './components/SearchBox'
 import { Sheet } from './components/Sheet'
 import type { Key } from './i18n'
-import { applyFilters, type Outcome } from './lib/filters'
+import { applyFilters, filterPlaces, type Outcome } from './lib/filters'
 import { useDark, useDesktop, useHours, useNow } from './lib/hooks'
 import { openStates } from './lib/hours'
 import { originPoint, useApp, type GeoStatus, type Tab } from './store/app'
@@ -34,6 +35,7 @@ function Notice({ children, onClose }: { children: ReactNode; onClose?: () => vo
 function Tabs() {
   const { t } = useT()
   const tab = useApp((s) => s.tab)
+  const mixed = useApp((s) => s.areaOn && s.area !== null)
   const n = useSaved((s) => Object.keys(s.places).length)
   const go = (next: Tab) => {
     const { set, snap } = useApp.getState()
@@ -45,7 +47,7 @@ function Tabs() {
   )
   return (
     <div role="tablist" className="flex gap-5 border-b border-line px-4 desk:px-5">
-      {item('discover', t('tabDiscover'))}
+      {item('discover', t(mixed ? 'tabPlaces' : 'tabDiscover'))}
       {item('saved', n > 0 ? `${t('tabSaved')} ${n}` : t('tabSaved'))}
     </div>
   )
@@ -78,26 +80,20 @@ export function App() {
   const main = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    const { load, set, select } = useApp.getState()
+    const { load, set, followAddress } = useApp.getState()
     void load()
     void useSaved.getState().init()
     const online = () => {
       set({ online: navigator.onLine })
       if (useApp.getState().link === 'unchecked') useApp.getState().checkAddress()
     }
-    const back = () => {
-      const id = new URLSearchParams(location.search).get('r')
-      const known = id && useApp.getState().ix?.branches.has(id) ? id : null
-      select(known, { history: false })
-      useApp.getState().checkAddress()
-    }
     window.addEventListener('online', online)
     window.addEventListener('offline', online)
-    window.addEventListener('popstate', back)
+    window.addEventListener('popstate', followAddress)
     return () => {
       window.removeEventListener('online', online)
       window.removeEventListener('offline', online)
-      window.removeEventListener('popstate', back)
+      window.removeEventListener('popstate', followAddress)
     }
   }, [])
 
@@ -109,10 +105,13 @@ export function App() {
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#191816' : '#F6F2E9')
   }, [dark])
 
+  const area = app.areaOn ? app.area : null
   const branch = selected ? (ix?.branches.get(selected) ?? null) : null
+  const place = selected && !branch ? (area?.places.get(selected) ?? null) : null
+  const opened = branch ?? place
   useEffect(() => {
-    document.title = branch ? `${branch.nameJa} | UmaMap` : 'UmaMap 東京美食地圖'
-  }, [branch])
+    document.title = opened ? `${opened.nameJa} | UmaMap` : 'UmaMap 東京美食地圖'
+  }, [opened])
 
   // Details open at the top; going back returns the phone list to where it was.
   const listTop = useRef(0)
@@ -134,7 +133,7 @@ export function App() {
     const closed = lastOpen.current
     lastOpen.current = selected
     if (selected || !closed) return
-    const row = document.querySelector<HTMLElement>(`#places [data-branch="${CSS.escape(closed)}"]`)
+    const row = document.querySelector<HTMLElement>(`#places :is([data-branch="${CSS.escape(closed)}"], [data-place="${CSS.escape(closed)}"])`)
     ;(row ?? document.getElementById('places'))?.focus({ preventScroll: true })
   }, [selected])
   useLayoutEffect(() => {
@@ -143,24 +142,28 @@ export function App() {
   }, [tab])
 
   const states = useMemo(
-    () => (filters.openNow && hours.mod && ix ? openStates(hours.mod, ix.data.branches, now) : null),
-    [filters.openNow, hours.mod, ix, now],
+    () => (filters.openNow && hours.mod && ix ? openStates(hours.mod, [...ix.data.branches, ...(area?.places.values() ?? [])], now) : null),
+    [filters.openNow, hours.mod, ix, area, now],
   )
-  const outcome = useMemo(() => {
-    if (!ix) return NOTHING
-    // Until the hours parser is ready, show everything instead of an empty map.
-    const f = filters.openNow && !states ? { ...filters, openNow: false } : filters
-    return applyFilters(ix, f, origin, states)
-  }, [ix, filters, origin, states])
+  // Until the hours parser is ready, show everything instead of an empty map.
+  const inForce = useMemo(() => (filters.openNow && !states ? { ...filters, openNow: false } : filters), [filters, states])
+  const outcome = useMemo(() => (ix ? applyFilters(ix, inForce, origin, states) : NOTHING), [ix, inForce, origin, states])
+  const others = useMemo(() => (area ? filterPlaces(area.places.values(), inForce, origin, states) : null), [area, inForce, origin, states])
 
   const onMap = useMemo(() => {
     if (tab === 'saved' && app.savedOnMap) return ix?.data.branches.filter((b) => b.id in places) ?? []
     return outcome.results.map((r) => r.branch)
   }, [tab, app.savedOnMap, ix, places, outcome])
 
-  const list = tab === 'saved' ? <Saved /> : (
-    <Discover outcome={outcome} states={states} hours={{ loading: !hours.mod && !hours.failed, failed: hours.failed, retry: hours.retry }} />
+  const areaOnMap = useMemo(
+    () => (area && others && !(tab === 'saved' && app.savedOnMap) ? { places: others.results.map((r) => r.place), center: area.data.center, radiusM: area.data.radiusM } : null),
+    [area, others, tab, app.savedOnMap],
   )
+
+  const list = tab === 'saved' ? <Saved /> : (
+    <Discover outcome={outcome} area={others} states={states} hours={{ loading: !hours.mod && !hours.failed, failed: hours.failed, retry: hours.retry }} />
+  )
+  const details = branch ? <Detail key={branch.id} branch={branch} /> : place ? <PlaceDetail key={place.id} place={place} /> : null
   const menu = (
     <button type="button" className="icon-btn" aria-label={t('menu')} aria-haspopup="dialog" onClick={(e) => { e.currentTarget.focus(); app.set({ dialog: 'menu' }) }}><Icon name="menu" /></button>
   )
@@ -209,7 +212,7 @@ export function App() {
         {mapFailed ? (
           <MapMessage title={t('mapNoWebgl')} hint={t('mapNoWebglHint')} />
         ) : (
-          <MapBoundary branches={onMap} dark={dark} onFailed={() => setMapFailed(true)} onTiles={setTilesFailed} />
+          <MapBoundary branches={onMap} area={areaOnMap} dark={dark} onFailed={() => setMapFailed(true)} onTiles={setTilesFailed} />
         )}
 
         {!desktop && (
@@ -221,7 +224,7 @@ export function App() {
         {!desktop && (
           <div className="absolute inset-x-0 top-[calc(max(10px,env(safe-area-inset-top))+52px)] z-10 *:px-3"><QuickChips /></div>
         )}
-        <div className={`pointer-events-none absolute z-10 flex flex-col gap-2 ${desktop ? `top-4 right-20 ${branch ? 'left-20 min-[1200px]:left-[420px]' : 'left-20'} mx-auto max-w-md` : 'inset-x-3 top-[calc(max(10px,env(safe-area-inset-top))+100px)]'}`}>
+        <div className={`pointer-events-none absolute z-10 flex flex-col gap-2 ${desktop ? `top-4 right-20 ${opened ? 'left-20 min-[1200px]:left-[420px]' : 'left-20'} mx-auto max-w-md` : 'inset-x-3 top-[calc(max(10px,env(safe-area-inset-top))+100px)]'}`}>
           {searchHere}{notices}
         </div>
 
@@ -237,11 +240,11 @@ export function App() {
         )}
 
         {!desktop && (
-          <Sheet label={t('placesPanel')} header={branch ? <DetailBar branch={branch} /> : <Tabs />}>
-            <div id="places" ref={main} tabIndex={-1} className="focus:outline-none">{branch ? <Detail key={branch.id} branch={branch} /> : list}</div>
+          <Sheet label={t('placesPanel')} header={opened ? <DetailBar branch={branch} /> : <Tabs />}>
+            <div id="places" ref={main} tabIndex={-1} className="focus:outline-none">{details ?? list}</div>
           </Sheet>
         )}
-        {!desktop && !branch && app.snap === 'full' && !mapFailed && (
+        {!desktop && !opened && app.snap === 'full' && !mapFailed && (
           <button type="button" onClick={() => app.set({ snap: 'peek' })}
             className="absolute bottom-[max(16px,env(safe-area-inset-bottom))] left-1/2 z-30 flex min-h-11 -translate-x-1/2 items-center gap-2 rounded-lg bg-ink px-4 text-[14px] font-bold text-paper shadow-float">
             <Icon name="locate" size={16} />{t('showMap')}
@@ -249,14 +252,14 @@ export function App() {
         )}
       </main>
 
-      {desktop && branch && (
-        <aside aria-label={branch.nameJa} className="absolute inset-y-0 left-0 z-40 flex w-[400px] flex-col border-r border-line bg-paper min-[1200px]:left-[400px] min-[1200px]:z-20 min-[1200px]:shadow-float">
+      {desktop && opened && (
+        <aside aria-label={opened.nameJa} className="absolute inset-y-0 left-0 z-40 flex w-[400px] flex-col border-r border-line bg-paper min-[1200px]:left-[400px] min-[1200px]:z-20 min-[1200px]:shadow-float">
           <DetailBar branch={branch} />
-          <div ref={main} data-scroller className="min-h-0 flex-1 overflow-y-auto overscroll-contain"><Detail key={branch.id} branch={branch} /></div>
+          <div ref={main} data-scroller className="min-h-0 flex-1 overflow-y-auto overscroll-contain">{details}</div>
         </aside>
       )}
 
-      {dialog === 'filters' && <FilterDialog outcome={outcome} />}
+      {dialog === 'filters' && <FilterDialog outcome={outcome} others={others} />}
       {dialog === 'menu' && <MenuDialog />}
       {dialog === 'about' && <AboutDialog />}
 

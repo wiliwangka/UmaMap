@@ -1,27 +1,28 @@
 import { useEffect, useMemo, useRef, type ReactNode } from 'react'
 import { categoryColor } from '../config'
+import { extraVideos } from '../data/area'
 import {
   dishName, formatDate, formatDistance, formatSeconds, formatYen, PAYMENT_KEY, RESERVATION_KEY, secondaryName, type Key,
 } from '../i18n'
 import { distanceM } from '../lib/geo'
 import { useHours, useNow } from '../lib/hooks'
 import { clock, closingClock, hoursInfo, type HoursInfo } from '../lib/hours'
-import { appleWalkUrl, googleWalkUrl, isVideo, postLink, shareUrl } from '../lib/url'
+import { appleWalkUrl, googleWalkUrl, hostName, isVideo, postLink, shareUrl, videoQuery, videoSearchUrl } from '../lib/url'
 import { originPoint, useApp } from '../store/app'
 import { CURRENCIES, usePrefs, useT } from '../store/prefs'
 import { useSaved } from '../store/saved'
-import type { Branch, Lang, Platform } from '../types'
+import type { AreaVideo, Branch, Lang, LatLng, Platform } from '../types'
 import { SaveButton } from './BranchList'
 import { CategoryRing, Icon } from './Icon'
 import { SavedFields } from './SavedFields'
 
 const intl = (lang: Lang) => (lang === 'zh-Hant' ? 'zh-TW' : lang)
 
-function Out({ href, children, className = 'link' }: { href: string; children: ReactNode; className?: string }) {
+export function Out({ href, children, className = 'link' }: { href: string; children: ReactNode; className?: string }) {
   return <a href={href} target="_blank" rel="noopener noreferrer" className={className}>{children}</a>
 }
 
-function Block({ title, children, note }: { title: string; children: ReactNode; note?: ReactNode }) {
+export function Block({ title, children, note }: { title: string; children: ReactNode; note?: ReactNode }) {
   return (
     <section className="border-t border-line py-4">
       <h3 className="h-sec mb-2">{title}</h3>
@@ -52,15 +53,15 @@ function StationSign({ branch }: { branch: Branch }) {
   )
 }
 
-function HoursBlock({ branch, info }: { branch: Branch; info: HoursInfo | null | 'loading' }) {
+/** `dated` says what the date next to the source means. */
+export function HoursBlock({ hours: oh, info, dated = 'checkedOn' }: { hours: Branch['openingHours']; info: HoursInfo | null | 'loading'; dated?: Key }) {
   const { t, lang } = useT()
-  const oh = branch.openingHours
   if (!oh) return null
   const source: Key = oh.source === 'osm' ? 'hoursSourceOsm' : oh.source === 'post' ? 'hoursSourcePost' : 'hoursSourceOfficial'
   const day = new Intl.DateTimeFormat(intl(lang), { weekday: 'short' })
   const always = info !== 'loading' && info?.state === 'open' && !info.nextChange
   return (
-    <Block title={info === 'loading' || info ? t('hours') : t('hoursUnparsed')} note={`${t(source)}, ${t('checkedOn', { d: formatDate(oh.checkedAt, lang) })}`}>
+    <Block title={info === 'loading' || info ? t('hours') : t('hoursUnparsed')} note={`${t(source)}, ${t(dated, { d: formatDate(oh.checkedAt, lang) })}`}>
       {info === 'loading' ? <p className="text-ink2">{t('hoursLoading')}</p>
         : !info ? <code className="text-[14px] break-words">{oh.osm}</code>
           : always ? <p>{t('open24')}</p> : (
@@ -83,8 +84,29 @@ function HoursBlock({ branch, info }: { branch: Branch; info: HoursInfo | null |
 /** These say what kind of source it is, not which site to open. */
 const UNNAMED: readonly Platform[] = ['blog', 'official', 'user']
 
-function Sources({ branch }: { branch: Branch }) {
+interface SourceProps { platform: Platform; url: string; title: string | null; by: string; byUrl: string | null; language?: string | null; publishedAt?: string | null; at?: number | null }
+export function SourceItem({ platform, url, title, by, byUrl, language, publishedAt, at = null }: SourceProps) {
   const { t, lang } = useT()
+  const p = t(`plat_${platform}`)
+  const named = !UNNAMED.includes(platform)
+  const video = isVideo(platform, url)
+  return (
+    <li className="border-l-2 border-line pl-3">
+      <p className="flex flex-wrap items-center gap-x-2 font-bold">{byUrl ? <Out href={byUrl}>{by}</Out> : by}
+        <span data-testid="platform" className="relative inline-flex items-center gap-1 rounded border border-line bg-raised px-1.5 text-[12px] font-medium">
+          {video && <Icon name="play" size={10} fill />}{p}{video && <span className="sr-only">{t('isVideo')}</span>}
+        </span></p>
+      <p lang={title ? (language ?? undefined) : undefined} className="text-[14px]">{title ?? <span className="text-ink2">{t(video ? 'untitledVideo' : named ? 'untitledPost' : 'untitled', { p })}</span>}</p>
+      <p className="text-[13px] text-ink2">{publishedAt ? t('publishedOn', { d: formatDate(publishedAt, lang) }) : t('publishedUnknown')}</p>
+      <Out href={postLink(url, at)} className="btn mt-1.5">
+        {at !== null ? t('openAt', { p, t: formatSeconds(at) }) : t(video ? 'watchOn' : named ? 'openOn' : 'openPost', { p })}<Icon name="external" size={16} />
+      </Out>
+    </li>
+  )
+}
+
+function Sources({ branch }: { branch: Branch }) {
+  const { t } = useT()
   const ix = useApp((s) => s.ix)
   if (!ix) return null
   return (
@@ -94,27 +116,89 @@ function Sources({ branch }: { branch: Branch }) {
           const post = ix.posts.get(m.postId)
           const creator = post && ix.creators.get(post.creatorId)
           if (!post || !creator) return null
-          const by = creator.name || t('creatorUnnamed', { p: t(`plat_${creator.platform}`) })
-          const p = t(`plat_${post.platform}`)
-          const named = !UNNAMED.includes(post.platform)
-          const video = isVideo(post.platform, post.url)
-          const at = post.platform === 'youtube' ? m.timestampSeconds : null
           return (
-            <li key={`${m.postId}-${i}`} className="border-l-2 border-line pl-3">
-              <p className="flex flex-wrap items-center gap-x-2 font-bold">{creator.url ? <Out href={creator.url}>{by}</Out> : by}
-                <span data-testid="platform" className="relative inline-flex items-center gap-1 rounded border border-line bg-raised px-1.5 text-[12px] font-medium">
-                  {video && <Icon name="play" size={10} fill />}{p}{video && <span className="sr-only">{t('isVideo')}</span>}
-                </span></p>
-              <p lang={post.title ? (post.language ?? undefined) : undefined} className="text-[14px]">{post.title ?? <span className="text-ink2">{t(video ? 'untitledVideo' : named ? 'untitledPost' : 'untitled', { p })}</span>}</p>
-              <p className="text-[13px] text-ink2">{post.publishedAt ? t('publishedOn', { d: formatDate(post.publishedAt, lang) }) : t('publishedUnknown')}</p>
-              <Out href={postLink(post.url, at)} className="btn mt-1.5">
-                {at !== null ? t('openAt', { p, t: formatSeconds(at) }) : t(video ? 'watchOn' : named ? 'openOn' : 'openPost', { p })}<Icon name="external" size={16} />
-              </Out>
-            </li>
+            <SourceItem key={`${m.postId}-${i}`} platform={post.platform} url={post.url} title={post.title} language={post.language} publishedAt={post.publishedAt}
+              by={creator.name || t('creatorUnnamed', { p: t(`plat_${creator.platform}`) })} byUrl={creator.url} at={post.platform === 'youtube' ? m.timestampSeconds : null} />
           )
         })}
       </ul>
     </Block>
+  )
+}
+
+/** Videos from the area file. They show that somebody covered the place, and nothing more. */
+export function AreaVideos({ title, videos }: { title: Key; videos: AreaVideo[] }) {
+  const { t } = useT()
+  if (videos.length === 0) return null
+  return (
+    <Block title={t(title)} note={t('placeVideosNote')}>
+      <ul className="space-y-4">
+        {videos.map((v) => (
+          <SourceItem key={v.url} platform={v.platform} url={v.url} title={v.title} byUrl={v.creatorUrl} by={v.creator ?? t('creatorUnnamed', { p: t(`plat_${v.platform}`) })} />
+        ))}
+      </ul>
+    </Block>
+  )
+}
+
+export function Directions({ at }: { at: LatLng }) {
+  const { t } = useT()
+  return (
+    <div className="mb-4">
+      <p className="h-sec mb-1.5 flex items-center gap-1.5"><Icon name="walk" size={16} />{t('directions')}</p>
+      <div className="flex gap-2">
+        <Out href={googleWalkUrl(at.lat, at.lng)} className="btn btn-main flex-1">{t('directionsGoogle')}</Out>
+        <Out href={appleWalkUrl(at.lat, at.lng)} className="btn flex-1">{t('directionsApple')}</Out>
+      </div>
+      <p className="mt-1.5 text-[12px] text-ink2">{t('directionsHint')}</p>
+    </div>
+  )
+}
+
+/** Searches on the video platforms. Nothing is contacted before a link is opened. */
+export function FindVideos({ query }: { query: string }) {
+  const { t } = useT()
+  return (
+    <Block title={t('findVideos')} note={t('findVideosNote', { q: query })}>
+      <ul className="grid grid-cols-2 gap-2">
+        {(['tiktok', 'instagram', 'youtube', 'facebook'] as const).map((p) => (
+          <li key={p}><Out href={videoSearchUrl(p, query)} className="btn w-full px-2!"><Icon name="search" size={16} />{t('findOn', { p: t(`plat_${p}`) })}</Out></li>
+        ))}
+      </ul>
+    </Block>
+  )
+}
+
+/** Labelled facts, then the names of those nobody has told us. */
+export function Facts({ address, known, missing, children }: { address: string | null; known: [Key, ReactNode][]; missing: Key[]; children?: ReactNode }) {
+  const { t } = useT()
+  return (
+    <>
+      {(address || known.length > 0) && (
+        <Block title={t('info')}>
+          <dl className="grid grid-cols-[7.5rem_1fr] gap-x-3 gap-y-2.5">
+            {address && (
+              <>
+                <dt className="text-[14px] text-ink2">{t('address')}</dt>
+                <dd className="flex items-start"><span lang="ja" className="flex-1">{address}</span>
+                  <button type="button" className="icon-btn -my-2.5" aria-label={t('copyAddress')} onClick={() => void copyText(address, 'addressCopied', 'shareFailed')}><Icon name="copy" size={18} /></button></dd>
+              </>
+            )}
+            {known.map(([k, v]) => (
+              <div key={k} className="contents"><dt className="text-[14px] text-ink2">{t(k)}</dt><dd className="min-w-0 break-words">{v}</dd></div>
+            ))}
+          </dl>
+          {children}
+        </Block>
+      )}
+      {missing.length > 0 && (
+        <Block title={t('unknownGroup')} note={t('unknownGroupHint')}>
+          <dl className="flex flex-wrap gap-x-4 gap-y-1 text-[14px]">
+            {missing.map((k) => <div key={k} className="flex gap-1.5"><dt>{t(k)}</dt><dd className="text-ink2">{t('unknown')}</dd></div>)}
+          </dl>
+        </Block>
+      )}
+    </>
   )
 }
 
@@ -131,6 +215,8 @@ export async function copyText(text: string, done: Key, failed: Key) {
 export function Detail({ branch: b }: { branch: Branch }) {
   const { t, lang } = useT()
   const ix = useApp((s) => s.ix)
+  const around = useApp((s) => (s.areaOn ? s.area : null))
+  const extras = useMemo(() => (around && ix ? extraVideos(around, b, ix.posts) : []), [around, b, ix])
   const origin = useApp(originPoint)
   const rates = usePrefs((s) => s.rates)
   const saved = useSaved((s) => s.places[b.id])
@@ -190,9 +276,8 @@ export function Detail({ branch: b }: { branch: Branch }) {
     ['solo', bool(b.soloFriendly, 'soloYes', 'soloNo')],
     ['ticketMachine', bool(b.ticketMachine, 'ticketYes', 'ticketNo')],
     ['area', area],
-    ['website', b.website && <Out href={b.website}>{new URL(b.website).hostname.replace(/^www\./, '')}</Out>],
+    ['website', b.website && <Out href={b.website}>{hostName(b.website)}</Out>],
   ]
-  const known = facts.filter(([, v]) => v)
   const missing: Key[] = [
     ...(b.dishes.length === 0 ? ['dishes' as const] : []),
     ...(!b.openingHours ? ['hours' as const] : []),
@@ -236,14 +321,7 @@ export function Detail({ branch: b }: { branch: Branch }) {
         </div>
       </header>
 
-      <div className="mb-4">
-        <p className="h-sec mb-1.5 flex items-center gap-1.5"><Icon name="walk" size={16} />{t('directions')}</p>
-        <div className="flex gap-2">
-          <Out href={googleWalkUrl(b.lat, b.lng)} className="btn btn-main flex-1">{t('directionsGoogle')}</Out>
-          <Out href={appleWalkUrl(b.lat, b.lng)} className="btn flex-1">{t('directionsApple')}</Out>
-        </div>
-        <p className="mt-1.5 text-[12px] text-ink2">{t('directionsHint')}</p>
-      </div>
+      <Directions at={b} />
 
       <StationSign branch={b} />
 
@@ -265,27 +343,13 @@ export function Detail({ branch: b }: { branch: Branch }) {
       )}
 
       <Sources branch={b} />
-      <HoursBlock branch={b} info={info} />
+      <AreaVideos title="extraVideos" videos={extras} />
+      <FindVideos query={videoQuery(b.nameJa, b.branchJa, (b.areaId ? ix?.areas.get(b.areaId)?.names.ja : null) ?? null)} />
+      <HoursBlock hours={b.openingHours} info={info} />
 
-      <Block title={t('info')}>
-        <dl className="grid grid-cols-[7.5rem_1fr] gap-x-3 gap-y-2.5">
-          <dt className="text-[14px] text-ink2">{t('address')}</dt>
-          <dd className="flex items-start"><span lang="ja" className="flex-1">{b.address}</span>
-            <button type="button" className="icon-btn -my-2.5" aria-label={t('copyAddress')} onClick={() => void copyText(b.address, 'addressCopied', 'shareFailed')}><Icon name="copy" size={18} /></button></dd>
-          {known.map(([k, v]) => (
-            <div key={k} className="contents"><dt className="text-[14px] text-ink2">{t(k)}</dt><dd className="min-w-0 break-words">{v}</dd></div>
-          ))}
-        </dl>
+      <Facts address={b.address} known={facts.filter(([, v]) => v)} missing={missing}>
         {b.reservationUrl && <Out href={b.reservationUrl} className="btn mt-3 w-full">{t('reserve')}<Icon name="external" size={16} /></Out>}
-      </Block>
-
-      {missing.length > 0 && (
-        <Block title={t('unknownGroup')} note={t('unknownGroupHint')}>
-          <dl className="flex flex-wrap gap-x-4 gap-y-1 text-[14px]">
-            {missing.map((k) => <div key={k} className="flex gap-1.5"><dt>{t(k)}</dt><dd className="text-ink2">{t('unknown')}</dd></div>)}
-          </dl>
-        </Block>
-      )}
+      </Facts>
 
       <Block title={t('verification')}>
         <p>{t(b.verification.status === 'two_sources' ? 'verifiedTwo' : 'verifiedHuman')}</p>
@@ -301,7 +365,8 @@ export function Detail({ branch: b }: { branch: Branch }) {
   )
 }
 
-export function DetailBar({ branch }: { branch: Branch }) {
+/** `branch` is left out for places from the area list, which cannot be saved. */
+export function DetailBar({ branch }: { branch: Branch | null }) {
   const { t } = useT()
   return (
     <div className="flex items-center px-1.5 desk:px-3 desk:pt-3">
@@ -309,7 +374,7 @@ export function DetailBar({ branch }: { branch: Branch }) {
         <Icon name="back" />{t('back')}
       </button>
       <span className="flex-1" />
-      <SaveButton branch={branch} />
+      {branch && <SaveButton branch={branch} />}
     </div>
   )
 }

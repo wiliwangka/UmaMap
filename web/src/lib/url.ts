@@ -11,6 +11,25 @@ export function safeUrl(value: unknown): string | null {
   }
 }
 
+/** A link that is labelled with a site's name has to lead to that site. */
+export function siteUrl(value: unknown, sites: string[]): string | null {
+  const url = safeUrl(value)
+  const host = url && new URL(url).hostname
+  return host && sites.some((s) => host === s || host.endsWith(`.${s}`)) ? url : null
+}
+
+/** Where the posts of each named platform live. The others are sites of all kinds. */
+const PLATFORM_SITES: Partial<Record<Platform, string[]>> = {
+  youtube: ['youtube.com', 'youtu.be'], instagram: ['instagram.com'], tiktok: ['tiktok.com'], facebook: ['facebook.com', 'fb.com', 'fb.watch'],
+  threads: ['threads.com', 'threads.net'], xiaohongshu: ['xiaohongshu.com', 'xhslink.com'],
+}
+export function platformUrl(platform: Platform, value: unknown): string | null {
+  const sites = PLATFORM_SITES[platform]
+  return sites ? siteUrl(value, sites) : safeUrl(value)
+}
+
+export const hostName = (url: string) => new URL(url).hostname.replace(/^www\./, '')
+
 const YT_ID = /^[A-Za-z0-9_-]{11}$/
 
 export function youtubeId(url: string): string | null {
@@ -26,6 +45,17 @@ export function youtubeId(url: string): string | null {
   return id && YT_ID.test(id) ? id : null
 }
 
+/** The same for every address of one post, whatever was added when it was shared. A short link cannot be matched. */
+export function postKey(url: string): string {
+  const yt = youtubeId(url)
+  if (yt) return `youtube ${yt}`
+  const u = new URL(url)
+  const site = u.hostname.replace(/^(www|m)\./, '')
+  const path = u.pathname.replace(/\/+$/, '')
+  const id = site === 'tiktok.com' ? /\/(?:video|photo)\/(\d+)/.exec(path)?.[1] : site === 'instagram.com' ? /\/(?:p|reels?|tv)\/([\w-]+)/.exec(path)?.[1] : null
+  return id ? `${site} ${id}` : site + path + u.search
+}
+
 export function postLink(url: string, seconds: number | null): string {
   if (seconds === null || !youtubeId(url)) return url
   const u = new URL(url)
@@ -38,6 +68,30 @@ export function isVideo(platform: Platform, url: string): boolean {
   const path = url.replace(/[?#].*/, '')
   if (platform === 'tiktok') return !path.includes('/photo/')
   return platform === 'youtube' || (platform === 'instagram' && /\/reels?\//.test(path))
+}
+
+export const VIDEO_SEARCH = {
+  tiktok: 'https://www.tiktok.com/search?q=',
+  instagram: 'https://www.instagram.com/explore/search/keyword/?q=',
+  youtube: 'https://www.youtube.com/results?search_query=',
+  facebook: 'https://www.facebook.com/search/videos/?q=',
+} as const satisfies Partial<Record<Platform, string>>
+
+/** The name with its branch, or with the area when the branch is unknown. Nothing is said twice. */
+export function videoQuery(nameJa: string, branchJa: string | null, area: string | null): string {
+  const extra = branchJa ?? area
+  return extra && !nameJa.includes(extra) ? `${nameJa} ${extra}` : nameJa
+}
+
+export function videoSearchUrl(platform: keyof typeof VIDEO_SEARCH, query: string): string {
+  // Half of a surrogate pair cannot be encoded and would throw.
+  return VIDEO_SEARCH[platform] + encodeURIComponent(query.replace(/\p{Surrogate}/gu, ''))
+}
+
+/** The place's own page on OpenStreetMap, from an id such as `osm-n123`. */
+export function osmUrl(id: string): string | null {
+  const [, type, n] = /^osm-([nwr])(\d+)$/.exec(id) ?? []
+  return type && n ? `https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[type as 'n' | 'w' | 'r']}/${n}` : null
 }
 
 export function googleWalkUrl(lat: number, lng: number): string {

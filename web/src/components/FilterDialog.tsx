@@ -1,7 +1,7 @@
 import { useMemo, type ReactNode } from 'react'
 import { BUDGETS_JPY } from '../config'
 import { AUDIENCE_KEY, formatYen, type Key } from '../i18n'
-import { availableModes, MODES, type Mode, type Outcome } from '../lib/filters'
+import { availableModes, MODES, type AreaOutcome, type Mode, type Outcome } from '../lib/filters'
 import { useApp } from '../store/app'
 import { useT } from '../store/prefs'
 import { AUDIENCES } from '../types'
@@ -23,7 +23,7 @@ function Section({ title, hint, children }: { title: string; hint?: ReactNode; c
   )
 }
 
-export function FilterDialog({ outcome }: { outcome: Outcome }) {
+export function FilterDialog({ outcome, others }: { outcome: Outcome; others: AreaOutcome | null }) {
   const { t } = useT()
   const ix = useApp((s) => s.ix)
   const filters = useApp((s) => s.filters)
@@ -36,16 +36,17 @@ export function FilterDialog({ outcome }: { outcome: Outcome }) {
   }, [ix])
   const priced = ix?.data.branches.filter((b) => b.price).length ?? 0
   const modes = useMemo(() => (ix ? availableModes(ix) : new Set<Mode>()), [ix])
+  const unknownHours = outcome.unknownHours + (others?.unknownHours ?? 0)
   const close = () => set({ dialog: null })
 
   return (
     <Dialog title={t('filters')} onClose={close} footer={
       <>
         <button type="button" className="btn" onClick={clearFilters}>{t('clearAll')}</button>
-        <button type="button" className="btn btn-main flex-1" onClick={close}>{t('showResults', { n: outcome.results.length })}</button>
+        <button type="button" className="btn btn-main flex-1" onClick={close}>{t('showResults', { n: outcome.results.length + (others?.results.length ?? 0) })}</button>
       </>
     }>
-      <Section title={t('hours')} hint={filters.openNow && outcome.unknownHours > 0 ? t('unknownHours', { n: outcome.unknownHours }) : t('openNowHint')}>
+      <Section title={t('hours')} hint={filters.openNow && unknownHours > 0 ? t('unknownHours', { n: unknownHours }) : t('openNowHint')}>
         <button type="button" className="chip" aria-pressed={filters.openNow} onClick={() => setFilters({ openNow: !filters.openNow })}>
           <span>{t('openNow')}</span>
         </button>

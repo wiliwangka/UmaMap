@@ -18,9 +18,11 @@ function pinSvg(c: Category, dark: boolean) {
   return svg(34, 34, `<circle cx="17" cy="17" r="16" fill="${halo}" fill-opacity=".9"/><circle cx="17" cy="17" r="13.2" fill="${face}" stroke="${categoryColor(c)}" stroke-width="3"/>${glyph(c, ink, 16, [17, 17])}`)
 }
 
-function selectedSvg(c: Category, dark: boolean) {
+/** Drop-shaped marker. The plain one, for places nobody recommended, stays clear of the accent colour. */
+function selectedSvg(c: Category, dark: boolean, plain = false) {
   const halo = dark ? '#191816' : '#FFFFFF'
-  return svg(52, 62, `<g fill="${halo}" stroke="${halo}" stroke-width="4" stroke-linejoin="round"><path d="M26 59L15 44h22z"/><circle cx="26" cy="26" r="22"/></g><g fill="#C8371B"><path d="M26 59L15 44h22z"/><circle cx="26" cy="26" r="22"/></g>${glyph(c, '#FFFFFF', 28, [26, 26])}`)
+  const fill = plain ? (dark ? '#B5AD9F' : '#5D574E') : '#C8371B'
+  return svg(52, 62, `<g fill="${halo}" stroke="${halo}" stroke-width="4" stroke-linejoin="round"><path d="M26 59L15 44h22z"/><circle cx="26" cy="26" r="22"/></g><g fill="${fill}"><path d="M26 59L15 44h22z"/><circle cx="26" cy="26" r="22"/></g>${glyph(c, plain && dark ? '#191816' : '#FFFFFF', 28, [26, 26])}`)
 }
 
 const svg = (w: number, h: number, body: string) =>
@@ -33,14 +35,15 @@ async function raster(source: string): Promise<HTMLImageElement> {
   return img
 }
 
-export async function addPinImages(map: MapLibreMap, dark: boolean) {
-  const jobs = CATEGORIES.flatMap((c) => [
-    [`pin-${c}`, pinSvg(c, dark)] as const,
-    [`sel-${c}`, selectedSvg(c, dark)] as const,
+export async function addPinImages(map: MapLibreMap, dark: boolean, current: () => boolean) {
+  const jobs = CATEGORIES.flatMap((c): [string, string][] => [
+    [`pin-${c}`, pinSvg(c, dark)],
+    [`sel-${c}`, selectedSvg(c, dark)],
   ])
+  jobs.push(['sel-area', selectedSvg('other', dark, true)])
   await Promise.all(jobs.map(async ([id, source]) => {
     const img = await raster(source)
-    if (!map.hasImage(id)) map.addImage(id, img, { pixelRatio: RATIO })
+    if (current() && !map.hasImage(id)) map.addImage(id, img, { pixelRatio: RATIO })
   }))
 }
 

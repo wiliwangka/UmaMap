@@ -9,13 +9,15 @@ import { Icon } from './Icon'
 /** Categories present in the data, most common first, with "other" last. */
 export function useCategories(): Category[] {
   const ix = useApp((s) => s.ix)
+  const area = useApp((s) => (s.areaOn ? s.area : null))
   return useMemo(() => {
     const n = new Map<Category, number>()
     for (const b of ix?.data.branches ?? []) {
       for (const c of new Set([b.category, ...b.secondaryCategories])) n.set(c, (n.get(c) ?? 0) + 1)
     }
+    for (const c of area?.categories ?? []) if (!n.has(c)) n.set(c, 0)
     return [...n].sort((a, b) => Number(a[0] === 'other') - Number(b[0] === 'other') || b[1] - a[1]).map(([c]) => c)
-  }, [ix])
+  }, [ix, area])
 }
 
 export function CategoryChip({ category }: { category: Category }) {

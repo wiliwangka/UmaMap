@@ -3,46 +3,10 @@ import {
   AUDIENCES, CATEGORIES, PAYMENTS, PLATFORMS, REASONS, RESERVATIONS,
   type Area, type Branch, type Creator, type Dataset, type Dish, type Payment, type Post, type Station,
 } from '../types'
-
-type Obj = Record<string, unknown>
-
-export class DatasetError extends Error {}
-
-/** Thrown inside an entry; the entry is skipped and the rest of the dataset still loads. */
-class Bad extends Error {}
-
-const isObj = (v: unknown): v is Obj => typeof v === 'object' && v !== null && !Array.isArray(v)
-
-function str(v: unknown): string {
-  if (typeof v !== 'string' || v.trim() === '') throw new Bad('expected text')
-  return v
-}
-const strOrNull = (v: unknown) => (typeof v === 'string' && v.trim() !== '' ? v : null)
-const boolOrNull = (v: unknown) => (typeof v === 'boolean' ? v : null)
-function num(v: unknown, min = -Infinity, max = Infinity): number {
-  if (typeof v !== 'number' || !Number.isFinite(v) || v < min || v > max) throw new Bad('expected number')
-  return v
-}
-const numOrNull = (v: unknown, min = 0) => (typeof v === 'number' && Number.isFinite(v) && v >= min ? v : null)
-function oneOf<T extends string>(v: unknown, allowed: readonly T[]): T {
-  if (!allowed.includes(v as T)) throw new Bad('unexpected value')
-  return v as T
-}
-const oneOfOrNull = <T extends string>(v: unknown, allowed: readonly T[]): T | null =>
-  allowed.includes(v as T) ? (v as T) : null
-function obj(v: unknown): Obj {
-  if (!isObj(v)) throw new Bad('expected object')
-  return v
-}
-const arr = (v: unknown): unknown[] => (Array.isArray(v) ? v : [])
-function date(v: unknown): string {
-  const s = str(v)
-  if (Number.isNaN(Date.parse(s))) throw new Bad('expected date')
-  return s
-}
-const dateOrNull = (v: unknown) => (typeof v === 'string' && !Number.isNaN(Date.parse(v)) ? v : null)
-const lat = (v: unknown) => num(v, -90, 90)
-const lng = (v: unknown) => num(v, -180, 180)
+import {
+  arr, Bad, boolOrNull, collect, DatasetError, date, dateOrNull, isObj, lat, lng, num, numOrNull, obj, oneOf, oneOfOrNull, str, strOrNull,
+  type ValidationOptions,
+} from './parse'
 
 const parseArea = (v: unknown): Area => {
   const a = obj(v)
@@ -152,38 +116,23 @@ function parseBranch(v: unknown, posts: Set<string>, stations: Set<string>, area
   }
 }
 
-export interface ValidationOptions {
-  /** Synthetic test entries are refused unless a test opts in. */
-  allowFixtures?: boolean
-}
-
 export function validateDataset(input: unknown, opts: ValidationOptions = {}): { dataset: Dataset; skipped: number } {
   if (!isObj(input)) throw new DatasetError('not an object')
   if (input.schemaVersion !== 1) throw new DatasetError('unsupported schema version')
   if (!Array.isArray(input.branches)) throw new DatasetError('branches missing')
 
   let skipped = 0
-  const collect = <T extends { id: string }>(list: unknown, parse: (v: unknown) => T): T[] => {
-    const seen = new Set<string>()
-    return arr(list).flatMap((v) => {
-      try {
-        const item = parse(v)
-        if (seen.has(item.id) || (!opts.allowFixtures && item.id.startsWith('fixture-'))) throw new Bad('id')
-        seen.add(item.id)
-        return [item]
-      } catch (e) {
-        if (!(e instanceof Bad)) throw e
-        skipped++
-        return []
-      }
-    })
+  const take = <T extends { id: string }>(list: unknown, parse: (v: unknown) => T): T[] => {
+    const found = collect(list, parse, opts)
+    skipped += found.skipped
+    return found.items
   }
 
-  const areas = collect(input.areas, parseArea)
-  const stations = collect(input.stations, parseStation)
-  const creators = collect(input.creators, parseCreator)
+  const areas = take(input.areas, parseArea)
+  const stations = take(input.stations, parseStation)
+  const creators = take(input.creators, parseCreator)
   const creatorIds = new Set(creators.map((c) => c.id))
-  const posts = collect(input.posts, (v) => {
+  const posts = take(input.posts, (v) => {
     const p = parsePost(v)
     if (!creatorIds.has(p.creatorId)) throw new Bad('creator')
     return p
@@ -191,7 +140,7 @@ export function validateDataset(input: unknown, opts: ValidationOptions = {}): {
   const postIds = new Set(posts.map((p) => p.id))
   const stationIds = new Set(stations.map((s) => s.id))
   const areaIds = new Set(areas.map((a) => a.id))
-  const branches = collect(input.branches, (v) => parseBranch(v, postIds, stationIds, areaIds))
+  const branches = take(input.branches, (v) => parseBranch(v, postIds, stationIds, areaIds))
 
   return {
     dataset: {

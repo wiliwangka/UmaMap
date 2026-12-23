@@ -1,6 +1,7 @@
 import { MODE_THRESHOLDS, TRENDING_DAYS } from '../config'
 import type { Indexed } from '../data'
-import type { Audience, Branch, Category, LatLng } from '../types'
+import { placeCategory } from '../data/area'
+import type { AreaPlace, Audience, Branch, Category, LatLng } from '../types'
 import { distanceM, inBounds, type Bounds } from './geo'
 import type { OpenState } from './hours'
 import { matchesText } from './search'
@@ -116,6 +117,42 @@ export function applyFilters(
       mixedScore(b.branch.ranking.score, b.distance) - mixedScore(a.branch.ranking.score, a.distance) || byName(a, b))
   }
   return { results, unknownHours, unknownPrice, unknownAudience }
+}
+
+export interface PlaceResult { place: AreaPlace; distance: number }
+export interface AreaOutcome {
+  results: PlaceResult[]
+  /** Left out only because the fact is unknown, as in `Outcome`. */
+  unknownHours: number
+  unknownCategory: number
+  /** Left out because budget, audience and discovery mode need facts that only recommendations carry. */
+  unjudged: number
+}
+
+/** The same filters for places nobody recommended. Order is distance only: there is nothing to rank them by. */
+export function filterPlaces(places: Iterable<AreaPlace>, f: Filters, centre: LatLng | null, open: ReadonlyMap<string, OpenState> | null): AreaOutcome {
+  const out: AreaOutcome = { results: [], unknownHours: 0, unknownCategory: 0, unjudged: 0 }
+  const needsCreators = f.budget !== null || f.audiences.length > 0 || f.modes.length > 0
+  for (const p of places) {
+    const category = placeCategory(p)
+    const noCategory = f.categories.length > 0 && category === null
+    if (f.categories.length > 0 && category !== null && !f.categories.includes(category)) continue
+    if (f.bounds && !inBounds(p, f.bounds)) continue
+    if (f.text && !matchesText(p, f.text)) continue
+    const distance = centre ? distanceM(centre, p) : p.distanceM
+    if (f.radius !== null && centre && distance > f.radius) continue
+    const state = f.openNow ? (open?.get(p.id) ?? 'unknown') : 'open'
+    if (state === 'closed') continue
+    if (needsCreators) out.unjudged++
+    else {
+      if (noCategory) out.unknownCategory++
+      if (state === 'unknown') out.unknownHours++
+    }
+    if (needsCreators || noCategory || state === 'unknown') continue
+    out.results.push({ place: p, distance })
+  }
+  if (centre) out.results.sort((a, b) => a.distance - b.distance)
+  return out
 }
 
 export function activeFilterCount(f: Filters): number {

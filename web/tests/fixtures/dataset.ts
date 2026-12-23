@@ -81,3 +81,47 @@ export const sourcesFixture: Dataset = {
     mentions: ['tt', 'tt-short', 'reel', 'photo', 'short', '0', '1'].map((id) => ({ postId: `fixture-post-${id}`, timestampSeconds: id === '0' ? 95 : null })),
   })),
 }
+
+const KIND_CYCLE = ['restaurant', 'pub', 'restaurant', 'bar', 'cafe', 'fast_food', 'restaurant', 'pub'] as const
+const CATEGORY_CYCLE = ['ramen', 'izakaya', null, null, 'cafe', null, 'soba', null] as const
+
+/** A SYNTHETIC `areas/ueno.json`. Like the real area, most places stand in a few tight groups and most facts are unknown. */
+export function areaFixture(count = 40) {
+  const centre = { lat: 35.712314, lng: 139.776755 }
+  let seed = 7
+  const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647
+  const groups = Array.from({ length: 12 }, () => ({ angle: random() * 2 * Math.PI, far: 120 + random() * 520 }))
+  const places = Array.from({ length: count }, (_, i) => {
+    const g = groups[i % groups.length] ?? { angle: 0, far: 0 }
+    const loose = i % 4 === 0
+    const angle = loose ? random() * 2 * Math.PI : g.angle + (random() - 0.5) * 0.35
+    const distanceM = Math.round(loose ? 780 * Math.sqrt(random()) : Math.min(780, g.far + (random() - 0.5) * 110))
+    const k = i % KIND_CYCLE.length
+    return {
+      id: `fixture-osm-${i}`, nameJa: `見本酒場 ${i}番`, nameZh: null as string | null, nameEn: i % 3 === 0 ? `Sample Bar ${i}` : null, branchJa: null as string | null,
+      kind: KIND_CYCLE[k], category: CATEGORY_CYCLE[k],
+      lat: centre.lat + (Math.cos(angle) * distanceM) / 111320, lng: centre.lng + (Math.sin(angle) * distanceM) / 90400, distanceM,
+      address: null as string | null, openingHours: (i % 10 === 0 ? 'Mo-Su 11:00-23:00' : null) as string | null,
+      website: null as string | null, instagram: null as string | null, facebook: null as string | null, branchId: null as string | null, videos: [] as object[],
+    }
+  })
+  const [full, filmed, twin] = places
+  if (full && filmed && twin) {
+    Object.assign(full, {
+      nameZh: '樣品酒場 0號', branchJa: '上野店', kind: 'pub', category: 'izakaya', address: '東京都試験区上野1-1', openingHours: '24/7', distanceM: 1,
+      lat: centre.lat + 0.00001, lng: centre.lng, website: 'https://example.com/fixture-place', instagram: 'https://www.instagram.com/fixture_place/', facebook: 'https://www.facebook.com/fixture.place',
+    })
+    Object.assign(filmed, {
+      distanceM: 2,
+      videos: [
+        { platform: 'tiktok', url: 'https://www.tiktok.com/@fixture/video/1234567890123456789', title: null, creator: 'Fixture Creator T', creatorUrl: 'https://www.tiktok.com/@fixture', checkedAt: NOW },
+        { platform: 'instagram', url: 'https://www.instagram.com/reel/AAAAAAAAAAA/', title: null, creator: null, creatorUrl: null, checkedAt: NOW },
+      ],
+    })
+    Object.assign(twin, { branchId: 'fixture-branch-0', nameJa: '試験食堂 0号', distanceM: 3 })
+  }
+  return {
+    schemaVersion: 1, id: 'ueno', names: { 'zh-Hant': '上野', en: 'Ueno', ja: '上野' }, center: centre, radiusM: 800,
+    generatedAt: NOW, sourceDate: '2026-12-22', places,
+  }
+}

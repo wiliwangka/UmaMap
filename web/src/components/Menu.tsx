@@ -1,5 +1,6 @@
 import { useId, useState } from 'react'
 import { formatDate, LANG_NAMES, type Key } from '../i18n'
+import { AREA } from '../config'
 import { useApp } from '../store/app'
 import { CURRENCIES, THEMES, usePrefs, useT, type Currency, type Theme } from '../store/prefs'
 import { LANGS } from '../types'
@@ -92,7 +93,7 @@ export function AboutDialog() {
           {data.generatedAt && <p className="text-[13px] text-ink2">{t('aboutUpdated', { d: formatDate(data.generatedAt, lang) })}</p>}
         </div>
       )}
-      {sections.map(([h, p]) => <section key={h} className="mt-4"><h3 className="h-sec">{t(h)}</h3><p className="mt-1">{t(p)}</p></section>)}
+      {sections.map(([h, p]) => <section key={h} className="mt-4"><h3 className="h-sec">{t(h)}</h3><p className="mt-1">{t(p, { name: AREA.names[lang] })}</p></section>)}
       <section className="mt-4">
         <h3 className="h-sec">{t('aboutAttribution')}</h3>
         <ul className="mt-1">

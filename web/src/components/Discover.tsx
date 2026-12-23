@@ -1,8 +1,9 @@
 import type { ReactNode } from 'react'
-import { activeFilterCount, type Outcome, type Sort } from '../lib/filters'
+import { activeFilterCount, type AreaOutcome, type Outcome, type Sort } from '../lib/filters'
 import type { OpenState } from '../lib/hours'
 import { originPoint, useApp } from '../store/app'
 import { useT } from '../store/prefs'
+import { AreaPlaces, AreaSwitch } from './Area'
 import { BranchList } from './BranchList'
 import { Icon } from './Icon'
 import { RadiusChips, useOriginName } from './RadiusChips'
@@ -31,9 +32,9 @@ function Skeleton() {
   )
 }
 
-interface Props { outcome: Outcome; states: ReadonlyMap<string, OpenState> | null; hours: { loading: boolean; failed: boolean; retry: () => void } }
+interface Props { outcome: Outcome; area: AreaOutcome | null; states: ReadonlyMap<string, OpenState> | null; hours: { loading: boolean; failed: boolean; retry: () => void } }
 
-export function Discover({ outcome, states, hours }: Props) {
+export function Discover({ outcome, area, states, hours }: Props) {
   const { t } = useT()
   const status = useApp((s) => s.status)
   const total = useApp((s) => s.ix?.data.branches.length ?? 0)
@@ -58,7 +59,7 @@ export function Discover({ outcome, states, hours }: Props) {
   return (
     <>
       <div className="flex min-h-11 items-center justify-between gap-3 px-4 desk:px-5">
-        <p className="tnum text-[14px] font-semibold" role="status">{waiting ? t('hoursLoading') : t('countPlaces', { n: outcome.results.length })}</p>
+        <p className="tnum text-[14px] font-semibold" role="status">{waiting ? t('hoursLoading') : area ? t('countBoth', { n: outcome.results.length, m: area.results.length }) : t('countPlaces', { n: outcome.results.length })}</p>
         <label className="relative flex items-center text-[14px] text-ink2">
           <span className="sr-only">{t('sort')}</span>
           <select className="h-11 appearance-none bg-transparent pr-6 text-right text-[14px]! font-semibold text-ink" value={hasOrigin ? filters.sort : 'recommended'}
@@ -69,6 +70,7 @@ export function Discover({ outcome, states, hours }: Props) {
           <span className="pointer-events-none absolute right-0"><Icon name="down" size={16} /></span>
         </label>
       </div>
+      <AreaSwitch found={waiting ? 0 : (area?.results.length ?? 0)} />
       {originName && (
         <div className="px-4 desk:px-5">
           <div className="flex items-center justify-between text-[13px] text-ink2">
@@ -95,11 +97,14 @@ export function Discover({ outcome, states, hours }: Props) {
           {outcome.unknownAudience > 0 && <p>{t('unknownAudience', { n: outcome.unknownAudience })}</p>}
         </div>
       )}
-      {waiting ? <Skeleton /> : outcome.results.length > 0 ? <BranchList results={outcome.results} states={states} /> : (
+      {area && !waiting && <h2 className="px-4 pt-2 text-[15px] font-bold desk:px-5">{t('areaRecommended')} <span className="tnum font-medium text-ink2">{outcome.results.length}</span></h2>}
+      {waiting ? <Skeleton /> : outcome.results.length > 0 ? <BranchList results={outcome.results} states={states} />
+        : area && area.results.length > 0 ? <p className="px-4 pb-3 text-[14px] desk:px-5">{t('emptyResults')}</p> : (
         <Message title={t('emptyResults')} hint={t('emptyResultsHint')}>
           {activeFilterCount(filters) > 0 && <button type="button" className="btn" onClick={clearFilters}>{t('clearAll')}</button>}
         </Message>
       )}
+      {area && !waiting && <AreaPlaces outcome={area} states={states} />}
       {skipped > 0 && <p className="px-5 pb-4 text-[13px] text-ink2">{t('skipped', { n: skipped })}</p>}
     </>
   )

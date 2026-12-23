@@ -1,14 +1,17 @@
 import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react'
+import { AREA } from '../config'
 import { dishName, secondaryName, stationLabel, type Key } from '../i18n'
 import { suggest, type Suggestion } from '../lib/search'
 import { useApp } from '../store/app'
 import { useT } from '../store/prefs'
 import { CategoryRing, Icon } from './Icon'
+import { placeType } from './PlaceDetail'
 
 const GROUPS: { key: Key; kinds: Suggestion['kind'][] }[] = [
   { key: 'searchPlaces', kinds: ['area', 'station'] },
   { key: 'searchRestaurants', kinds: ['branch'] },
   { key: 'searchDishes', kinds: ['dish'] },
+  { key: 'areaOthers', kinds: ['place'] },
 ]
 
 export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
@@ -16,6 +19,7 @@ export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
   const id = useId()
   const input = useRef<HTMLInputElement>(null)
   const ix = useApp((s) => s.ix)
+  const area = useApp((s) => (s.areaOn ? s.area : null))
   const applied = useApp((s) => s.filters.text)
   const [draft, setDraft] = useState<string | null>(null)
   const [open, setOpen] = useState(false)
@@ -23,7 +27,7 @@ export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
 
   // While not being edited, the box mirrors the text filter that is in force.
   const value = draft ?? applied
-  const options = useMemo(() => (ix && open ? suggest(ix, value) : []), [ix, open, value])
+  const options = useMemo(() => (ix && open ? suggest(ix, value, area?.places.values()) : []), [ix, area, open, value])
   const showing = open && value.trim() !== ''
 
   const finish = () => {
@@ -35,6 +39,7 @@ export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
   const choose = (s: Suggestion) => {
     const app = useApp.getState()
     if (s.kind === 'branch') app.select(s.branch.id)
+    else if (s.kind === 'place') app.select(s.place.id)
     else if (s.kind === 'dish') {
       app.select(null)
       app.setFilters({ text: s.label, bounds: null })
@@ -73,6 +78,9 @@ export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
         return { icon: <Icon name="dish" size={22} />, main: n.main, sub: [n.ja, t('searchDishCount', { n: s.count })].filter(Boolean).join(' · ') }
       }
       case 'area': return { icon: <Icon name="locate" size={22} />, main: s.area.names[lang], sub: s.area.names.ja === s.area.names[lang] ? null : s.area.names.ja }
+      case 'place': return {
+        icon: <i className="size-2 rounded-full bg-ink2" />, main: <span lang="ja">{s.place.nameJa}{s.place.branchJa && ` ${s.place.branchJa}`}</span>, sub: secondaryName(s.place, lang) ?? t(placeType(s.place)),
+      }
       case 'station': return {
         icon: <Icon name="station" size={22} />, main: stationLabel(s.station, lang, t), sub: lang === 'en' ? s.station.nameJa : s.station.nameEn,
       }
@@ -114,8 +122,8 @@ export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
             {GROUPS.map((g) => {
               const items = options.filter((o) => g.kinds.includes(o.kind))
               return items.length > 0 && (
-                <li key={g.key} role="group" aria-label={t(g.key)} className="border-b border-line py-1.5 last:border-0">
-                  <div className="px-4 pt-1 pb-0.5 text-[12px] font-bold text-ink2" aria-hidden="true">{t(g.key)}</div>
+                <li key={g.key} role="group" aria-label={t(g.key, { name: AREA.names[lang] })} className="border-b border-line py-1.5 last:border-0">
+                  <div className="px-4 pt-1 pb-0.5 text-[12px] font-bold text-ink2" aria-hidden="true">{t(g.key, { name: AREA.names[lang] })}</div>
                   {items.map((o) => {
                     const r = row(o)
                     const on = options[active]?.id === o.id
