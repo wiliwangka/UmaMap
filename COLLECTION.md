@@ -17,7 +17,7 @@ Every area below has been searched with the queries in "Method", and the last tw
 Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). TikTok pages are opened one at a time in the built-in browser, not fetched by a script. On 2026-12-23 47 pages were fetched in a row with a two-second pause; none was refused, but do not repeat it. The page's own data gives the creator, date, location tag and ad label.
 
 ## Progress
-2026-12-23: 242 places on the map, 613 waiting for the owner.
+2026-12-23: 244 places on the map, 630 waiting for the owner.
 
 What works best:
 - Round-up reels name five or more places with addresses. Good accounts: `tokyooishii` and `kinnikuchiwawa` (Tokyo), `mitsuyocchi` (Noge, Yokohama), `komasi`, `saitamannsai` and `saitamagourmet1` (Saitama), `chiba.2021`, `chiba.drive` and `yuma__gourmet` (Chiba), `machida1gourmet` (Machida), `wolf.0313` and `joker_gourmet`.
@@ -58,7 +58,7 @@ What works best:
 | Akihabara, Kanda, Jimbocho | in progress |
 | Ginza, Yurakucho, Shimbashi | in progress |
 | Tokyo Station, Nihonbashi, Ningyocho | in progress |
-| Tsukiji, Toyosu, Tsukishima, Odaiba | in progress |
+| Tsukiji, Toyosu, Tsukishima, Odaiba | done 2026-12-23: the last two searches found no new usable reel |
 | Roppongi, Azabu, Hamamatsucho | in progress |
 | Shinagawa, Gotanda, Meguro, Osaki | in progress |
 | Kamata, Omori, Haneda | in progress |
@@ -67,8 +67,8 @@ What works best:
 | Kinshicho, Kameido, Monzen-Nakacho, Kiyosumi-Shirakawa | in progress |
 | Kitasenju, Akabane, Itabashi, Nerima | in progress |
 | Koiwa, Shin-Koiwa, Kasai, Katsushika | in progress |
-| Kichijoji, Mitaka, Chofu, Fuchu | in progress |
-| Tachikawa, Kokubunji, Hachioji, Machida | in progress |
+| Kichijoji, Mitaka, Chofu, Fuchu | done 2026-12-23: the last two searches found no new usable reel |
+| Tachikawa, Kokubunji, Hachioji, Machida | done 2026-12-23: the last two searches found no new usable reel |
 
 ## Stage 2: Yokohama and Kawasaki
 The pipeline and the website cover this area since 2026-12-23.
@@ -76,9 +76,9 @@ The pipeline and the website cover this area since 2026-12-23.
 | Area | Status |
 |---|---|
 | Yokohama Station, Minato Mirai, Sakuragicho, Noge | in progress |
-| Chinatown, Motomachi, Kannai, Isezakicho | in progress |
+| Chinatown, Motomachi, Kannai, Isezakicho | done 2026-12-23: the last two searches found no new usable reel |
 | Shin-Yokohama, Kohoku, Tsurumi, Totsuka | in progress |
-| Kawasaki Station, Musashi-Kosugi, Mizonokuchi, Noborito | in progress |
+| Kawasaki Station, Musashi-Kosugi, Mizonokuchi, Noborito | done 2026-12-23: the last two searches found no new usable reel |
 
 ## Stage 3: nearby cities
 | Area | Status |
