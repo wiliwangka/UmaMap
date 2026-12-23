@@ -115,12 +115,12 @@ curl -sS -o /dev/null -D - "$SITE/" | grep -iE '^(content-security-policy|x-cont
 | `/data/umamap.json` | 200 | `application/json` | `public, max-age=300, must-revalidate` |
 | `/sw.js` | 200 | `application/javascript` | `no-cache` |
 | `/manifest.webmanifest` | 200 | `application/manifest+json` | `public, max-age=0, must-revalidate` |
-| `/assets/index-….js` | 200 | `application/javascript` | `public, max-age=31536000, immutable` |
-| `/no-such-page` | 200 | `text/html` | `public, max-age=0, must-revalidate` |
+| `/assets/index-….js` | 200 | `application/javascript` | `public, max-age=0, must-revalidate` |
+| `/no-such-page` | 404 | `text/html` | `no-store` |
 
 The last command must print all four headers, with the values in `web/public/_headers`.
 
-`/no-such-page` answers 200 because the site has no `404.html`. Pages then sends the home page for every unknown path. For a missing file under `/assets/`, browsers may keep that wrong answer for a year, which can break the site for that visitor after a rollback. Adding `web/public/404.html` prevents this, and the expected status here becomes 404.
+For a few seconds after an upload, a new file can still be missing on some of Cloudflare's servers. Without `web/public/404.html`, Pages would answer with the home page and status 200, and the browser or the site's offline copy could keep that as the map file. For the same reason `_headers` sets no long storage time for `/assets/`. The deployments up to `4b71c70d` do not have this fix. Going back to one of them can bring the fault back.
 
 Check that the live data is the data you built. Both lines must show the same code:
 ```bash

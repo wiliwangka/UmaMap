@@ -270,6 +270,17 @@ describe('video platforms', () => {
   })
 })
 
+describe('a file that is missing during an upload', () => {
+  const site = (path: string) => readFileSync(join(import.meta.dirname, '../../public', path), 'utf8')
+  it('is answered with a page of its own, not with the home page', () => {
+    expect(site('404.html')).toContain('href="/"')
+    expect(site('404.html')).not.toMatch(/<script|<style|style=/) // the CSP blocks them
+  })
+  it('is not kept by the browser', () => {
+    expect(site('_headers')).not.toMatch(/immutable|max-age=\d{4,}/)
+  })
+})
+
 describe('pins at one address', () => {
   const at = (id: string, lat = 35.681252, lng = 139.767242) => ({ id, lat, lng })
   it('stand apart, close to the address, and the others stay where they are', () => {

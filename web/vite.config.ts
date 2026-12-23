@@ -76,7 +76,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,mjs,css,html,svg,png}'],
-        globIgnores: ['**/._*', 'data/**'],
+        globIgnores: ['**/._*', 'data/**', '404.html'],
         maximumFileSizeToCacheInBytes: 3_000_000,
         clientsClaim: true,
         skipWaiting: true,
@@ -102,7 +102,18 @@ export default defineConfig({
   ],
   server: { port: 5178, strictPort: true },
   preview: { port: 5178, strictPort: true },
-  build: { target: 'es2022', chunkSizeWarningLimit: 1200 },
+  build: {
+    target: 'es2022',
+    chunkSizeWarningLimit: 1200,
+    // "-2-": some browsers stored the home page under the first names, for a year. New names make them ask again.
+    rollupOptions: {
+      output: {
+        entryFileNames: 'assets/[name]-2-[hash].js',
+        chunkFileNames: 'assets/[name]-2-[hash].js',
+        assetFileNames: 'assets/[name]-2-[hash][extname]',
+      },
+    },
+  },
   test: {
     include: ['tests/unit/**/*.test.ts'],
     exclude: ['**/._*', '**/node_modules/**'],
