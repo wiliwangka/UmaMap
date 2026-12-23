@@ -27473,6 +27473,291 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@uzami_chan_/video/7341735168811470087",
+   "creator": {
+    "name": "うざみ",
+    "url": "https://www.tiktok.com/@uzami_chan_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:04:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kitchen-abc",
+     "nameJa": "キッチンABC",
+     "nameZh": "Kitchen ABC（洋食）",
+     "nameEn": "Kitchen ABC",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チキン南蛮タルタル定食",
+       "nameZh": "南蠻炸雞塔塔醬套餐",
+       "nameEn": "Chicken nanban set meal with tartar sauce"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "branchSlug": "ikebukuro-higashiguchi",
+     "branchJa": "池袋東口店",
+     "address": "東京都豊島区南池袋2-16-2 大西ビル 1F",
+     "price": {
+      "minJpy": 850
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_kissaten/video/7261210413805702401",
+   "creator": {
+    "name": "レトロ喫茶店を巡る人",
+    "url": "https://www.tiktok.com/@tokyo_kissaten"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:04:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "coffee-coral",
+     "nameJa": "COFFEE コーラル",
+     "nameZh": "COFFEE Coral（懷舊喫茶店）",
+     "nameEn": "Coffee Coral",
+     "category": "cafe",
+     "dishes": [],
+     "aliases": [
+      "コーラル",
+      "珈琲コーラル",
+      "珈琲専門店コーラル",
+      "COFFEEコーラル"
+     ],
+     "address": "東京都杉並区高円寺北2-38-13",
+     "reviewNote": "The caption gives no address. The listings agree on Koenji-Kita 2-38-13, but the place tag of the reel points to Koenji-Minami 4-48-2. No information from 2026 was found.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ikebukuro_cosper_gourmet/video/7653389797947477255",
+   "creator": {
+    "name": "新宿グルメ〜池袋グルメ｜まゆ",
+    "url": "https://www.tiktok.com/@ikebukuro_cosper_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:04:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "new-tomochin-ramen",
+     "nameJa": "新橋ニューともちんラーメン",
+     "nameZh": "新橋 New Tomochin 拉麵",
+     "nameEn": "Shimbashi New Tomochin Ramen",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      },
+      {
+       "nameJa": "チャーシュー麺",
+       "nameZh": "叉燒麵",
+       "nameEn": "Chashu ramen"
+      }
+     ],
+     "branchSlug": "nishi-ikebukuro",
+     "branchJa": "西池袋店",
+     "address": "東京都豊島区西池袋1-20-2 名取ビル",
+     "price": {
+      "minJpy": 790,
+      "maxJpy": 990
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ikebukurotimes/video/7486057806953532690",
+   "creator": {
+    "name": "池袋タイムズ",
+    "url": "https://www.tiktok.com/@ikebukurotimes"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:04:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-futoru",
+     "nameJa": "ラーメン太る",
+     "nameZh": "拉麵 Futoru",
+     "nameEn": "Ramen Futoru",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      },
+      {
+       "nameJa": "汁無しラーメン",
+       "nameZh": "乾拌拉麵",
+       "nameEn": "Soupless ramen"
+      }
+     ],
+     "address": "東京都豊島区池袋2-48-3 池袋MTビル1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@_kanagourmet_/video/7508678732207492370",
+   "creator": {
+    "name": "かなぐるめ",
+    "url": "https://www.tiktok.com/@_kanagourmet_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:04:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "healthy-hanuga",
+     "nameJa": "ヘルシー韓友家",
+     "nameZh": "Healthy 韓友家（韓國料理）",
+     "nameEn": "Healthy Hanuga",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チーズチキン",
+       "nameZh": "起司雞",
+       "nameEn": "Cheese chicken"
+      }
+     ],
+     "payment": [
+      "card"
+     ],
+     "aliases": [
+      "韓友家",
+      "ヘルシー韓友家 新大久保店",
+      "ヘルシー韓友家 大久保店",
+      "ヘルシー韓友家 ハヌガ"
+     ],
+     "address": "東京都新宿区百人町1-18-10 太陽堂ビル 2F",
+     "reviewNote": "No closing notice found, but the check on 2026-12-23 found no information from 2026. The listings give this address several branch names.",
+     "price": {
+      "minJpy": 1810
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bikuta_gurume/video/7348755717148478721",
+   "creator": {
+    "name": "新大久保グルメ(仮)",
+    "url": "https://www.tiktok.com/@bikuta_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:04:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nene-chicken",
+     "nameJa": "ネネチキン",
+     "nameZh": "NeNe Chicken（韓式炸雞）",
+     "nameEn": "NeNe Chicken",
+     "category": "other",
+     "dishes": [],
+     "aliases": [
+      "ネネチキン 新大久保2号店",
+      "NENE CHICKEN"
+     ],
+     "branchSlug": "shin-okubo-2",
+     "branchJa": "新大久保2号店",
+     "address": "東京都新宿区百人町1-7-16 1F",
+     "reviewNote": "The caption gives the branch but no address. The address comes from the place tag of the reel and from the listings."
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@captain.o.gourmet/video/7548686174899031297",
+   "creator": {
+    "name": "captain.o.gourmet",
+    "url": "https://www.tiktok.com/@captain.o.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:04:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "olle-shin-okubo",
+     "nameJa": "OLLE",
+     "nameZh": "OLLE（韓國料理）",
+     "nameEn": "OLLE",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ナッコプセ",
+       "nameZh": "章魚牛腸蝦鍋",
+       "nameEn": "Nakgopsae"
+      },
+      {
+       "nameJa": "カンジャンセウ",
+       "nameZh": "醬油蝦",
+       "nameEn": "Soy-marinated shrimp"
+      }
+     ],
+     "payment": [
+      "cash",
+      "card",
+      "ic",
+      "qr"
+     ],
+     "aliases": [
+      "OLLE 新大久保",
+      "OLLE 新大久保店",
+      "オレ"
+     ],
+     "address": "東京都新宿区百人町1-8-8 新宿188ビル B1F",
+     "reviewNote": "The caption writes the building as Shinjuku 180. The listings and the place tag of the reel say Shinjuku 188.",
+     "price": {
+      "minJpy": 1738,
+      "maxJpy": 2398
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yui_labygurume/video/7533884187242138898",
+   "creator": {
+    "name": "出口結菜【ラビグルメ・関西グルメ🐰🍚】",
+    "url": "https://www.tiktok.com/@yui_labygurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:04:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ginza-tsukiya",
+     "nameJa": "銀座 月や",
+     "nameZh": "銀座 月屋（清湯豚骨拉麵）",
+     "nameEn": "Ginza Tsukiya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "豚骨ラーメン",
+       "nameZh": "豚骨拉麵",
+       "nameEn": "Tonkotsu ramen"
+      }
+     ],
+     "aliases": [
+      "銀座月や",
+      "月や"
+     ],
+     "address": "東京都中央区銀座6-10-1 GINZA SIX 6F",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
