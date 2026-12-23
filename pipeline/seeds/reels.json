@@ -7299,6 +7299,488 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7495328185656036615",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:57:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sobayoshi",
+     "nameJa": "そばよし",
+     "nameZh": "Sobayoshi 蕎麥",
+     "nameEn": "Sobayoshi",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "天ぷらそば",
+       "nameZh": "天婦羅蕎麥",
+       "nameEn": "Tempura soba"
+      },
+      {
+       "nameJa": "おかかご飯",
+       "nameZh": "柴魚飯",
+       "nameEn": "Bonito flake rice"
+      }
+     ],
+     "branchSlug": "nihonbashi-honten",
+     "branchJa": "日本橋本店",
+     "address": "東京都中央区日本橋本町1-1-7 本町山崎ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wagyu_journal/video/7329472901567040770",
+   "creator": {
+    "name": "WAGYU JOURNAL【和牛ジャーナル】",
+    "url": "https://www.tiktok.com/@wagyu_journal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:57:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-araiya",
+     "nameJa": "焼肉ホルモン 新井屋",
+     "nameZh": "燒肉內臟 新井屋",
+     "nameEn": "Yakiniku Horumon Araiya",
+     "category": "yakiniku",
+     "dishes": [],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷",
+     "address": "東京都渋谷区道玄坂2-19-13",
+     "reviewNote": "Two more shops of the same name are nearby: はなれ and にかい."
+    },
+    {
+     "restaurantSlug": "horumon-ko",
+     "nameJa": "ホルモンコウ",
+     "nameZh": "Horumon Ko",
+     "nameEn": "Horumon Ko",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "ホルモン",
+       "nameZh": "內臟燒肉",
+       "nameEn": "Grilled offal"
+      }
+     ],
+     "aliases": [
+      "ホルモン コウ"
+     ],
+     "address": "東京都杉並区上荻1-8-8 興和ビル 2F"
+    },
+    {
+     "restaurantSlug": "beef-kitchen",
+     "nameJa": "ビーフキッチン",
+     "nameZh": "Beef Kitchen",
+     "nameEn": "Beef Kitchen",
+     "category": "yakiniku",
+     "dishes": [],
+     "aliases": [
+      "Beef Kitchen"
+     ],
+     "branchSlug": "nakameguro",
+     "branchJa": "中目黒",
+     "address": "東京都目黒区上目黒2-44-8 ロ・カーサ上目黒 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_lab_jp/video/7467487037336128776",
+   "creator": {
+    "name": "グルメラボ【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_lab_jp"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:57:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-shop",
+     "nameJa": "ラーメンショップ",
+     "nameZh": "Ramen Shop",
+     "nameEn": "Ramen Shop",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "branchSlug": "sagamihara",
+     "branchJa": "相模原店",
+     "address": "神奈川県相模原市中央区横山台1-2-16",
+     "reviewNote": "A map service calls it 横山台店, at the same address."
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7317190619472891154",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:57:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "motsuyaki-taiji",
+     "nameJa": "もつ焼 たいじ",
+     "nameZh": "烤內臟串 Taiji",
+     "nameEn": "Motsuyaki Taiji",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "もつ焼き",
+       "nameZh": "烤內臟串",
+       "nameEn": "Motsuyaki"
+      }
+     ],
+     "address": "東京都世田谷区尾山台3-10-9",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7329058193735306503",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:57:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiton-machan",
+     "nameJa": "やきとん ま〜ちゃん",
+     "nameZh": "烤豬內臟串 Ma-chan",
+     "nameEn": "Yakiton Ma-chan",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "やきとん",
+       "nameZh": "烤豬內臟串",
+       "nameEn": "Yakiton"
+      }
+     ],
+     "aliases": [
+      "やきとんまーちゃん",
+      "ま～ちゃん"
+     ],
+     "address": "東京都台東区東上野1-22-6",
+     "reviewNote": "The reel is from before the move from 台東4-6-1. The shop reopened here on 2024-06-06, and the reel's location tag shows this address.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7457826603209641223",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:57:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "meguro-fujiya",
+     "nameJa": "もつ焼き 目黒 ふじ屋",
+     "nameZh": "烤內臟串 目黑 Fujiya",
+     "nameEn": "Motsuyaki Meguro Fujiya",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "もつ焼き",
+       "nameZh": "烤內臟串",
+       "nameEn": "Motsuyaki"
+      }
+     ],
+     "address": "東京都品川区上大崎2-27-2 塚原ビル B1"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7442277740394433799",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:57:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "motsuyaki-itoya",
+     "nameJa": "もつ焼き いとや",
+     "nameZh": "烤內臟串 Itoya",
+     "nameEn": "Motsuyaki Itoya",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "もつ焼き",
+       "nameZh": "烤內臟串",
+       "nameEn": "Motsuyaki"
+      }
+     ],
+     "address": "東京都大田区西蒲田7-29-3 久保井ビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@_umaimon_gourmet/video/7467487566917405959",
+   "creator": {
+    "name": "東京感動グルメ",
+    "url": "https://www.tiktok.com/@_umaimon_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:57:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "uosho-asakusa",
+     "nameJa": "魚昇",
+     "nameZh": "魚昇",
+     "nameEn": "Uosho",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ふぐ天重",
+       "nameZh": "河豚天婦羅飯盒",
+       "nameEn": "Fugu tempura over rice"
+      }
+     ],
+     "address": "東京都台東区浅草5-10-2",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_lab_jp/video/7473794040266280199",
+   "creator": {
+    "name": "グルメラボ【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_lab_jp"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:51:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-menmaru",
+     "nameJa": "らぁめん めん○",
+     "nameZh": "拉麵 Menmaru",
+     "nameEn": "Ramen Menmaru",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "aliases": [
+      "らぁめん めんまる"
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都台東区浅草2-15-2",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7394015501619318033",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:51:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "dashi-hayashi",
+     "nameJa": "出汁 林",
+     "nameZh": "高湯 林",
+     "nameEn": "Dashi Hayashi",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "鶏の竜田揚げ定食",
+       "nameZh": "龍田揚炸雞定食",
+       "nameEn": "Chicken tatsuta set meal"
+      }
+     ],
+     "aliases": [
+      "出汁林"
+     ],
+     "address": "東京都渋谷区道玄坂1-2-3 渋谷フクラス 6階"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7462662467974434066",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:01:30Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tonkatsu-yamabe",
+     "nameJa": "とんかつ山家",
+     "nameZh": "炸豬排 山家",
+     "nameEn": "Tonkatsu Yamabe",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "ロースかつ定食",
+       "nameZh": "里肌豬排定食",
+       "nameEn": "Pork loin cutlet set"
+      }
+     ],
+     "branchSlug": "ueno",
+     "branchJa": "上野",
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都台東区上野4-5-1",
+     "reviewNote": "The reel's text gives this address and 26 seats, which is the Ueno shop. Its location tag shows the Okachimachi shop."
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7460798482530487560",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:01:30Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ryuho-kagurazaka",
+     "nameJa": "龍朋",
+     "nameZh": "龍朋",
+     "nameEn": "Ryuho",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チャーハン",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "address": "東京都新宿区矢来町123 第一矢来ビル B1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "chotoku",
+     "nameJa": "兆徳",
+     "nameZh": "兆德",
+     "nameEn": "Chotoku",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チャーハン",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "aliases": [
+      "中華 兆徳"
+     ],
+     "address": "東京都文京区向丘1-10-5",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "maruyoshi-itabashi",
+     "nameJa": "まるよし",
+     "nameZh": "Maruyoshi 中華",
+     "nameEn": "Maruyoshi",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チャーハン",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都板橋区大山東町31-1",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "chuka-tokudai",
+     "nameJa": "中華徳大",
+     "nameZh": "中華德大",
+     "nameEn": "Chuka Tokudai",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チャーハン",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "aliases": [
+      "徳大"
+     ],
+     "address": "東京都杉並区荻窪5-13-6",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "shinsanyo-tabata",
+     "nameJa": "新三陽",
+     "nameZh": "新三陽",
+     "nameEn": "Shinsanyo",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チャーハン",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "aliases": [
+      "中華料理 新三陽"
+     ],
+     "address": "東京都北区田端2-1-18",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "shiawase-no-hashi",
+     "nameJa": "幸せのはし",
+     "nameZh": "幸福之橋",
+     "nameEn": "Shiawase no Hashi",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チャーハン",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "address": "東京都新宿区天神町22-5 天神ハイツ 1F",
+     "reviewNote": "No information from 2026 was found about this shop. Please check that it is open.",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
