@@ -11364,6 +11364,206 @@
      "reviewNote": "No closure report, but also no listing dated 2026 was found."
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7490580762828328208",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:55:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "giraffa",
+     "nameJa": "ジラッファ",
+     "nameZh": "Giraffa 咖哩麵包",
+     "nameEn": "Giraffa",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "カレーパン",
+       "nameZh": "咖哩麵包",
+       "nameEn": "Curry bread"
+      }
+     ],
+     "branchSlug": "kamakura-komachi",
+     "branchJa": "鎌倉小町通り店",
+     "address": "神奈川県鎌倉市小町2-2-21"
+    },
+    {
+     "restaurantSlug": "tomoya-kamakura",
+     "nameJa": "大仏焼き ともや",
+     "nameZh": "大佛燒 Tomoya",
+     "nameEn": "Tomoya",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "大仏さま焼き",
+       "nameZh": "大佛燒",
+       "nameEn": "Great Buddha cakes"
+      }
+     ],
+     "aliases": [
+      "ともや"
+     ],
+     "address": "神奈川県鎌倉市雪ノ下1-6-8",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "wasai-yakura",
+     "nameJa": "和彩 八倉",
+     "nameZh": "和彩 八倉",
+     "nameEn": "Wasai Yakura",
+     "category": "kaisendon",
+     "dishes": [
+      {
+       "nameJa": "しらす天明太マヨ",
+       "nameZh": "魩仔魚天婦羅佐明太子美乃滋",
+       "nameEn": "Whitebait tempura with mentaiko mayo"
+      }
+     ],
+     "aliases": [
+      "八倉",
+      "和彩八倉"
+     ],
+     "address": "神奈川県鎌倉市小町2-7-28 2F",
+     "reviewNote": "The company's site has a notice of a temporary closure without a date that I could read.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kamakura-chacha",
+     "nameJa": "鎌倉茶々",
+     "nameZh": "鎌倉茶茶",
+     "nameEn": "Kamakura Chacha",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶ジェラート",
+       "nameZh": "抹茶義式冰淇淋",
+       "nameEn": "Matcha gelato"
+      }
+     ],
+     "aliases": [
+      "総本家 鎌倉茶々"
+     ],
+     "address": "神奈川県鎌倉市雪ノ下1-6-8",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "fudo-chaya",
+     "nameJa": "不動茶屋",
+     "nameZh": "不動茶屋",
+     "nameEn": "Fudo Chaya",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "和風ラーメン",
+       "nameZh": "和風拉麵",
+       "nameEn": "Japanese-style ramen"
+      }
+     ],
+     "address": "神奈川県鎌倉市雪ノ下2-2-21",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "caraway-kamakura",
+     "nameJa": "キャラウェイ",
+     "nameZh": "Caraway 咖哩",
+     "nameEn": "Curry House Caraway",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "カレー",
+       "nameZh": "咖哩",
+       "nameEn": "Curry"
+      }
+     ],
+     "aliases": [
+      "カレーハウス キャラウェイ"
+     ],
+     "address": "神奈川県鎌倉市小町2-12-20",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kamakama",
+     "nameJa": "鎌倉釜飯 かまかま",
+     "nameZh": "鎌倉釜飯 Kamakama",
+     "nameEn": "Kamakura Kamameshi Kamakama",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "海鮮釜めし",
+       "nameZh": "海鮮釜飯",
+       "nameEn": "Seafood kamameshi"
+      }
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "神奈川県鎌倉市小町2-11-8"
+    },
+    {
+     "restaurantSlug": "coquelicot-kamakura",
+     "nameJa": "コクリコクレープ店",
+     "nameZh": "Coquelicot 可麗餅",
+     "nameEn": "Crepe Coquelicot",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "シュガーバタークレープ",
+       "nameZh": "砂糖奶油可麗餅",
+       "nameEn": "Sugar butter crepe"
+      }
+     ],
+     "aliases": [
+      "コクリコのクレープ",
+      "コクリコ"
+     ],
+     "address": "神奈川県鎌倉市雪ノ下1-6-4",
+     "reviewNote": "One listing marks it as closed or removed, others as trading; the reel is from 2025.",
+     "price": {
+      "minJpy": 400
+     },
+     "singleBranch": true,
+     "branchSlug": "komachi-dori",
+     "branchJa": "小町通り店"
+    },
+    {
+     "restaurantSlug": "kamakura-wasen",
+     "nameJa": "鎌倉和鮮",
+     "nameZh": "鎌倉和鮮",
+     "nameEn": "Kamakura Wasen",
+     "category": "kaisendon",
+     "dishes": [
+      {
+       "nameJa": "するめいか",
+       "nameZh": "烤魷魚",
+       "nameEn": "Grilled squid"
+      }
+     ],
+     "branchSlug": "komachi",
+     "branchJa": "小町店",
+     "address": "神奈川県鎌倉市小町2-8-16"
+    },
+    {
+     "restaurantSlug": "nagon-shiruko",
+     "nameJa": "納言志るこ店",
+     "nameZh": "納言紅豆湯店",
+     "nameEn": "Nagon Shiruko-ten",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "おしるこ",
+       "nameZh": "紅豆湯",
+       "nameEn": "Sweet red bean soup"
+      }
+     ],
+     "address": "神奈川県鎌倉市小町1-5-10",
+     "singleBranch": true,
+     "reviewNote": "Its own site and the searches show one shop only, and OpenStreetMap has it 12 m from the address. It waits only because its name ends in 店."
+    }
+   ]
   }
  ]
 }

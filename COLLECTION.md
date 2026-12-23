@@ -17,7 +17,7 @@ Every area below has been searched with the queries in "Method", and the last tw
 Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). TikTok pages are opened one at a time in the built-in browser, not fetched by a script. On 2026-12-23 47 pages were fetched in a row with a two-second pause; none was refused, but do not repeat it. The page's own data gives the creator, date, location tag and ad label.
 
 ## Progress
-2026-12-23: 156 places on the map, 253 waiting for the owner.
+2026-12-23: 163 places on the map, 256 waiting for the owner.
 
 What works best:
 - Round-up reels name five or more places with addresses. Good accounts: `tokyooishii` and `kinnikuchiwawa` (Tokyo), `mitsuyocchi` (Noge, Yokohama), `komasi`, `saitamannsai` and `saitamagourmet1` (Saitama), `chiba.2021`, `chiba.drive` and `yuma__gourmet` (Chiba), `machida1gourmet` (Machida), `wolf.0313` and `joker_gourmet`.
@@ -33,6 +33,8 @@ What works best:
 - Two more closures that OpenStreetMap still lists: 天浜 (May 2026) and 麺庵 利休 (December 2026).
 - Searching for several long-established shops by name in one query finds more places that OpenStreetMap also has, so more of them can be confirmed without waiting for the owner.
 - Other good accounts: `gourmet_lab_jp`, `wagyu_journal`, `yuuuuto38`, `umaimise`, `highcosper_gourmet` (some #PR).
+- Kamakura, Asakusa and other places with many visitors are well covered in OpenStreetMap: 7 of 10 shops from one Kamakura round-up were confirmed at once. Look for more round-ups with addresses there.
+- 豊島屋菓寮 八十小路 (Kamakura) is closed for repairs until late December 2026: check it again in January 2027.
 - The helper scripts are kept outside git in `data/work/tools`.
 - More good accounts: `salty_gourmets` (often with the exact location tag) and `bassy_gurume` (full addresses, some #PR).
 - A reel can be paid without #PR in its text: TikTok shows a "Paid partnership" label on the page (example: dacō 御茶ノ水). Check for both.
