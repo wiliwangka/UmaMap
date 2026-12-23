@@ -57,10 +57,11 @@ export default defineConfig({
       includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
       manifest: {
         id: '/',
-        name: 'UmaMap 東京美食地圖',
+        // An installed app has one manifest for every language, so it uses the fallback language.
+        name: 'UmaMap',
         short_name: 'UmaMap',
-        description: '去日本，不用再做美食功課。',
-        lang: 'zh-Hant',
+        description: "Discover Japan's best food without the homework.",
+        lang: 'en',
         start_url: '/',
         scope: '/',
         display: 'standalone',

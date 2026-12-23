@@ -12,6 +12,8 @@ export const PLATFORMS = [
   'youtube', 'instagram', 'tiktok', 'xiaohongshu', 'facebook', 'threads', 'blog', 'official', 'user',
 ] as const
 export type Platform = (typeof PLATFORMS)[number]
+/** Where a reel can be. The platform of a post is read from its link, never from what the data says. */
+export type ReelPlatform = Extract<Platform, 'tiktok' | 'instagram' | 'youtube' | 'facebook'>
 
 export const AUDIENCES = ['taiwan', 'hongkong', 'japan', 'international'] as const
 export type Audience = (typeof AUDIENCES)[number]
@@ -34,7 +36,7 @@ export interface Creator {
   id: string; name: string; platform: Platform; url: string | null; audience: Audience | null
 }
 export interface Post {
-  id: string; platform: Platform; url: string; title: string | null; creatorId: string
+  id: string; platform: ReelPlatform; url: string; title: string | null; creatorId: string
   language: string | null; publishedAt: string | null; checkedAt: string; embeddable: boolean
 }
 export interface Dish { nameJa: string | null; nameZh: string | null; nameEn: string | null }
@@ -81,7 +83,7 @@ export const KINDS = ['restaurant', 'cafe', 'fast_food', 'pub', 'bar', 'ice_crea
 export type Kind = (typeof KINDS)[number]
 
 export interface AreaVideo {
-  platform: Platform; url: string; title: string | null; creator: string | null; creatorUrl: string | null; checkedAt: string
+  platform: ReelPlatform; url: string; title: string | null; creator: string | null; creatorUrl: string | null; checkedAt: string
 }
 export interface AreaPlace {
   id: string

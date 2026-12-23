@@ -25,5 +25,10 @@ export async function open(page: Page, path = '/', data: unknown = fixture) {
   await page.goto(path)
 }
 export const isPhone = (page: Page) => (page.viewportSize()?.width ?? 0) < 900
-export const rows = (page: Page) => page.locator('#places li [lang=ja]')
+export const rows = (page: Page) => page.locator('#places [data-branch]')
+/** A whole list entry: the button that opens the place, the save button and the reel links. */
+export const entry = (page: Page, n: number) => page.locator('#places li').filter({ has: page.locator(`[data-branch="fixture-branch-${n}"]`) })
+export const useLang = (page: Page, lang: string) => page.addInitScript((l) => {
+  if (!localStorage.getItem('umamap.prefs')) localStorage.setItem('umamap.prefs', JSON.stringify({ lang: l }))
+}, lang)
 export const mapReady = (page: Page) => expect(page.getByTestId('map')).toHaveAttribute('data-ready', 'true')

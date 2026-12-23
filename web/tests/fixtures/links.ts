@@ -1,0 +1,53 @@
+/** Made-up links, with the platform that the data names for them. The rules are those of `pipeline/src/umamap/reels.py`. */
+
+/** Links that are reels: platform, link, and the form in which the page uses it. */
+export const REEL_LINKS = [
+  ['tiktok', 'https://www.tiktok.com/@a.b_c-d/video/7486023733363100935', 'https://www.tiktok.com/@a.b_c-d/video/7486023733363100935'],
+  ['tiktok', 'https://m.tiktok.com/@Fixture/video/123/?is_from_webapp=1', 'https://www.tiktok.com/@fixture/video/123'],
+  ['youtube', 'https://youtube.com/shorts/AAAAAAAAAAA?si=abc&pp=q', 'https://www.youtube.com/shorts/AAAAAAAAAAA'],
+  ['youtube', 'https://m.youtube.com/shorts/AAAAAAA-AA_/', 'https://www.youtube.com/shorts/AAAAAAA-AA_'],
+  ['instagram', 'https://www.instagram.com/reel/AbC-1_/?igsh=xyz', 'https://www.instagram.com/reel/AbC-1_/'],
+  ['instagram', 'http://instagram.com/reels/AbC-1_', 'https://www.instagram.com/reel/AbC-1_/'],
+  ['instagram', 'https://www.instagram.com/fixture.place/reel/AbC-1_/', 'https://www.instagram.com/reel/AbC-1_/'],
+  ['facebook', 'https://www.facebook.com/reel/123?mibextid=z', 'https://www.facebook.com/reel/123'],
+  ['facebook', 'https://m.facebook.com/share/r/1AbC/', 'https://www.facebook.com/share/r/1AbC/'],
+] as const
+
+/** Links that are not reels, or are reels of another platform than the data says. */
+export const OTHER_LINKS = [
+  ['a long video', 'youtube', 'https://www.youtube.com/watch?v=AAAAAAAAAAA'],
+  ['a long video on a phone', 'youtube', 'https://m.youtube.com/watch?v=AAAAAAAAAAA'],
+  ['an embedded video', 'youtube', 'https://www.youtube.com/embed/AAAAAAAAAAA'],
+  ['a live video', 'youtube', 'https://www.youtube.com/live/AAAAAAAAAAA'],
+  ['a channel', 'youtube', 'https://www.youtube.com/@fixture/shorts'],
+  ['a broken video id', 'youtube', 'https://www.youtube.com/shorts/short'],
+  ['a reel only in the fragment', 'youtube', 'https://www.youtube.com/watch?v=x#/shorts/AAAAAAAAAAA'],
+  ['a post', 'instagram', 'https://www.instagram.com/p/AbC-1_/'],
+  ['a profile', 'instagram', 'https://www.instagram.com/fixture/'],
+  ['the reels of a profile', 'instagram', 'https://www.instagram.com/fixture/reels/'],
+  ['a sound', 'instagram', 'https://www.instagram.com/reels/audio/123/'],
+  ['photos', 'tiktok', 'https://www.tiktok.com/@fixture/photo/123'],
+  ['a profile', 'tiktok', 'https://www.tiktok.com/@fixture'],
+  ['a video page', 'facebook', 'https://www.facebook.com/watch/?v=123'],
+  ['a video of a page', 'facebook', 'https://www.facebook.com/fixture/videos/123/'],
+  ['a shared video', 'facebook', 'https://www.facebook.com/share/v/1AbC/'],
+  ['a blog', 'blog', 'https://example.com/reel/123'],
+  ['a website', 'official', 'https://example.com/'],
+  ['a post on another platform', 'threads', 'https://www.threads.com/@fixture/post/x'],
+  ['a blog sent in by a visitor', 'user', 'https://example.com/post'],
+  ['a long video sent in by a visitor', 'user', 'https://www.youtube.com/watch?v=AAAAAAAAAAA'],
+  ['a short link', 'tiktok', 'https://vm.tiktok.com/ZMabc12/'],
+  ['a short link', 'tiktok', 'https://www.tiktok.com/t/ZMabc12/'],
+  ['a short link', 'youtube', 'https://youtu.be/AAAAAAAAAAA'],
+  ['a short link', 'facebook', 'https://fb.watch/x/'],
+  ['a short link', 'instagram', 'https://www.instagram.com/share/reel/AbC/'],
+  ['a reel of another platform', 'tiktok', 'https://www.instagram.com/reel/AbC/'],
+  ['a reel that is called a blog', 'blog', 'https://www.tiktok.com/@fixture/video/123'],
+  ['a site that looks similar', 'tiktok', 'https://www.tiktok.com.evil.example/@fixture/video/123'],
+  ['a site that ends the same', 'tiktok', 'https://eviltiktok.com/@fixture/video/123'],
+  ['another part of the site', 'facebook', 'https://ja-jp.facebook.com/reel/123'],
+  ['a name and password', 'tiktok', 'https://user:pass@www.tiktok.com/@fixture/video/123'],
+  ['another port', 'tiktok', 'https://www.tiktok.com:8443/@fixture/video/123'],
+  ['a script', 'tiktok', 'javascript:alert(1)//www.tiktok.com/@fixture/video/123'],
+  ['no link', 'tiktok', '@fixture'],
+] as const

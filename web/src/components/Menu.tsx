@@ -1,9 +1,8 @@
 import { useId, useState } from 'react'
-import { formatDate, LANG_NAMES, type Key } from '../i18n'
+import { formatDate, type Key } from '../i18n'
 import { AREA } from '../config'
 import { useApp } from '../store/app'
 import { CURRENCIES, THEMES, usePrefs, useT, type Currency, type Theme } from '../store/prefs'
-import { LANGS } from '../types'
 import { Dialog } from './Dialog'
 import { Icon } from './Icon'
 
@@ -33,19 +32,13 @@ function RateField({ currency }: { currency: Currency }) {
 }
 
 export function MenuDialog() {
-  const { t, lang } = useT()
+  const { t } = useT()
   const theme = usePrefs((s) => s.theme)
   const save = usePrefs((s) => s.set)
   const { set } = useApp.getState()
   return (
     <Dialog title={t('settings')} onClose={() => set({ dialog: null })}>
-      <h3 className="h-sec">{t('language')}</h3>
-      <div className="flex flex-wrap gap-x-1.5" role="radiogroup" aria-label={t('language')}>
-        {LANGS.map((l) => (
-          <button key={l} type="button" role="radio" aria-checked={lang === l} lang={l} className="chip" onClick={() => save({ lang: l })}><span>{LANG_NAMES[l]}</span></button>
-        ))}
-      </div>
-      <h3 className="h-sec mt-4">{t('theme')}</h3>
+      <h3 className="h-sec">{t('theme')}</h3>
       <div className="flex flex-wrap gap-x-1.5" role="radiogroup" aria-label={t('theme')}>
         {THEMES.map((v) => (
           <button key={v} type="button" role="radio" aria-checked={theme === v} className="chip" onClick={() => save({ theme: v })}><span>{t(THEME_KEY[v])}</span></button>
@@ -83,7 +76,7 @@ export function AboutDialog() {
   ]
   return (
     <Dialog title={t('about')} onClose={() => useApp.getState().set({ dialog: null })}>
-      <p className="text-[20px] leading-snug font-bold">{t('tagline')}</p>
+      <p className="text-[18px] leading-snug font-bold">{t('tagline')}</p>
       {data && (
         <div className="mt-4 border-y-2 border-ink py-3">
           <p className="h-sec">{t('aboutNumbers')}</p>

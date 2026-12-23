@@ -1,5 +1,6 @@
 import type { Indexed } from '../data'
-import type { Area, AreaPlace, Branch, Dish, Station } from '../types'
+import { dishName } from '../i18n'
+import type { Area, AreaPlace, Branch, Dish, Lang, Station } from '../types'
 
 /** Shinjitai to traditional forms, so 澀谷 finds 渋谷 and 拉麵 finds 拉麺. */
 const VARIANTS: Record<string, string> = {
@@ -55,8 +56,8 @@ function rank(names: string[], q: string): number | null {
   return best
 }
 
-/** `places` are the area's other places, when the visitor has switched them on. */
-export function suggest(ix: Indexed, text: string, places: Iterable<AreaPlace> = []): Suggestion[] {
+/** `places` are the area's other places, when the visitor has switched them on. Dishes are named in `lang`. */
+export function suggest(ix: Indexed, text: string, lang: Lang, places: Iterable<AreaPlace> = []): Suggestion[] {
   // A trailing 駅/站/station is a hint, not part of the stored name.
   const stripped = text.trim().replace(/(駅|站|車站|\s+station)$/i, '')
   const q = normalize(stripped || text)
@@ -81,7 +82,7 @@ export function suggest(ix: Indexed, text: string, places: Iterable<AreaPlace> =
   const dishes = new Map<string, { dish: Dish; branches: Set<string> }>()
   for (const b of ix.data.branches) {
     for (const d of b.dishes) {
-      const key = normalize(d.nameJa ?? d.nameZh ?? d.nameEn ?? '')
+      const key = normalize(dishName(d, lang).main)
       const entry = dishes.get(key) ?? { dish: d, branches: new Set<string>() }
       entry.branches.add(b.id)
       dishes.set(key, entry)
@@ -94,7 +95,7 @@ export function suggest(ix: Indexed, text: string, places: Iterable<AreaPlace> =
     ...stations.map((station): Suggestion => ({ kind: 'station', id: `station-${station.id}`, station })),
     ...branches.map((branch): Suggestion => ({ kind: 'branch', id: `branch-${branch.id}`, branch })),
     ...dishHits.map(({ dish }, i): Suggestion => {
-      const label = dish.nameJa ?? dish.nameZh ?? dish.nameEn ?? ''
+      const label = dishName(dish, lang).main
       return { kind: 'dish', id: `dish-${i}`, dish, label, count: ix.data.branches.filter((b) => matchesText(b, label)).length }
     }),
     ...others.map((place): Suggestion => ({ kind: 'place', id: `place-${place.id}`, place })),

@@ -1,18 +1,15 @@
 import { distanceM } from '../lib/geo'
-import { platformUrl, postKey, safeUrl, siteUrl } from '../lib/url'
-import { CATEGORIES, KINDS, PLATFORMS, type AreaData, type AreaPlace, type AreaVideo, type Branch, type Category, type LatLng, type Post } from '../types'
+import { creatorUrl, reelKey, safeUrl, siteUrl } from '../lib/url'
+import { CATEGORIES, KINDS, type AreaData, type AreaPlace, type AreaVideo, type Branch, type Category, type LatLng, type Post } from '../types'
 import {
-  arr, Bad, collect, DatasetError, date, dateOrNull, isObj, lat, lng, num, numOrNull, obj, oneOf, oneOfOrNull, str, strOrNull, type ValidationOptions,
+  arr, Bad, collect, DatasetError, date, dateOrNull, isObj, lat, lng, num, numOrNull, obj, oneOfOrNull, reel, str, strOrNull, type ValidationOptions,
 } from './parse'
 
 function parseVideo(v: unknown): AreaVideo {
   const o = obj(v)
-  const platform = oneOf(o.platform, PLATFORMS)
-  // The button names the platform, so it has to lead there.
-  const url = platformUrl(platform, o.url)
-  if (!url) throw new Bad('video url')
+  const link = reel(o)
   return {
-    platform, url, title: strOrNull(o.title), creator: strOrNull(o.creator), creatorUrl: platformUrl(platform, o.creatorUrl), checkedAt: date(o.checkedAt),
+    ...link, title: strOrNull(o.title), creator: strOrNull(o.creator), creatorUrl: creatorUrl(link.platform, o.creatorUrl), checkedAt: date(o.checkedAt),
   }
 }
 function videoOrNothing(v: unknown): AreaVideo[] {
@@ -24,9 +21,9 @@ function videoOrNothing(v: unknown): AreaVideo[] {
   }
 }
 
-/** Each video once, however its address is written, and none that has been seen before. */
+/** Each reel once, however its link was written, and none that has been seen before. */
 const distinct = (videos: AreaVideo[], seen = new Set<string>()) => videos.filter((v) => {
-  const key = postKey(v.url)
+  const key = reelKey(v.url)
   return !seen.has(key) && seen.add(key)
 })
 
@@ -88,7 +85,7 @@ export function indexArea({ data, skipped }: { data: AreaData; skipped: number }
 
 /** Videos from every area entry for this recommended place, each once and without those that are already its sources. */
 export function extraVideos({ data }: AreaIndex, branch: Branch, posts: ReadonlyMap<string, Post>): AreaVideo[] {
-  const seen = new Set(branch.mentions.flatMap((m) => posts.get(m.postId)?.url ?? []).map(postKey))
+  const seen = new Set(branch.mentions.flatMap((m) => posts.get(m.postId)?.url ?? []).map(reelKey))
   return distinct(data.places.filter((p) => p.branchId === branch.id).flatMap((p) => p.videos), seen)
 }
 

@@ -1,10 +1,10 @@
-import { safeUrl } from '../lib/url'
+import { creatorUrl, safeUrl } from '../lib/url'
 import {
   AUDIENCES, CATEGORIES, PAYMENTS, PLATFORMS, REASONS, RESERVATIONS,
   type Area, type Branch, type Creator, type Dataset, type Dish, type Payment, type Post, type Station,
 } from '../types'
 import {
-  arr, Bad, boolOrNull, collect, DatasetError, date, dateOrNull, isObj, lat, lng, num, numOrNull, obj, oneOf, oneOfOrNull, str, strOrNull,
+  arr, Bad, boolOrNull, collect, DatasetError, date, dateOrNull, isObj, lat, lng, num, numOrNull, obj, oneOf, oneOfOrNull, reel, str, strOrNull,
   type ValidationOptions,
 } from './parse'
 
@@ -26,17 +26,16 @@ const parseStation = (v: unknown): Station => {
 }
 const parseCreator = (v: unknown): Creator => {
   const c = obj(v)
+  const platform = oneOf(c.platform, PLATFORMS)
   return {
-    id: str(c.id), name: strOrNull(c.name) ?? '', platform: oneOf(c.platform, PLATFORMS), url: safeUrl(c.url),
+    id: str(c.id), name: strOrNull(c.name) ?? '', platform, url: creatorUrl(platform, c.url),
     audience: oneOfOrNull(c.audience, AUDIENCES),
   }
 }
 const parsePost = (v: unknown): Post => {
   const p = obj(v)
-  const url = safeUrl(p.url)
-  if (!url) throw new Bad('post url')
   return {
-    id: str(p.id), platform: oneOf(p.platform, PLATFORMS), url, title: strOrNull(p.title), creatorId: str(p.creatorId),
+    id: str(p.id), ...reel(p), title: strOrNull(p.title), creatorId: str(p.creatorId),
     language: strOrNull(p.language), publishedAt: dateOrNull(p.publishedAt), checkedAt: date(p.checkedAt),
     embeddable: p.embeddable === true,
   }

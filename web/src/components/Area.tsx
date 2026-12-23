@@ -1,7 +1,7 @@
 import { memo, useRef } from 'react'
 import { flushSync } from 'react-dom'
 import { AREA, AREA_PAGE } from '../config'
-import { formatDate, formatDistance, secondaryName } from '../i18n'
+import { formatDate, formatDistance, placeName } from '../i18n'
 import type { AreaOutcome, PlaceResult } from '../lib/filters'
 import type { OpenState } from '../lib/hours'
 import { originPoint, useApp } from '../store/app'
@@ -32,7 +32,11 @@ export function AreaSwitch({ found }: { found: number }) {
       <label className="flex min-h-11 items-center justify-between gap-3">
         <span className="py-1"><span className="block text-[14px] leading-snug font-semibold">{t('areaSwitch', { name })}</span>
           <span className="block text-[12px] text-ink2">{t('areaSwitchHint')}</span></span>
-        <input type="checkbox" role="switch" className="size-5 shrink-0 accent-(--c-accent)" checked={on} onChange={(e) => void showArea(e.target.checked)} />
+        <input type="checkbox" role="switch" className="size-5 shrink-0 accent-(--c-accent)" checked={on} onChange={(e) => {
+            // Safari does not focus what is clicked.
+            e.target.focus()
+            void showArea(e.target.checked)
+          }} />
       </label>
       <div role="status">
         {on && status === 'loading' && <p className="pb-2 text-[13px] text-ink2">{t('areaLoading', { name })}</p>}
@@ -50,15 +54,15 @@ export function AreaSwitch({ found }: { found: number }) {
 const Row = memo(function Row({ result: { place: p, distance }, state, selected }: { result: PlaceResult; state: OpenState | undefined; selected: boolean }) {
   const { t, lang } = useT()
   const { select, set } = useApp.getState()
-  const local = secondaryName(p, lang)
+  const names = placeName(p, lang)
   return (
     <li className={`border-b border-line/60 last:border-0 ${selected ? 'bg-sunk' : 'hover:bg-raised'}`} onMouseEnter={() => set({ hovered: p.id })} onMouseLeave={() => set({ hovered: null })}>
       <button type="button" data-place={p.id} className="flex w-full gap-3 px-4 py-2.5 text-left -outline-offset-2! desk:px-5" aria-current={selected || undefined}
         onClick={() => select(p.id)} onFocus={(e) => { if (e.target.matches(':focus-visible')) set({ hovered: p.id }) }} onBlur={() => set({ hovered: null })}>
         <i aria-hidden="true" className="mt-2 size-2 shrink-0 rounded-full bg-ink2" />
         <span className="min-w-0 flex-1">
-          <span lang="ja" className="block text-[15px] leading-snug font-semibold">{p.nameJa}{p.branchJa && <span className="ml-1.5 text-[13px] font-medium text-ink2">{p.branchJa}</span>}</span>
-          {local && <span className="block truncate text-[13px] leading-snug text-ink2">{local}</span>}
+          <span lang={names.mainLang} className="block text-[15px] leading-snug font-semibold">{names.main}{names.branch && <span className="ml-1.5 text-[13px] font-medium text-ink2">{names.branch}</span>}</span>
+          {names.other && <span lang={names.otherLang} className="block truncate text-[13px] leading-snug text-ink2">{names.other}</span>}
           <span className="tnum mt-0.5 flex flex-wrap gap-x-2.5 text-[13px] text-ink2">
             <span>{t(placeType(p))}</span>
             <span>{t('straightShort', { d: formatDistance(distance) })}</span>

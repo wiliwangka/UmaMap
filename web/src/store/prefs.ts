@@ -9,9 +9,21 @@ export const CURRENCIES: readonly Currency[] = ['TWD', 'CAD']
 /** What 100 yen buys. Only the visitor sets these; there is no built-in rate. */
 export type Rates = Partial<Record<Currency, number>>
 
-interface Prefs { lang: Lang; theme: Theme; rates: Rates }
+/** `lang` is null until the visitor chooses one. Until then their browser decides. */
+interface Prefs { lang: Lang | null; theme: Theme; rates: Rates }
 const KEY = 'umamap.prefs'
-const defaults: Prefs = { lang: 'zh-Hant', theme: 'system', rates: {} }
+const defaults: Prefs = { lang: null, theme: 'system', rates: {} }
+
+/** The first of the visitor's languages that we have, in their order. */
+export function pickLang(wanted: readonly string[]): Lang {
+  for (const tag of wanted) {
+    const base = tag.toLowerCase().split('-')[0]
+    if (base === 'zh') return 'zh-Hant'
+    if (base === 'ja' || base === 'en') return base
+  }
+  return 'en'
+}
+const browserLang = pickLang(navigator.languages)
 
 export function parsePrefs(raw: string | null): Prefs {
   try {
@@ -59,6 +71,6 @@ export const usePrefs = create<PrefsState>((set, get) => ({
 
 const translators: Record<Lang, T> = { 'zh-Hant': translator('zh-Hant'), en: translator('en'), ja: translator('ja') }
 export function useT(): { t: T; lang: Lang } {
-  const lang = usePrefs((s) => s.lang)
+  const lang = usePrefs((s) => s.lang) ?? browserLang
   return { t: translators[lang], lang }
 }

@@ -1,0 +1,118 @@
+import type { Reel } from '../data'
+import { formatDate, languageName, placeName, reelPlatform, type Key } from '../i18n'
+import { videoSearchUrl } from '../lib/url'
+import { useApp } from '../store/app'
+import { useT } from '../store/prefs'
+import type { AreaVideo, Branch, ReelPlatform } from '../types'
+import { Block, Out } from './Block'
+import { Icon } from './Icon'
+
+const NONE: Reel[] = []
+const useReels = (branch: Branch) => useApp((s) => s.ix?.recommenders.get(branch.id)?.reels) ?? NONE
+
+/** How many reels a list entry links to: as many as fit on one line of a 360 px phone. "YouTube Shorts" is long and leaves less room. */
+function listed(reels: Reel[]): number {
+  const long = reels.slice(0, 3).filter((r) => r.post.platform === 'youtube').length
+  return long > 1 || (long === 1 && reels.length > 3) ? 2 : 3
+}
+
+/** Goes beside the entry's button, never inside it: each link opens the reel, not the place. */
+export function ReelLinks({ branch }: { branch: Branch }) {
+  const { t, lang } = useT()
+  const reels = useReels(branch)
+  const shown = reels.slice(0, listed(reels))
+  const more = reels.length - shown.length
+  return (
+    <ul aria-label={t('sources')} className="flex flex-wrap gap-x-2 pr-4 pb-1.5 pl-[47px] desk:pr-5 desk:pl-[51px]">
+      {shown.map(({ post, creator }) => {
+        const p = reelPlatform(post.platform, t)
+        const by = creator.name || t('creatorUnnamed', { p: t(`plat_${post.platform}`) })
+        return (
+          <li key={post.id} className="max-w-[180px] flex-auto">
+            <Out href={post.url}
+              className="group/reel flex min-h-11 items-center gap-[5px] text-[12px] leading-[1.3] -outline-offset-2!">
+              <Icon name={post.platform} size={18} />
+              <span className="min-w-0 flex-1">
+                <span className="block font-['Helvetica_Neue',system-ui,sans-serif] text-[11px] font-bold whitespace-nowrap">{p}</span>{' '}
+                {/* The platform name alone sets the width, and the creator uses what there is. */}
+                <span className="block w-0 min-w-full truncate text-ink2 underline decoration-line underline-offset-2 group-hover/reel:decoration-accent">{by}</span>
+              </span>
+            </Out>
+          </li>
+        )
+      })}
+      {more > 0 && (
+        <li>
+          <button type="button" aria-label={t('moreReels', { n: more, name: placeName(branch, lang).main })} onClick={() => useApp.getState().select(branch.id)}
+            className="tnum min-h-11 min-w-11 text-right text-[13px] font-bold -outline-offset-2!">+{more}</button>
+        </li>
+      )}
+    </ul>
+  )
+}
+
+interface ItemProps { platform: ReelPlatform; url: string; title: string | null; by: string | null; byUrl: string | null; language?: string | null; publishedAt?: string | null }
+function ReelItem({ platform, url, title, by, byUrl, language = null, publishedAt = null }: ItemProps) {
+  const { t, lang } = useT()
+  const p = reelPlatform(platform, t)
+  const name = by || t('creatorUnnamed', { p: t(`plat_${platform}`) })
+  const spoken = language && languageName(language, lang)
+  return (
+    <li className="flex gap-3">
+      <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-md bg-ink text-paper"><Icon name={platform} size={20} /></span>
+      <div className="min-w-0 flex-1">
+        <p className="font-bold break-words">{byUrl ? <Out href={byUrl} className="link -my-[11px] inline-block max-w-full min-w-11 py-[11px]">{name}</Out> : name}</p>
+        <p className="flex flex-wrap gap-x-2.5 text-[13px] text-ink2">
+          <span data-testid="platform" className="font-semibold text-ink">{p}</span>
+          {spoken && <span>{t('reelLanguage', { l: spoken })}</span>}
+          {publishedAt && <span>{t('publishedOn', { d: formatDate(publishedAt, lang) })}</span>}
+        </p>
+        {/* An empty lang says that the language is not known. */}
+        {title && <p lang={language ?? ''} className="mt-0.5 line-clamp-3 text-[14px] break-words">{title}</p>}
+        <Out href={url} className="btn btn-main mt-1.5">{t('watchOn', { p })}<Icon name="external" size={16} /></Out>
+      </div>
+    </li>
+  )
+}
+
+export function Reels({ branch }: { branch: Branch }) {
+  const { t } = useT()
+  return (
+    <Block title={t('sources')}>
+      <ul className="space-y-4">
+        {useReels(branch).map(({ post, creator }) => (
+          <ReelItem key={post.id} platform={post.platform} url={post.url} title={post.title} language={post.language} publishedAt={post.publishedAt} by={creator.name} byUrl={creator.url} />
+        ))}
+      </ul>
+    </Block>
+  )
+}
+
+/** Reels from the area file. They show that somebody covered the place, and nothing more. */
+export function AreaReels({ title, videos }: { title: Key; videos: AreaVideo[] }) {
+  const { t } = useT()
+  if (videos.length === 0) return null
+  return (
+    <Block title={t(title)} note={t('placeVideosNote')}>
+      <ul className="space-y-4">
+        {videos.map((v) => <ReelItem key={v.url} platform={v.platform} url={v.url} title={v.title} by={v.creator} byUrl={v.creatorUrl} />)}
+      </ul>
+    </Block>
+  )
+}
+
+/** Searches on the platforms. Nothing is contacted before a link is opened. */
+export function FindReels({ query }: { query: string }) {
+  const { t } = useT()
+  // The words are Japanese in every language, so they are marked as such.
+  const [before, after] = t('findVideosNote').split('{q}')
+  return (
+    <Block title={t('findVideos')} note={<>{before}<span lang="ja">{query}</span>{after}</>}>
+      <ul className="grid grid-cols-2 gap-2">
+        {(['tiktok', 'instagram', 'youtube', 'facebook'] as const).map((p) => (
+          <li key={p}><Out href={videoSearchUrl(p, query)} className="btn w-full px-2!" label={t('findOn', { p: t(`plat_${p}`) })}><Icon name={p} size={18} />{t(`plat_${p}`)}</Out></li>
+        ))}
+      </ul>
+    </Block>
+  )
+}

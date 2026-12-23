@@ -108,7 +108,7 @@ test('a place page shows known facts, says it is unchecked and offers no ranking
   for (const text of ['樣品酒場 0號', '上野店', '居酒屋', '離上野站直線 10 m', '24 小時營業', '東京都試験区上野1-1']) await expect(detail.getByText(text, { exact: true })).toBeVisible()
   await expect(detail.getByText('地圖資料日期 2026年12月22日', { exact: false })).toHaveCount(2)
   await expect(detail.getByText('為什麼推薦')).toHaveCount(0)
-  await expect(detail.getByText('推薦來源')).toHaveCount(0)
+  await expect(detail.getByText('推薦這家店的短影音')).toHaveCount(0)
   await expect(detail.getByText('查證', { exact: true })).toHaveCount(0)
   await expect(page.locator('button[aria-label^="收藏「見本"]')).toHaveCount(0)
   for (const [name, href] of [
@@ -131,25 +131,25 @@ test('a place page shows known facts, says it is unchecked and offers no ranking
   for (const fact of ['地址', '營業時間', '官方網站']) await expect(detail.locator('dt', { hasText: fact }).locator('xpath=following-sibling::dd').first()).toHaveText('未知')
 })
 
-test('videos found for a place are links, with no claim beyond them', async ({ page }) => {
+test('reels found for a place are links, with no claim beyond them', async ({ page }) => {
   await openArea(page, { path: '/?area=ueno&p=fixture-osm-1' })
   const detail = page.getByRole('article')
   await expect(detail.getByRole('heading', { level: 2 })).toHaveText('見本酒場 1番')
-  await expect(detail.getByRole('note')).toContainText('除了下方列出的影片')
+  await expect(detail.getByRole('note')).toContainText('除了下方列出的短影音')
   await expect(detail.getByRole('link', { name: '在 TikTok 觀看' })).toHaveAttribute('href', 'https://www.tiktok.com/@fixture/video/1234567890123456789')
   await expect(detail.getByRole('link', { name: '在 Instagram 觀看' })).toHaveAttribute('href', 'https://www.instagram.com/reel/AAAAAAAAAAA/')
   await expect(detail.getByText('Instagram 創作者')).toBeVisible()
   await page.getByRole('button', { name: '返回清單' }).click()
-  await expect(place(page, 1)).toContainText('2 部影片')
+  await expect(place(page, 1)).toContainText('2 則短影音')
 })
 
-test('video searches are built from the name, open safely and contact nobody before a tap', async ({ page, context }) => {
+test('reel searches are built from the name, open safely and contact nobody before a tap', async ({ page, context }) => {
   const { hosts } = await openArea(page, { path: '/?area=ueno&p=fixture-osm-40' })
   const check = async (query: string) => {
     const q = encodeURIComponent(query)
     for (const [name, href] of [
       ['搜尋 TikTok', `https://www.tiktok.com/search?q=${q}`], ['搜尋 Instagram', `https://www.instagram.com/explore/search/keyword/?q=${q}`],
-      ['搜尋 YouTube', `https://www.youtube.com/results?search_query=${q}`], ['搜尋 Facebook', `https://www.facebook.com/search/videos/?q=${q}`],
+      ['搜尋 YouTube', `https://www.youtube.com/results?search_query=${q}%20shorts`], ['搜尋 Facebook', `https://www.facebook.com/search/videos/?q=${q}`],
     ] as const) {
       const link = page.getByRole('article').getByRole('link', { name, exact: true })
       await expect(link).toHaveAttribute('href', href)
@@ -285,6 +285,28 @@ test('the switch says that the list may be incomplete', async ({ page }) => {
   await expect(page.locator('label', { has: theSwitch(page) })).not.toContainText('所有')
 })
 
+test('switching off with one of its places open keeps focus on the switch', async ({ page }) => {
+  test.skip(isPhone(page), 'on phones an open place covers the switch')
+  await openArea(page, { count: 8 })
+  await switchOn(page)
+  await page.locator('[data-place="fixture-osm-1"]').click()
+  await expect(page.getByRole('article').getByRole('heading', { level: 2 })).toBeFocused()
+  await theSwitch(page).click()
+  await expect(page.getByRole('article')).toHaveCount(0)
+  await expect(theSwitch(page)).toBeFocused()
+  // With the keyboard too, and closing in the usual way still leads back to the row.
+  await page.keyboard.press('Space')
+  await page.locator('[data-place="fixture-osm-1"]').click()
+  await theSwitch(page).focus()
+  await page.keyboard.press('Space')
+  await expect(page.getByRole('article')).toHaveCount(0)
+  await expect(theSwitch(page)).toBeFocused()
+  await page.keyboard.press('Space')
+  await page.locator('[data-place="fixture-osm-1"]').click()
+  await page.getByRole('button', { name: '返回清單' }).click()
+  await expect(page.locator('[data-place="fixture-osm-1"]')).toBeFocused()
+})
+
 test('switching off takes away a category that only the other places have', async ({ page }) => {
   await openArea(page, { count: 80 })
   await switchOn(page)
@@ -321,17 +343,17 @@ test('showing more by keyboard continues at the first new row', async ({ page })
   await expect(others(page).getByRole('button', { name: /^再顯示/ })).toHaveCount(0)
 })
 
-test('videos filed under a recommended place are shown there as extras', async ({ page }) => {
+test('reels filed under a recommended place are shown there as extras', async ({ page }) => {
   const video = { platform: 'tiktok', url: 'https://www.tiktok.com/@fixture/video/1234567890123456789', title: null, creator: null, creatorUrl: null, checkedAt: '2026-12-20' }
   const raw = areaFixture(10)
-  // Two entries for the same place. One video is already a source, one is listed twice, and one is not where it says.
+  // Two entries for the same place. One reel is already there, one is listed twice, and one is not where it says.
   Object.assign(raw.places[2] ?? {}, { videos: [video, { ...video, platform: 'youtube', url: 'https://youtu.be/AAAAAAAAAAA?si=x' }] })
   Object.assign(raw.places[5] ?? {}, {
     branchId: 'fixture-branch-0',
     videos: [{ ...video, url: 'https://m.tiktok.com/@fixture/video/1234567890123456789?lang=ja' }, { ...video, platform: 'instagram', url: 'https://www.instagram.com/reel/AAAAAAAAAAA/' }, { ...video, platform: 'instagram', url: 'https://example.com/reel/BBBBBBBBBBB/' }],
   })
   await openArea(page, { path: '/?r=fixture-branch-0', answer: (r) => r.fulfill({ json: raw }) })
-  const extras = page.getByRole('article').locator('section', { has: page.getByRole('heading', { name: '額外影片（不計入推薦）' }) })
+  const extras = page.getByRole('article').locator('section', { has: page.getByRole('heading', { name: '其他短影音（不計入推薦）' }) })
   await expect(page.getByRole('article')).toBeVisible()
   await expect(extras).toHaveCount(0)
   await page.getByRole('button', { name: '返回清單' }).click()
@@ -358,7 +380,7 @@ test('a shared address opens the place, or explains that it is gone', async ({ p
 
 for (const [lang, on, incomplete, note, kind] of [
   ['en', 'Show other food places near Ueno Station', 'may be incomplete', 'No creator in our data recommends it.', 'Izakaya'],
-  ['ja', '上野駅周辺のその他のお店を表示', '一部載っていない', '当サイトでは確認していません', '居酒屋'],
+  ['ja', '上野駅周辺のその他のお店を表示', '載っていないお店もあり', '当サイトで確認した情報ではありません', '居酒屋'],
 ] as const) {
   test(`reads well in ${lang}`, async ({ page }) => {
     await page.addInitScript((l) => localStorage.setItem('umamap.prefs', JSON.stringify({ lang: l })), lang)

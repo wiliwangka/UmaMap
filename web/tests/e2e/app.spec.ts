@@ -1,7 +1,17 @@
 import AxeBuilder from '@axe-core/playwright'
 import type { Page } from '@playwright/test'
-import { fixture, sourcesFixture } from '../fixtures/dataset'
+import { readFileSync } from 'node:fs'
+import { fixture } from '../fixtures/dataset'
 import { blank, expect, isPhone, mapReady, open, rows, test } from './helpers'
+
+/** What the device has stored. Storing takes a moment longer than showing, so poll this before a reload. */
+const storedKeys = (page: Page, store: 'places' | 'lists') => page.evaluate((name) => new Promise((done) => {
+  const db = indexedDB.open('umamap')
+  db.onsuccess = () => {
+    const all = db.result.transaction(name).objectStore(name).getAllKeys()
+    all.onsuccess = () => { db.result.close(); done(all.result) }
+  }
+}), store)
 
 /** Lets a test hold back animation frames, on which MapLibre finishes loading a style. */
 const holdFrames = (page: Page) => page.addInitScript(() => {
@@ -31,10 +41,32 @@ test('selects from the list, shares by link and returns with Back', async ({ pag
   await expect(detail.getByText('不代表食物好壞', { exact: false })).toBeVisible()
   await expect(detail.getByText('直線距離 120 m')).toBeVisible()
   await expect(detail.getByText('24 小時營業')).toBeVisible()
+  // The date is that of the map data. Nobody checked the hours.
+  await expect(detail.getByText(/^來源：OpenStreetMap，地圖資料日期 /)).toBeVisible()
   await expect(detail.getByRole('link', { name: 'Google 地圖' })).toHaveAttribute('href', /travelmode=walking/)
   await expect(detail.getByRole('link', { name: 'Apple 地圖' })).toHaveAttribute('href', /dirflg=w/)
   await page.goBack()
   await expect(detail).toHaveCount(0)
+})
+
+test('Back puts focus on the row, also after a tap on the text of the place', async ({ page }) => {
+  await open(page)
+  await page.getByText('試験食堂 1号').click()
+  await expect(page.getByRole('article')).toBeVisible()
+  await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+  await page.evaluate(() => document.getElementById('places')?.focus())
+  await page.goBack()
+  await expect(page.locator('#places [data-branch="fixture-branch-1"]')).toBeFocused()
+})
+
+test('a reel without a date is not called recent', async ({ page }) => {
+  await open(page, '/?r=fixture-branch-0', {
+    ...fixture,
+    posts: fixture.posts.map((x) => ({ ...x, publishedAt: null })),
+    branches: fixture.branches.map((b) => ({ ...b, ranking: { ...b.ranking, reasons: [{ code: 'recent', value: 3 }] } })),
+  })
+  await expect(page.getByRole('article')).toContainText('不代表食物好壞')
+  await expect(page.getByRole('article')).not.toContainText(/近期|最近(?!車站)/)
 })
 
 test('opens a shared link and finds that pin on the map', async ({ page }) => {
@@ -117,131 +149,107 @@ test('saves places with notes and lists that survive a reload, then exports and 
   await expect(page.getByText('靠窗的位子')).toBeVisible()
 })
 
-test.describe('links to the original posts', () => {
-  const sourceList = (page: Page) => page.getByRole('article').locator('section').filter({ has: page.locator('h3', { hasText: /推薦來源|Who recommended it|紹介元/ }) }).getByRole('listitem')
-  const expected = [
-    ['TikTok', 'https://www.tiktok.com/@fixture/video/1234567890123456789?lang=ja', { 'zh-Hant': '在 TikTok 觀看', en: 'Watch on TikTok', ja: 'TikTokで見る' }],
-    ['a TikTok short link', 'https://vm.tiktok.com/ZMfixture/', { 'zh-Hant': '在 TikTok 觀看', en: 'Watch on TikTok', ja: 'TikTokで見る' }],
-    ['an Instagram reel', 'https://www.instagram.com/fixture/reel/AAAAAAAAAAA/?igsh=x', { 'zh-Hant': '在 Instagram 觀看', en: 'Watch on Instagram', ja: 'Instagramで見る' }],
-    ['an Instagram post', 'https://www.instagram.com/p/BBBBBBBBBBB/', { 'zh-Hant': '在 Instagram 開啟', en: 'Open on Instagram', ja: 'Instagramで開く' }],
-    ['YouTube Shorts', 'https://www.youtube.com/shorts/CCCCCCCCCCC', { 'zh-Hant': '在 YouTube 觀看', en: 'Watch on YouTube', ja: 'YouTubeで見る' }],
-    ['YouTube with a time', 'https://www.youtube.com/watch?v=AAAAAAAAAAA&t=95', { 'zh-Hant': '在 YouTube 從 1:35 開始看', en: 'Watch on YouTube from 1:35', ja: 'YouTubeで1:35から見る' }],
-    ['a blog', 'https://example.com/post', { 'zh-Hant': '開啟原文', en: 'Open original', ja: '元の投稿を開く' }],
-  ] as const
+test('a saved place that has left the data keeps its note and lists, which can still be edited, exported and restored', async ({ page }) => {
+  await open(page)
+  await page.getByRole('button', { name: '收藏「試験食堂 0号」', exact: true }).click()
+  await page.getByRole('button', { name: '收藏「試験食堂 1号」', exact: true }).click()
+  await page.getByRole('tab', { name: '收藏 2' }).click()
+  // The next visit gets data without the first place.
+  await page.unroute('**/data/umamap.json*')
+  await open(page, '/', { ...fixture, branches: fixture.branches.slice(1) })
+  await page.getByRole('tab', { name: '收藏 2' }).click()
+  const row = page.locator('[data-missing="fixture-branch-0"]')
+  await expect(page.locator('[data-missing]')).toHaveCount(1)
+  await expect(row).toContainText('試験食堂 0号已不在目前的資料中')
 
-  for (const lang of ['zh-Hant', 'en', 'ja'] as const) {
-    test(`name the platform and open safely in ${lang}`, async ({ page }) => {
-      const hosts = new Set<string>()
-      page.on('request', (r) => {
-        const { protocol, hostname } = new URL(r.url())
-        if (protocol.startsWith('http')) hosts.add(hostname)
-      })
-      await page.addInitScript((l) => localStorage.setItem('umamap.prefs', JSON.stringify({ lang: l })), lang)
-      await open(page, '/?r=fixture-branch-0', sourcesFixture)
-      await mapReady(page)
-      const items = sourceList(page)
-      await expect(items).toHaveCount(expected.length)
-      for (const [i, [what, href, names]] of expected.entries()) {
-        const button = items.nth(i).locator('a.btn')
-        await expect(button, what).toHaveCount(1)
-        await expect(button, what).toHaveAccessibleName(names[lang])
-        await expect(button, what).toHaveAttribute('href', href)
-        await expect(button, what).toHaveAttribute('target', '_blank')
-        await expect(button, what).toHaveAttribute('rel', 'noopener noreferrer')
-        await expect(items.nth(i).getByRole('button'), what).toHaveCount(0)
-      }
-      await page.waitForTimeout(500)
-      await expect(page.locator('iframe, video, embed, object')).toHaveCount(0)
-      expect([...hosts].sort()).toEqual(['localhost', 'tiles.openfreemap.org'])
-    })
-  }
+  const edit = row.getByRole('button', { name: '編輯筆記與清單' })
+  await edit.click()
+  await expect(edit).toHaveAttribute('aria-expanded', 'true')
+  await row.getByLabel('筆記').fill('靠窗的位子')
+  await row.getByRole('button', { name: '新增清單' }).click()
+  await row.getByLabel('清單名稱').fill('第一天')
+  await row.getByRole('button', { name: '建立' }).click()
+  await expect(row.getByRole('button', { name: '第一天' })).toHaveAttribute('aria-pressed', 'true')
+  await edit.click()
 
-  test('open the post in a new tab and leave the map where it was', async ({ page, context }) => {
-    await context.route(/tiktok/, (r) => r.fulfill({ contentType: 'text/html', body: 'stub' }))
-    await open(page, '/?r=fixture-branch-0', sourcesFixture)
-    const tab = context.waitForEvent('page')
-    await sourceList(page).nth(1).getByRole('link', { name: '在 TikTok 觀看' }).click()
-    await expect(await tab).toHaveURL('https://vm.tiktok.com/ZMfixture/')
-    await expect(page).toHaveURL(/\?r=fixture-branch-0$/)
-    await expect(page.getByRole('article')).toBeVisible()
+  // An edit that takes it out of the shown list does not take it away from under the finger.
+  await page.getByRole('radio', { name: '還沒去' }).click()
+  await edit.click()
+  await row.getByRole('button', { name: '標記為去過' }).click()
+  await expect(row.getByRole('button', { name: '去過了' })).toBeVisible()
+  await edit.click()
+  await expect(row).toHaveCount(0)
+  await page.getByRole('radio', { name: '第一天' }).click()
+  await expect(page.locator('#places [data-branch]')).toHaveCount(0)
+  await expect(row).toBeVisible()
+
+  // A new list starts empty, even while a place is being edited.
+  await edit.click()
+  await page.getByRole('button', { name: '新增清單' }).first().click()
+  await page.getByLabel('清單名稱').fill('第二天')
+  await page.getByRole('button', { name: '建立' }).click()
+  await expect(page.getByRole('radio', { name: '第二天' })).toBeChecked()
+  await expect(row).toHaveCount(0)
+  await expect.poll(() => storedKeys(page, 'lists')).toHaveLength(2)
+
+  await page.reload()
+  await page.getByRole('tab', { name: '收藏 2' }).click()
+  const whole = '試験食堂 0号已不在目前的資料中去過了、第一天靠窗的位子編輯筆記與清單試験食堂 0号'
+  await expect(row).toHaveText(whole)
+  const { violations } = await new AxeBuilder({ page }).include('#places').analyze()
+  expect(violations).toEqual([])
+
+  const download = page.waitForEvent('download')
+  await page.getByRole('button', { name: '匯出收藏' }).click()
+  const file = JSON.parse(readFileSync(await (await download).path(), 'utf8')) as { places: Record<string, unknown>[]; lists: { id: string; name: string }[] }
+  expect(file.lists.map((l) => l.name)).toEqual(['第一天', '第二天'])
+  expect(file.places.find((p) => p.branchId === 'fixture-branch-0')).toMatchObject({ name: '試験食堂 0号', note: '靠窗的位子', visited: true, lists: [file.lists[0]?.id] })
+
+  await row.getByRole('button', { name: '取消收藏「試験食堂 0号」' }).click()
+  await expect(row).toHaveCount(0)
+  await page.getByRole('button', { name: '復原' }).click()
+  await expect(row).toHaveText(whole)
+  await expect.poll(() => storedKeys(page, 'places')).toEqual(['fixture-branch-0', 'fixture-branch-1'])
+  await page.reload()
+  await page.getByRole('tab', { name: '收藏 2' }).click()
+  await expect(row).toHaveText(whole)
+})
+
+test('the reasons are counted from the reels that are shown', async ({ page }) => {
+  const reasons = [{ code: 'creators', value: 9 }, { code: 'platforms', value: 9 }, { code: 'recent', value: 9 }, { code: 'verified', value: null }]
+  const on = (daysAgo: number) => new Date(Date.now() - daysAgo * 86_400_000).toISOString()
+  const data = (publishedAt: string, status: string) => ({
+    ...fixture, posts: fixture.posts.map((p) => ({ ...p, publishedAt })),
+    branches: fixture.branches.map((b) => ({ ...b, verification: { ...b.verification, status }, ranking: { score: 0.5, reasons } })),
   })
-
-  test('never come from an address that is not http(s)', async ({ page }) => {
-    const bad = { 'fixture-post-tt': 'javascript:alert(1)//https://www.tiktok.com/', 'fixture-post-reel': 'data:text/html,x', 'fixture-post-short': 'not a link' } as Record<string, string>
-    await open(page, '/?r=fixture-branch-0', {
-      ...sourcesFixture,
-      creators: sourcesFixture.creators.map((c) => (c.id === 'fixture-creator-tiktok' ? { ...c, url: 'javascript:alert(2)' } : c)),
-      posts: sourcesFixture.posts.map((p) => ({ ...p, url: bad[p.id] ?? p.url })),
-    })
-    await expect(sourceList(page)).toHaveCount(expected.length - 3)
-    await expect(sourceList(page).first().getByText('Fixture Creator T')).toBeVisible()
-    await expect(sourceList(page).first().getByRole('link')).toHaveCount(1)
-    const schemes = await page.locator('article a').evaluateAll((all) => all.map((a) => (a as HTMLAnchorElement).protocol))
-    expect(schemes.filter((s) => s !== 'https:' && s !== 'http:')).toEqual([])
-  })
-
-  test('say which are videos and invent no title', async ({ page }) => {
-    await open(page, '/?r=fixture-branch-0', sourcesFixture)
-    const items = sourceList(page)
-    for (const [i, label, title] of [[0, 'TikTok（影片）', 'TikTok 影片'], [2, 'Instagram（影片）', 'Instagram 影片'], [3, 'Instagram', 'Instagram 貼文'], [5, 'YouTube（影片）', 'Fixture video'], [6, '部落格', '（標題未知）']] as const) {
-      await expect(items.nth(i).getByTestId('platform')).toHaveText(label)
-      await expect(items.nth(i).getByText(title, { exact: true })).toBeVisible()
-    }
-    const { violations } = await new AxeBuilder({ page }).include('article').analyze()
-    expect(violations).toEqual([])
-  })
-
-  test('fit the panel without sideways scrolling', async ({ page }) => {
-    const sizes = isPhone(page) ? [{ width: 375, height: 667 }, { width: 320, height: 568 }] : [{ width: 1440, height: 900 }]
-    for (const lang of ['zh-Hant', 'en', 'ja']) {
-      await page.addInitScript((l) => localStorage.setItem('umamap.prefs', JSON.stringify({ lang: l })), lang)
-      for (const size of sizes) {
-        await page.setViewportSize(size)
-        await open(page, '/?r=fixture-branch-0', sourcesFixture)
-        await expect(page.locator('html')).toHaveAttribute('lang', lang)
-        await expect(sourceList(page)).toHaveCount(expected.length)
-        const panel = page.locator('[data-scroller]').filter({ has: page.getByRole('article') })
-        const { left, right } = await panel.evaluate((el) => el.getBoundingClientRect())
-        expect(await panel.evaluate((el) => el.scrollWidth - el.clientWidth)).toBe(0)
-        for (const box of await sourceList(page).locator('a.btn').evaluateAll((all) => all.map((a) => a.getBoundingClientRect().toJSON() as DOMRect))) {
-          expect(box.left).toBeGreaterThanOrEqual(left)
-          expect(box.right).toBeLessThanOrEqual(right)
-          expect(box.height).toBeGreaterThanOrEqual(44)
-        }
-        // Text meant for screen readers must not stretch the page behind the panel.
-        expect(await page.evaluate(() => [document.documentElement.scrollWidth - innerWidth, document.documentElement.scrollHeight - innerHeight])).toEqual([0, 0])
-      }
-    }
-  })
-
-  test('mark places that have a video in the list', async ({ page }) => {
-    const [, blog] = fixture.posts
-    await open(page, '/', { ...fixture, branches: fixture.branches.map((b, i) => (i === 2 && blog ? { ...b, mentions: [{ postId: blog.id, timestampSeconds: null }] } : b)) })
-    const row = (id: number) => page.locator(`#places [data-branch="fixture-branch-${id}"]`)
-    await expect(row(0)).toContainText('有影片')
-    await expect(row(2)).toBeAttached()
-    await expect(row(2)).not.toContainText('有影片')
-  })
+  const shown = page.getByRole('article').locator('section', { hasText: '為什麼推薦' }).getByRole('listitem')
+  await open(page, '/?r=fixture-branch-0', data(on(0), 'two_sources'))
+  await expect(shown).toHaveText(['2 位不同的創作者推薦', '出現在 2 個平台', '最近一次推薦就在今天', '地址已與 OpenStreetMap 比對'])
+  await expect(page.getByRole('article')).toContainText('地址 150 公尺內，OpenStreetMap 上有名稱相近的店家。我們沒有到現場確認。地圖資料日期 2026年12月20日')
+  await page.unroute('**/data/umamap.json*')
+  await open(page, '/?r=fixture-branch-1', data(on(3), 'human_reviewed'))
+  await expect(shown).toHaveText(['目前只有一位創作者推薦', '最近一次推薦在 3 天前', '由人工依現有資料核准'])
+  await expect(page.getByRole('article')).toContainText('由人工依現有資料核准2026年12月20日 確認')
 })
 
 test('the privacy text says who is contacted and when', async ({ page }) => {
   await open(page)
   await page.getByRole('button', { name: '選單' }).click()
   await page.getByRole('button', { name: '關於 UmaMap' }).click()
-  await expect(page.getByRole('dialog')).toContainText('這個 App 不會連線到影片平台')
+  await expect(page.getByRole('dialog')).toContainText('這個 App 不會連線到短影音平台')
 })
 
 test('switches language and theme and remembers both', async ({ page }) => {
   await open(page)
-  await page.getByRole('button', { name: '選單' }).click()
-  await page.getByRole('radio', { name: 'English' }).click()
+  await page.getByRole('combobox', { name: '語言（Language）' }).selectOption('English')
+  await page.getByRole('button', { name: 'Menu' }).click()
   await page.getByRole('radio', { name: 'Dark' }).click()
   await page.getByLabel('100 yen in TWD').fill('20')
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('lang', 'en')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
-  await page.getByText('試験食堂 0号').click()
-  await expect(page.getByRole('article').getByText('Fixture Diner 0')).toBeVisible()
+  await page.getByText('Fixture Diner 0').click()
+  await expect(page.getByRole('article').getByText('試験食堂 0号 試験店', { exact: true }).first()).toBeVisible()
   await expect(page.getByText(/about TWD\s?180/)).toBeVisible()
 })
 
@@ -335,8 +343,9 @@ test('falls back to plain labels when YouTube names are blank', async ({ page })
   const [post, ...posts] = fixture.posts
   await open(page, '/?r=fixture-branch-1', { ...fixture, creators: [{ ...first, name: '' }, ...others], posts: [{ ...post, title: null }, ...posts] })
   const detail = page.getByRole('article')
-  await expect(detail.getByText('YouTube 影片', { exact: true })).toBeVisible()
   await expect(detail.getByText('YouTube 創作者', { exact: true })).toBeVisible()
+  await expect(detail.getByRole('link', { name: '在 YouTube Shorts 觀看' })).toBeVisible()
+  await expect(detail).not.toContainText(/undefined|null/)
 })
 
 test('says how many places the audience filter cannot judge', async ({ page }) => {
@@ -347,7 +356,7 @@ test('says how many places the audience filter cannot judge', async ({ page }) =
 })
 
 test.describe('a shared link to a place we do not have', () => {
-  for (const [lang, text] of [['zh-Hant', '找不到連結中的餐廳'], ['en', 'The place in this link'], ['ja', 'リンク先の店']] as const) {
+  for (const [lang, text] of [['zh-Hant', '找不到連結中的餐廳'], ['en', 'The place in this link'], ['ja', 'リンク先のお店']] as const) {
     test(`is explained in ${lang}`, async ({ page }) => {
       await page.addInitScript((l) => localStorage.setItem('umamap.prefs', JSON.stringify({ lang: l })), lang)
       await open(page, '/?r=fixture-gone')
@@ -522,21 +531,18 @@ test.describe('when things fail', () => {
     await page.reload()
     await expect(page.getByText('底圖載入失敗', { exact: false })).toBeVisible()
     await mapReady(page)
-    await page.getByRole('button', { name: '選單' }).click()
-    await expect(page.getByRole('dialog')).toBeVisible()
     down = false
     // MapLibre finishes a new style on the next frame. Holding frames keeps it half loaded.
     const answered = page.waitForResponse('https://tiles.openfreemap.org/**')
     await page.evaluate(() => { (window as unknown as { hold: boolean }).hold = true; window.dispatchEvent(new Event('online')) })
     await answered
     await page.waitForTimeout(200)
-    await page.evaluate(() => [...document.querySelectorAll<HTMLElement>('dialog label, dialog button')].find((el) => el.textContent?.trim() === 'English')?.click())
+    await page.getByRole('combobox', { name: '語言（Language）' }).selectOption('English')
     await page.waitForTimeout(200)
     await page.evaluate(() => (window as unknown as { release: () => void }).release())
     await expect(page.locator('html')).toHaveAttribute('lang', 'en')
-    await page.keyboard.press('Escape')
     await expect(page.getByTestId('map')).toBeVisible()
-    await expect(page.getByText('base map', { exact: false })).toHaveCount(0)
+    await expect(page.getByText('background map', { exact: false })).toHaveCount(0)
     await mapReady(page)
   })
   test('storage is blocked: notes are not claimed to be saved', async ({ page }) => {

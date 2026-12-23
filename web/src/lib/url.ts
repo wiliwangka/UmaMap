@@ -1,4 +1,4 @@
-import type { Platform } from '../types'
+import type { Platform, ReelPlatform } from '../types'
 
 /** Dataset URLs are untrusted input: only http(s) survives. */
 export function safeUrl(value: unknown): string | null {
@@ -18,64 +18,51 @@ export function siteUrl(value: unknown, sites: string[]): string | null {
   return host && sites.some((s) => host === s || host.endsWith(`.${s}`)) ? url : null
 }
 
-/** Where the posts of each named platform live. The others are sites of all kinds. */
-const PLATFORM_SITES: Partial<Record<Platform, string[]>> = {
-  youtube: ['youtube.com', 'youtu.be'], instagram: ['instagram.com'], tiktok: ['tiktok.com'], facebook: ['facebook.com', 'fb.com', 'fb.watch'],
-  threads: ['threads.com', 'threads.net'], xiaohongshu: ['xiaohongshu.com', 'xhslink.com'],
+const CREATOR_SITES: Partial<Record<Platform, string[]>> = {
+  youtube: ['youtube.com'], instagram: ['instagram.com'], tiktok: ['tiktok.com'], facebook: ['facebook.com', 'fb.com'],
 }
-export function platformUrl(platform: Platform, value: unknown): string | null {
-  const sites = PLATFORM_SITES[platform]
-  return sites ? siteUrl(value, sites) : safeUrl(value)
+/** A creator's page on their platform. Null when the link leads anywhere else. */
+export const creatorUrl = (platform: Platform, value: unknown) => siteUrl(value, CREATOR_SITES[platform] ?? [])
+
+/** The rules of `pipeline/src/umamap/reels.py`: site, path, and the one form in which the link is used, without tracking codes. */
+const REELS: [ReelPlatform, RegExp, (id: string) => string][] = [
+  ['tiktok', /^\/(@[\w.-]+\/video\/\d+)\/?$/, (id) => `https://www.tiktok.com/${id.toLowerCase()}`],
+  ['youtube', /^\/(shorts\/[\w-]{11})\/?$/, (id) => `https://www.youtube.com/${id}`],
+  ['instagram', /^\/reels?\/([\w-]+)\/?$/, (id) => `https://www.instagram.com/reel/${id}/`],
+  // /share/reel/ is a short link: its code is not the one of the reel.
+  ['instagram', /^\/(?!share\/)[\w.]+\/reel\/([\w-]+)\/?$/, (id) => `https://www.instagram.com/reel/${id}/`],
+  ['facebook', /^\/(reel\/\d+)\/?$/, (id) => `https://www.facebook.com/${id}`],
+  ['facebook', /^\/(share\/r\/[\w-]+)\/?$/, (id) => `https://www.facebook.com/${id}/`],
+]
+
+/**
+ * The platform and the link of a reel. Null for everything else: long videos, photos, profiles, other sites,
+ * and short links, because those do not say where they lead.
+ */
+export function reelLink(value: unknown): { platform: ReelPlatform; url: string } | null {
+  const safe = safeUrl(value)
+  if (!safe) return null
+  const { host, username, password, pathname } = new URL(safe)
+  if (username || password) return null
+  const site = host.replace(/^www\./, '').replace(/^m\./, '')
+  for (const [platform, path, link] of REELS) {
+    const id = site === `${platform}.com` ? path.exec(pathname)?.[1] : undefined
+    if (id) return { platform, url: link(id) }
+  }
+  return null
 }
+
+/** The same for every link to one reel. A TikTok link also works with an older name of its creator. */
+export const reelKey = (url: string) => url.replace(/\/@[^/]+/, '')
 
 export const hostName = (url: string) => new URL(url).hostname.replace(/^www\./, '')
-
-const YT_ID = /^[A-Za-z0-9_-]{11}$/
-
-export function youtubeId(url: string): string | null {
-  const safe = safeUrl(url)
-  if (!safe) return null
-  const u = new URL(safe)
-  const host = u.hostname.replace(/^(www|m)\./, '')
-  let id: string | null = null
-  if (host === 'youtu.be') id = u.pathname.slice(1).split('/')[0] ?? null
-  else if (host === 'youtube.com') {
-    id = u.pathname === '/watch' ? u.searchParams.get('v') : (/^\/(?:shorts|embed|live)\/([^/]+)/.exec(u.pathname)?.[1] ?? null)
-  }
-  return id && YT_ID.test(id) ? id : null
-}
-
-/** The same for every address of one post, whatever was added when it was shared. A short link cannot be matched. */
-export function postKey(url: string): string {
-  const yt = youtubeId(url)
-  if (yt) return `youtube ${yt}`
-  const u = new URL(url)
-  const site = u.hostname.replace(/^(www|m)\./, '')
-  const path = u.pathname.replace(/\/+$/, '')
-  const id = site === 'tiktok.com' ? /\/(?:video|photo)\/(\d+)/.exec(path)?.[1] : site === 'instagram.com' ? /\/(?:p|reels?|tv)\/([\w-]+)/.exec(path)?.[1] : null
-  return id ? `${site} ${id}` : site + path + u.search
-}
-
-export function postLink(url: string, seconds: number | null): string {
-  if (seconds === null || !youtubeId(url)) return url
-  const u = new URL(url)
-  u.searchParams.set('t', String(Math.floor(seconds)))
-  return u.href
-}
-
-/** Whether a post is surely a video. An Instagram /p/ link can also be a photo, so it does not count. */
-export function isVideo(platform: Platform, url: string): boolean {
-  const path = url.replace(/[?#].*/, '')
-  if (platform === 'tiktok') return !path.includes('/photo/')
-  return platform === 'youtube' || (platform === 'instagram' && /\/reels?\//.test(path))
-}
 
 export const VIDEO_SEARCH = {
   tiktok: 'https://www.tiktok.com/search?q=',
   instagram: 'https://www.instagram.com/explore/search/keyword/?q=',
   youtube: 'https://www.youtube.com/results?search_query=',
   facebook: 'https://www.facebook.com/search/videos/?q=',
-} as const satisfies Partial<Record<Platform, string>>
+} as const satisfies Record<ReelPlatform, string>
 
 /** The name with its branch, or with the area when the branch is unknown. Nothing is said twice. */
 export function videoQuery(nameJa: string, branchJa: string | null, area: string | null): string {
@@ -84,8 +71,10 @@ export function videoQuery(nameJa: string, branchJa: string | null, area: string
 }
 
 export function videoSearchUrl(platform: keyof typeof VIDEO_SEARCH, query: string): string {
+  // YouTube is mostly long videos. The word brings its reels up.
+  const words = platform === 'youtube' ? `${query} shorts` : query
   // Half of a surrogate pair cannot be encoded and would throw.
-  return VIDEO_SEARCH[platform] + encodeURIComponent(query.replace(/\p{Surrogate}/gu, ''))
+  return VIDEO_SEARCH[platform] + encodeURIComponent(words.replace(/\p{Surrogate}/gu, ''))
 }
 
 /** The place's own page on OpenStreetMap, from an id such as `osm-n123`. */

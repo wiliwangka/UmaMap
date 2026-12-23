@@ -3,9 +3,10 @@ import { indexDataset } from '../../src/data'
 import { extraVideos, indexArea, placeCategory, validateArea } from '../../src/data/area'
 import { EMPTY_FILTERS, filterPlaces } from '../../src/lib/filters'
 import { suggest } from '../../src/lib/search'
-import { osmUrl, postKey, siteUrl, videoQuery, videoSearchUrl } from '../../src/lib/url'
+import { creatorUrl, osmUrl, reelKey, reelLink, siteUrl, videoQuery, videoSearchUrl } from '../../src/lib/url'
 import { useApp } from '../../src/store/app'
 import { areaFixture, fixture } from '../fixtures/dataset'
+import { OTHER_LINKS, REEL_LINKS } from '../fixtures/links'
 
 const allow = { allowFixtures: true }
 const ix = indexDataset(fixture)
@@ -44,29 +45,25 @@ describe('area file', () => {
     expect(at({ instagram: 'https://instagram.com.evil.example/x', facebook: 'https://evilfacebook.com/x' })).toMatchObject({ instagram: null, facebook: null })
   })
 
-  it('keeps only videos with a safe link', () => {
+  it('keeps only reels with a safe link', () => {
     const video = { platform: 'tiktok', url: 'https://www.tiktok.com/@u/video/1234567890123456789', title: null, creator: null, creatorUrl: 'javascript:alert(1)', checkedAt: '2026-12-22' }
     const place = load(withPlace({ videos: [video, { ...video, url: 'javascript:alert(1)' }, { ...video, platform: 'myspace' }, { ...video, checkedAt: 'soon' }, null] })).data.places[3]
     expect(place?.videos).toEqual([{ ...video, creatorUrl: null }])
   })
 
-  it('keeps a video but not a creator link that leads to another site', () => {
+  it('keeps a reel but not a creator link that leads to another site', () => {
     const video = { platform: 'tiktok', url: 'https://www.tiktok.com/@u/video/1', title: null, creator: null, checkedAt: '2026-12-22' }
     const { data } = load(withPlace({ videos: [{ ...video, creatorUrl: 'https://example.com/x' }, { ...video, url: 'https://www.tiktok.com/@u/video/2', creatorUrl: 'https://www.tiktok.com/@u' }] }))
     expect(data.places[3]?.videos.map((v) => v.creatorUrl)).toEqual([null, 'https://www.tiktok.com/@u'])
   })
-  it('drops a video whose link leads to another site than its platform says', () => {
-    const video = { url: '', title: null, creator: null, creatorUrl: null, checkedAt: '2026-12-22' }
-    const kept = (platform: string, url: string) => load(withPlace({ videos: [{ ...video, platform, url }] })).data.places[3]?.videos.length
-    for (const [platform, url] of [
-      ['tiktok', 'https://www.tiktok.com/@u/video/1'], ['tiktok', 'https://vm.tiktok.com/x/'], ['instagram', 'https://www.instagram.com/reel/x/'],
-      ['youtube', 'https://youtu.be/AAAAAAAAAAA'], ['youtube', 'https://m.youtube.com/watch?v=AAAAAAAAAAA'], ['facebook', 'https://fb.watch/x/'],
-      ['facebook', 'https://ja-jp.facebook.com/x/videos/1'], ['threads', 'https://www.threads.com/@u/post/x'], ['xiaohongshu', 'https://xhslink.com/x'], ['blog', 'https://example.com/post'],
-    ] as const) expect(kept(platform, url), url).toBe(1)
-    for (const [platform, url] of [
-      ['tiktok', 'https://www.instagram.com/reel/x/'], ['tiktok', 'https://tiktok.com.evil.example/@u/video/1'], ['youtube', 'https://evilyoutube.com/watch?v=AAAAAAAAAAA'],
-      ['instagram', 'https://example.com/reel/x/'], ['facebook', 'https://www.tiktok.com/@u/video/1'],
-    ] as const) expect(kept(platform, url), url).toBe(0)
+  const kept = (platform: string, url: string) =>
+    load(withPlace({ videos: [{ platform, url, title: null, creator: null, creatorUrl: null, checkedAt: '2026-12-22' }] })).data.places[3]?.videos.map((v) => [v.platform, v.url])
+  it.each(REEL_LINKS)('keeps a %s reel: %s', (platform, url, link) => {
+    expect(kept(platform, url)).toEqual([[platform, link]])
+    expect(kept('user', url)).toEqual([[platform, link]])
+  })
+  it.each(OTHER_LINKS)('drops %s: %s %s', (_what, platform, url) => {
+    expect(kept(platform, url)).toEqual([])
   })
 
   it('refuses a file that cannot be used at all', () => {
@@ -93,8 +90,8 @@ describe('recommended places in the area', () => {
     const raw = areaFixture(6)
     const video = (platform: string, url: string) => ({ platform, url, title: null, creator: null, creatorUrl: null, checkedAt: '2026-12-22' })
     // The fixture's first branch already has the YouTube video AAAAAAAAAAA as a source.
-    Object.assign(raw.places[2] ?? {}, { videos: [video('tiktok', 'https://www.tiktok.com/@u/video/1'), video('youtube', 'https://youtu.be/AAAAAAAAAAA?si=x')] })
-    Object.assign(raw.places[4] ?? {}, { branchId: 'fixture-branch-0', videos: [video('tiktok', 'https://m.tiktok.com/@u/video/1?lang=ja'), video('tiktok', 'https://www.tiktok.com/@u/video/2')] })
+    Object.assign(raw.places[2] ?? {}, { videos: [video('tiktok', 'https://www.tiktok.com/@u/video/1'), video('youtube', 'https://m.youtube.com/shorts/AAAAAAAAAAA?si=x')] })
+    Object.assign(raw.places[4] ?? {}, { branchId: 'fixture-branch-0', videos: [video('tiktok', 'https://m.tiktok.com/@renamed/video/1?lang=ja'), video('tiktok', 'https://www.tiktok.com/@u/video/2')] })
     const area = index(raw)
     const [first, second] = fixture.branches
     if (!first || !second) throw new Error('fixture')
@@ -140,8 +137,8 @@ describe('filters on the area list', () => {
     expect(out.results.every((r, i, all) => r.distance <= 500 && r.distance >= (all[i - 1]?.distance ?? 0))).toBe(true)
   })
   it('finds names in the search box only when the list is given', () => {
-    expect(suggest(ix, '樣品酒場').map((s) => s.kind)).toEqual([])
-    expect(suggest(ix, '樣品酒場', places)).toMatchObject([{ kind: 'place', place: { id: 'fixture-osm-0' } }])
+    expect(suggest(ix, '樣品酒場', 'zh-Hant').map((s) => s.kind)).toEqual([])
+    expect(suggest(ix, '樣品酒場', 'zh-Hant', places)).toMatchObject([{ kind: 'place', place: { id: 'fixture-osm-0' } }])
     expect(run({ text: 'sample bar 3' }).results.map((r) => r.place.nameEn)).toContain('Sample Bar 3')
   })
 })
@@ -161,9 +158,11 @@ describe('video searches', () => {
     } as const
     for (const [p, start] of Object.entries(urls)) {
       const url = videoSearchUrl(p as keyof typeof urls, q)
-      expect(url).toBe(start + encodeURIComponent(q))
+      // YouTube also has long videos, so only there the word for reels is added.
+      const words = p === 'youtube' ? `${q} shorts` : q
+      expect(url).toBe(start + encodeURIComponent(words))
       const u = new URL(url)
-      expect([...u.searchParams]).toEqual([[p === 'youtube' ? 'search_query' : 'q', q]])
+      expect([...u.searchParams]).toEqual([[p === 'youtube' ? 'search_query' : 'q', words]])
       expect(u.hash).toBe('')
     }
     expect(videoSearchUrl('tiktok', 'x\ud83c')).toBe('https://www.tiktok.com/search?q=x')
@@ -174,15 +173,18 @@ describe('video searches', () => {
     expect(siteUrl('https://ja-jp.facebook.com/x', ['facebook.com', 'fb.com'])).toBe('https://ja-jp.facebook.com/x')
     for (const u of ['https://notinstagram.com/x', 'https://instagram.com@evil.example/x', '@handle', 'javascript:instagram.com', null]) expect(siteUrl(u, ['instagram.com'])).toBeNull()
   })
-  it('knows one post by all its addresses', () => {
+  it('knows one reel by all its links', () => {
     for (const same of [
-      ['https://www.youtube.com/watch?v=AAAAAAAAAAA&t=3', 'https://youtu.be/AAAAAAAAAAA', 'https://m.youtube.com/shorts/AAAAAAAAAAA'],
+      ['https://www.youtube.com/shorts/AAAAAAAAAAA', 'https://m.youtube.com/shorts/AAAAAAAAAAA?si=x'],
       ['https://www.tiktok.com/@u/video/12', 'https://tiktok.com/@renamed/video/12?lang=ja'],
-      ['https://www.instagram.com/reel/AbC_-1/', 'https://www.instagram.com/u/reel/AbC_-1/?igsh=x', 'https://instagram.com/p/AbC_-1'],
-      ['https://example.com/post/', 'http://www.example.com/post'],
-    ]) expect(new Set(same.map(postKey)).size, same[0]).toBe(1)
-    const different = ['https://www.tiktok.com/@u/video/1', 'https://www.tiktok.com/@u/video/12', 'https://vm.tiktok.com/1/', 'https://www.facebook.com/watch?v=1', 'https://www.facebook.com/watch?v=2']
-    expect(new Set(different.map(postKey)).size).toBe(different.length)
+      ['https://www.instagram.com/reel/AbC_-1/', 'https://www.instagram.com/u/reel/AbC_-1/?igsh=x', 'https://instagram.com/reels/AbC_-1'],
+    ]) expect(new Set(same.map((u) => reelKey(reelLink(u)?.url ?? u))).size, same[0]).toBe(1)
+    const different = ['https://www.tiktok.com/@u/video/1', 'https://www.tiktok.com/@u/video/12', 'https://www.facebook.com/reel/1', 'https://www.facebook.com/share/r/1/', 'https://www.instagram.com/reel/abc/', 'https://www.instagram.com/reel/ABC/']
+    expect(new Set(different.map((u) => reelKey(reelLink(u)?.url ?? ''))).size).toBe(different.length)
+  })
+  it('links to a creator only on their own platform', () => {
+    expect(creatorUrl('tiktok', 'https://www.tiktok.com/@u')).toBe('https://www.tiktok.com/@u')
+    for (const [platform, url] of [['tiktok', 'https://example.com/@u'], ['youtube', 'https://www.tiktok.com/@u'], ['blog', 'https://example.com/'], ['user', 'https://example.com/']] as const) expect(creatorUrl(platform, url)).toBeNull()
   })
   it('finds the OpenStreetMap page from the id', () => {
     expect(osmUrl('osm-n123')).toBe('https://www.openstreetmap.org/node/123')

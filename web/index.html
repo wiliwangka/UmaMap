@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
-    <title>UmaMap 東京美食地圖</title>
-    <meta name="description" content="去日本，不用再做美食功課。創作者推薦的東京餐廳，直接放在地圖上。" />
+    <!-- The app sets the title, description and lang in the visitor's language before it first draws. -->
+    <title>UmaMap</title>
+    <meta name="description" content="去日本，不用再做美食功課。創作者在短影音中推薦的東京餐廳，直接放在地圖上。" />
     <meta name="theme-color" content="#F6F2E9" />
     <meta name="apple-mobile-web-app-title" content="UmaMap" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -13,7 +14,11 @@
   </head>
   <body>
     <div id="root"></div>
-    <noscript>UmaMap 需要 JavaScript 才能顯示地圖。 UmaMap needs JavaScript to show the map.</noscript>
+    <noscript>
+      <p>UmaMap 需要 JavaScript 才能顯示地圖。</p>
+      <p lang="en">UmaMap needs JavaScript to show the map.</p>
+      <p lang="ja">UmaMapの地図を表示するにはJavaScriptが必要です。</p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

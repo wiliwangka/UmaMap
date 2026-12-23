@@ -1,9 +1,10 @@
-import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react'
+import { useId, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
 import { AREA } from '../config'
-import { dishName, secondaryName, stationLabel, type Key } from '../i18n'
+import { dishName, placeName, stationLabel, type Key } from '../i18n'
 import { suggest, type Suggestion } from '../lib/search'
 import { useApp } from '../store/app'
 import { useT } from '../store/prefs'
+import type { AreaPlace, Branch } from '../types'
 import { CategoryRing, Icon } from './Icon'
 import { placeType } from './PlaceDetail'
 
@@ -14,7 +15,7 @@ const GROUPS: { key: Key; kinds: Suggestion['kind'][] }[] = [
   { key: 'areaOthers', kinds: ['place'] },
 ]
 
-export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
+export function SearchBox({ trailing }: { trailing?: ReactNode }) {
   const { t, lang } = useT()
   const id = useId()
   const input = useRef<HTMLInputElement>(null)
@@ -27,7 +28,7 @@ export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
 
   // While not being edited, the box mirrors the text filter that is in force.
   const value = draft ?? applied
-  const options = useMemo(() => (ix && open ? suggest(ix, value, area?.places.values()) : []), [ix, area, open, value])
+  const options = useMemo(() => (ix && open ? suggest(ix, value, lang, area?.places.values()) : []), [ix, lang, area, open, value])
   const showing = open && value.trim() !== ''
 
   const finish = () => {
@@ -67,22 +68,28 @@ export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
     }
   }
 
-  const row = (s: Suggestion) => {
+  const named = (p: Branch | AreaPlace) => {
+    const n = placeName(p, lang)
+    return { main: <span lang={n.mainLang}>{n.main}{n.branch && ` ${n.branch}`}</span>, sub: n.other && <span lang={n.otherLang}>{n.other}</span> }
+  }
+  const row = (s: Suggestion): { icon: ReactNode; main: ReactNode; sub: ReactNode } => {
     switch (s.kind) {
-      case 'branch': return {
-        icon: <CategoryRing category={s.branch.category} size={28} />,
-        main: <span lang="ja">{s.branch.nameJa}{s.branch.branchJa && ` ${s.branch.branchJa}`}</span>, sub: secondaryName(s.branch, lang),
-      }
+      case 'branch': return { icon: <CategoryRing category={s.branch.category} size={28} />, ...named(s.branch) }
       case 'dish': {
         const n = dishName(s.dish, lang)
-        return { icon: <Icon name="dish" size={22} />, main: n.main, sub: [n.ja, t('searchDishCount', { n: s.count })].filter(Boolean).join(' · ') }
+        return {
+          icon: <Icon name="dish" size={22} />, main: <span lang={n.mainLang}>{n.main}</span>,
+          sub: <>{n.ja && <><span lang="ja">{n.ja}</span> · </>}{t('searchDishCount', { n: s.count })}</>,
+        }
       }
-      case 'area': return { icon: <Icon name="locate" size={22} />, main: s.area.names[lang], sub: s.area.names.ja === s.area.names[lang] ? null : s.area.names.ja }
-      case 'place': return {
-        icon: <i className="size-2 rounded-full bg-ink2" />, main: <span lang="ja">{s.place.nameJa}{s.place.branchJa && ` ${s.place.branchJa}`}</span>, sub: secondaryName(s.place, lang) ?? t(placeType(s.place)),
+      case 'area': return { icon: <Icon name="locate" size={22} />, main: s.area.names[lang], sub: s.area.names.ja !== s.area.names[lang] && <span lang="ja">{s.area.names.ja}</span> }
+      case 'place': {
+        const n = named(s.place)
+        return { icon: <i className="size-2 rounded-full bg-ink2" />, main: n.main, sub: n.sub ?? t(placeType(s.place)) }
       }
-      case 'station': return {
-        icon: <Icon name="station" size={22} />, main: stationLabel(s.station, lang, t), sub: lang === 'en' ? s.station.nameJa : s.station.nameEn,
+      case 'station': {
+        const other = lang === 'en' ? s.station.nameJa : s.station.nameEn
+        return { icon: <Icon name="station" size={22} />, main: stationLabel(s.station, lang, t), sub: other && <span lang={lang === 'en' ? 'ja' : 'en'}>{other}</span> }
       }
     }
   }
@@ -92,7 +99,7 @@ export function SearchBox({ trailing }: { trailing?: React.ReactNode }) {
       <div className="flex h-12 items-center rounded-lg border border-line bg-raised pl-3.5 max-desk:shadow-float focus-within:border-ink">
         <span className="text-ink2"><Icon name="search" /></span>
         <input ref={input} type="text" inputMode="search" enterKeyHint="search" autoComplete="off" spellCheck={false}
-          className="h-full min-w-0 flex-1 bg-transparent px-2.5 placeholder:text-ink2 focus:outline-none"
+          className="h-full min-w-0 flex-1 bg-transparent pr-1 pl-2.5 text-ellipsis placeholder:text-[14px] placeholder:text-ink2 focus:outline-none"
           role="combobox" aria-label={t('searchLabel')} aria-expanded={showing} aria-controls={`${id}-list`} aria-autocomplete="list"
           aria-activedescendant={showing && options[active] ? `${id}-${options[active].id}` : undefined}
           placeholder={t('searchPlaceholder')} value={value}

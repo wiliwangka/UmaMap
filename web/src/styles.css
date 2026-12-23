@@ -68,6 +68,9 @@
   input, textarea, select { font-size: 16px; }
   :focus-visible { outline: 3px solid var(--c-accent); outline-offset: 2px; }
   h1, h2, h3, h4 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  /* Breaks Japanese lines between phrases where the browser can. */
+  p:lang(ja) { word-break: auto-phrase; }
 }
 
 @utility tnum { font-variant-numeric: tabular-nums; }

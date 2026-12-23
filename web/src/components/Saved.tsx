@@ -5,11 +5,12 @@ import { ImportError, MAX_IMPORT_BYTES, type ImportProblem, type SavedPlace } fr
 import { useApp } from '../store/app'
 import { useT } from '../store/prefs'
 import { useSaved } from '../store/saved'
-import type { T } from '../i18n'
+import { joinList, type T } from '../i18n'
 import { BranchList } from './BranchList'
 import { Message } from './Discover'
 import { Icon } from './Icon'
 import { NewList } from './NewList'
+import { SavedFields } from './SavedFields'
 
 function problemText(p: ImportProblem, t: T): string {
   switch (p.code) {
@@ -19,6 +20,34 @@ function problemText(p: ImportProblem, t: T): string {
     case 'size': return t('importErrorSize')
     case 'entry': return t('importErrorEntry', { n: p.index })
   }
+}
+
+/** A saved place that has left the data. It has no page of its own any more, so its note and lists are kept and edited here. */
+function MissingRow({ place: p, editing, onEdit }: { place: SavedPlace; editing: boolean; onEdit: (on: boolean) => void }) {
+  const { t, lang } = useT()
+  const lists = useSaved((s) => s.lists)
+  const marks = [...(p.visited ? [t('visited')] : []), ...lists.filter((l) => p.lists.includes(l.id)).map((l) => l.name)]
+  const remove = () => {
+    const gone = useSaved.getState().remove(p.branchId)
+    if (gone) useApp.getState().notify('removedToast', { name: p.name }, () => useSaved.getState().restore(gone))
+  }
+  return (
+    <li data-missing={p.branchId} className="border-t border-line py-2">
+      <div className="flex items-start">
+        <div className="min-w-0 flex-1 break-words">
+          <p lang="ja" className="font-bold">{p.name}</p>
+          <p className="text-[13px] text-ink2">{t('missingPlace')}</p>
+          {marks.length > 0 && <p className="text-[13px] font-semibold">{joinList(marks, lang)}</p>}
+          {p.note && !editing && <p className="mt-1.5 border-l-2 border-accent pl-2 text-[13px] whitespace-pre-line">{p.note}</p>}
+        </div>
+        <button type="button" className="icon-btn -mr-2.5 text-accent" aria-label={t('unsavePlace', { name: p.name })} onClick={remove}><Icon name="bookmark" fill /></button>
+      </div>
+      <button type="button" className="link inline-flex min-h-11 items-center gap-1 text-[13px]" aria-expanded={editing} onClick={() => onEdit(!editing)}>
+        {t('editSaved')}<span lang="ja" className="sr-only">{p.name}</span><Icon name={editing ? 'up' : 'down'} size={14} />
+      </button>
+      {editing && <div className="pb-2"><SavedFields place={p} /></div>}
+    </li>
+  )
 }
 
 type Show = 'all' | 'visited' | 'unvisited' | { list: string }
@@ -33,10 +62,12 @@ export function Saved() {
   const [error, setError] = useState<string | null>(null)
   const [shortened, setShortened] = useState(0)
   const [deleting, setDeleting] = useState<string | null>(null)
+  const [editing, setEditing] = useState<string | null>(null)
   const file = useRef<HTMLInputElement>(null)
 
   const all = Object.values(places).sort((a, b) => b.savedAt.localeCompare(a.savedAt))
-  const matches = (p: SavedPlace) =>
+  // The one that is being edited stays, even if the edit takes it out of the shown list.
+  const matches = (p: SavedPlace) => p.branchId === editing ||
     show === 'all' || (typeof show === 'object' ? p.lists.includes(show.list) : p.visited === (show === 'visited'))
   const shown = all.filter(matches)
   const results = shown.flatMap((p): Result[] => {
@@ -63,7 +94,7 @@ export function Saved() {
   }
   const tab = (label: string, value: Show) => {
     const on = typeof value === 'object' ? typeof show === 'object' && show.list === value.list : show === value
-    return <button key={label} type="button" role="radio" aria-checked={on} className="chip" onClick={() => { setShow(value); setDeleting(null) }}><span>{label}</span></button>
+    return <button key={label} type="button" role="radio" aria-checked={on} className="chip" onClick={() => { setShow(value); setDeleting(null); setEditing(null) }}><span>{label}</span></button>
   }
 
   return (
@@ -76,7 +107,7 @@ export function Saved() {
               {tab(t('savedAll'), 'all')}{tab(t('filterUnvisited'), 'unvisited')}{tab(t('filterVisited'), 'visited')}
               {lists.map((l) => tab(l.name, { list: l.id }))}
             </div>
-            <NewList onCreated={(list) => setShow({ list })} />
+            <NewList onCreated={(list) => { setEditing(null); setShow({ list }) }} />
           </div>
           {current && (
             <div className="px-4 desk:px-5">
@@ -104,17 +135,7 @@ export function Saved() {
           <BranchList results={results} states={null} notes={places} />
           {missing.length > 0 && (
             <ul className="px-4 pb-3 desk:px-5">
-              {missing.map((p) => (
-                <li key={p.branchId} className="flex items-center border-t border-line py-2">
-                  <span className="flex-1"><b lang="ja">{p.name}</b><span className="block text-[13px] text-ink2">{t('missingPlace')}</span>
-                    {p.note && <span className="block text-[13px] whitespace-pre-line">{p.note}</span>}</span>
-                  <button type="button" className="icon-btn text-accent" aria-label={t('unsavePlace', { name: p.name })}
-                    onClick={() => {
-                      const gone = useSaved.getState().remove(p.branchId)
-                      if (gone) notify('removedToast', { name: p.name }, () => useSaved.getState().restore(gone))
-                    }}><Icon name="bookmark" fill /></button>
-                </li>
-              ))}
+              {missing.map((p) => <MissingRow key={p.branchId} place={p} editing={editing === p.branchId} onEdit={(on) => setEditing(on ? p.branchId : null)} />)}
             </ul>
           )}
         </>

@@ -4,13 +4,14 @@ import { Detail, DetailBar } from './components/Detail'
 import { Discover } from './components/Discover'
 import { FilterDialog } from './components/FilterDialog'
 import { Icon, type IconName } from './components/Icon'
+import { LanguageSelect } from './components/LanguageSelect'
 import { MapBoundary, MapMessage } from './components/MapBoundary'
 import { PlaceDetail } from './components/PlaceDetail'
 import { QuickChips } from './components/Chips'
 import { Saved } from './components/Saved'
 import { SearchBox } from './components/SearchBox'
 import { Sheet } from './components/Sheet'
-import type { Key } from './i18n'
+import { placeName, type Key } from './i18n'
 import { applyFilters, filterPlaces, type Outcome } from './lib/filters'
 import { useDark, useDesktop, useHours, useNow } from './lib/hooks'
 import { openStates } from './lib/hours'
@@ -98,9 +99,6 @@ export function App() {
   }, [])
 
   useEffect(() => {
-    document.documentElement.lang = lang
-  }, [lang])
-  useEffect(() => {
     document.documentElement.dataset.theme = dark ? 'dark' : 'light'
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#191816' : '#F6F2E9')
   }, [dark])
@@ -109,9 +107,13 @@ export function App() {
   const branch = selected ? (ix?.branches.get(selected) ?? null) : null
   const place = selected && !branch ? (area?.places.get(selected) ?? null) : null
   const opened = branch ?? place
-  useEffect(() => {
-    document.title = opened ? `${opened.nameJa} | UmaMap` : 'UmaMap 東京美食地圖'
-  }, [opened])
+  const openedName = opened && placeName(opened, lang).main
+  // Before the first paint, because the language also decides the fonts.
+  useLayoutEffect(() => {
+    document.documentElement.lang = lang
+    document.title = openedName ? `${openedName} | UmaMap` : t('docTitle')
+    document.querySelector('meta[name="description"]')?.setAttribute('content', t('docDescription'))
+  }, [lang, t, openedName])
 
   // Details open at the top; going back returns the phone list to where it was.
   const listTop = useRef(0)
@@ -127,14 +129,16 @@ export function App() {
     scroller.addEventListener('scroll', remember)
     return () => scroller.removeEventListener('scroll', remember)
   }, [selected, desktop])
-  // Closing a place puts focus back on its row, or on the list if a filter has hidden it.
+  // Closing a place puts focus back on its row, or on the list if a filter has hidden it. Focus that is
+  // on a control, such as on the switch that closed the place, stays there.
   const lastOpen = useRef<string | null>(null)
   useEffect(() => {
     const closed = lastOpen.current
     lastOpen.current = selected
-    if (selected || !closed) return
+    const list = document.getElementById('places')
+    if (selected || !closed || ![null, document.body, list].includes(document.activeElement as HTMLElement | null)) return
     const row = document.querySelector<HTMLElement>(`#places :is([data-branch="${CSS.escape(closed)}"], [data-place="${CSS.escape(closed)}"])`)
-    ;(row ?? document.getElementById('places'))?.focus({ preventScroll: true })
+    ;(row ?? list)?.focus({ preventScroll: true })
   }, [selected])
   useLayoutEffect(() => {
     listTop.current = 0
@@ -196,10 +200,11 @@ export function App() {
       {desktop && (
         <aside aria-label={t('placesPanel')} className="z-30 flex w-[400px] shrink-0 flex-col border-r border-line bg-paper">
           <header className="px-5 pt-4 pb-1">
-            <div className="mb-3 flex items-center justify-between">
-              <h1 className="flex items-center gap-2.5"><Wordmark /><span className="max-w-[190px] text-[12px] leading-tight text-ink2 [:lang(en)_&]:text-[11px]">{t('tagline')}</span></h1>
-              <span className="-mr-2.5">{menu}</span>
+            <div className="flex items-center">
+              <h1 className="flex-1"><Wordmark /></h1>
+              <LanguageSelect /><span className="-mr-2.5">{menu}</span>
             </div>
+            <p className="mb-2.5 text-[12px] text-ink2">{t('tagline')}</p>
             <SearchBox />
             <div className="mt-1.5"><QuickChips /></div>
           </header>
@@ -218,7 +223,7 @@ export function App() {
         {!desktop && (
           <div className="absolute inset-x-0 top-0 z-30 px-3 pt-[max(10px,env(safe-area-inset-top))]">
             <h1 className="sr-only">UmaMap, {t('tagline')}</h1>
-            <SearchBox trailing={menu} />
+            <SearchBox trailing={<><LanguageSelect />{menu}</>} />
           </div>
         )}
         {!desktop && (
@@ -253,7 +258,8 @@ export function App() {
       </main>
 
       {desktop && opened && (
-        <aside aria-label={opened.nameJa} className="absolute inset-y-0 left-0 z-40 flex w-[400px] flex-col border-r border-line bg-paper min-[1200px]:left-[400px] min-[1200px]:z-20 min-[1200px]:shadow-float">
+        // On narrow desktops this covers the list, but not the row with the language and the menu.
+        <aside aria-labelledby="detail-name" className="absolute top-[60px] bottom-0 left-0 z-40 flex w-[400px] flex-col border-t border-r border-line bg-paper min-[1200px]:top-0 min-[1200px]:left-[400px] min-[1200px]:z-20 min-[1200px]:border-t-0 min-[1200px]:shadow-float">
           <DetailBar branch={branch} />
           <div ref={main} data-scroller className="min-h-0 flex-1 overflow-y-auto overscroll-contain">{details}</div>
         </aside>

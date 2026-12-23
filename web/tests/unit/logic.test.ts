@@ -8,8 +8,9 @@ import { applyFilters, availableModes, EMPTY_FILTERS, mixedScore } from '../../s
 import { circleRing, distanceM, inTokyo } from '../../src/lib/geo'
 import { clock, closingClock, hoursInfo, openState, tokyoWallClock, type OpenState } from '../../src/lib/hours'
 import { normalize, suggest } from '../../src/lib/search'
-import { googleWalkUrl, isVideo, postLink, safeUrl, youtubeId } from '../../src/lib/url'
-import { fixture } from '../fixtures/dataset'
+import { googleWalkUrl, safeUrl } from '../../src/lib/url'
+import { fixture, reelsFixture } from '../fixtures/dataset'
+import { OTHER_LINKS, REEL_LINKS } from '../fixtures/links'
 
 const ix = indexDataset(fixture)
 const shibuya = { lat: 35.6595, lng: 139.7005 }
@@ -45,7 +46,7 @@ describe('validateDataset', () => {
     expect(dataset.branches[0]).toMatchObject({ category: 'other', secondaryCategories: ['ramen'] })
     expect(dataset.branches[1]?.category).toBe('gyukatsu')
   })
-  it('keeps places whose creator name or video title was blanked', () => {
+  it('keeps places whose creator name or reel title was blanked', () => {
     const d = copy() as ReturnType<typeof copy> & { creators: Record<string, unknown>[] }
     Object.assign(d.creators[0] ?? {}, { name: '' })
     Object.assign(d.creators[1] ?? {}, { name: null })
@@ -141,11 +142,19 @@ describe('search', () => {
     expect(normalize('ＡＢＣ')).toBe('abc')
   })
   it.each([['澀谷', 'area'], ['渋谷駅', 'station'], ['Shibuya station', 'station'], ['fixture diner 3', 'branch'], ['測試丼1', 'dish']])('finds %s as %s', (q, kind) => {
-    expect(suggest(ix, q).map((s) => s.kind)).toContain(kind)
+    expect(suggest(ix, q, 'zh-Hant').map((s) => s.kind)).toContain(kind)
   })
   it('returns nothing for places outside the dataset', () => {
-    expect(suggest(ix, '大阪')).toEqual([])
-    expect(suggest(ix, '  ')).toEqual([])
+    expect(suggest(ix, '大阪', 'zh-Hant')).toEqual([])
+    expect(suggest(ix, '  ', 'zh-Hant')).toEqual([])
+  })
+  it('names a dish in the language of the page, and counts what that name finds', () => {
+    const dish = (lang: 'zh-Hant' | 'en' | 'ja') => suggest(ix, '丼1', lang).concat(suggest(ix, 'bowl 1', lang)).find((s) => s.kind === 'dish')
+    expect(dish('en')).toMatchObject({ label: 'Fixture bowl 1', count: 4 })
+    expect(dish('ja')).toMatchObject({ label: '試験丼1', count: 4 })
+    expect(dish('zh-Hant')).toMatchObject({ label: '測試丼1', count: 4 })
+    const some = indexDataset({ ...fixture, branches: fixture.branches.map((b, i) => (i === 1 ? { ...b, dishes: b.dishes.map((d) => ({ ...d, nameEn: null })) } : b)) })
+    expect(suggest(some, 'bowl 1', 'en').find((s) => s.kind === 'dish')).toMatchObject({ label: 'Fixture bowl 1', count: 3 })
   })
 })
 
@@ -190,17 +199,16 @@ describe('opening hours', () => {
 })
 
 describe('links', () => {
-  it('reads YouTube ids from the usual forms only', () => {
-    for (const u of ['https://www.youtube.com/watch?v=AAAAAAAAAAA', 'https://youtu.be/AAAAAAAAAAA?si=x', 'https://m.youtube.com/shorts/AAAAAAAAAAA']) {
-      expect(youtubeId(u)).toBe('AAAAAAAAAAA')
+  it('follow the same rules for reels as the pipeline', () => {
+    const pipeline = readFileSync(join(import.meta.dirname, '../../../pipeline/src/umamap/reels.py'), 'utf8')
+    const web = readFileSync(join(import.meta.dirname, '../../src/lib/url.ts'), 'utf8')
+    const rules = [...pipeline.matchAll(/^ {4}\("(\w+)", "([\w.]+)", r"([^"]+)", "([^"]+)"\),$/gm)]
+    expect(rules.length).toBeGreaterThan(4)
+    for (const [, platform = '', site, path = '', link = ''] of rules) {
+      expect(site).toBe(`${platform}.com`)
+      expect(web).toContain(`['${platform}', /^${path.replaceAll('/', '\\/')}$/, (id) => \`${link.replace('{}', platform === 'tiktok' ? '${id.toLowerCase()}' : '${id}')}\`]`)
     }
-    expect(youtubeId('https://evil.example/watch?v=AAAAAAAAAAA')).toBeNull()
-  })
-  it('adds timestamps', () => {
-    expect(postLink('https://www.youtube.com/watch?v=AAAAAAAAAAA', 95.6)).toBe('https://www.youtube.com/watch?v=AAAAAAAAAAA&t=95')
-    expect(postLink('https://example.com/a', 95)).toBe('https://example.com/a')
-    expect(postLink('https://youtu.be/AAAAAAAAAAA?si=x', 95)).toBe('https://youtu.be/AAAAAAAAAAA?si=x&t=95')
-    expect(postLink('https://vm.tiktok.com/ZMfixture/', 95)).toBe('https://vm.tiktok.com/ZMfixture/')
+    expect(web.match(/^ {2}\['\w+', \/\^/gm)).toHaveLength(rules.length)
   })
   it('builds walking directions and rejects other schemes', () => {
     expect(googleWalkUrl(35.1, 139.2)).toContain('travelmode=walking')
@@ -208,19 +216,42 @@ describe('links', () => {
   })
 })
 
-describe('video platforms', () => {
-  it('knows which posts are videos', () => {
-    expect(isVideo('youtube', 'https://youtu.be/AAAAAAAAAAA')).toBe(true)
-    expect(isVideo('tiktok', 'https://www.tiktok.com/@fixture/video/1234567890123456789')).toBe(true)
-    expect(isVideo('tiktok', 'https://vm.tiktok.com/ZMfixture/')).toBe(true)
-    expect(isVideo('tiktok', 'https://www.tiktok.com/@fixture/photo/1234567890123456789')).toBe(false)
-    expect(isVideo('instagram', 'https://www.instagram.com/fixture/reel/AAAAAAAAAAA/')).toBe(true)
-    expect(isVideo('instagram', 'https://www.instagram.com/reels/AAAAAAAAAAA/')).toBe(true)
-    // A /p/ link can just as well be a photo.
-    expect(isVideo('instagram', 'https://www.instagram.com/p/AAAAAAAAAAA/?next=/reel/x')).toBe(false)
-    expect(isVideo('blog', 'https://example.com/reel/1')).toBe(false)
+describe('reels of a place', () => {
+  const reels = (data: typeof fixture) => indexDataset(data).recommenders.get('fixture-branch-0')?.reels.map((r) => r.post.id)
+  it('start with one from each platform and keep the given order otherwise', () => {
+    expect(reels(reelsFixture)).toEqual(['tt', 'reel', 'fb', 'short', 'tt-2', '0', '1'].map((id) => `fixture-post-${id}`))
   })
+  it('are listed once, however often a place is mentioned in one', () => {
+    const [first, ...others] = fixture.branches
+    if (!first) throw new Error('fixture')
+    expect(reels({ ...fixture, branches: [{ ...first, mentions: [...first.mentions, ...first.mentions] }, ...others] })).toEqual(['fixture-post-0', 'fixture-post-1'])
+  })
+  const withLink = (platform: string, url: string) =>
+    validateDataset({ ...fixture, posts: fixture.posts.map((p) => (p.id === 'fixture-post-1' ? { ...p, platform, url } : p)) }, { allowFixtures: true })
+  it.each(REEL_LINKS)('are taken from a %s link: %s', (platform, url, link) => {
+    for (const says of [platform, 'user']) {
+      const { dataset, skipped } = withLink(says, url)
+      expect(skipped).toBe(0)
+      expect(dataset.posts[1]).toMatchObject({ platform, url: link })
+    }
+  })
+  it.each(OTHER_LINKS)('are not %s: %s %s', (_what, platform, url) => {
+    const { dataset, skipped } = withLink(platform, url)
+    expect(skipped).toBe(1)
+    expect(reels(dataset)).toEqual(['fixture-post-0'])
+  })
+  it('are what puts a place on the map: without one it is left out', () => {
+    const posts = fixture.posts.map((p) => ({ ...p, url: 'https://www.youtube.com/watch?v=AAAAAAAAAAA' }))
+    expect(validateDataset({ ...fixture, posts }, { allowFixtures: true })).toMatchObject({ dataset: { posts: [], branches: [] }, skipped: 26 })
+  })
+  it('lead to their creator only on the platform that the data names', () => {
+    const creators = fixture.creators.map((c) => ({ ...c, url: 'https://example.com/fixture' }))
+    expect(validateDataset({ ...fixture, creators }, { allowFixtures: true }).dataset.creators.map((c) => c.url)).toEqual([null, null])
+    expect(validateDataset(fixture, { allowFixtures: true }).dataset.creators.map((c) => c.url)).toEqual(['https://www.youtube.com/@fixture-a', null])
+  })
+})
 
+describe('video platforms', () => {
   it('cannot be framed or contacted by the page', () => {
     const headers = readFileSync(join(import.meta.dirname, '../../public/_headers'), 'utf8')
     const policies = headers.match(/Content-Security-Policy: .*/g) ?? []

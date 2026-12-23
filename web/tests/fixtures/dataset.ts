@@ -1,4 +1,4 @@
-import type { Branch, Category, Dataset, Platform, Post } from '../../src/types'
+import type { Branch, Category, Dataset, Post, ReelPlatform } from '../../src/types'
 
 /**
  * SYNTHETIC test data. No real restaurant, creator or post appears here, and every id starts
@@ -29,7 +29,7 @@ function branch(i: number): Branch {
     lastOrder: rich ? '21:30' : null, walkIn: i < 14 ? i % 2 === 0 : null, reservation: rich ? 'recommended' : null,
     payment: rich ? ['cash', 'ic'] : null, soloFriendly: null, ticketMachine: rich ? true : null,
     website: rich ? 'https://example.com/fixture' : null, reservationUrl: null,
-    mentions: i % 2 ? [{ postId: 'fixture-post-0', timestampSeconds: 95 }] : [{ postId: 'fixture-post-0', timestampSeconds: null }, { postId: 'fixture-post-1', timestampSeconds: null }],
+    mentions: i % 2 ? [{ postId: 'fixture-post-0', timestampSeconds: null }] : [{ postId: 'fixture-post-0', timestampSeconds: null }, { postId: 'fixture-post-1', timestampSeconds: null }],
     verification: { status: 'two_sources', checkedAt: NOW, osmUrl: 'https://www.openstreetmap.org/' },
     addedAt: NOW,
     ranking: {
@@ -46,39 +46,40 @@ export const fixture: Dataset = {
   areas: spots.map(([id, ja, lat, lng]) => ({ id: `fixture-${id}`, names: { 'zh-Hant': zh[id] ?? ja, en: en[id] ?? id, ja }, lat, lng, zoom: 14 })),
   stations: spots.map(([id, ja, lat, lng]) => ({ id: `fixture-st-${id}`, nameJa: ja, nameEn: en[id] ?? null, nameZh: zh[id] ?? null, lat, lng })),
   creators: [
-    { id: 'fixture-creator-0', name: 'Fixture Creator A', platform: 'youtube', url: 'https://example.com/a', audience: 'taiwan' },
-    { id: 'fixture-creator-1', name: 'Fixture Creator B', platform: 'blog', url: null, audience: 'japan' },
+    { id: 'fixture-creator-0', name: 'Fixture Creator A', platform: 'youtube', url: 'https://www.youtube.com/@fixture-a', audience: 'taiwan' },
+    { id: 'fixture-creator-1', name: 'Fixture Creator B', platform: 'instagram', url: null, audience: 'japan' },
   ],
   posts: [
-    { id: 'fixture-post-0', platform: 'youtube', url: 'https://www.youtube.com/watch?v=AAAAAAAAAAA', title: 'Fixture video', creatorId: 'fixture-creator-0', language: 'zh-Hant', publishedAt: '2026-11-01T00:00:00Z', checkedAt: NOW, embeddable: true },
-    { id: 'fixture-post-1', platform: 'blog', url: 'https://example.com/post', title: null, creatorId: 'fixture-creator-1', language: 'ja', publishedAt: null, checkedAt: NOW, embeddable: false },
+    { id: 'fixture-post-0', platform: 'youtube', url: 'https://www.youtube.com/shorts/AAAAAAAAAAA', title: 'Fixture reel', creatorId: 'fixture-creator-0', language: 'zh-Hant', publishedAt: '2026-11-01T00:00:00Z', checkedAt: NOW, embeddable: true },
+    { id: 'fixture-post-1', platform: 'instagram', url: 'https://www.instagram.com/reel/BBBBBBBBBBB/', title: null, creatorId: 'fixture-creator-1', language: 'ja', publishedAt: null, checkedAt: NOW, embeddable: false },
   ],
   branches: Array.from({ length: 24 }, (_, i) => branch(i)),
 }
 
-const source = (id: string, platform: Platform, url: string): Post => ({
+const source = (id: string, platform: ReelPlatform, url: string): Post => ({
   id: `fixture-post-${id}`, platform, url, title: null, creatorId: `fixture-creator-${platform}`, language: null, publishedAt: null, checkedAt: NOW, embeddable: false,
 })
-/** The same synthetic data, with a first place recommended on several platforms. The ids are made up. */
-export const sourcesFixture: Dataset = {
+/** The same synthetic data, with a first place that has seven reels on four platforms. The ids are made up. */
+export const reelsFixture: Dataset = {
   ...fixture,
   creators: [
     ...fixture.creators,
     { id: 'fixture-creator-tiktok', name: 'Fixture Creator T', platform: 'tiktok', url: null, audience: null },
     { id: 'fixture-creator-instagram', name: 'Fixture Creator I', platform: 'instagram', url: null, audience: null },
     { id: 'fixture-creator-youtube', name: 'Fixture Creator Y', platform: 'youtube', url: null, audience: null },
+    { id: 'fixture-creator-facebook', name: 'Fixture Creator F', platform: 'facebook', url: null, audience: null },
   ],
   posts: [
     ...fixture.posts,
     source('tt', 'tiktok', 'https://www.tiktok.com/@fixture/video/1234567890123456789?lang=ja'),
-    source('tt-short', 'tiktok', 'https://vm.tiktok.com/ZMfixture/'),
+    source('tt-2', 'tiktok', 'https://www.tiktok.com/@fixture/video/1234567890123456780'),
     source('reel', 'instagram', 'https://www.instagram.com/fixture/reel/AAAAAAAAAAA/?igsh=x'),
-    source('photo', 'instagram', 'https://www.instagram.com/p/BBBBBBBBBBB/'),
+    source('fb', 'facebook', 'https://www.facebook.com/reel/1234567890123456'),
     source('short', 'youtube', 'https://www.youtube.com/shorts/CCCCCCCCCCC'),
   ],
   branches: fixture.branches.map((b, i) => (i !== 0 ? b : {
     ...b,
-    mentions: ['tt', 'tt-short', 'reel', 'photo', 'short', '0', '1'].map((id) => ({ postId: `fixture-post-${id}`, timestampSeconds: id === '0' ? 95 : null })),
+    mentions: ['tt', 'tt-2', 'reel', 'fb', 'short', '0', '1'].map((id) => ({ postId: `fixture-post-${id}`, timestampSeconds: null })),
   })),
 }
 
