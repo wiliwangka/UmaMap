@@ -17,7 +17,7 @@ Every area below has been searched with the queries in "Method", and the last tw
 Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). TikTok pages are opened one at a time in the built-in browser, not fetched by a script. On 2026-12-23 47 pages were fetched in a row with a two-second pause; none was refused, but do not repeat it. The page's own data gives the creator, date, location tag and ad label.
 
 ## Progress
-2026-12-23: 244 places on the map, 630 waiting for the owner.
+2026-12-23: 246 places on the map, 633 waiting for the owner.
 
 What works best:
 - Round-up reels name five or more places with addresses. Good accounts: `tokyooishii` and `kinnikuchiwawa` (Tokyo), `mitsuyocchi` (Noge, Yokohama), `komasi`, `saitamannsai` and `saitamagourmet1` (Saitama), `chiba.2021`, `chiba.drive` and `yuma__gourmet` (Chiba), `machida1gourmet` (Machida), `wolf.0313` and `joker_gourmet`.
@@ -59,7 +59,7 @@ What works best:
 | Ginza, Yurakucho, Shimbashi | in progress |
 | Tokyo Station, Nihonbashi, Ningyocho | in progress |
 | Tsukiji, Toyosu, Tsukishima, Odaiba | done 2026-12-23: the last two searches found no new usable reel |
-| Roppongi, Azabu, Hamamatsucho | in progress |
+| Roppongi, Azabu, Hamamatsucho | done 2026-12-23: the last two searches found no new usable reel |
 | Shinagawa, Gotanda, Meguro, Osaki | in progress |
 | Kamata, Omori, Haneda | in progress |
 | Shimokitazawa, Sangenjaya, Jiyugaoka, Futako-Tamagawa | in progress |
@@ -83,6 +83,6 @@ The pipeline and the website cover this area since 2026-12-23.
 ## Stage 3: nearby cities
 | Area | Status |
 |---|---|
-| Kamakura, Enoshima, Fujisawa, Yokosuka | in progress |
+| Kamakura, Enoshima, Fujisawa, Yokosuka | done 2026-12-23: the last two searches found no new usable reel |
 | Omiya, Urawa, Kawaguchi, Kawagoe | in progress |
 | Chiba, Funabashi, Matsudo, Kashiwa, Urayasu | in progress |

@@ -26961,7 +26961,7 @@
       "EBISU燻製APARTMENT CAVE"
      ],
      "address": "東京都渋谷区恵比寿西1-30-9 パサージュ代官山 B1F",
-     "reviewNote": "One listing shows it as closed, another as open. Check before adding it.",
+     "reviewNote": "The caption gives no address. The address comes from the place tag of the reel and from the listings.",
      "price": {
       "minJpy": 5000,
       "maxJpy": 7500
@@ -27003,6 +27003,37 @@
      "reviewNote": "The shop moved in November 2026, after the reel. This is the new address from its own site; the reel shows Dogenzaka 2-18-14.",
      "price": {
       "minJpy": 2000
+     }
+    },
+    {
+     "restaurantSlug": "daininki-dogenzaka",
+     "nameJa": "大人気",
+     "nameZh": "大人氣（居酒屋）",
+     "nameEn": "Daininki",
+     "category": "izakaya",
+     "dishes": [],
+     "address": "東京都渋谷区道玄坂2-22-2 渋谷道玄坂1956 2F",
+     "reviewNote": "No closing notice found on 2026-12-23, but no recent visit found either.",
+     "price": {
+      "minJpy": 2000
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "tori-to-sour-toridoshi",
+     "nameJa": "鳥とサワー 鳥どシ",
+     "nameZh": "雞與沙瓦 鳥DoShi",
+     "nameEn": "Tori to Sour Toridoshi",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "鳥どシ"
+     ],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷店",
+     "address": "東京都渋谷区道玄坂1-13-5 MSTビル 1F",
+     "price": {
+      "minJpy": 4000
      }
     }
    ]
@@ -27120,7 +27151,8 @@
      "price": {
       "minJpy": 1000
      },
-     "singleBranch": true
+     "singleBranch": true,
+     "reviewNote": "One blog writes the address as 435-1 instead of 431-1."
     }
    ]
   },
@@ -27156,6 +27188,115 @@
       "麺処にし尾"
      ],
      "address": "千葉県柏市東1-2-45",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@nu_guide/video/7330965275057147137",
+   "creator": {
+    "name": "Naho 横浜・東京の美食巡り🌹",
+    "url": "https://www.tiktok.com/@nu_guide"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:58:18Z",
+   "candidates": [
+    {
+     "restaurantSlug": "washoku-shinkuro",
+     "nameJa": "和食しんくろ",
+     "nameZh": "和食 Shinkuro",
+     "nameEn": "Washoku Shinkuro",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "海老芋のお椀",
+       "nameZh": "海老芋湯品",
+       "nameEn": "Ebi-imo taro soup"
+      },
+      {
+       "nameJa": "いくらとずわい蟹の土鍋ご飯",
+       "nameZh": "鮭魚卵松葉蟹土鍋飯",
+       "nameEn": "Clay-pot rice with salmon roe and snow crab"
+      },
+      {
+       "nameJa": "黒毛和牛ステーキ",
+       "nameZh": "黑毛和牛牛排",
+       "nameEn": "Kuroge wagyu steak"
+      }
+     ],
+     "aliases": [
+      "しんくろ"
+     ],
+     "address": "東京都品川区西五反田2-26-4 IAビル 2F",
+     "reviewNote": "No closing notice found, but the newest dated review in the check on 2026-12-23 was from December 2024.",
+     "price": {
+      "minJpy": 12000
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7422582422241398023",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:58:18Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tokyo-kotobuki-hanare",
+     "nameJa": "東京コトブキ はなれ",
+     "nameZh": "東京 Kotobuki Hanare",
+     "nameEn": "Tokyo Kotobuki Hanare",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "鯛めしどろぼう膳",
+       "nameZh": "鯛魚飯套餐",
+       "nameEn": "Tai-meshi set meal"
+      }
+     ],
+     "payment": [
+      "cash",
+      "card",
+      "ic"
+     ],
+     "branchSlug": "marunouchi-center-building",
+     "branchJa": "丸の内センタービル店",
+     "address": "東京都千代田区丸の内1-6-1 丸の内センタービル B1F",
+     "price": {
+      "minJpy": 1100
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wagyu_journal/video/7370353682803658001",
+   "creator": {
+    "name": "WAGYU JOURNAL【和牛ジャーナル】",
+    "url": "https://www.tiktok.com/@wagyu_journal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:58:18Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-kosen",
+     "nameJa": "焼肉幸泉",
+     "nameZh": "燒肉 幸泉",
+     "nameEn": "Yakiniku Kosen",
+     "category": "yakiniku",
+     "dishes": [],
+     "aliases": [
+      "幸泉",
+      "焼肉 幸泉"
+     ],
+     "address": "東京都葛飾区立石1-18-5",
+     "reviewNote": "Takes no new bookings (dancyu, 2025), and the building is to be cleared for redevelopment around the end of 2027.",
      "singleBranch": true
     }
    ]
