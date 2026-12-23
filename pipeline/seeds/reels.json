@@ -13745,6 +13745,307 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shelbyscafediary/video/7615846462731210005",
+   "creator": {
+    "name": "Shelby's Cafe Diary",
+    "url": "https://www.tiktok.com/@shelbyscafediary"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "mia-mia-kuramae",
+     "nameJa": "MIA MIA Kuramae",
+     "nameZh": "MIA MIA Kuramae",
+     "nameEn": "MIA MIA Kuramae",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "アイスラテ",
+       "nameZh": "冰拿鐵",
+       "nameEn": "Iced latte"
+      }
+     ],
+     "address": "東京都台東区小島2-3-2",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shelbyscafediary/video/7589705366397816085",
+   "creator": {
+    "name": "Shelby's Cafe Diary",
+    "url": "https://www.tiktok.com/@shelbyscafediary"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "norm-tea-house",
+     "nameJa": "NORM TEA HOUSE",
+     "nameZh": "norm tea house",
+     "nameEn": "norm tea house",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "日本茶とお菓子",
+       "nameZh": "日本茶與點心",
+       "nameEn": "Japanese tea with sweets"
+      }
+     ],
+     "address": "東京都台東区三筋1-11-8",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shelbyscafediary/video/7556069359957855489",
+   "creator": {
+    "name": "Shelby's Cafe Diary",
+    "url": "https://www.tiktok.com/@shelbyscafediary"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sols-coffee-roastery",
+     "nameJa": "SOL'S COFFEE ROASTERY",
+     "nameZh": "SOL'S COFFEE ROASTERY",
+     "nameEn": "SOL'S COFFEE ROASTERY",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "コーヒー",
+       "nameZh": "咖啡",
+       "nameEn": "Coffee"
+      }
+     ],
+     "address": "東京都台東区浅草橋3-25-7 NIビル1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "dill-pickle-club",
+     "nameJa": "DILL PICKLE CLUB",
+     "nameZh": "DILL PICKLE CLUB",
+     "nameEn": "Dill Pickle Club",
+     "category": "cafe",
+     "dishes": [],
+     "address": "東京都台東区鳥越2-5-1 恵比須ビル1F",
+     "reviewNote": "This is mainly a shop for interior goods, with a cafe and bar inside.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "arc-coffee-kuramae",
+     "nameJa": "Arc Coffee",
+     "nameZh": "ARC Coffee",
+     "nameEn": "Arc Coffee",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "コーヒー",
+       "nameZh": "咖啡",
+       "nameEn": "Coffee"
+      }
+     ],
+     "aliases": [
+      "ARC"
+     ],
+     "address": "東京都台東区鳥越2-3-4 篠田梅村共同ビル1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ohyeahuilii/video/7333625942553677064",
+   "creator": {
+    "name": "ig: ohyeahuilii",
+    "url": "https://www.tiktok.com/@ohyeahuilii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "harajuku-gyozaro",
+     "nameJa": "原宿餃子楼",
+     "nameZh": "原宿餃子樓",
+     "nameEn": "Harajuku Gyozaro",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "焼き餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Pan-fried gyoza"
+      }
+     ],
+     "aliases": [
+      "原宿餃子樓"
+     ],
+     "address": "東京都渋谷区神宮前6-2-4",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@takalovemari/video/7481647283524603143",
+   "creator": {
+    "name": "lovemari.japan",
+    "url": "https://www.tiktok.com/@takalovemari"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "chermside-sandwich",
+     "nameJa": "CHERMSIDE SANDWICH",
+     "nameZh": "CHERMSIDE SANDWICH",
+     "nameEn": "Chermside Sandwich",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ミートサンド",
+       "nameZh": "厚切牛肉三明治",
+       "nameEn": "Meat sandwich"
+      },
+      {
+       "nameJa": "とんかつサンド",
+       "nameZh": "炸豬排三明治",
+       "nameEn": "Tonkatsu sandwich"
+      }
+     ],
+     "aliases": [
+      "チャームサイドサンドイッチ"
+     ],
+     "branchSlug": "harajuku-takeshita",
+     "branchJa": "原宿竹下通り店",
+     "address": "東京都渋谷区神宮前1-6-8 井口ビル2F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@matthieu_fitjf/video/7542540368626191638",
+   "creator": {
+    "name": "Matthieu FITJF 💪🏼🍔",
+    "url": "https://www.tiktok.com/@matthieu_fitjf"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "menchirashi",
+     "nameJa": "麺散",
+     "nameZh": "麵散",
+     "nameEn": "Menchirashi",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "カルボナーラうどん",
+       "nameZh": "培根蛋奶烏龍麵",
+       "nameEn": "Carbonara udon"
+      }
+     ],
+     "address": "東京都渋谷区神宮前6-13-7 グランドオム 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@3world.ldn/video/7524439957834927382",
+   "creator": {
+    "name": "🌎🌏🌍",
+    "url": "https://www.tiktok.com/@3world.ldn"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "de-frites-staan-harajuku",
+     "nameJa": "De Frites STAAN",
+     "nameZh": "DE FRITES STAAN 原宿",
+     "nameEn": "De Frites Staan Harajuku",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ステーキフリット",
+       "nameZh": "牛排薯條",
+       "nameEn": "Steak frites"
+      }
+     ],
+     "aliases": [
+      "DE FRITES STAAN HARAJUKU"
+     ],
+     "address": "東京都渋谷区神宮前4-29-9 神宮前ビルディング1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@classyotter/video/7297666475664362754",
+   "creator": {
+    "name": "🦦",
+    "url": "https://www.tiktok.com/@classyotter"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "azabu-shokudo",
+     "nameJa": "麻布食堂",
+     "nameZh": "麻布食堂",
+     "nameEn": "Azabu Shokudo",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "オムライス",
+       "nameZh": "蛋包飯",
+       "nameEn": "Omurice"
+      }
+     ],
+     "address": "東京都港区西麻布4-18-1 麻布ウエスト B1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@karenexplores/video/7272683079020449026",
+   "creator": {
+    "name": "Karen ♡",
+    "url": "https://www.tiktok.com/@karenexplores"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:21:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "truffle-mini",
+     "nameJa": "Truffle mini",
+     "nameZh": "TRUFFLE mini",
+     "nameEn": "TRUFFLE mini",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "トリュフのたまごサンド",
+       "nameZh": "松露蛋沙拉三明治",
+       "nameEn": "Truffle egg sandwich"
+      }
+     ],
+     "aliases": [
+      "TRUFFLE mini 御徒町駅北口店"
+     ],
+     "branchSlug": "okachimachi",
+     "branchJa": "上野",
+     "address": "東京都台東区上野5-27-8"
+    }
+   ]
   }
  ]
 }
