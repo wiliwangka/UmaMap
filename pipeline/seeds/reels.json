@@ -5212,6 +5212,32 @@
       "minJpy": 600
      },
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kingyotei-kawagoe",
+     "nameJa": "カフェ&バー 金魚亭",
+     "nameZh": "咖啡酒吧 金魚亭",
+     "nameEn": "Kingyotei",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "金魚鉢ソーダ",
+       "nameZh": "金魚缸蘇打",
+       "nameEn": "Goldfish bowl soda"
+      },
+      {
+       "nameJa": "金魚焼き",
+       "nameZh": "金魚燒",
+       "nameEn": "Goldfish-shaped cake"
+      }
+     ],
+     "aliases": [
+      "金魚亭",
+      "カフェ&ダイニングバー 金魚亭"
+     ],
+     "branchSlug": "nakacho",
+     "branchJa": "仲町本店",
+     "address": "埼玉県川越市仲町10-15"
     }
    ]
   },
@@ -5375,6 +5401,46 @@
      ],
      "address": "東京都目黒区祐天寺1-23-20 シティハイツ第2祐天寺 1F",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "tokyo-gyoza-stand-oolong",
+     "nameJa": "東京ギョーザスタンド ウーロン",
+     "nameZh": "東京餃子站 Oolong",
+     "nameEn": "Tokyo Gyoza Stand Oolong",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "焼き餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Pan-fried gyoza"
+      },
+      {
+       "nameJa": "水餃子",
+       "nameZh": "水餃",
+       "nameEn": "Boiled gyoza"
+      },
+      {
+       "nameJa": "角煮チャーハン",
+       "nameZh": "滷肉炒飯",
+       "nameEn": "Fried rice with braised pork"
+      }
+     ],
+     "payment": [
+      "cash",
+      "card",
+      "ic",
+      "qr"
+     ],
+     "aliases": [
+      "東京ギョーザスタンドウーロン"
+     ],
+     "branchSlug": "tachikawa",
+     "branchJa": "立川",
+     "address": "東京都立川市緑町3-1 GREEN SPRINGS 1F",
+     "price": {
+      "minJpy": 417,
+      "maxJpy": 1375
+     }
     }
    ]
   },
@@ -5846,6 +5912,58 @@
      "dishes": [],
      "address": "千葉県船橋市本町4-5-26 船福ビル 5F",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kaitenzushi-katsusen",
+     "nameJa": "活鮮",
+     "nameZh": "迴轉壽司 活鮮",
+     "nameEn": "Kaitenzushi Katsusen",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "極みランチセット",
+       "nameZh": "極致午間套餐",
+       "nameEn": "Kiwami lunch set"
+      },
+      {
+       "nameJa": "味彩ランチ",
+       "nameZh": "味彩午餐",
+       "nameEn": "Ajisai lunch"
+      }
+     ],
+     "aliases": [
+      "回転寿し活鮮",
+      "回転寿し 活鮮"
+     ],
+     "branchSlug": "funao",
+     "branchJa": "船尾店",
+     "address": "千葉県印西市船尾1383",
+     "price": {
+      "minJpy": 968,
+      "maxJpy": 1200
+     }
+    },
+    {
+     "restaurantSlug": "funabashi-tachibana",
+     "nameJa": "豚勝丼専門店 船橋たちばな",
+     "nameZh": "豬排丼專門店 船橋 Tachibana",
+     "nameEn": "Funabashi Tachibana",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "豚勝丼",
+       "nameZh": "炸豬排丼",
+       "nameEn": "Pork cutlet rice bowl"
+      }
+     ],
+     "aliases": [
+      "豚勝丼専門店 たちばな"
+     ],
+     "address": "千葉県船橋市本町1-13-18 1階",
+     "price": {
+      "minJpy": 1100
+     },
+     "singleBranch": true
     }
    ]
   },
@@ -6024,6 +6142,26 @@
      "branchSlug": "kashiwa",
      "branchJa": "柏店",
      "address": "千葉県柏市柏2-5-1 岩田屋ビル 1F"
+    },
+    {
+     "restaurantSlug": "tokyo-malatang",
+     "nameJa": "東京麻辣湯",
+     "nameZh": "東京麻辣燙",
+     "nameEn": "Tokyo Malatang",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "麻辣湯",
+       "nameZh": "麻辣燙",
+       "nameEn": "Malatang"
+      }
+     ],
+     "aliases": [
+      "薬膳スープ春雨専門店 東京麻辣湯"
+     ],
+     "branchSlug": "perie-chiba",
+     "branchJa": "ペリエ千葉店",
+     "address": "千葉県千葉市中央区新千葉1-1-1 ペリエ千葉 B1F"
     }
    ]
   },
@@ -9342,6 +9480,26 @@
      "branchSlug": "honten",
      "branchJa": "本店",
      "address": "埼玉県川口市川口1-5-2"
+    },
+    {
+     "restaurantSlug": "koshigaya-udon",
+     "nameJa": "武蔵野うどん 越ヶ家",
+     "nameZh": "武藏野烏龍麵 越家",
+     "nameEn": "Musashino Udon Koshigaya",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "武蔵野うどん",
+       "nameZh": "武藏野烏龍麵",
+       "nameEn": "Musashino udon"
+      }
+     ],
+     "aliases": [
+      "武蔵野うどん越ヶ家"
+     ],
+     "address": "埼玉県越谷市蒲生茜町42-27",
+     "reviewNote": "Local media still advertised it in January 2026, but one reader wrote in December 2025 that it never seemed to be open. Please check before adding.",
+     "singleBranch": true
     }
    ]
   },
@@ -17888,6 +18046,355 @@
       "maxJpy": 1500
      },
      "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7414624090390039826",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "noge-izakaya-midori",
+     "nameJa": "居酒屋みどり",
+     "nameZh": "居酒屋 Midori",
+     "nameEn": "Izakaya Midori",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "トロトロ角煮せいろ",
+       "nameZh": "蒸籠軟嫩滷五花肉",
+       "nameEn": "Steamed braised pork belly"
+      },
+      {
+       "nameJa": "彩り野菜と豚バラのせいろ蒸し",
+       "nameZh": "彩蔬豬五花蒸籠",
+       "nameEn": "Steamed vegetables and pork belly"
+      },
+      {
+       "nameJa": "肉シウマイ",
+       "nameZh": "鮮肉燒賣",
+       "nameEn": "Pork shumai"
+      }
+     ],
+     "aliases": [
+      "野毛居酒屋みどり",
+      "野毛居酒屋みどり 食べ物横丁"
+     ],
+     "address": "神奈川県横浜市中区野毛町2-74-1 野毛たべもの横丁",
+     "price": {
+      "minJpy": 380,
+      "maxJpy": 1280
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7232886423257435393",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kaerunosuke",
+     "nameJa": "酒呑んで飯食って 蛙之介",
+     "nameZh": "大眾酒場 蛙之介",
+     "nameEn": "Kaerunosuke",
+     "category": "izakaya",
+     "dishes": [],
+     "payment": [
+      "card",
+      "ic",
+      "qr"
+     ],
+     "aliases": [
+      "大衆酒場 酒呑んで飯食って蛙之介",
+      "蛙之介"
+     ],
+     "branchSlug": "noge",
+     "branchJa": "野毛店",
+     "address": "神奈川県横浜市中区宮川町3-71"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7474954869951057170",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-horumon-takano",
+     "nameJa": "焼肉ホルモン たかの",
+     "nameZh": "燒肉內臟 Takano",
+     "nameEn": "Yakiniku Horumon Takano",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "ハラミ",
+       "nameZh": "橫膈膜肉",
+       "nameEn": "Skirt steak"
+      },
+      {
+       "nameJa": "ロース",
+       "nameZh": "里肌肉",
+       "nameEn": "Loin"
+      },
+      {
+       "nameJa": "ジンギスカン(生ラム)",
+       "nameZh": "成吉思汗烤羊肉",
+       "nameEn": "Fresh lamb jingisukan"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "神奈川県横浜市中区日ノ出町1-1",
+     "price": {
+      "minJpy": 900,
+      "maxJpy": 950
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7489020144296135991",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "oshokujidokoro-ichiban",
+     "nameJa": "お食事処 一番",
+     "nameZh": "食堂 一番",
+     "nameEn": "Oshokujidokoro Ichiban",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "一番セット",
+       "nameZh": "一番套餐",
+       "nameEn": "Ichiban set"
+      }
+     ],
+     "aliases": [
+      "お食事処 いちばん"
+     ],
+     "branchSlug": "maganecho",
+     "branchJa": "真金町店",
+     "address": "神奈川県横浜市南区真金町2-22-22",
+     "price": {
+      "minJpy": 1300
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7229948700695481601",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shotan-noge",
+     "nameJa": "嘗胆",
+     "nameZh": "嘗膽",
+     "nameEn": "Shotan",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "チキン南蛮",
+       "nameZh": "南蠻炸雞",
+       "nameEn": "Chicken nanban"
+      }
+     ],
+     "payment": [
+      "card"
+     ],
+     "aliases": [
+      "嘗胆（しょうたん）"
+     ],
+     "address": "神奈川県横浜市中区花咲町1-39-7 横浜ドリームランド 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7493825097489288449",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "new-tomochin-ramen",
+     "nameJa": "新橋ニューともちんラーメン",
+     "nameZh": "新橋 New Tomochin 拉麵",
+     "nameEn": "Shimbashi New Tomochin Ramen",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      },
+      {
+       "nameJa": "チャーシュー麺",
+       "nameZh": "叉燒麵",
+       "nameEn": "Chashu ramen"
+      }
+     ],
+     "aliases": [
+      "ニューともちんラーメン"
+     ],
+     "branchSlug": "kawasaki",
+     "branchJa": "川崎駅前店",
+     "address": "神奈川県川崎市川崎区駅前本町8-19",
+     "price": {
+      "minJpy": 750,
+      "maxJpy": 980
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyooishii/video/7503883429679877394",
+   "creator": {
+    "name": "だいき編集長の東京グルメ",
+    "url": "https://www.tiktok.com/@tokyooishii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nouaison-kamata",
+     "nameJa": "nouaison",
+     "nameZh": "nouaison 法式小酒館",
+     "nameEn": "Nouaison",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ブラータチーズとイチゴ",
+       "nameZh": "布拉塔起司佐草莓",
+       "nameEn": "Burrata with strawberries"
+      },
+      {
+       "nameJa": "熟成パテドカンパーニュ",
+       "nameZh": "熟成鄉村肉派",
+       "nameEn": "Aged pate de campagne"
+      },
+      {
+       "nameJa": "トリュフ香るマッシュポテト",
+       "nameZh": "松露薯泥",
+       "nameEn": "Truffle mashed potato"
+      }
+     ],
+     "aliases": [
+      "ヌエゾン",
+      "nouaison ヌエゾン"
+     ],
+     "address": "東京都大田区西蒲田7-42-7 SPACE KURO 1F",
+     "price": {
+      "minJpy": 680,
+      "maxJpy": 1800
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bmb.cafe/video/7408709082368036113",
+   "creator": {
+    "name": "ばんび | 埼玉カフェグルメ",
+    "url": "https://www.tiktok.com/@bmb.cafe"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "alternative-lounge-omiya",
+     "nameJa": "オルタナティブラウンジ",
+     "nameZh": "Alternative Lounge",
+     "nameEn": "Alternative Lounge",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ふわとろ卵とデミグラスのオムライス",
+       "nameZh": "滑嫩蛋多蜜醬蛋包飯",
+       "nameEn": "Omurice with demi-glace sauce"
+      }
+     ],
+     "aliases": [
+      "ALTERNATIVE LOUNGE",
+      "オルタナティブ ラウンジ"
+     ],
+     "address": "埼玉県さいたま市大宮区宮町4-2 大宮田中第二ビル1F",
+     "price": {
+      "minJpy": 1250
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_meshiboy/video/7383619855775173896",
+   "creator": {
+    "name": "東京メシボーイ｜Tokyo meshiboy",
+    "url": "https://www.tiktok.com/@tokyo_meshiboy"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edomondo",
+     "nameJa": "えどもんど",
+     "nameZh": "Edomondo",
+     "nameEn": "Edomondo",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン【豚1枚】",
+       "nameZh": "拉麵（一片叉燒）",
+       "nameEn": "Ramen with one slice of pork"
+      }
+     ],
+     "aliases": [
+      "えどもんど 中野"
+     ],
+     "branchSlug": "nakano",
+     "branchJa": "中野店",
+     "address": "東京都中野区中野5-56-12",
+     "price": {
+      "minJpy": 880
+     }
     }
    ]
   }
