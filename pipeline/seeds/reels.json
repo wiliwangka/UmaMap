@@ -23676,7 +23676,7 @@
      "category": "izakaya",
      "dishes": [],
      "address": "神奈川県横浜市中区野毛町1-41-2 KOMATSUビル 1F",
-     "reviewNote": "The address comes from another TikTok post, not from a listing site.",
+     "reviewNote": "The address comes from another TikTok post, not from a listing site. A search on 2026-12-23 gave another one, Hinodecho 1-24. Check which is right.",
      "singleBranch": true
     },
     {
@@ -25641,6 +25641,38 @@
       "麺処かつ善"
      ],
      "address": "埼玉県川越市鯨井544-1",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@highcosper_gourmet/video/7503848900860579090",
+   "creator": {
+    "name": "東京コスパグルメ／関東グルメ【公式】",
+    "url": "https://www.tiktok.com/@highcosper_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:23:36Z",
+   "candidates": [
+    {
+     "restaurantSlug": "temomi-ramen-juhachiban",
+     "nameJa": "手もみラーメン十八番",
+     "nameZh": "手揉拉麵 十八番",
+     "nameEn": "Temomi Ramen Juhachiban",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "aliases": [
+      "手もみラーメン 十八番",
+      "十八番"
+     ],
+     "address": "東京都杉並区上荻1-4-10",
      "singleBranch": true
     }
    ]
