@@ -16,6 +16,17 @@ Every area below has been searched with the queries in "Method", and the last tw
 
 Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). TikTok pages are opened one at a time in the built-in browser, not fetched by a script. On 2026-12-23 47 pages were fetched in a row with a two-second pause; none was refused, but do not repeat it. The page's own data gives the creator, date, location tag and ad label.
 
+## Progress
+2026-12-23: 98 places on the map, 57 waiting for the owner.
+
+What works best:
+- Round-up reels name five or more places with addresses. Good accounts: `tokyooishii` and `kinnikuchiwawa` (Tokyo), `mitsuyocchi` (Noge, Yokohama), `komasi`, `saitamannsai` and `saitamagourmet1` (Saitama), `chiba.2021`, `chiba.drive` and `yuma__gourmet` (Chiba), `machida1gourmet` (Machida), `wolf.0313` and `joker_gourmet`.
+- Before the closure search, compare the name and address with the OpenStreetMap data. Do the places that it confirms first: they go on the map without waiting. The rest only fills the review queue.
+- Searches by dish ("東京 うどん 名店") find well-known shops, and OpenStreetMap has most of those. Searches by area find newer shops, which mostly end in the review queue.
+- When the reel gives no address and the shop has more than one branch, the reel must say which branch it shows. If it doesn't, leave the place out (example: 切麦や 甚六). The pipeline does not check this.
+- OpenStreetMap still lists closed shops (example: 幸楽, closed in May 2025), so do the closure search for every place.
+- `saitamagourmet1` and `kanagawa_food` mix in paid reels. Check for #PR each time.
+
 ## Stage 1: Tokyo
 | Area | Status |
 |---|---|

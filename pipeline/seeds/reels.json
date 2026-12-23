@@ -4128,6 +4128,732 @@
      "address": "東京都荒川区西日暮里5-31-9"
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.2021/video/7545464319199202578",
+   "creator": {
+    "name": "千葉グルメ",
+    "url": "https://www.tiktok.com/@chiba.2021"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "odoya",
+     "nameJa": "王道家",
+     "nameZh": "王道家",
+     "nameEn": "Odoya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "家系ラーメン",
+       "nameZh": "家系拉麵",
+       "nameEn": "Iekei ramen"
+      }
+     ],
+     "branchSlug": "kashiwa",
+     "branchJa": "柏本店",
+     "address": "千葉県柏市明原1-7-26"
+    },
+    {
+     "restaurantSlug": "tonkatsu-hisago",
+     "nameJa": "とんかつ瓢",
+     "nameZh": "炸豬排 瓢",
+     "nameEn": "Tonkatsu Hisago",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "とんかつ",
+       "nameZh": "炸豬排",
+       "nameEn": "Tonkatsu"
+      }
+     ],
+     "address": "千葉県柏市旭町2-2-2",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.drive/video/7489763407374093623",
+   "creator": {
+    "name": "ちばドライブ",
+    "url": "https://www.tiktok.com/@chiba.drive"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "akasaka-ajiichi",
+     "nameJa": "赤坂味一",
+     "nameZh": "赤坂味一",
+     "nameEn": "Akasaka Ajiichi",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "中華そば",
+       "nameZh": "中華蕎麥麵",
+       "nameEn": "Chuka soba"
+      }
+     ],
+     "branchSlug": "funabashi",
+     "branchJa": "船橋",
+     "address": "千葉県船橋市湊町2-2-19"
+    },
+    {
+     "restaurantSlug": "dairen-funabashi",
+     "nameJa": "大輦",
+     "nameZh": "大輦（中華料理）",
+     "nameEn": "Dairen",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "背脂チャーハン",
+       "nameZh": "背脂炒飯",
+       "nameEn": "Fried rice with back fat"
+      }
+     ],
+     "address": "千葉県船橋市本町4-20-17",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7295296134577229074",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hakushu-shibuya",
+     "nameJa": "白秋",
+     "nameZh": "神戶鐵板燒 白秋",
+     "nameEn": "Kobe Teppanyaki Hakushu",
+     "category": "wagyu",
+     "dishes": [
+      {
+       "nameJa": "神戸牛の鉄板焼き",
+       "nameZh": "神戶牛鐵板燒",
+       "nameEn": "Kobe beef teppanyaki"
+      }
+     ],
+     "aliases": [
+      "神戸鉄板焼 白秋"
+     ],
+     "address": "東京都渋谷区桜丘町17-10 MCDビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@joker_gourmet/video/7356906342747000082",
+   "creator": {
+    "name": "ジョーカーグルメ【Japan Food Travel】",
+    "url": "https://www.tiktok.com/@joker_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:05:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "aokiya-minamisenju",
+     "nameJa": "青木屋",
+     "nameZh": "青木屋（熱狗麵包）",
+     "nameEn": "Aokiya",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "コッペパン（コロッケ）",
+       "nameZh": "可樂餅麵包",
+       "nameEn": "Croquette in a coppe roll"
+      },
+      {
+       "nameJa": "コッペパン（トンカツ）",
+       "nameZh": "炸豬排麵包",
+       "nameEn": "Tonkatsu in a coppe roll"
+      }
+     ],
+     "price": {
+      "minJpy": 300
+     },
+     "address": "東京都荒川区南千住6-47-14",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@macotakara/video/7304648145005251842",
+   "creator": {
+    "name": "DANBO",
+    "url": "https://www.tiktok.com/@macotakara"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:08:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "marugo-akihabara",
+     "nameJa": "丸五",
+     "nameZh": "丸五（炸豬排）",
+     "nameEn": "Marugo",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "特ヒレかつ",
+       "nameZh": "特級腰內豬排",
+       "nameEn": "Premium pork fillet cutlet"
+      }
+     ],
+     "address": "東京都千代田区外神田1-8-14",
+     "aliases": [
+      "とんかつ 丸五"
+     ],
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7265323362044366088",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:08:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "maruka-udon",
+     "nameJa": "丸香",
+     "nameZh": "丸香（讚岐烏龍麵）",
+     "nameEn": "Maruka",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "かけうどん",
+       "nameZh": "清湯烏龍麵",
+       "nameEn": "Kake udon"
+      },
+      {
+       "nameJa": "ちくわ天",
+       "nameZh": "竹輪天婦羅",
+       "nameEn": "Chikuwa tempura"
+      }
+     ],
+     "address": "東京都千代田区神田小川町3-16-1 ニュー駿河台ビル 1F",
+     "aliases": [
+      "うどん 丸香"
+     ],
+     "price": {
+      "minJpy": 500
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "taniya-ningyocho",
+     "nameJa": "谷や",
+     "nameZh": "谷屋（讚岐烏龍麵）",
+     "nameEn": "Taniya",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "明太釜玉バター",
+       "nameZh": "明太子奶油釜玉烏龍麵",
+       "nameEn": "Udon with egg, cod roe and butter"
+      }
+     ],
+     "address": "東京都中央区日本橋人形町2-15-17 1F",
+     "branchSlug": "ningyocho",
+     "branchJa": "人形町",
+     "price": {
+      "minJpy": 1100
+     }
+    },
+    {
+     "restaurantSlug": "udon-shin",
+     "nameJa": "うどん 慎",
+     "nameZh": "烏龍麵 慎",
+     "nameEn": "Udon Shin",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "季節の野菜天ざる",
+       "nameZh": "時令蔬菜天婦羅冷烏龍麵",
+       "nameEn": "Cold udon with seasonal vegetable tempura"
+      }
+     ],
+     "address": "東京都渋谷区代々木2-20-16 相馬ビル 1F",
+     "aliases": [
+      "慎"
+     ],
+     "price": {
+      "minJpy": 1280,
+      "maxJpy": 1870
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "hanayama-udon",
+     "nameJa": "花山うどん",
+     "nameZh": "花山烏龍麵",
+     "nameEn": "Hanayama Udon",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "鬼ひも川",
+       "nameZh": "超寬扁烏龍麵",
+       "nameEn": "Extra-wide flat udon"
+      }
+     ],
+     "address": "東京都中央区銀座3-14-13 第一厚生館ビル 1F",
+     "branchSlug": "ginza",
+     "branchJa": "銀座店",
+     "aliases": [
+      "五代目 花山うどん"
+     ],
+     "price": {
+      "minJpy": 1380
+     }
+    },
+    {
+     "restaurantSlug": "sanuki-udon-iwai",
+     "nameJa": "讃岐うどん いわい",
+     "nameZh": "讚岐烏龍麵 Iwai",
+     "nameEn": "Sanuki Udon Iwai",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "ひやあつ",
+       "nameZh": "冷麵熱湯烏龍麵",
+       "nameEn": "Hiya-atsu (cold noodles, hot broth)"
+      }
+     ],
+     "address": "東京都北区上十条3-28-7",
+     "aliases": [
+      "いわい"
+     ],
+     "price": {
+      "minJpy": 500
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@umaimise/video/7413294197710621970",
+   "creator": {
+    "name": "本当にうまい店",
+    "url": "https://www.tiktok.com/@umaimise"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:08:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "daishintei-hachioji",
+     "nameJa": "大進亭",
+     "nameZh": "大進亭（中華料理）",
+     "nameEn": "Daishintei",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "麻婆麺",
+       "nameZh": "麻婆拉麵",
+       "nameEn": "Mapo noodles"
+      },
+      {
+       "nameJa": "炒飯",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "address": "東京都八王子市大楽寺町184",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7366545314586709265",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:08:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "akasaka-minmin",
+     "nameJa": "赤坂珉珉",
+     "nameZh": "赤坂珉珉",
+     "nameEn": "Akasaka Minmin",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "焼餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Pan-fried gyoza"
+      },
+      {
+       "nameJa": "ドラゴン炒飯",
+       "nameZh": "龍炒飯（韭菜大蒜）",
+       "nameEn": "Dragon fried rice (garlic and chives)"
+      }
+     ],
+     "aliases": [
+      "珉珉"
+     ],
+     "price": {
+      "minJpy": 700,
+      "maxJpy": 750
+     },
+     "address": "東京都港区赤坂8-7-4",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@highcosper_gourmet/video/7632968066606910738",
+   "creator": {
+    "name": "東京コスパグルメ／関東グルメ【公式】",
+    "url": "https://www.tiktok.com/@highcosper_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:13:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "rokumon-soba",
+     "nameJa": "六文そば",
+     "nameZh": "六文蕎麥（立食）",
+     "nameEn": "Rokumon Soba",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "げそ天そば",
+       "nameZh": "魷魚鬚天婦羅蕎麥麵",
+       "nameEn": "Soba with squid tempura"
+      }
+     ],
+     "branchSlug": "ningyocho",
+     "branchJa": "人形町店",
+     "address": "東京都中央区日本橋人形町1-10-5 富士ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@highcosper_gourmet/video/7325756830519479554",
+   "creator": {
+    "name": "東京コスパグルメ／関東グルメ【公式】",
+    "url": "https://www.tiktok.com/@highcosper_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:13:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sushi-kourin",
+     "nameJa": "すし光琳",
+     "nameZh": "壽司光琳",
+     "nameEn": "Sushi Kourin",
+     "category": "sushi",
+     "dishes": [],
+     "address": "東京都渋谷区神山町11-10 梅澤ビル B1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@highcosper_gourmet/video/7552454525399911698",
+   "creator": {
+    "name": "東京コスパグルメ／関東グルメ【公式】",
+    "url": "https://www.tiktok.com/@highcosper_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:13:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "choraku",
+     "nameJa": "兆楽",
+     "nameZh": "兆樂（中華料理）",
+     "nameEn": "Choraku",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "朝定食",
+       "nameZh": "早餐定食",
+       "nameEn": "Breakfast set meal"
+      }
+     ],
+     "branchSlug": "dogenzaka",
+     "branchJa": "道玄坂店",
+     "address": "東京都渋谷区道玄坂2-6-2 藤山恒産第一ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7412574735051066642",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:13:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "okei",
+     "nameJa": "おけ以",
+     "nameZh": "Okei 餃子",
+     "nameEn": "Okei",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "焼き餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Pan-fried gyoza"
+      }
+     ],
+     "aliases": [
+      "餃子の店 おけ以"
+     ],
+     "address": "東京都千代田区富士見2-12-16",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_uni_japan_/video/7202517119265688833",
+   "creator": {
+    "name": "グルメ大学【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_uni_japan_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:13:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "inaniwa-hannosuke",
+     "nameJa": "稲庭うどんとめし 金子半之助",
+     "nameZh": "稻庭烏龍麵 金子半之助",
+     "nameEn": "Inaniwa Udon to Meshi Kaneko Hannosuke",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "稲庭うどんと天ばらめしセット",
+       "nameZh": "稻庭烏龍麵與天婦羅拌飯套餐",
+       "nameEn": "Inaniwa udon and tempura rice set"
+      }
+     ],
+     "branchSlug": "coredo-muromachi",
+     "branchJa": "コレド室町店",
+     "aliases": [
+      "日本橋 稲庭うどんとめし 金子半之助"
+     ],
+     "price": {
+      "minJpy": 1400
+     },
+     "address": "東京都中央区日本橋室町2-3-1 コレド室町2 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yaki29__ramen/video/7263345909445020935",
+   "creator": {
+    "name": "ごはんごはん",
+    "url": "https://www.tiktok.com/@yaki29__ramen"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:13:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "matsuya-ikebukuro",
+     "nameJa": "まつや",
+     "nameZh": "蕎麥處 Matsuya",
+     "nameEn": "Soba Matsuya",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "そば",
+       "nameZh": "蕎麥麵",
+       "nameEn": "Soba"
+      }
+     ],
+     "branchSlug": "ikebukuro",
+     "branchJa": "池袋",
+     "aliases": [
+      "そば処 まつや"
+     ],
+     "address": "東京都豊島区南池袋2-10-5"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yui_labygurume/video/7481641759450352903",
+   "creator": {
+    "name": "出口結菜【ラビグルメ・関西グルメ🐰🍚】",
+    "url": "https://www.tiktok.com/@yui_labygurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:15:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tobiccho",
+     "nameJa": "とびっちょ",
+     "nameZh": "吻仔魚問屋 Tobiccho",
+     "nameEn": "Shirasu Tonya Tobiccho",
+     "category": "kaisendon",
+     "dishes": [
+      {
+       "nameJa": "しらすブラックコロッケ",
+       "nameZh": "吻仔魚黑可樂餅",
+       "nameEn": "Black whitebait croquette"
+      }
+     ],
+     "branchSlug": "enoshima-honten",
+     "branchJa": "江の島本店",
+     "aliases": [
+      "しらす問屋 とびっちょ",
+      "しらす問屋 とびっちょ本店"
+     ],
+     "price": {
+      "minJpy": 250
+     },
+     "address": "神奈川県藤沢市江の島1-6-7"
+    },
+    {
+     "restaurantSlug": "loncafe",
+     "nameJa": "LONCAFE",
+     "nameZh": "LONCAFE",
+     "nameEn": "LONCAFE",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "フレンチトースト",
+       "nameZh": "法式吐司",
+       "nameEn": "French toast"
+      }
+     ],
+     "branchSlug": "enoshima-honten",
+     "branchJa": "江の島本店",
+     "aliases": [
+      "ロンカフェ"
+     ],
+     "price": {
+      "minJpy": 1837
+     },
+     "address": "神奈川県藤沢市江の島2-3-38 江の島サムエル・コッキング苑内"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ripplesuke/video/7375796746904964369",
+   "creator": {
+    "name": "しおこ@映えスポガイド【旅行】",
+    "url": "https://www.tiktok.com/@ripplesuke"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:15:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "unagi-denbe",
+     "nameJa": "うなぎ傳米",
+     "nameZh": "鰻魚 傳米",
+     "nameEn": "Unagi Denbe",
+     "category": "unagi",
+     "dishes": [
+      {
+       "nameJa": "ミニうなぎ蒲焼",
+       "nameZh": "迷你蒲燒鰻魚",
+       "nameEn": "Mini grilled eel"
+      }
+     ],
+     "price": {
+      "minJpy": 500
+     },
+     "address": "埼玉県川越市幸町1-10",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@miya_dateplan/video/7351723952974220561",
+   "creator": {
+    "name": "みや | 東京デートプランナー",
+    "url": "https://www.tiktok.com/@miya_dateplan"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:15:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "unagi-denbe",
+     "nameJa": "うなぎ傳米",
+     "nameZh": "鰻魚 傳米",
+     "nameEn": "Unagi Denbe",
+     "category": "unagi",
+     "dishes": [],
+     "address": "埼玉県川越市幸町1-10",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "koedo-osatsuan",
+     "nameJa": "小江戸おさつ庵",
+     "nameZh": "小江戶 Osatsuan（地瓜片）",
+     "nameEn": "Koedo Osatsuan",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "おさつチップス",
+       "nameZh": "炸地瓜片",
+       "nameEn": "Sweet potato chips"
+      }
+     ],
+     "address": "埼玉県川越市幸町15-21",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chibaken.lanch/video/7392921621855538450",
+   "creator": {
+    "name": "chibaken.lanch",
+    "url": "https://www.tiktok.com/@chibaken.lanch"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:15:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ichikawa-shokudo",
+     "nameJa": "市川食堂",
+     "nameZh": "市川食堂",
+     "nameEn": "Ichikawa Shokudo",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "とり唐・豚生姜・焼きそばトリオ",
+       "nameZh": "炸雞、薑燒豬肉與炒麵三拼定食",
+       "nameEn": "Fried chicken, ginger pork and yakisoba set"
+      }
+     ],
+     "address": "千葉県市川市市川南1-1-1 ザ・タワーズイースト 2F",
+     "reviewNote": "The reel writes 市川1-1-1. The building and a local news site use 市川南1-1-1.",
+     "price": {
+      "minJpy": 1100
+     },
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
