@@ -10526,6 +10526,393 @@
      "address": "神奈川県横浜市神奈川区鶴屋町2-17-1 相鉄岩崎学園ビル B1F"
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@machida1gourmet/video/7402542621421276433",
+   "creator": {
+    "name": "町田1グルメ",
+    "url": "https://www.tiktok.com/@machida1gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "iguandpeace-patron",
+     "nameJa": "igu&peace PATRON",
+     "nameZh": "igu&peace PATRON",
+     "nameEn": "igu&peace PATRON",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "燻製ステーキ",
+       "nameZh": "煙燻牛排",
+       "nameEn": "Smoked steak"
+      }
+     ],
+     "branchSlug": "machida",
+     "branchJa": "町田",
+     "aliases": [
+      "igu&peace PATRON町田"
+     ],
+     "address": "東京都町田市原町田6-11-11 T-wing Machida 6F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@machida1gourmet/video/7416261967976926472",
+   "creator": {
+    "name": "町田1グルメ",
+    "url": "https://www.tiktok.com/@machida1gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kami-no-yodare",
+     "nameJa": "日欧酒場 神のよだれ",
+     "nameZh": "日歐酒場 神之口水",
+     "nameEn": "Kami no Yodare",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "ちょこちょこ盛り",
+       "nameZh": "綜合生魚片小份拼盤",
+       "nameEn": "Assorted fish plate"
+      }
+     ],
+     "branchSlug": "machida",
+     "branchJa": "町田店",
+     "address": "東京都町田市原町田4-2-4 ハイストーンビル 2F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@machida1gourmet/video/7386962854911462664",
+   "creator": {
+    "name": "町田1グルメ",
+    "url": "https://www.tiktok.com/@machida1gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "opaya-machida",
+     "nameJa": "本場韓国料理酒場 おぱ屋",
+     "nameZh": "正宗韓國料理酒場 Opaya",
+     "nameEn": "Opaya",
+     "category": "other",
+     "dishes": [],
+     "branchSlug": "machida",
+     "branchJa": "町田店",
+     "aliases": [
+      "おぱ屋",
+      "本番韓国料理 おぱ屋"
+     ],
+     "address": "東京都町田市原町田4-2-3 秀興ビル 2F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@machida1gourmet/video/7525740650449489170",
+   "creator": {
+    "name": "町田1グルメ",
+    "url": "https://www.tiktok.com/@machida1gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kinmokusei-machida",
+     "nameJa": "大衆やきとり 金木犀",
+     "nameZh": "大眾烤雞串 金木犀",
+     "nameEn": "Kinmokusei",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "おでん",
+       "nameZh": "關東煮",
+       "nameEn": "Oden"
+      }
+     ],
+     "aliases": [
+      "金木犀",
+      "鶏白湯おでん 金木犀"
+     ],
+     "address": "東京都町田市原町田1-2-12 第二丸町ビル 1F",
+     "reviewNote": "The place tag on the reel points to Katsushika; the address is the one in the caption and on the shop's own site.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@sanchan_gourmet0515/video/7626326092709629204",
+   "creator": {
+    "name": "sanchan_gourmet0515",
+    "url": "https://www.tiktok.com/@sanchan_gourmet0515"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "mori-toshomen",
+     "nameJa": "麻辣刀削麺 森",
+     "nameZh": "麻辣刀削麵 森",
+     "nameEn": "Mala Toshomen Mori",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "マーラー刀削麺",
+       "nameZh": "麻辣刀削麵",
+       "nameEn": "Spicy numbing knife-cut noodles"
+      },
+      {
+       "nameJa": "焼き小籠包",
+       "nameZh": "生煎小籠包",
+       "nameEn": "Pan-fried soup dumplings"
+      }
+     ],
+     "address": "東京都町田市原町田4-1-1",
+     "price": {
+      "minJpy": 950
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@sanchan_gourmet0515/video/7710155455288446214",
+   "creator": {
+    "name": "sanchan_gourmet0515",
+    "url": "https://www.tiktok.com/@sanchan_gourmet0515"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "harachan-machida",
+     "nameJa": "広島お好み焼 原ちゃん",
+     "nameZh": "廣島燒 原醬",
+     "nameEn": "Hiroshima Okonomiyaki Hara-chan",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "原ちゃん焼き",
+       "nameZh": "原醬燒",
+       "nameEn": "Hara-chan-yaki"
+      }
+     ],
+     "address": "東京都町田市中町1-2-3 新光中町ビル 1F",
+     "price": {
+      "minJpy": 1400
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_foods/video/7422960962157792528",
+   "creator": {
+    "name": "東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo_foods"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yotsukado-hanten",
+     "nameJa": "四つ角飯店",
+     "nameZh": "四角飯店",
+     "nameEn": "Yotsukado Hanten",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "角煮定食",
+       "nameZh": "滷豬肉定食",
+       "nameEn": "Braised pork belly set"
+      },
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      }
+     ],
+     "address": "東京都立川市曙町1-16-5",
+     "reviewNote": "The caption gives two prices for the braised pork set (1,900 and 1,200 yen), so no price is stored. No listing dated 2026 was found.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tatsuya_tokyo_taipei/video/7348797336203562242",
+   "creator": {
+    "name": "Tatsuya",
+    "url": "https://www.tiktok.com/@tatsuya_tokyo_taipei"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tonkatsu-sugita",
+     "nameJa": "とんかつ すぎ田",
+     "nameZh": "炸豬排 Sugita",
+     "nameEn": "Tonkatsu Sugita",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "とんかつロース",
+       "nameZh": "炸里肌豬排",
+       "nameEn": "Pork loin cutlet"
+      }
+     ],
+     "aliases": [
+      "すぎ田"
+     ],
+     "address": "東京都台東区寿3-8-3",
+     "price": {
+      "minJpy": 2200
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7379901301141900560",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tonkatsu-maruhichi",
+     "nameJa": "とんかつ丸七",
+     "nameZh": "炸豬排 丸七",
+     "nameEn": "Tonkatsu Maruhichi",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "焼きカツ丼",
+       "nameZh": "煎炸豬排丼",
+       "nameEn": "Yaki-katsudon"
+      }
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "銀座店",
+     "address": "東京都中央区銀座4-13-3",
+     "reviewNote": "The place tag on the reel says Ginza 4-13-17; the address is the one on the shop's own site."
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7384375972704865537",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "marushin-nishishinjuku",
+     "nameJa": "まるしん",
+     "nameZh": "中華 Marushin",
+     "nameEn": "Marushin",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "エビチャーハン",
+       "nameZh": "蝦仁炒飯",
+       "nameEn": "Shrimp fried rice"
+      }
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "aliases": [
+      "中華まるしん"
+     ],
+     "address": "東京都新宿区西新宿7-22-46",
+     "reviewNote": "An article from 2020 marks a main shop at 7-22-6 as closed; the reel is from 2024 and gives 7-22-46.",
+     "price": {
+      "minJpy": 950
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@joker_gourmet/video/7305703801225268481",
+   "creator": {
+    "name": "ジョーカーグルメ【Japan Food Travel】",
+    "url": "https://www.tiktok.com/@joker_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gyozakan-kamikitazawa",
+     "nameJa": "餃子館",
+     "nameZh": "餃子館",
+     "nameEn": "Gyozakan",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "餃子",
+       "nameZh": "餃子",
+       "nameEn": "Gyoza"
+      }
+     ],
+     "address": "東京都世田谷区上北沢4-29-19",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hirotaku_gourmet/video/7472666909310242066",
+   "creator": {
+    "name": "ひろたく【大阪グルメ・全国グルメ】",
+    "url": "https://www.tiktok.com/@hirotaku_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:47:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "okatoku",
+     "nameJa": "おかとく",
+     "nameZh": "Okatoku 文字燒",
+     "nameEn": "Okatoku",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "明太子もんじゃ",
+       "nameZh": "明太子文字燒",
+       "nameEn": "Mentaiko monjayaki"
+      },
+      {
+       "nameJa": "かき氷",
+       "nameZh": "刨冰",
+       "nameEn": "Shaved ice"
+      }
+     ],
+     "address": "東京都墨田区本所2-13-4",
+     "price": {
+      "minJpy": 280,
+      "maxJpy": 550
+     },
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
