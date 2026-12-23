@@ -11564,6 +11564,186 @@
      "reviewNote": "Its own site and the searches show one shop only, and OpenStreetMap has it 12 m from the address. It waits only because its name ends in 店."
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shojiki_sweets/video/7509040516449733896",
+   "creator": {
+    "name": "正直レビュー 🍰",
+    "url": "https://www.tiktok.com/@shojiki_sweets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:58:36Z",
+   "candidates": [
+    {
+     "restaurantSlug": "asakusa-kokonoe",
+     "nameJa": "浅草九重",
+     "nameZh": "淺草九重",
+     "nameEn": "Asakusa Kokonoe",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "あげまんじゅう",
+       "nameZh": "炸饅頭",
+       "nameEn": "Fried manju"
+      }
+     ],
+     "aliases": [
+      "あげまんじゅう 浅草九重"
+     ],
+     "address": "東京都台東区浅草2-3-1",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ichibanya-asakusa",
+     "nameJa": "壱番屋",
+     "nameZh": "壹番屋",
+     "nameEn": "Ichibanya",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "手焼きせんべい",
+       "nameZh": "手烤仙貝",
+       "nameEn": "Hand-grilled rice crackers"
+      }
+     ],
+     "address": "東京都台東区浅草1-31-1",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@futaritrip1224/video/7332799195746733313",
+   "creator": {
+    "name": "旅する2人",
+    "url": "https://www.tiktok.com/@futaritrip1224"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:58:36Z",
+   "candidates": [
+    {
+     "restaurantSlug": "enoshima-pudding",
+     "nameJa": "江の島プリン",
+     "nameZh": "江之島布丁",
+     "nameEn": "Enoshima Pudding",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "プリン",
+       "nameZh": "布丁",
+       "nameEn": "Pudding"
+      }
+     ],
+     "aliases": [
+      "江ノ島プリン",
+      "ENOSHIMA PUDDING"
+     ],
+     "address": "神奈川県藤沢市片瀬海岸1-11-27",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ripplesuke/video/7515833514223209746",
+   "creator": {
+    "name": "しおこ@映えスポガイド【旅行】",
+    "url": "https://www.tiktok.com/@ripplesuke"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:58:36Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kannon-coffee-kamakura",
+     "nameJa": "KANNON COFFEE",
+     "nameZh": "KANNON COFFEE",
+     "nameEn": "KANNON COFFEE",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "大仏クレープ",
+       "nameZh": "大佛可麗餅",
+       "nameEn": "Great Buddha crepe"
+      }
+     ],
+     "branchSlug": "kamakura",
+     "branchJa": "kamakura",
+     "address": "神奈川県鎌倉市長谷3-10-29"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7374805465223548161",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:58:36Z",
+   "candidates": [
+    {
+     "restaurantSlug": "pico-enoshima",
+     "nameJa": "PIZZERIA&DINING PICO",
+     "nameZh": "PIZZERIA&DINING PICO",
+     "nameEn": "PIZZERIA & DINING PICO",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "マルゲリータ",
+       "nameZh": "瑪格麗特披薩",
+       "nameEn": "Margherita pizza"
+      },
+      {
+       "nameJa": "しらすピザ",
+       "nameZh": "魩仔魚披薩",
+       "nameEn": "Whitebait pizza"
+      }
+     ],
+     "branchSlug": "enoshima",
+     "branchJa": "江ノ島店",
+     "address": "神奈川県藤沢市片瀬海岸1-11-30",
+     "aliases": [
+      "PICO"
+     ]
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.2021/video/7496417375290428673",
+   "creator": {
+    "name": "千葉グルメ",
+    "url": "https://www.tiktok.com/@chiba.2021"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:58:36Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sakusaku-kamagaya",
+     "nameJa": "白花咲々",
+     "nameZh": "白花咲咲",
+     "nameEn": "Tempura Sakusaku",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "天丼",
+       "nameZh": "天婦羅丼",
+       "nameEn": "Tendon"
+      }
+     ],
+     "aliases": [
+      "白花咲々 てんぷらさくさく"
+     ],
+     "address": "千葉県鎌ケ谷市新鎌ケ谷1-7-20 ボヌール 103",
+     "price": {
+      "minJpy": 770,
+      "maxJpy": 880
+     },
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
