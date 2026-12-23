@@ -27758,6 +27758,132 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ma_sa_cafe/video/7544667213400231176",
+   "creator": {
+    "name": "Masa | 東京グルメ・カフェ",
+    "url": "https://www.tiktok.com/@ma_sa_cafe"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:07:09Z",
+   "candidates": [
+    {
+     "restaurantSlug": "antonios-minamiaoyama",
+     "nameJa": "アントニオ",
+     "nameZh": "ANTONIO'S（義式餐廳）",
+     "nameEn": "Antonio's",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "平日ランチコース",
+       "nameZh": "平日午間套餐",
+       "nameEn": "Weekday lunch course"
+      },
+      {
+       "nameJa": "ラザーニャ",
+       "nameZh": "千層麵",
+       "nameEn": "Lasagna"
+      },
+      {
+       "nameJa": "ティラミス",
+       "nameZh": "提拉米蘇",
+       "nameEn": "Tiramisu"
+      }
+     ],
+     "aliases": [
+      "ANTONIO'S",
+      "アントニオ 南青山本店"
+     ],
+     "branchSlug": "minamiaoyama",
+     "branchJa": "南青山本店",
+     "address": "東京都港区南青山7-3-6 南青山HYビル 1F",
+     "price": {
+      "minJpy": 2500
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@harapeko_tokyogourmet/video/7632281658716179730",
+   "creator": {
+    "name": "はらぺこ東京グルメ",
+    "url": "https://www.tiktok.com/@harapeko_tokyogourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:07:09Z",
+   "candidates": [
+    {
+     "restaurantSlug": "mercedes-cafe-im-donut",
+     "nameJa": "Mercedes Cafe by I'm donut?",
+     "nameZh": "Mercedes Cafe by I'm donut?",
+     "nameEn": "Mercedes Cafe by I'm donut?",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "アイムドーナツオリジナル",
+       "nameZh": "I'm donut 原味甜甜圈",
+       "nameEn": "I'm donut original"
+      },
+      {
+       "nameJa": "ダコーバーガー",
+       "nameZh": "dacō 漢堡",
+       "nameEn": "Dacō burger"
+      },
+      {
+       "nameJa": "クロックマダム",
+       "nameZh": "庫克太太三明治",
+       "nameEn": "Croque madame"
+      }
+     ],
+     "address": "東京都港区南青山5-1-1",
+     "reviewNote": "Open for about one year only, until around March 2027 according to a magazine. Remove it after that.",
+     "price": {
+      "minJpy": 275,
+      "maxJpy": 551
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@takuyajapanesefood0788/video/7389194676991020289",
+   "creator": {
+    "name": "毎日東京カフェ＆グルメ",
+    "url": "https://www.tiktok.com/@takuyajapanesefood0788"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:07:09Z",
+   "candidates": [
+    {
+     "restaurantSlug": "charcoal-sangenjaya",
+     "nameJa": "charcoal",
+     "nameZh": "charcoal（甜點吃到飽咖啡廳）",
+     "nameEn": "Charcoal",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "スイーツバイキング",
+       "nameZh": "甜點吃到飽",
+       "nameEn": "Sweets buffet"
+      }
+     ],
+     "aliases": [
+      "Charcoal 三軒茶屋店",
+      "シーシャカフェ Charcoal"
+     ],
+     "branchSlug": "sangenjaya",
+     "branchJa": "三軒茶屋店",
+     "address": "東京都世田谷区三軒茶屋1-32-17 FACE三軒茶屋 2F",
+     "reviewNote": "The listings call it a shisha cafe, and the caption says nobody under 20 is admitted. One shisha directory tags it as closed, another listing dated November 2026 shows it as open.",
+     "price": {
+      "minJpy": 1490
+     }
+    }
+   ]
   }
  ]
 }
