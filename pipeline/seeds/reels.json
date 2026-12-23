@@ -11765,6 +11765,25 @@
      ],
      "address": "神奈川県藤沢市片瀬海岸1-11-27",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "enoshima-croissand-enocro",
+     "nameJa": "江ノ島クロワッサンド ENOCRO",
+     "nameZh": "江之島可頌三明治 ENOCRO",
+     "nameEn": "Enoshima Croissand ENOCRO",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "クロワッサンド",
+       "nameZh": "可頌三明治",
+       "nameEn": "Croissant sandwich"
+      }
+     ],
+     "aliases": [
+      "ENOCRO"
+     ],
+     "address": "神奈川県藤沢市片瀬海岸1-13-18 102",
+     "singleBranch": true
     }
    ]
   },
@@ -12709,6 +12728,32 @@
       }
      ],
      "address": "神奈川県横浜市西区南幸1-5-24 相鉄ジョイナス 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ryumai-yokohama",
+     "nameJa": "龍味",
+     "nameZh": "龍味",
+     "nameEn": "Ryumai",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      },
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      },
+      {
+       "nameJa": "チャーハン",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "address": "神奈川県横浜市西区北幸1-1-8 エキニア横浜B1F",
      "singleBranch": true
     }
    ]
@@ -15335,6 +15380,105 @@
      "branchSlug": "kichijoji",
      "branchJa": "吉祥寺店",
      "address": "東京都武蔵野市吉祥寺南町2-7-5"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7386630179814231314",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:39:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ryumai-yokohama",
+     "nameJa": "龍味",
+     "nameZh": "龍味",
+     "nameEn": "Ryumai",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      },
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      }
+     ],
+     "address": "神奈川県横浜市西区北幸1-1-8 エキニア横浜B1F",
+     "price": {
+      "minJpy": 350,
+      "maxJpy": 850
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7373637079726558465",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:39:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kadohei-yokohama",
+     "nameJa": "角平",
+     "nameZh": "角平",
+     "nameEn": "Kadohei",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "かつ丼",
+       "nameZh": "豬排丼",
+       "nameEn": "Katsudon"
+      },
+      {
+       "nameJa": "つけ天そば",
+       "nameZh": "沾麵式天婦羅蕎麥麵",
+       "nameEn": "Tsuketen soba (tempura dipping soba)"
+      }
+     ],
+     "address": "神奈川県横浜市西区平沼1-36-2",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@brandneweats/video/7426021608969587976",
+   "creator": {
+    "name": "brandneweats",
+    "url": "https://www.tiktok.com/@brandneweats"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:39:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "giraffa",
+     "nameJa": "ジラッファ",
+     "nameZh": "Giraffa 咖哩麵包",
+     "nameEn": "Giraffa",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "カレーパン",
+       "nameZh": "咖哩麵包",
+       "nameEn": "Curry bread"
+      }
+     ],
+     "branchSlug": "kamakura-komachi",
+     "branchJa": "鎌倉小町通り店",
+     "address": "神奈川県鎌倉市小町2-2-21"
     }
    ]
   }
