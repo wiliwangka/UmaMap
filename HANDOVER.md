@@ -21,8 +21,8 @@ Blog and RSS fetching, the YouTube Data API, Ollama. All are tested with simulat
 - Run the data commands in the order given in README.md. `area` always comes last.
 - One invalid entry in `reels.json` blocks the whole file. The export then refuses to shrink the map. Fix the entry; do not use `--force`.
 - A place id is `restaurantSlug` plus `branchSlug`. An entry needs one of `branchSlug` or `singleBranch: true` to get its old id back. Changing an id makes visitors' saved copies show as "no longer in the data".
-- Claude must not open YouTube Shorts pages by script: YouTube's terms forbid automated access. Use the Data API with the owner's key.
-- YouTube titles and channel names never go into seed files. The pipeline fetches them, and they expire after 30 days (YouTube policy), so run it at least monthly.
+- Claude must not open YouTube Shorts pages by script: YouTube's terms forbid automated access. Use the Data API with the owner's key: `umamap find-shorts` (never run with a real key yet).
+- YouTube titles and channel names never go into seed files. The pipeline fetches them, and they expire after 30 days (YouTube policy), so run it at least monthly. `data/work/shorts.json` holds YouTube data too: while it exists, run the pipeline weekly, or delete the file once the shops are picked.
 - TikTok's oEmbed answers without a title even for invented videos, so it proves nothing. A person opens the link, then sets `checkedAt`. Never set the date without opening the link. Claude must not open TikTok pages: TikTok's robots.txt disallows Claude's agents (see COLLECTION.md).
 - Search the web for a closure before adding a place. Four of the first 67 had closed or changed. OpenStreetMap still lists closed places too (天狗北越ラーメン closed in January 2026), so a map match does not replace this search.
 - The site refuses links that are not reels. Its rules in `web/src/lib/url.ts` mirror `pipeline/src/umamap/reels.py`, and a unit test compares them.

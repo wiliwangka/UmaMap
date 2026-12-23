@@ -14,6 +14,7 @@ from .export import ExportRefused, export
 from .http import FetchError, Http, SourceBlocked
 from .report import write_report
 from .run import Busy, JsonLog, ingest, lock, resolve, run
+from .shorts import find_shorts
 
 
 def _parser() -> argparse.ArgumentParser:
@@ -30,6 +31,8 @@ def _parser() -> argparse.ArgumentParser:
     area = sub.add_parser("area", help="list every OpenStreetMap food place around a station")
     area.add_argument("id", help="an area id from areas.json, such as ueno")
     area.add_argument("--force", action="store_true", help="replace the file even if videos or branch ids are lost")
+    shorts = sub.add_parser("find-shorts", help="search YouTube Shorts through the official API (needs a key)")
+    shorts.add_argument("query", help='such as "上野 グルメ"')
     review = sub.add_parser("review", help="open the local review page")
     review.add_argument("--port", type=int, default=8765)
     review.add_argument("--reviewer", help="name stored with your decisions (default: your login name)")
@@ -37,7 +40,8 @@ def _parser() -> argparse.ArgumentParser:
 
 
 def _step(cfg: Config, args: argparse.Namespace) -> object:
-    http = Http()
+    # A failed search may still count against YouTube's daily limit, so it is not repeated.
+    http = Http(retries=0) if args.command == "find-shorts" else Http()
     if args.command == "refresh-osm":
         with lock(cfg):
             return osm.refresh(cfg.osm_dir, http)
@@ -55,6 +59,8 @@ def _step(cfg: Config, args: argparse.Namespace) -> object:
                     return resolve(db, cfg, http, log).as_dict()
                 case "export":
                     return export(db, cfg, args.force)
+                case "find-shorts":
+                    return find_shorts(db, cfg, http, args.query)
                 case "report":
                     return str(write_report(db, cfg))
                 case "backup":

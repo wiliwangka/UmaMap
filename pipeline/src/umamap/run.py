@@ -14,10 +14,11 @@ from .config import Config
 from .export import ExportRefused, export, read_current
 from .extract import choose
 from .gsi import Gsi
-from .http import Http
+from .http import FetchError, Http
 from .oembed import refresh_youtube
 from .report import write_report
 from .resolve import Resolver, Summary
+from .shorts import purge
 
 
 class Busy(Exception):
@@ -81,6 +82,10 @@ def run(cfg: Config, http: Http, force: bool = False, only=None) -> dict:
             log("start", job=job)
             out: dict = {"job": job, "status": "failed"}
             try:
+                try:
+                    purge(cfg)  # YouTube data may be kept for 30 days only, so this comes first
+                except FetchError as exc:
+                    out["shorts"] = str(exc)
                 out["adapters"] = ingest(db, cfg, http, log, only)
                 out["youtube_metadata"] = refresh_youtube(db, http, cfg)
                 log("youtube_metadata", **out["youtube_metadata"])
@@ -88,7 +93,7 @@ def run(cfg: Config, http: Http, force: bool = False, only=None) -> dict:
                 out["export"] = export(db, cfg, force)
                 log("export", **out["export"])
                 troubled = any(a["status"] in ("failed", "blocked", "partial") for a in out["adapters"])
-                out["status"] = "partial" if troubled or out["youtube_metadata"]["error"] else "ok"
+                out["status"] = "partial" if troubled or out["youtube_metadata"]["error"] or "shorts" in out else "ok"
             except ExportRefused as exc:
                 out["error"] = f"export refused: {exc}"
             except Exception as exc:  # noqa: BLE001 - record the failure in the job, then report it
