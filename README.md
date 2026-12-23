@@ -2,7 +2,7 @@
 
 去日本，不用再做美食功課。 / Discover Japan's best food without the homework.
 
-A map of Tokyo restaurants that food creators show in short videos: TikTok, YouTube Shorts, Instagram Reels and Facebook Reels. It is already filled in when you open it, in Traditional Chinese, English and Japanese. Every place links to its reels, and its location is checked against a second source. No account, no ads, no ratings copied from other sites.
+A map of Tokyo restaurants that food creators show in short videos: TikTok, YouTube Shorts, Instagram Reels and Facebook Reels. It is already filled in when you open it, in Traditional Chinese, English and Japanese. Every place links to its reels, and its address is matched with a place on OpenStreetMap or approved by the owner. No account, no ads, no ratings copied from other sites.
 
 **Status:** live at https://umamap.pages.dev. The launch dataset is small and leans toward Ueno, Asakusa and Shinjuku.
 
@@ -32,6 +32,6 @@ Open the reel, read it, and add the link to `data/inputs/manual_links.json` with
 Optional keys go in `.env`, copied from `.env.example`. Nothing requires one.
 
 ## Documents
-[Deployment](DEPLOY.md) · [Architecture](ARCHITECTURE.md) · [Data sources](DATA_SOURCES.md) · [Decisions](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Handover](HANDOVER.md)
+[Collecting reels](COLLECTION.md) · [Deployment](DEPLOY.md) · [Architecture](ARCHITECTURE.md) · [Data sources](DATA_SOURCES.md) · [Decisions](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Handover](HANDOVER.md)
 
 Contains data © OpenStreetMap contributors, available under the ODbL.

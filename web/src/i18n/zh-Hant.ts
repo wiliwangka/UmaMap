@@ -65,7 +65,7 @@ export const zhHant = {
   solo: '一人用餐', soloYes: '適合', soloNo: '較不適合', ticketMachine: '食券機', ticketYes: '有', ticketNo: '沒有',
   address: '地址', copyAddress: '複製地址', addressCopied: '已複製地址', website: '官方網站', reserve: '前往訂位', alsoServes: '也供應',
   unknownGroup: '尚無資料', unknownGroupHint: '以上項目未知，前往前請先確認。',
-  verification: '查證', verifiedTwo: '地址 150 公尺內，OpenStreetMap 上有名稱相近的店家。我們沒有到現場確認。', verifiedHuman: '由人工依現有資料核准', viewOsm: '在 OpenStreetMap 查看',
+  verification: '查證', verifiedTwo: '地址 150 公尺內，OpenStreetMap 上有名稱相近的店家。我們沒有到現場確認。', verifiedHuman: '由人工依現有資料核准', approvedOn: '{d} 核准', pinHuman: '圖釘依地址標示，可能有一個街廓的誤差，請以地址為準。', viewOsm: '在 OpenStreetMap 查看',
 
   savedEmpty: '還沒有收藏', savedEmptyHint: '點餐廳旁的書籤圖示，就會存在這個裝置上。', savedOnDevice: '收藏只存在這個裝置。',
   savedAll: '全部', lists: '清單', newList: '新增清單', listName: '清單名稱', createList: '建立', listExists: '已有同名清單。',

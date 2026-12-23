@@ -1,6 +1,9 @@
+import type { FeatureCollection, Point } from 'geojson'
 import type { Map as MapLibreMap } from 'maplibre-gl'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { addOverlays } from '../../src/map/overlays'
+import { fixture } from '../fixtures/dataset'
+import { pinSpots } from '../../src/lib/geo'
+import { addOverlays, syncPlaces } from '../../src/map/overlays'
 import { CATEGORIES } from '../../src/types'
 
 /** Images take a moment to decode. By then the visitor may have changed the theme, and with it the map style. */
@@ -31,5 +34,17 @@ describe('overlays for a style that may be outdated', () => {
     decoded()
     expect(await done).toBe(false)
     for (const f of [map.addImage, map.addSource, map.addLayer]) expect(f).not.toHaveBeenCalled()
+  })
+})
+
+describe('ordinary pins', () => {
+  it('are drawn at their own spots when two places have one address', () => {
+    const [first, second] = fixture.branches
+    if (!first || !second) throw new Error('the fixture needs two branches')
+    const pair = [first, { ...second, lat: first.lat, lng: first.lng }]
+    const setData = vi.fn<(data: FeatureCollection<Point>) => void>()
+    syncPlaces({ getSource: () => ({ setData }) } as unknown as MapLibreMap, pair, pinSpots(pair))
+    const drawn = setData.mock.calls[0]?.[0].features.map((f) => f.geometry.coordinates.join())
+    expect(new Set(drawn).size).toBe(2)
   })
 })

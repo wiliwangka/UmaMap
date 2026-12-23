@@ -64,7 +64,7 @@ export const en: Messages = {
   solo: 'Solo dining', soloYes: 'Good for solo diners', soloNo: 'Not ideal', ticketMachine: 'Ticket machine', ticketYes: 'Yes', ticketNo: 'No',
   address: 'Address', copyAddress: 'Copy address', addressCopied: 'Address copied', website: 'Official website', reserve: 'Make a reservation', alsoServes: 'Also serves',
   unknownGroup: 'No data yet', unknownGroupHint: 'These are unknown. Check before you go.',
-  verification: 'Verification', verifiedTwo: 'A place with a similar name is on OpenStreetMap within 150 m of the address. We have not visited.', verifiedHuman: 'Approved by a person from the available data', viewOsm: 'View on OpenStreetMap',
+  verification: 'Verification', verifiedTwo: 'A place with a similar name is on OpenStreetMap within 150 m of the address. We have not visited.', verifiedHuman: 'Approved by a person from the available data', approvedOn: 'approved {d}', pinHuman: 'The pin is placed from the address and may be off by a block, so go by the address.', viewOsm: 'View on OpenStreetMap',
 
   savedEmpty: 'Nothing saved yet', savedEmptyHint: 'Tap the bookmark next to a place to keep it on this device.', savedOnDevice: 'Saved places stay on this device only.',
   savedAll: 'All', lists: 'Lists', newList: 'New list', listName: 'List name', createList: 'Create', listExists: 'A list with this name exists.',

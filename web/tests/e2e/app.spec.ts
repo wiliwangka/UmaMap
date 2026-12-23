@@ -229,7 +229,12 @@ test('the reasons are counted from the reels that are shown', async ({ page }) =
   await page.unroute('**/data/umamap.json*')
   await open(page, '/?r=fixture-branch-1', data(on(3), 'human_reviewed'))
   await expect(shown).toHaveText(['目前只有一位創作者推薦', '最近一次推薦在 3 天前', '由人工依現有資料核准'])
-  await expect(page.getByRole('article')).toContainText('由人工依現有資料核准2026年12月20日 確認')
+  await expect(page.getByRole('article')).toContainText('由人工依現有資料核准2026年12月20日 核准')
+  // Without a place on OpenStreetMap, the pin comes from the address.
+  await page.unroute('**/data/umamap.json*')
+  const byAddress = data(on(3), 'human_reviewed')
+  await open(page, '/?r=fixture-branch-1', { ...byAddress, branches: byAddress.branches.map((b) => ({ ...b, verification: { ...b.verification, osmUrl: null } })) })
+  await expect(page.getByRole('article')).toContainText('由人工依現有資料核准圖釘依地址標示，可能有一個街廓的誤差，請以地址為準。2026年12月20日 核准')
 })
 
 test('the privacy text says who is contacted and when', async ({ page }) => {

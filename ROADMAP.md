@@ -3,7 +3,7 @@
 **Now:** Tokyo map, small verified dataset, local pipeline.
 
 **Next**
-1. Clear the review queue by hand.
+1. Collect reels for the rest of Tokyo, Yokohama and the nearby cities (COLLECTION.md).
 2. Add more reels, above all from Taiwan and Hong Kong creators and from Instagram and Facebook (links pasted by the owner), to grow toward 500 restaurants and 2,000 references. Reading each reel by hand will not reach that size, so agree a permitted way to find them first.
 3. Install Ollama and measure extraction accuracy on a labelled sample before trusting it.
 4. Turn on trending, hidden gems, walk-in, solo and low-Japanese modes once enough verified data exists.

@@ -20,3 +20,5 @@
 - **All places in an area come from OpenStreetMap.** The owner asked for every restaurant around Ueno Station through Tabelog's private API. Its terms do not allow that, so we list OpenStreetMap places instead, in their own file and marked as not recommended. The publishing gate still applies to recommended places.
 - **`gyukatsu` category added.** The most recommended launch place would otherwise be "Other".
 - **`opening_hours` library (LGPL-3.0-only).** Used unmodified in its own lazy chunk and credited in About. The owner has been told and can ask for a replacement.
+- **2026-12-23 The owner approved 34 places as a group.** Their addresses were found by GSI, but OpenStreetMap does not list them. The stored note says they were not checked one by one, the site says "approved" and not "checked", and it warns that a pin may be off by a block.
+- **Pins at one address are drawn 12 m apart** so that they do not hide each other. Distances and directions use the real position.

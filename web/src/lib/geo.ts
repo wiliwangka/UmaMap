@@ -16,6 +16,27 @@ export const inBounds = (p: LatLng, b: Bounds) => p.lat >= b.south && p.lat <= b
 
 export const inTokyo = (p: LatLng) => inBounds(p, TOKYO_BOUNDS)
 
+/**
+ * Where to draw each pin. Places at one address (a station, a mall) have the same position and would hide each other,
+ * so they stand in a small circle around it. Only for drawing: distances and directions use the real position.
+ */
+export function pinSpots(places: readonly (LatLng & { id: string })[], radius = 12): Map<string, LatLng> {
+  const groups = new Map<string, (LatLng & { id: string })[]>()
+  for (const p of places) {
+    const key = `${p.lat.toFixed(5)},${p.lng.toFixed(5)}`
+    const group = groups.get(key)
+    if (group) group.push(p)
+    else groups.set(key, [p])
+  }
+  const spots = new Map<string, LatLng>()
+  for (const group of groups.values()) {
+    for (const p of group) spots.set(p.id, { lat: p.lat, lng: p.lng })
+    const [first, second] = group
+    if (first && second) circleRing(first, radius, group.length).slice(0, -1).forEach(([lng, lat], i) => spots.set(group[i]?.id ?? '', { lat, lng }))
+  }
+  return spots
+}
+
 /** Closed ring approximating a circle, for drawing the radius filter. */
 export function circleRing(c: LatLng, radius: number, steps = 72): [number, number][] {
   const dLat = radius / 111320

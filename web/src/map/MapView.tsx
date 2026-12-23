@@ -193,8 +193,8 @@ export default function MapView({ branches, area, dark, onFailed, onTiles }: Map
   }, [map, dark])
 
   useEffect(() => {
-    if (map && epoch) syncPlaces(map, { branches })
-  }, [map, epoch, branches])
+    if (map && epoch) syncPlaces(map, branches, ix?.pins)
+  }, [map, epoch, branches, ix])
 
   useEffect(() => {
     if (map && epoch) syncArea(map, area, lang)
@@ -204,7 +204,7 @@ export default function MapView({ branches, area, dark, onFailed, onTiles }: Map
     if (!map || !epoch) return
     const find = (id: string | null): Spot | null => {
       const branch = id ? ix?.branches.get(id) : undefined
-      if (branch) return { id: branch.id, lat: branch.lat, lng: branch.lng, icon: `sel-${branch.category}` }
+      if (branch) return { ...(ix?.pins.get(branch.id) ?? { lat: branch.lat, lng: branch.lng }), id: branch.id, icon: `sel-${branch.category}` }
       const place = id ? areaIx?.places.get(id) : undefined
       return place ? { id: place.id, lat: place.lat, lng: place.lng, icon: 'sel-area' } : null
     }

@@ -63,7 +63,7 @@ export const ja: Messages = {
   solo: 'ひとりでの利用', soloYes: '利用しやすい', soloNo: 'あまり向かない', ticketMachine: '券売機', ticketYes: 'あり', ticketNo: 'なし',
   address: '住所', copyAddress: '住所をコピー', addressCopied: '住所をコピーしました', website: '公式サイト', reserve: '予約ページへ', alsoServes: 'ほかに',
   unknownGroup: 'データなし', unknownGroupHint: 'これらの項目は不明です。お出かけ前にご確認ください。',
-  verification: '確認状況', verifiedTwo: '住所から150 m以内に、似た名前のお店がOpenStreetMapにあります。現地では確認していません。', verifiedHuman: '担当者がデータを見て承認', viewOsm: 'OpenStreetMapで見る',
+  verification: '確認状況', verifiedTwo: '住所から150 m以内に、似た名前のお店がOpenStreetMapにあります。現地では確認していません。', verifiedHuman: '担当者が承認', approvedOn: '{d}承認', pinHuman: 'ピンは住所をもとにした位置で、1街区ほどずれている場合があります。正確な場所は住所でご確認ください。', viewOsm: 'OpenStreetMapで見る',
 
   savedEmpty: '保存したお店はまだありません', savedEmptyHint: 'お店の横のしおりマークを押すと、この端末に保存されます。', savedOnDevice: '保存したお店はこの端末だけに残ります。',
   savedAll: 'すべて', lists: 'リスト', newList: '新しいリスト', listName: 'リスト名', createList: '作成', listExists: '同じ名前のリストがあります。',
@@ -79,7 +79,7 @@ export const ja: Messages = {
   currency: '通貨換算', currencyHint: '調べたレートを入力すると、価格の横におおよその金額を表示します。未入力の場合は円のみです。', currencyRate: '100円あたりの{c}', currencyInvalid: '0より大きい数字を入力してください。',
 
   aboutHow: 'データの集め方', aboutHowText: 'お店と料理の情報は、クリエイターが公開しているショート動画（TikTok、Instagramリール、YouTube Shorts、Facebookリール）をもとにしています。保存しているのは事実と、ショート動画のタイトルとリンクだけです。ショート動画そのものや画像はコピーしていません。',
-  aboutVerify: '確認の方法', aboutVerifyText: 'ショート動画で実際に紹介されていて、住所から150 m以内に似た名前のお店がOpenStreetMapにあるか、担当者がデータを見て承認したお店だけを、おすすめとして載せています。現地では確認していません。わからない情報は「不明」と表示します。{name}周辺のその他のお店の一覧は、OpenStreetMapから別に取得したものです。載っていないお店もあり、当サイトで確認した情報ではありません。',
+  aboutVerify: '確認の方法', aboutVerifyText: 'ショート動画で実際に紹介されていて、住所から150 m以内に似た名前のお店がOpenStreetMapにあるか、担当者が承認したお店だけを、おすすめとして載せています。現地では確認していません。わからない情報は「不明」と表示します。{name}周辺のその他のお店の一覧は、OpenStreetMapから別に取得したものです。載っていないお店もあり、当サイトで確認した情報ではありません。',
   aboutRank: '並び順', aboutRankText: 'おすすめ順は、ショート動画で紹介したクリエイターの人数、最新の紹介時期、データの新しさで決まります。Googleや食べログの評価、再生数、いいね数は使いません。',
   aboutPrivacy: 'プライバシー', aboutPrivacyText: '登録は不要です。位置情報も保存したお店も、この端末の中だけで使います。地図を表示すると、見ている範囲の地図データをOpenFreeMapから読み込みます。ご利用中に、このアプリが動画サービスに接続することはありません。ショート動画や検索のリンクを開いたときに、そのサービスへ移動します。',
   aboutNumbers: '掲載中', aboutCreators: 'クリエイター{n}人', aboutPosts: 'ショート動画{n}本', aboutUpdated: 'データ更新日 {d}', aboutAttribution: 'データとソフトウェアのライセンス',

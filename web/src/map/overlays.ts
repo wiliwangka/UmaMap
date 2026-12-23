@@ -56,7 +56,6 @@ export function calmStyle(style: StyleSpecification, dark: boolean): StyleSpecif
 export interface Spot extends LatLng { id: string; icon: string }
 
 export interface OverlayData {
-  branches: Branch[]
   stations: Station[]
   selected: Spot | null
   hovered: Spot | null
@@ -72,7 +71,7 @@ const points = <P extends object>(items: (LatLng & { properties: P })[]): Featur
   type: 'FeatureCollection',
   features: items.map((i) => ({ type: 'Feature', properties: i.properties, geometry: { type: 'Point', coordinates: [i.lng, i.lat] } })),
 })
-const pin = (b: Branch) => ({ lat: b.lat, lng: b.lng, properties: { id: b.id, category: b.category, score: b.ranking.score } })
+const pin = (b: Branch, at: LatLng) => ({ lat: at.lat, lng: at.lng, properties: { id: b.id, category: b.category, score: b.ranking.score } })
 const spot = (s: Spot) => points([{ lat: s.lat, lng: s.lng, properties: { id: s.id, icon: s.icon } }])
 const EMPTY = points([])
 
@@ -186,8 +185,8 @@ export async function addOverlays(map: MapLibreMap, dark: boolean, hasGlyphs: bo
 
 const setData = (map: MapLibreMap, id: string, data: FeatureCollection) => map.getSource<GeoJSONSource>(id)?.setData(data)
 
-export function syncPlaces(map: MapLibreMap, d: Pick<OverlayData, 'branches'>) {
-  const fc = points(d.branches.map(pin))
+export function syncPlaces(map: MapLibreMap, branches: Branch[], pins?: ReadonlyMap<string, LatLng>) {
+  const fc = points(branches.map((b) => pin(b, pins?.get(b.id) ?? b)))
   setData(map, 'places', fc)
   setData(map, 'heat', fc)
 }
@@ -204,7 +203,7 @@ export function syncArea(map: MapLibreMap, area: AreaOverlay | null, lang: Lang)
   setData(map, 'area-edge', edge)
 }
 
-export function syncMarks(map: MapLibreMap, d: Omit<OverlayData, 'branches' | 'stations' | 'lang' | 't'>) {
+export function syncMarks(map: MapLibreMap, d: Omit<OverlayData, 'stations' | 'lang' | 't'>) {
   setData(map, 'selected', d.selected ? spot(d.selected) : EMPTY)
   setData(map, 'hovered', d.hovered && d.hovered.id !== d.selected?.id ? spot(d.hovered) : EMPTY)
   setData(map, 'user', d.user ? points([{ ...d.user, properties: {} }]) : EMPTY)

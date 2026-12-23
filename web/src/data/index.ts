@@ -1,4 +1,5 @@
-import type { Area, Audience, Branch, Creator, Dataset, Post, ReelPlatform, Station } from '../types'
+import { pinSpots } from '../lib/geo'
+import type { Area, Audience, Branch, Creator, Dataset, LatLng, Post, ReelPlatform, Station } from '../types'
 
 export interface Reel { post: Post; creator: Creator }
 
@@ -6,6 +7,8 @@ export interface Reel { post: Post; creator: Creator }
 export interface Indexed {
   data: Dataset
   branches: Map<string, Branch>
+  /** Where each branch is drawn on the map, by id. */
+  pins: Map<string, LatLng>
   areas: Map<string, Area>
   stations: Map<string, Station>
   posts: Map<string, Post>
@@ -50,5 +53,5 @@ export function indexDataset(data: Dataset): Indexed {
       newest,
     })
   }
-  return { data, branches: byId(data.branches), areas: byId(data.areas), stations: byId(data.stations), posts, creators, recommenders }
+  return { data, branches: byId(data.branches), pins: pinSpots(data.branches), areas: byId(data.areas), stations: byId(data.stations), posts, creators, recommenders }
 }

@@ -269,8 +269,9 @@ export function Detail({ branch: b }: { branch: Branch }) {
 
       <Block title={t('verification')}>
         <p>{t(compared ? 'verifiedTwo' : 'verifiedHuman')}</p>
+        {!compared && !b.verification.osmUrl && <p>{t('pinHuman')}</p>}
         {/* Without a person, this is the date of the OpenStreetMap data. */}
-        <p className="text-[13px] text-ink2 first-letter:uppercase">{t(compared ? 'osmDate' : 'checkedOn', { d: formatDate(b.verification.checkedAt, lang) })}</p>
+        <p className="text-[13px] text-ink2 first-letter:uppercase">{t(compared ? 'osmDate' : 'approvedOn', { d: formatDate(b.verification.checkedAt, lang) })}</p>
         {b.verification.osmUrl && <Out href={b.verification.osmUrl} className="link inline-flex min-h-11 items-center gap-1.5 text-[14px]">{t('viewOsm')}<Icon name="external" size={14} /></Out>}
       </Block>
 

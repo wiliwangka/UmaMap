@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest'
 import { indexDataset } from '../../src/data'
 import { validateDataset } from '../../src/data/validate'
 import { applyFilters, availableModes, EMPTY_FILTERS, mixedScore } from '../../src/lib/filters'
-import { circleRing, distanceM, inTokyo } from '../../src/lib/geo'
+import { circleRing, distanceM, inTokyo, pinSpots } from '../../src/lib/geo'
 import { clock, closingClock, hoursInfo, openState, tokyoWallClock, type OpenState } from '../../src/lib/hours'
 import { normalize, suggest } from '../../src/lib/search'
 import { googleWalkUrl, safeUrl } from '../../src/lib/url'
@@ -260,5 +260,19 @@ describe('video platforms', () => {
     expect(rules).toContain("default-src 'none'")
     expect(rules.filter((r) => /^(frame|child)-src/.test(r))).toEqual(["frame-src 'none'"])
     expect(headers).not.toMatch(/youtube|ytimg|tiktok|instagram/)
+  })
+})
+
+describe('pins at one address', () => {
+  const at = (id: string, lat = 35.681252, lng = 139.767242) => ({ id, lat, lng })
+  it('stand apart, close to the address, and the others stay where they are', () => {
+    const places = [at('a'), at('b'), at('c'), at('alone', 35.7, 139.7)]
+    const spots = pinSpots(places)
+    expect([...spots.keys()]).toEqual(['a', 'b', 'c', 'alone'])
+    const shared = ['a', 'b', 'c'].flatMap((id) => spots.get(id) ?? [])
+    for (const s of shared) expect(distanceM(s, at('a'))).toBeCloseTo(12, 0)
+    for (const s of shared) for (const other of shared) if (s !== other) expect(distanceM(s, other)).toBeGreaterThan(15)
+    expect(spots.get('alone')).toEqual({ lat: 35.7, lng: 139.7 })
+    expect(places[0]).toEqual(at('a')) // the saved position is untouched
   })
 })
