@@ -15,6 +15,19 @@ names = NameMatcher({"上野", "御徒町", "銀座", "東京"})
         ("東京都東京都墨田區押上1-1-2", "墨田区押上1-1-2", ""),
         ("東京都新宿区西新宿七丁目２２番３４号", "新宿区西新宿7-22-34", ""),
         ("東京都 台東区 上野 十二丁目3番4号", "台東区上野12-3-4", ""),
+        ("東京都東村山市本町2-3-4", "東村山市本町2-3-4", ""),
+        ("東京都町田市原町田6-1-2", "町田市原町田6-1-2", ""),
+        ("〒231-0023 神奈川県 横浜市 中区 山下町189-9 1F", "神奈川県横浜市中区山下町189-9", "1F"),
+        ("神奈川県川崎市川崎区駅前本町１番地２", "神奈川県川崎市川崎区駅前本町1-2", ""),
+        ("神奈川県鎌倉市小町二丁目３番４号", "神奈川県鎌倉市小町2-3-4", ""),
+        ("埼玉県さいたま市大宮区桜木町1-2-3", "埼玉県さいたま市大宮区桜木町1-2-3", ""),
+        ("千葉県市川市八幡2-3-4", "千葉県市川市八幡2-3-4", ""),
+        ("神奈川県横浜市中区山下町189番地の3", "神奈川県横浜市中区山下町189-3", ""),
+        ("神奈川県鎌倉市小町1丁目2番地の5 2F", "神奈川県鎌倉市小町1-2-5", "2F"),
+        ("神奈川県三浦郡 葉山町堀内1-2", "神奈川県三浦郡葉山町堀内1-2", ""),
+        ("神奈川県三浦郡葉山町堀内1-2", "神奈川県三浦郡葉山町堀内1-2", ""),
+        ("千葉縣松戶市本町1-2-3", "千葉県松戸市本町1-2-3", ""),
+        ("神奈川県横浜市保土ヶ谷区和田1-2-3", "神奈川県横浜市保土ケ谷区和田1-2-3", ""),
     ],
 )
 def test_address_forms(raw, key, rest):
@@ -22,8 +35,24 @@ def test_address_forms(raw, key, rest):
     assert (address.key, address.rest) == (key, rest)
 
 
+def test_wards_of_the_same_name_in_two_cities_differ():
+    keys = {
+        parse_address(f"{city}緑区見本町1-2-3").key
+        for city in ("神奈川県横浜市", "神奈川県相模原市", "埼玉県さいたま市")
+    }
+    assert len(keys) == 3
+    assert parse_address("神奈川県横浜市緑区見本町1-2-3").query == "神奈川県横浜市緑区見本町1-2-3"
+    assert parse_address("東京都中央区見本町1-2-3").query == "東京都中央区見本町1-2-3"
+
+
+def test_two_spellings_of_one_ward_are_the_same_town():
+    a, b, c = (parse_address(f"神奈川県横浜市{ward}和田1-2-3") for ward in ("保土ヶ谷区", "保土ケ谷区", "南区"))
+    assert a.same_town(b) and not a.same_town(c)
+    assert "保土ヶ谷区" in a.display  # shown as the source wrote it
+
+
 @pytest.mark.parametrize("raw", ["大阪府大阪市北区梅田1-2-3", "東京都新宿区", "", "surprise"])
-def test_not_a_tokyo_address(raw):
+def test_address_outside_the_region(raw):
     assert parse_address(raw) is None
 
 

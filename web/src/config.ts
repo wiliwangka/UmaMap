@@ -16,8 +16,8 @@ export const MAP_STYLES = {
 } as const
 
 export const TOKYO_CENTER: [number, number] = [139.7454, 35.6762]
-/** Greater Tokyo box used to decide whether a location is inside our coverage. */
-export const TOKYO_BOUNDS = { south: 35.48, north: 35.9, west: 138.9, east: 139.95 }
+/** Tokyo, Yokohama, Saitama and Chiba: decides whether a location is inside our coverage. Same limits as the pipeline's review page. */
+export const REGION_BOUNDS = { south: 35.24, north: 35.96, west: 138.9, east: 140.16 }
 
 export const RADII_M = [500, 1000, 3000, 5000] as const
 export const BUDGETS_JPY = [1000, 2000, 3000, 5000, 10000] as const

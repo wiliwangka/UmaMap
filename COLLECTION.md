@@ -14,7 +14,7 @@ Every area below has been searched with the queries in "Method", and the last tw
 6. Run `umamap run`, then `umamap area ueno`, then the tests. Places that OpenStreetMap confirms are added. The others wait in the review queue, where only the owner decides.
 7. Commit after each batch. Putting data online or pushing it needs the owner's approval.
 
-Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). TikTok pages are opened one at a time in the built-in browser. The page's own data gives the creator, date, location tag and ad label.
+Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). TikTok pages are opened one at a time in the built-in browser, not fetched by a script. On 2026-12-23 47 pages were fetched in a row with a two-second pause; none was refused, but do not repeat it. The page's own data gives the creator, date, location tag and ad label.
 
 ## Stage 1: Tokyo
 | Area | Status |
@@ -29,30 +29,30 @@ Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). 
 | Ginza, Yurakucho, Shimbashi | first pass |
 | Tokyo Station, Nihonbashi, Ningyocho | first pass only for Tokyo Station |
 | Tsukiji, Toyosu, Tsukishima, Odaiba | in progress |
-| Roppongi, Azabu, Hamamatsucho | not started |
-| Shinagawa, Gotanda, Meguro, Osaki | not started |
-| Kamata, Omori, Haneda | not started |
+| Roppongi, Azabu, Hamamatsucho | in progress |
+| Shinagawa, Gotanda, Meguro, Osaki | in progress |
+| Kamata, Omori, Haneda | in progress |
 | Shimokitazawa, Sangenjaya, Jiyugaoka, Futako-Tamagawa | in progress |
-| Nakano, Koenji, Asagaya, Ogikubo | not started |
-| Kinshicho, Kameido, Monzen-Nakacho, Kiyosumi-Shirakawa | not started |
-| Kitasenju, Akabane, Itabashi, Nerima | not started |
-| Koiwa, Shin-Koiwa, Kasai, Katsushika | not started |
-| Kichijoji, Mitaka, Chofu, Fuchu | not started |
-| Tachikawa, Kokubunji, Hachioji, Machida | not started |
+| Nakano, Koenji, Asagaya, Ogikubo | in progress |
+| Kinshicho, Kameido, Monzen-Nakacho, Kiyosumi-Shirakawa | in progress |
+| Kitasenju, Akabane, Itabashi, Nerima | in progress |
+| Koiwa, Shin-Koiwa, Kasai, Katsushika | in progress |
+| Kichijoji, Mitaka, Chofu, Fuchu | in progress |
+| Tachikawa, Kokubunji, Hachioji, Machida | in progress |
 
 ## Stage 2: Yokohama and Kawasaki
-The pipeline accepts only Tokyo addresses and map data, so it must be extended first.
+The pipeline and the website cover this area since 2026-12-23.
 
 | Area | Status |
 |---|---|
-| Yokohama Station, Minato Mirai, Sakuragicho, Noge | not started |
-| Chinatown, Motomachi, Kannai, Isezakicho | not started |
-| Shin-Yokohama, Kohoku, Tsurumi, Totsuka | not started |
-| Kawasaki Station, Musashi-Kosugi, Mizonokuchi, Noborito | not started |
+| Yokohama Station, Minato Mirai, Sakuragicho, Noge | in progress |
+| Chinatown, Motomachi, Kannai, Isezakicho | in progress |
+| Shin-Yokohama, Kohoku, Tsurumi, Totsuka | in progress |
+| Kawasaki Station, Musashi-Kosugi, Mizonokuchi, Noborito | in progress |
 
 ## Stage 3: nearby cities
 | Area | Status |
 |---|---|
-| Kamakura, Enoshima, Fujisawa, Yokosuka | not started |
-| Omiya, Urawa, Kawaguchi, Kawagoe | not started |
-| Chiba, Funabashi, Matsudo, Kashiwa, Urayasu | not started |
+| Kamakura, Enoshima, Fujisawa, Yokosuka | in progress |
+| Omiya, Urawa, Kawaguchi, Kawagoe | in progress |
+| Chiba, Funabashi, Matsudo, Kashiwa, Urayasu | in progress |

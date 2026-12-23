@@ -85,11 +85,11 @@ test('opens a shared link and finds that pin on the map', async ({ page }) => {
   await expect(page).toHaveURL(/\?r=fixture-branch-1$/)
 })
 
-test('searches stations, dishes and explains Tokyo-only coverage', async ({ page }) => {
+test('searches stations, dishes and explains which area is covered', async ({ page }) => {
   await open(page)
   const box = page.getByRole('combobox', { name: /搜尋/ })
   await box.fill('大阪')
-  await expect(page.getByText('UmaMap 目前只收錄東京', { exact: false })).toBeVisible()
+  await expect(page.getByText('UmaMap 收錄東京與橫濱等近郊城市', { exact: false })).toBeVisible()
   await box.fill('澀谷')
   await box.press('ArrowDown')
   await box.press('ArrowDown')

@@ -40,7 +40,7 @@ STATION_RADIUS_M = 2000
 
 REASONS = {
     "no_address": "The source gives no address",
-    "address_unreadable": "The address is not a readable Tokyo address",
+    "address_unreadable": "The address is not a readable address in Tokyo, Kanagawa, Saitama or Chiba",
     "gsi_unavailable": "GSI geocoding was not reachable; will retry",
     "gsi_no_result": "GSI does not know the address",
     "gsi_mismatch": "GSI returned a different place",

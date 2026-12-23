@@ -126,6 +126,7 @@ def test_gsi_answer_must_match_the_numbers():
     assert level("東京都架空区見本町") == "mismatch"
     assert level("東京都架空区見本町一丁目２番４号") == "mismatch"
     assert level("東京都別区見本町一丁目２番３号") == "mismatch"
+    assert level("千葉県架空区見本町一丁目２番３号") == "mismatch"
     lot = parse_address("東京都架空区見本町1-19")
     assert judge(lot, [{"title": "東京都架空区見本町１番地", "lat": 1, "lng": 1}], "t").level == "block"
 

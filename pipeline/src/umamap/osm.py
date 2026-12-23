@@ -6,6 +6,7 @@ import json
 import math
 import os
 import re
+import time
 from collections import defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -16,18 +17,21 @@ from .http import FetchError, Http
 from .normalize import Address, name_key, parse_address, to_japanese
 
 OVERPASS_URL = "https://overpass-api.de/api/interpreter"
-BBOX = (35.64, 139.68, 35.74, 139.82)  # south, west, north, east
-FOOD_QUERY = f"""[out:json][timeout:180][bbox:{",".join(map(str, BBOX))}];
+# Tokyo without its western mountains, Yokohama, Kawasaki, Kamakura, Yokosuka, Saitama, Kawagoe, Chiba and Kashiwa.
+BBOX = (35.24, 139.28, 35.96, 140.16)  # south, west, north, east
+TILES = 3  # per side. The whole region in one question is more than the public server answers.
+TILE_PAUSE_S = 10
+FOOD_QUERY = """[out:json][timeout:180][bbox:{bbox}];
 (
   nwr["amenity"~"^(restaurant|cafe|fast_food|pub|bar|ice_cream|food_court)$"]["name"];
   nwr["shop"~"^(bakery|confectionery|pastry|deli|tea|coffee|chocolate|seafood|butcher)$"]["name"];
 );
 out tags center;"""
-STATION_QUERY = """[out:json][timeout:120][bbox:35.60,139.60,35.78,139.90];
+STATION_QUERY = """[out:json][timeout:120][bbox:{bbox}];
 node["railway"="station"]["name"];
 out;"""
-MAX_EXTRACT_BYTES = 100_000_000  # the food extract alone is over 6 MB
-MIN_ELEMENTS = {"food.json": 10_000, "stations.json": 200}
+MAX_EXTRACT_BYTES = 100_000_000  # the food extract is the larger one
+MIN_ELEMENTS = {"food.json": 30_000, "stations.json": 800}
 
 
 def web_url(value: str | None, *hosts: str) -> str | None:
@@ -207,25 +211,49 @@ def load(folder: Path) -> Osm:
     return Osm(pois, group_stations(elements), food["osm3s"]["timestamp_osm_base"])
 
 
+def tiles(n: int) -> list[str]:
+    """The region cut into n by n boxes, as Overpass writes them."""
+    south, west, north, east = BBOX
+    lats = [round(south + (north - south) * i / n, 6) for i in range(n + 1)]
+    lngs = [round(west + (east - west) * i / n, 6) for i in range(n + 1)]
+    return [f"{lats[y]},{lngs[x]},{lats[y + 1]},{lngs[x + 1]}" for y in range(n) for x in range(n)]
+
+
+def _ask(http: Http, query: str) -> dict:
+    response = http.request("POST", OVERPASS_URL, data={"data": query}, timeout=240, max_bytes=MAX_EXTRACT_BYTES)
+    if response.status_code != 200:
+        raise FetchError(f"Overpass answered {response.status_code}")
+    try:
+        body = response.json()
+        for e in body["elements"]:
+            e["type"], e["id"]
+        body["osm3s"]["timestamp_osm_base"]
+    except (ValueError, KeyError, TypeError) as exc:
+        raise FetchError("Overpass did not return usable JSON") from exc
+    # Every box holds towns, so an empty answer is a failure too.
+    if body.get("remark") or not body["elements"]:
+        raise FetchError("Overpass reported an incomplete answer")
+    return body
+
+
 def refresh(folder: Path, http: Http) -> dict[str, int]:
-    """Download new extracts. The old files stay unless both answers are complete."""
+    """Download new extracts. The old files stay unless every answer is complete."""
     fresh: dict[str, bytes] = {}
     counts = {}
-    for name, query in (("food.json", FOOD_QUERY), ("stations.json", STATION_QUERY)):
-        response = http.request("POST", OVERPASS_URL, data={"data": query}, timeout=240, max_bytes=MAX_EXTRACT_BYTES)
-        if response.status_code != 200:
-            raise FetchError(f"Overpass answered {response.status_code}")
-        try:
-            body = response.json()
-            counts[name] = len(body["elements"])
-            body["osm3s"]["timestamp_osm_base"]
-        except (ValueError, KeyError, TypeError) as exc:
-            raise FetchError("Overpass did not return usable JSON") from exc
-        if body.get("remark"):
-            raise FetchError("Overpass reported an incomplete answer")
+    for name, query, n in (("food.json", FOOD_QUERY, TILES), ("stations.json", STATION_QUERY, 1)):
+        found: dict[tuple[str, int], dict] = {}
+        stamps = []
+        for i, box in enumerate(tiles(n)):
+            if i:
+                time.sleep(TILE_PAUSE_S)
+            body = _ask(http, query.replace("{bbox}", box))
+            stamps.append(body["osm3s"]["timestamp_osm_base"])
+            found |= {(e["type"], e["id"]): e for e in body["elements"]}  # a place on an edge comes twice
+        counts[name] = len(found)
         if counts[name] < MIN_ELEMENTS[name]:
             raise FetchError(f"{name} has only {counts[name]} elements; keeping the old extract")
-        fresh[name] = response.content
+        whole = {"osm3s": {"timestamp_osm_base": min(stamps)}, "elements": [found[k] for k in sorted(found)]}
+        fresh[name] = json.dumps(whole, ensure_ascii=False).encode()
     folder.mkdir(parents=True, exist_ok=True)
     for name, content in fresh.items():
         (folder / f"{name}.tmp").write_bytes(content)

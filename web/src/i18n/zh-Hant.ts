@@ -3,9 +3,9 @@
  * The other languages are typed against these keys, so a missing one fails the type check.
  */
 export const zhHant = {
-  docTitle: 'UmaMap 東京美食地圖', docDescription: '去日本，不用再做美食功課。創作者在短影音中推薦的東京餐廳，直接放在地圖上。',
+  docTitle: 'UmaMap 東京與近郊美食地圖', docDescription: '去日本，不用再做美食功課。創作者在短影音中推薦的東京與近郊餐廳，直接放在地圖上。',
   tagline: '去日本，不用再做美食功課。',
-  mapLabel: '東京餐廳地圖。清單提供相同的內容，可用鍵盤操作。',
+  mapLabel: '東京與近郊餐廳地圖。清單提供相同的內容，可用鍵盤操作。',
   skipToList: '跳到餐廳清單',
   close: '關閉', back: '返回清單', cancel: '取消', clear: '清除', clearAll: '全部清除', retry: '重試', undo: '復原', delete: '刪除',
   unknown: '未知',
@@ -17,7 +17,7 @@ export const zhHant = {
 
   searchPlaceholder: '搜尋餐廳、料理、車站', searchLabel: '搜尋餐廳、料理、地區或車站', searchResults: '搜尋結果',
   searchRestaurants: '餐廳', searchDishes: '料理', searchPlaces: '地區與車站', searchDishCount: '{n} 間有推薦',
-  searchNone: '找不到「{q}」', searchCoverage: 'UmaMap 目前只收錄東京，其他城市還沒有資料。', searchClear: '清除搜尋',
+  searchNone: '找不到「{q}」', searchCoverage: 'UmaMap 收錄東京與橫濱等近郊城市，餐廳會陸續增加。其他地區不在範圍內。', searchClear: '清除搜尋',
   stationSuffix: '{name}站', searchHere: '搜尋這個區域', filterHere: '地圖範圍內',
 
   filters: '篩選', filtersActive: '篩選，已套用 {n} 項', showResults: '顯示 {n} 間餐廳', categories: '料理種類',
@@ -33,7 +33,7 @@ export const zhHant = {
   modesNotEnough: '已驗證的資料還不夠，暫時無法使用。',
 
   locate: '顯示我的位置', locating: '正在定位', locateDenied: '沒有定位權限。可在瀏覽器設定中開啟，或改為搜尋車站。',
-  locateUnavailable: '目前無法取得位置。可以改為搜尋車站或地區。', locateOutside: '你目前不在東京。地圖維持在東京，可搜尋車站來計算距離。',
+  locateUnavailable: '目前無法取得位置。可以改為搜尋車站或地區。', locateOutside: '你目前不在東京或近郊。地圖維持在東京，可搜尋車站來計算距離。',
   heatmap: '推薦熱度圖', mapControls: '地圖控制', zoomIn: '放大', zoomOut: '縮小',
   mapNoWebgl: '這個瀏覽器無法顯示地圖', mapNoWebglHint: '清單、搜尋和收藏仍可正常使用。',
   mapTilesFailed: '底圖載入失敗，餐廳位置仍可使用。', mapLoading: '正在載入地圖',

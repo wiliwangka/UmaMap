@@ -14,6 +14,8 @@ _VARIANTS = str.maketrans(
     "區澀澁麵麪淺舍燒雞鷄壽豐廣惠國檯臺藏縣濱黑團櫻澤齋敍敘樓圓寳寶鐵㐂號步壹貳參賣驛關內藥榮龜瀧邊邉髙橫鹽總氣緣淸’‘`´",
     "区渋渋麺麺浅舎焼鶏鶏寿豊広恵国台台蔵県浜黒団桜沢斎叙叙楼円宝宝鉄喜号歩壱弐参売駅関内薬栄亀滝辺辺高横塩総気縁清''''",
 )
+# More old and Chinese forms, for addresses only: name_key and the ids made from it must not change.
+_ADDRESS_VARIANTS = str.maketrans("戶綠瀨稻狹鄉巢", "戸緑瀬稲狭郷巣")
 _DASHES = re.compile(r"[‐‑‒–—―−﹣－ｰ]")
 _KANJI_DIGITS = {c: i for i, c in enumerate("〇一二三四五六七八九")}
 
@@ -249,18 +251,25 @@ def branches_overlap(a: str | None, b: str | None) -> bool:
 
 @dataclass(frozen=True)
 class Address:
-    municipality: str  # 新宿区
+    municipality: str  # 新宿区, 横浜市中区
     town: str  # 西新宿
     numbers: tuple[int, ...]  # (7, 22, 34)
     rest: str  # building and floor, as the source wrote it
+    prefecture: str = "東京都"
 
     @property
     def query(self) -> str:
-        return f"東京都{self.municipality}{self.town}{'-'.join(map(str, self.numbers))}"
+        return f"{self.prefecture}{self.municipality}{self.town}{'-'.join(map(str, self.numbers))}"
 
     @property
     def key(self) -> str:
-        return f"{self.municipality}{self.town}{'-'.join(map(str, self.numbers))}"
+        # Tokyo keys leave out the prefecture. Review decisions are stored under them, so this must not change.
+        return self.query.removeprefix("東京都").replace("ヶ", "ケ")
+
+    def same_town(self, other: Address) -> bool:
+        """保土ヶ谷区 and 保土ケ谷区 are one ward."""
+        a, b = ((x.prefecture + x.municipality + x.town).replace("ヶ", "ケ") for x in (self, other))
+        return a == b
 
     @property
     def display(self) -> str:
@@ -274,22 +283,26 @@ def _kanji_number(text: str) -> int:
     return (_KANJI_DIGITS[tens] if tens else 1) * 10 + (_KANJI_DIGITS[ones] if ones else 0)
 
 
+_PREFECTURES = "東京都|神奈川県|埼玉県|千葉県"
 _ADDRESS = re.compile(
-    r"^(?:〒?\d{3}-?\d{4}\s*)?(?:東京都)+(?P<city>[^\d\s]+?[区市町村])(?P<town>[^\d\s-]+?)\s*"
-    r"(?P<nums>\d+(?:(?:丁目|番地|番|-|の)\d+)*(?:丁目|番地|番|号)*)(?P<rest>.*)$"
+    rf"^(?:〒?\d{{3}}-?\d{{4}}\s*)?(?P<pref>{_PREFECTURES})(?:(?P=pref))*"
+    # Cities with wards, then cities whose name contains 村, then all others.
+    r"(?P<city>(?:横浜|川崎|相模原|さいたま|千葉)市[^\d\s]{1,4}?区|(?:東村山|武蔵村山|羽村)市|[^\d\s]+?[区市町村])"
+    r"(?P<town>[^\d\s-]+?)\s*"
+    r"(?P<nums>\d+(?:(?:丁目|番地の|番の|番地|番|-|の)\d+)*(?:丁目|番地|番|号)*)(?P<rest>.*)$"
 )
 
 
 def parse_address(raw: str) -> Address | None:
-    """Split a Tokyo address. None when it is not in Tokyo or has no number."""
-    text = re.sub(r"\s+", " ", to_japanese(raw)).strip()
-    text = re.sub(r"東京都\s*", "東京都", text)
+    """Split an address in Tokyo or a neighbouring prefecture. None for any other, and without a number."""
+    text = re.sub(r"\s+", " ", to_japanese(raw).translate(_ADDRESS_VARIANTS)).strip()
+    text = re.sub(rf"({_PREFECTURES})\s*", r"\1", text)
     # Spaces between ward, town and number are layout, not content.
-    text = re.sub(r"(?<=[都区市町村])\s+(?=\S)", "", text)
+    text = re.sub(r"(?<=[都県郡区市町村])\s+(?=\S)", "", text)
     text = re.sub(r"([一二三四五六七八九十]+)(?=丁目)", lambda m: str(_kanji_number(m.group(1))), text)
     m = _ADDRESS.match(text)
     if not m:
         return None
     numbers = tuple(int(n) for n in re.findall(r"\d+", m.group("nums")))
     rest = re.sub(r"\s+", " ", m.group("rest")).strip(" ,、-")
-    return Address(m.group("city"), m.group("town"), numbers, rest)
+    return Address(m.group("city"), m.group("town"), numbers, rest, m.group("pref"))

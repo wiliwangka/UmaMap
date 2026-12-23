@@ -1,9 +1,9 @@
 import type { Messages } from './zh-Hant'
 
 export const ja: Messages = {
-  docTitle: 'UmaMap 東京グルメマップ', docDescription: '日本のおいしい店を、下調べなしで。クリエイターがショート動画で紹介した東京のお店を、地図にまとめました。',
+  docTitle: 'UmaMap 東京・近郊グルメマップ', docDescription: '日本のおいしい店を、下調べなしで。クリエイターがショート動画で紹介した東京と近郊のお店を、地図にまとめました。',
   tagline: '日本のおいしい店を、下調べなしで。',
-  mapLabel: '東京の飲食店マップ。リストにも同じお店があり、キーボードで操作できます。',
+  mapLabel: '東京と近郊の飲食店マップ。リストにも同じお店があり、キーボードで操作できます。',
   skipToList: '店舗リストへ移動',
   close: '閉じる', back: 'リストに戻る', cancel: 'キャンセル', clear: 'クリア', clearAll: 'すべて解除', retry: '再試行', undo: '元に戻す', delete: '削除',
   unknown: '不明',
@@ -15,7 +15,7 @@ export const ja: Messages = {
 
   searchPlaceholder: '店名・料理・駅で検索', searchLabel: '店名、料理、エリア、駅で検索', searchResults: '検索結果',
   searchRestaurants: '店舗', searchDishes: '料理', searchPlaces: 'エリア・駅', searchDishCount: '{n}件のお店で紹介',
-  searchNone: '「{q}」は見つかりません', searchCoverage: 'UmaMapの対象は現在東京のみです。ほかの都市のデータはまだありません。', searchClear: '検索をクリア',
+  searchNone: '「{q}」は見つかりません', searchCoverage: 'UmaMapの対象は、東京と横浜などの近郊です。お店は順次追加しています。ほかの地域は対象外です。', searchClear: '検索をクリア',
   stationSuffix: '{name}駅', searchHere: 'このエリアを検索', filterHere: '地図の範囲内',
 
   filters: '絞り込み', filtersActive: '絞り込み、{n}件適用中', showResults: '{n}件を表示', categories: '料理の種類',
@@ -31,7 +31,7 @@ export const ja: Messages = {
   modesNotEnough: '確認済みのデータがまだ足りません。',
 
   locate: '現在地を表示', locating: '現在地を取得中', locateDenied: '位置情報が許可されていません。ブラウザの設定で許可するか、駅を検索してください。',
-  locateUnavailable: '現在地を取得できません。駅やエリアを検索してください。', locateOutside: '現在地が東京の範囲外のため、地図は東京を表示しています。駅を検索すると、そこからの距離がわかります。',
+  locateUnavailable: '現在地を取得できません。駅やエリアを検索してください。', locateOutside: '現在地が東京と近郊の範囲外のため、地図は東京を表示しています。駅を検索すると、そこからの距離がわかります。',
   heatmap: 'おすすめのヒートマップ', mapControls: '地図の操作', zoomIn: '拡大', zoomOut: '縮小',
   mapNoWebgl: 'このブラウザでは地図を表示できません', mapNoWebglHint: 'リスト、検索、保存は利用できます。',
   mapTilesFailed: '背景地図を読み込めませんでした。お店の位置は表示できます。', mapLoading: '地図を読み込み中',

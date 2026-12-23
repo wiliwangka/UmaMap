@@ -265,15 +265,44 @@ def test_extractor_choice(world):
 
 def test_refresh_osm_replaces_only_complete_answers(world, monkeypatch):
     monkeypatch.setattr(osm, "MIN_ELEMENTS", {"food.json": 2, "stations.json": 1})
+    monkeypatch.setattr(osm, "TILE_PAUSE_S", 0)
     old = (world.cfg.osm_dir / "food.json").read_bytes()
     for bad in ("<html>busy</html>", '{"osm3s": {"timestamp_osm_base": "x"}, "elements": []}'):
         world.routes["overpass-api.de"] = lambda r, bad=bad: httpx.Response(200, text=bad)
         with pytest.raises(FetchError):
             osm.refresh(world.cfg.osm_dir, world.http)
         assert (world.cfg.osm_dir / "food.json").read_bytes() == old
-    body = {"osm3s": {"timestamp_osm_base": "2026-12-21T00:00:00Z"}, "elements": [{}, {}]}
+    body = {
+        "osm3s": {"timestamp_osm_base": "2026-12-21T00:00:00Z"},
+        "elements": [{"type": "node", "id": 1}, {"type": "way", "id": 1}],
+    }
     world.routes["overpass-api.de"] = lambda r: httpx.Response(200, json=body)
+    # Every tile gave the same two places, and each is kept once.
     assert osm.refresh(world.cfg.osm_dir, world.http) == {"food.json": 2, "stations.json": 2}
+    # One failed tile keeps all the old files.
+    new, asked = (world.cfg.osm_dir / "food.json").read_bytes(), []
+    world.routes["overpass-api.de"] = lambda r: (
+        asked.append(r) or httpx.Response(200, json=body | ({"remark": "timed out"} if len(asked) == 3 else {}))
+    )
+    with pytest.raises(FetchError, match="incomplete"):
+        osm.refresh(world.cfg.osm_dir, world.http)
+    assert len(asked) == 3 and (world.cfg.osm_dir / "food.json").read_bytes() == new
+    # So does one empty tile, although the total is high enough.
+    asked.clear()
+    world.routes["overpass-api.de"] = lambda r: (
+        asked.append(r) or httpx.Response(200, json=body | ({"elements": []} if len(asked) == 3 else {}))
+    )
+    with pytest.raises(FetchError, match="incomplete"):
+        osm.refresh(world.cfg.osm_dir, world.http)
+    assert len(asked) == 3 and (world.cfg.osm_dir / "food.json").read_bytes() == new
+
+
+def test_osm_tiles_cover_the_region_without_gaps():
+    boxes = [tuple(map(float, t.split(","))) for t in osm.tiles(3)]
+    south, west, north, east = osm.BBOX
+    assert len(boxes) == 9
+    assert (boxes[0][:2], boxes[-1][2:]) == ((south, west), (north, east))
+    assert sum((n - s) * (e - w) for s, w, n, e in boxes) == pytest.approx((north - south) * (east - west))
 
 
 # ---------------------------------------------------------------- finding 9
@@ -452,7 +481,8 @@ def test_15_seeds_hold_no_youtube_metadata():
 def test_refresh_osm_accepts_extracts_over_the_page_limit(world, monkeypatch):
     monkeypatch.setattr(http_module, "MAX_BYTES", 10)
     monkeypatch.setattr(osm, "MIN_ELEMENTS", {"food.json": 1, "stations.json": 1})
-    body = {"osm3s": {"timestamp_osm_base": "2026-12-21T00:00:00Z"}, "elements": [{}]}
+    monkeypatch.setattr(osm, "TILE_PAUSE_S", 0)
+    body = {"osm3s": {"timestamp_osm_base": "2026-12-21T00:00:00Z"}, "elements": [{"type": "node", "id": 1}]}
     world.routes["overpass-api.de"] = lambda r: httpx.Response(200, json=body)
     assert osm.refresh(world.cfg.osm_dir, world.http)["food.json"] == 1
 

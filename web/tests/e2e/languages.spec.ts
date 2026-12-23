@@ -74,7 +74,7 @@ test('the header always shows the language and offers all three by their own nam
   await languageSelect(page).selectOption('日本語')
   await shown('ja')
   await expect(page.getByRole('tab', { selected: true })).toHaveText('おすすめ')
-  await expect(page).toHaveTitle('UmaMap 東京グルメマップ')
+  await expect(page).toHaveTitle('UmaMap 東京・近郊グルメマップ')
   await languageSelect(page).selectOption('English')
   await shown('en')
 

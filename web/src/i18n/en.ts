@@ -1,9 +1,9 @@
 import type { Messages } from './zh-Hant'
 
 export const en: Messages = {
-  docTitle: 'UmaMap: Tokyo food map', docDescription: "Discover Japan's best food without the homework. Tokyo restaurants that creators recommend in reels, already on the map.",
+  docTitle: 'UmaMap: Greater Tokyo food map', docDescription: "Discover Japan's best food without the homework. Restaurants in and around Tokyo that creators recommend in reels, already on the map.",
   tagline: "Discover Japan's best food without the homework.",
-  mapLabel: 'Map of Tokyo restaurants. The list has the same places and works with a keyboard.',
+  mapLabel: 'Map of restaurants in and around Tokyo. The list has the same places and works with a keyboard.',
   skipToList: 'Skip to restaurant list',
   close: 'Close', back: 'Back to list', cancel: 'Cancel', clear: 'Clear', clearAll: 'Clear all', retry: 'Try again', undo: 'Undo', delete: 'Delete',
   unknown: 'Unknown',
@@ -15,7 +15,7 @@ export const en: Messages = {
 
   searchPlaceholder: 'Place, dish or station', searchLabel: 'Search restaurants, dishes, areas or stations', searchResults: 'Search results',
   searchRestaurants: 'Restaurants', searchDishes: 'Dishes', searchPlaces: 'Areas and stations', searchDishCount: 'at {n} {n|place|places}',
-  searchNone: 'No match for “{q}”', searchCoverage: 'UmaMap covers Tokyo only for now. Other cities have no data yet.', searchClear: 'Clear search',
+  searchNone: 'No match for “{q}”', searchCoverage: 'UmaMap covers Tokyo and nearby cities such as Yokohama, with more restaurants being added. Other regions are not covered.', searchClear: 'Clear search',
   stationSuffix: '{name} Station', searchHere: 'Search this area', filterHere: 'In this map area',
 
   filters: 'Filters', filtersActive: 'Filters, {n} active', showResults: 'Show {n} {n|place|places}', categories: 'Type of food',
@@ -32,7 +32,7 @@ export const en: Messages = {
   modesNotEnough: 'Not enough verified data yet.',
 
   locate: 'Show my location', locating: 'Finding your location', locateDenied: 'Location access is off. Turn it on in browser settings, or search for a station.',
-  locateUnavailable: 'Your location is not available. Search for a station or area instead.', locateOutside: 'You are outside Tokyo, so the map stays on Tokyo. Search for a station to see distances.',
+  locateUnavailable: 'Your location is not available. Search for a station or area instead.', locateOutside: 'You are outside the Tokyo area, so the map stays on Tokyo. Search for a station to see distances.',
   heatmap: 'Recommendation heatmap', mapControls: 'Map controls', zoomIn: 'Zoom in', zoomOut: 'Zoom out',
   mapNoWebgl: 'This browser cannot show the map', mapNoWebglHint: 'The list, search and saved places still work.',
   mapTilesFailed: 'The background map did not load. Restaurant locations are still shown.', mapLoading: 'Loading map',

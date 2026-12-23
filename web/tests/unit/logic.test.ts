@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest'
 import { indexDataset } from '../../src/data'
 import { validateDataset } from '../../src/data/validate'
 import { applyFilters, availableModes, EMPTY_FILTERS, mixedScore } from '../../src/lib/filters'
-import { circleRing, distanceM, inTokyo, pinSpots } from '../../src/lib/geo'
+import { circleRing, distanceM, inRegion, pinSpots } from '../../src/lib/geo'
 import { clock, closingClock, hoursInfo, openState, tokyoWallClock, type OpenState } from '../../src/lib/hours'
 import { normalize, suggest } from '../../src/lib/search'
 import { googleWalkUrl, safeUrl } from '../../src/lib/url'
@@ -80,8 +80,10 @@ describe('distance', () => {
     for (const [lng, lat] of circleRing(shibuya, 1000)) expect(Math.abs(distanceM(shibuya, { lat, lng }) - 1000)).toBeLessThan(5)
   })
   it('knows what is outside Tokyo', () => {
-    expect(inTokyo(shibuya)).toBe(true)
-    expect(inTokyo({ lat: 34.6937, lng: 135.5023 })).toBe(false)
+    expect(inRegion(shibuya)).toBe(true)
+    expect(inRegion({ lat: 35.4657, lng: 139.6223 })).toBe(true) // Yokohama Station
+    expect(inRegion({ lat: 35.3192, lng: 139.5505 })).toBe(true) // Kamakura Station
+    expect(inRegion({ lat: 34.6937, lng: 135.5023 })).toBe(false)
   })
 })
 
@@ -143,6 +145,11 @@ describe('search', () => {
   })
   it.each([['澀谷', 'area'], ['渋谷駅', 'station'], ['Shibuya station', 'station'], ['fixture diner 3', 'branch'], ['測試丼1', 'dish']])('finds %s as %s', (q, kind) => {
     expect(suggest(ix, q, 'zh-Hant').map((s) => s.kind)).toContain(kind)
+  })
+  it.each([['新橫濱', '新横浜'], ['關內', '関内'], ['二子玉川', '二子玉川'], ['綠園都市', '緑園都市']])('finds the station written %s without a Chinese name', (q, nameJa) => {
+    const station = { id: 'st-new', nameJa, nameZh: null, nameEn: null, lat: 35.5, lng: 139.6 }
+    const wider = indexDataset({ ...fixture, stations: [...fixture.stations, station] })
+    expect(suggest(wider, q, 'zh-Hant').filter((s) => s.kind === 'station')).toHaveLength(1)
   })
   it('returns nothing for places outside the dataset', () => {
     expect(suggest(ix, '大阪', 'zh-Hant')).toEqual([])

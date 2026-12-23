@@ -138,7 +138,8 @@ Then open the site on a phone and a computer. The map must draw, the list must f
 Visitors get the new version on their next visit.
 
 ## 7. Automatic deployments from GitHub
-Not in use. On 2026-12-23 the linked repository was empty and the dashboard said the project was disconnected from the Git account. To use it later, reconnect it in the dashboard and set the root directory to `web`, the build command to `npm run build` and the output directory to `dist`. A push to the production branch would then replace the live site. This has not been tried.
+Not in use. On 2026-12-23 the dashboard said the project was disconnected from the Git account. The linked repository now holds this folder. To use it, reconnect it in the dashboard and first set the root directory to `web`, the build command to `npm run build` and the output directory to `dist`. A push to the production branch would then replace the live site. This has not been tried.
 
 ## 8. History
 - 2026-12-23: first deployment, by direct upload from commit `c08a04f`, approved by the owner. 29 places and 35 reels. The checks in section 5 passed, and the site was tried in Chrome's and Safari's engines at phone size.
+- 2026-12-23: second deployment (`dc6c2794`) from commit `1806af1`, approved by the owner. 63 places and 68 reels.

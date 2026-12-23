@@ -114,6 +114,12 @@ def test_invalid_corrections_are_refused(page, bad):
     assert page.decisions() == []
 
 
+def test_a_place_in_yokohama_can_be_approved(page):
+    response, _ = page.decide(FIELDS | {"address": "神奈川県横浜市中区見本町1-2-3", "lat": "35.4437", "lng": "139.638"})
+    assert response.status == 200
+    assert len(page.decisions()) == 1
+
+
 def test_approval_publishes_as_human_reviewed(page):
     world = page.world
     response, _ = page.decide(FIELDS | {"nameJa": "架空亭 改"})

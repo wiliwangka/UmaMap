@@ -255,7 +255,9 @@ def address_of(tags: dict) -> str | None:
         line = town + house
     else:
         return None
-    city = part("city") or (part("suburb") if part("suburb").endswith("区") else "")
+    city, ward = part("city"), part("suburb") if part("suburb").endswith("区") else ""
+    if not city.endswith("区"):
+        city += ward  # 横浜市 + 中区
     return f"{part('province')}{city}{line} {part('housename')}".strip()
 
 
@@ -366,7 +368,9 @@ class PlaceFinder:
     def find(self, name: str, address: str) -> tuple[Poi | None, str]:
         parsed = parse_address(address) or parse_address(f"東京都{address}")
         if parsed is None:
-            return None, "the address is not a readable Tokyo address"
+            return None, "the address is not readable"
+        if parsed.prefecture == "東京都" and re.search(r"市.*区$", parsed.municipality):
+            return None, "the address needs its prefecture"  # no city in Tokyo has wards
         where = self.gsi.locate(parsed)
         if where.level != "building":
             return None, f"the address was not located to the building (GSI: {self.gsi.error or where.level})"

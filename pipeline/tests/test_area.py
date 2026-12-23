@@ -331,6 +331,12 @@ CITY = {"addr__province": "東京都", "addr__city": "架空区"}
         ),
         ({"addr__housenumber": "見本町1-2-3"}, "見本町1-2-3"),
         (CITY | {"addr__quarter": "見本町", "addr__block_number": "２"}, "東京都架空区見本町2"),
+        # A city with wards keeps its ward in another tag.
+        (
+            {"addr__province": "神奈川県", "addr__city": "横浜市", "addr__suburb": "中区", "addr__quarter": "見本町",
+             "addr__block_number": "2", "addr__housenumber": "3"},
+            "神奈川県横浜市中区見本町2-3",
+        ),
         # Not enough to name a place.
         (CITY, None),
         (CITY | {"addr__quarter": "1-2-3"}, None),
@@ -424,6 +430,7 @@ def test_one_video_for_several_places_and_several_videos_for_one(world):
         ([("架空亭 別館", 30, {})], "架空亭 見本店", HERE, "another branch"),
         ([("架空亭", 30, {"addr__housenumber": "見本町1-2-9"})], "架空亭", HERE, "another branch"),
         ([("架空亭", 30, {})], "架空亭南口店", HERE, "branch"),
+        ([("架空亭", 0, {})], "架空亭", "横浜市中区見本町1-2-3", "prefecture"),
         ([("架空亭", 0, {"note": "閉店"}), ("別の食堂", 0, {})], "架空亭", HERE, "no place"),
         ([("架空亭", 0, {"amenity": "bar"}), ("別の食堂", 0, {})], "架空亭", HERE, "left out"),
     ],

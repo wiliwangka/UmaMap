@@ -82,7 +82,7 @@ def judge(asked: Address, results: list[dict], retrieved_at: str) -> GsiResult:
     for r in results:
         title = r["title"]
         got = parse_address(title)
-        if not got or (got.municipality, got.town) != (asked.municipality, asked.town):
+        if not got or not got.same_town(asked):
             continue
         found = GsiResult("block", title, r["lat"], r["lng"], retrieved_at)
         if got.numbers == asked.numbers and _names_a_building(title, got.numbers):

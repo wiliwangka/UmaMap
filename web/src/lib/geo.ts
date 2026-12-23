@@ -1,4 +1,4 @@
-import { TOKYO_BOUNDS } from '../config'
+import { REGION_BOUNDS } from '../config'
 import type { LatLng } from '../types'
 
 /** Straight-line (great-circle) distance in metres. Never a walking distance. */
@@ -14,7 +14,7 @@ export interface Bounds { south: number; north: number; west: number; east: numb
 
 export const inBounds = (p: LatLng, b: Bounds) => p.lat >= b.south && p.lat <= b.north && p.lng >= b.west && p.lng <= b.east
 
-export const inTokyo = (p: LatLng) => inBounds(p, TOKYO_BOUNDS)
+export const inRegion = (p: LatLng) => inBounds(p, REGION_BOUNDS)
 
 /**
  * Where to draw each pin. Places at one address (a station, a mall) have the same position and would hide each other,
