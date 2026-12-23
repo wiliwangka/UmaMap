@@ -11848,6 +11848,192 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@oyster_blog/video/7453031839373249810",
+   "creator": {
+    "name": "おいすたー・まほ🦪",
+    "url": "https://www.tiktok.com/@oyster_blog"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T12:48:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "saito-suisan-tsukiji",
+     "nameJa": "斉藤水産",
+     "nameZh": "齊藤水產",
+     "nameEn": "Saito Suisan",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "生牡蠣",
+       "nameZh": "生蠔",
+       "nameEn": "Raw oysters"
+      }
+     ],
+     "aliases": [
+      "斎藤水産",
+      "築地 斉藤水産"
+     ],
+     "address": "東京都中央区築地4-10-5",
+     "price": {
+      "minJpy": 700,
+      "maxJpy": 800
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yoriki-suisan-tsukiji",
+     "nameJa": "さかな屋高知家 与力水産",
+     "nameZh": "高知家鮮魚店 與力水產",
+     "nameEn": "Sakanaya Kochike Yoriki Suisan",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "生牡蠣",
+       "nameZh": "生蠔",
+       "nameEn": "Raw oysters"
+      }
+     ],
+     "aliases": [
+      "さかな屋 高知家",
+      "与力水産"
+     ],
+     "address": "東京都中央区築地4-16-2 築地にっぽん漁港市場",
+     "price": {
+      "minJpy": 700,
+      "maxJpy": 1000
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kitani-suisan-tsukiji",
+     "nameJa": "キタニ水産",
+     "nameZh": "Kitani 水產",
+     "nameEn": "Kitani Suisan",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "生牡蠣",
+       "nameZh": "生蠔",
+       "nameEn": "Raw oysters"
+      }
+     ],
+     "aliases": [
+      "築地 キタニ水産"
+     ],
+     "address": "東京都中央区築地6-26-1 築地魚河岸 小田原橋棟",
+     "price": {
+      "minJpy": 380,
+      "maxJpy": 480
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7518729098252815623",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T12:48:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "aux-merveilleux-kagurazaka",
+     "nameJa": "Aux Merveilleux de Fred",
+     "nameZh": "Aux Merveilleux de Fred",
+     "nameEn": "Aux Merveilleux de Fred",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "メルベイユ",
+       "nameZh": "Merveilleux 蛋白霜蛋糕",
+       "nameEn": "Merveilleux"
+      }
+     ],
+     "branchSlug": "kagurazaka",
+     "branchJa": "神楽坂",
+     "aliases": [
+      "オー・メルベイユ・ドゥ・フレッド"
+     ],
+     "address": "東京都新宿区矢来町107-2",
+     "price": {
+      "minJpy": 390
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7472691245907725586",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T12:48:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kagurazaka-cococino",
+     "nameJa": "神楽坂ココチーノ",
+     "nameZh": "神樂坂 Cococino",
+     "nameEn": "Kagurazaka Cococino",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "いちごのブリュレパフェ",
+       "nameZh": "草莓焦糖布蕾百匯",
+       "nameEn": "Strawberry brulee parfait"
+      }
+     ],
+     "aliases": [
+      "神楽坂 ココチーノ"
+     ],
+     "address": "東京都新宿区神楽坂3-1-15 シャトー寿寿 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_uni_japan_/video/7631499755868163346",
+   "creator": {
+    "name": "グルメ大学【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_uni_japan_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T12:48:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bishin-shuka",
+     "nameJa": "美心酒家",
+     "nameZh": "美心酒家",
+     "nameEn": "Bishin Shuka",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "麻婆豆腐花",
+       "nameZh": "麻婆豆腐花",
+       "nameEn": "Mapo tofu pudding"
+      },
+      {
+       "nameJa": "特製香港風XO醬炒飯",
+       "nameZh": "特製港式XO醬炒飯",
+       "nameEn": "Hong Kong style XO sauce fried rice"
+      }
+     ],
+     "address": "神奈川県横浜市中区山下町139",
+     "price": {
+      "minJpy": 1180,
+      "maxJpy": 1780
+     },
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
