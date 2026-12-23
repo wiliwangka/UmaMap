@@ -9825,6 +9825,244 @@
      }
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yuuuuto38/video/7312781936865447170",
+   "creator": {
+    "name": "毎日甘いもの食べたい",
+    "url": "https://www.tiktok.com/@yuuuuto38"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:20:38Z",
+   "candidates": [
+    {
+     "restaurantSlug": "funawa-honten",
+     "nameJa": "舟和",
+     "nameZh": "舟和",
+     "nameEn": "Funawa",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "あんこ玉",
+       "nameZh": "豆沙球",
+       "nameEn": "Anko-dama bean paste balls"
+      }
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "東京都台東区浅草1-22-10"
+    },
+    {
+     "restaurantSlug": "mochinyan-yaki",
+     "nameJa": "もちにゃん焼き",
+     "nameZh": "Mochinyan-yaki",
+     "nameEn": "Mochinyan-yaki",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "もちにゃん盛り",
+       "nameZh": "貓咪造型麻糬燒拼盤",
+       "nameEn": "Mochinyan assortment"
+      }
+     ],
+     "branchSlug": "asakusa-honten",
+     "branchJa": "浅草本店",
+     "address": "東京都台東区浅草2-3-25"
+    },
+    {
+     "restaurantSlug": "imo-pippi",
+     "nameJa": "芋ぴっぴ。",
+     "nameZh": null,
+     "nameEn": "Imo Pippi",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "焼き芋ブリュレ",
+       "nameZh": "烤番薯布蕾",
+       "nameEn": "Roasted sweet potato brulee"
+      }
+     ],
+     "aliases": [
+      "芋ぴっぴ"
+     ],
+     "branchSlug": "asakusa",
+     "branchJa": "浅草店",
+     "address": "東京都台東区浅草2-3-24"
+    },
+    {
+     "restaurantSlug": "takotako-koromo-kyodai",
+     "nameJa": "浅草 蛸たこ×ころも兄弟",
+     "nameZh": "淺草 蛸Tako×Koromo兄弟",
+     "nameEn": "Asakusa Takotako x Koromo Kyodai",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "たこせん",
+       "nameZh": "章魚燒仙貝",
+       "nameEn": "Takoyaki in a rice cracker"
+      }
+     ],
+     "aliases": [
+      "蛸たこころも兄弟"
+     ],
+     "address": "東京都台東区浅草1-32-11 九十一ビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "asakusa-unana",
+     "nameJa": "浅草うなな",
+     "nameZh": "淺草Unana",
+     "nameEn": "Asakusa Unana",
+     "category": "unagi",
+     "dishes": [
+      {
+       "nameJa": "鰻おにぎり",
+       "nameZh": "鰻魚飯糰",
+       "nameEn": "Eel rice ball"
+      }
+     ],
+     "address": "東京都台東区浅草2-7-21",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "saryo-hanazo-mukashino",
+     "nameJa": "茶寮 花ぞむかしの",
+     "nameZh": "茶寮 花ぞむかしの",
+     "nameEn": "Saryo Hanazo Mukashino",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "炙りチーズケーキ",
+       "nameZh": "炙燒起司蛋糕",
+       "nameEn": "Torched cheesecake"
+      }
+     ],
+     "aliases": [
+      "茶寮花ぞむかしの"
+     ],
+     "address": "東京都台東区浅草1-18-9",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "iriya-plus-cafe",
+     "nameJa": "イリヤプラスカフェ",
+     "nameZh": "iriya plus cafe",
+     "nameEn": "iriya plus cafe",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "苺大福パンケーキ",
+       "nameZh": "草莓大福鬆餅",
+       "nameEn": "Strawberry daifuku pancakes"
+      }
+     ],
+     "branchSlug": "custom-soko",
+     "branchJa": "カスタム倉庫",
+     "address": "東京都台東区寿4-7-11",
+     "reviewNote": "The reel gives only the name in an Asakusa list. The other shop is in Iriya, so this is taken as the Asakusa one."
+    },
+    {
+     "restaurantSlug": "ichinoya-asakusa",
+     "nameJa": "黒毛和牛 壱乃屋",
+     "nameZh": "黑毛和牛 壹乃屋",
+     "nameEn": "Kuroge Wagyu Ichinoya",
+     "category": "wagyu",
+     "dishes": [
+      {
+       "nameJa": "レアステーキ重",
+       "nameZh": "半熟牛排重",
+       "nameEn": "Rare steak over rice in a box"
+      }
+     ],
+     "aliases": [
+      "黒毛和牛壱乃屋"
+     ],
+     "branchSlug": "asakusa",
+     "branchJa": "浅草",
+     "address": "東京都台東区浅草1-34-6 大阪屋ビル 1F"
+    },
+    {
+     "restaurantSlug": "asakusa-ushimitsu",
+     "nameJa": "浅草牛光",
+     "nameZh": "淺草牛光",
+     "nameEn": "Asakusa Ushimitsu",
+     "category": "wagyu",
+     "dishes": [
+      {
+       "nameJa": "肉まぶし茶漬けセット",
+       "nameZh": "牛肉三吃茶泡飯套餐",
+       "nameEn": "Beef mabushi with tea broth set"
+      }
+     ],
+     "address": "東京都台東区花川戸1-2-8 コーポ花川戸 101",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@jukananan727/video/7394809950771383570",
+   "creator": {
+    "name": "大好物は高カロリー🐷୭*ﾟ",
+    "url": "https://www.tiktok.com/@jukananan727"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:20:38Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hatsune-ningyocho",
+     "nameJa": "甘味処 初音",
+     "nameZh": "甘味處 初音",
+     "nameEn": "Kanmidokoro Hatsune",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "氷小豆白玉",
+       "nameZh": "紅豆白玉刨冰",
+       "nameEn": "Shaved ice with red beans and rice dumplings"
+      }
+     ],
+     "aliases": [
+      "初音"
+     ],
+     "address": "東京都中央区日本橋人形町1-15-6",
+     "reviewNote": "The reel says Ningyocho. Its place tag points to another shop called Hatsune in Shirakawa by mistake.",
+     "price": {
+      "minJpy": 1200
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@nozokimi0610/video/7309098056551648530",
+   "creator": {
+    "name": "覗き見グルメツアー",
+    "url": "https://www.tiktok.com/@nozokimi0610"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:20:38Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kome-to-circus",
+     "nameJa": "米とサーカス",
+     "nameZh": "米與馬戲團",
+     "nameEn": "Kome to Circus",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "ジビエ",
+       "nameZh": "野味料理",
+       "nameEn": "Game meat"
+      }
+     ],
+     "branchSlug": "takadanobaba",
+     "branchJa": "高田馬場店",
+     "address": "東京都新宿区高田馬場2-19-8"
+    }
+   ]
   }
  ]
 }
