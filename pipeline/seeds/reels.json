@@ -8763,6 +8763,318 @@
      "address": "埼玉県川口市川口1-5-2"
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ka___sn8_yokohama/video/7397007957646511361",
+   "creator": {
+    "name": "横浜グルメ",
+    "url": "https://www.tiktok.com/@ka___sn8_yokohama"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:10:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakitori-danro",
+     "nameJa": "焼鳥 だん炉",
+     "nameZh": "烤雞串 Danro",
+     "nameEn": "Yakitori Danro",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "お任せ6本",
+       "nameZh": "主廚推薦6串",
+       "nameEn": "Chef's choice, 6 skewers"
+      }
+     ],
+     "aliases": [
+      "焼鳥だん炉"
+     ],
+     "address": "神奈川県横浜市西区浅間町1-5-1 インテンション横浜 1F",
+     "price": {
+      "minJpy": 1500
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7533180475913800977",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:10:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ichiba-shokudo-miyama",
+     "nameJa": "市場食堂 中華 美山",
+     "nameZh": "市場食堂 中華 美山",
+     "nameEn": "Ichiba Shokudo Chuka Miyama",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "肉ソバ",
+       "nameZh": "肉絲湯麵",
+       "nameEn": "Pork noodle soup"
+      },
+      {
+       "nameJa": "天津麺",
+       "nameZh": "天津麵",
+       "nameEn": "Tenshin noodles"
+      }
+     ],
+     "aliases": [
+      "中華 美山"
+     ],
+     "address": "神奈川県横浜市戸塚区汲沢町181",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7438606538324921608",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:10:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tenkichi-yokohama",
+     "nameJa": "天吉",
+     "nameZh": "天吉",
+     "nameEn": "Tenkichi",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "天丼",
+       "nameZh": "天婦羅丼",
+       "nameEn": "Tempura rice bowl"
+      }
+     ],
+     "address": "神奈川県横浜市中区長者町6-100-1 ユーフォリア関内 2F",
+     "reviewNote": "The reel shows the old shop at 港町2-9, which closed on 2026-01-31. The shop reopened at this address in 2026.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bucho_foodtour/video/7493019788608916743",
+   "creator": {
+    "name": "部長です",
+    "url": "https://www.tiktok.com/@bucho_foodtour"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:10:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-meji",
+     "nameJa": "ラーメンめじ",
+     "nameZh": "拉麵 Meji",
+     "nameEn": "Ramen Meji",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "branchSlug": "musashi-kosugi",
+     "branchJa": "武蔵小杉店",
+     "address": "神奈川県川崎市中原区新丸子東1-825 フレグランス新丸子 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@eiji1701/video/7102391091843960066",
+   "creator": {
+    "name": "あきら",
+    "url": "https://www.tiktok.com/@eiji1701"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:10:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "honey-bee-yokosuka",
+     "nameJa": "HONEY BEE",
+     "nameZh": "HONEY BEE",
+     "nameEn": "HONEY BEE",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ヨコスカネイビーバーガー",
+       "nameZh": "橫須賀海軍漢堡",
+       "nameEn": "Yokosuka Navy Burger"
+      }
+     ],
+     "aliases": [
+      "ハニービー"
+     ],
+     "address": "神奈川県横須賀市本町2-1 本町ビル",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wagyu_journal/video/7409190103047769361",
+   "creator": {
+    "name": "WAGYU JOURNAL【和牛ジャーナル】",
+    "url": "https://www.tiktok.com/@wagyu_journal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:10:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ryuen-kawasaki",
+     "nameJa": "龍苑",
+     "nameZh": "龍苑",
+     "nameEn": "Ryuen",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "address": "神奈川県川崎市川崎区渡田4-6-9",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yakiniku-juju",
+     "nameJa": "焼肉 壽寿",
+     "nameZh": "燒肉 壽壽",
+     "nameEn": "Yakiniku Juju",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "aliases": [
+      "壽寿"
+     ],
+     "address": "神奈川県川崎市川崎区大島2-5-2",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yakiniku-korin",
+     "nameJa": "焼肉 広鈴",
+     "nameZh": "燒肉 廣鈴",
+     "nameEn": "Yakiniku Korin",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "aliases": [
+      "広鈴"
+     ],
+     "address": "神奈川県川崎市幸区下平間223",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wagyu_journal/video/7404849195775020289",
+   "creator": {
+    "name": "WAGYU JOURNAL【和牛ジャーナル】",
+    "url": "https://www.tiktok.com/@wagyu_journal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:10:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "dohikan",
+     "nameJa": "道飛館",
+     "nameZh": "道飛館",
+     "nameEn": "Dohikan",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "aliases": [
+      "道飛館焼肉店"
+     ],
+     "address": "神奈川県川崎市川崎区池上町10-5",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "korakuen-kawasaki",
+     "nameJa": "好楽園",
+     "nameZh": "好樂園",
+     "nameEn": "Korakuen",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "address": "神奈川県川崎市幸区塚越4-363",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "horumon-kameman",
+     "nameJa": "焼肉ホルモン 亀萬",
+     "nameZh": "燒肉內臟 龜萬",
+     "nameEn": "Yakiniku Horumon Kameman",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "ホルモン",
+       "nameZh": "內臟燒肉",
+       "nameEn": "Grilled offal"
+      }
+     ],
+     "address": "神奈川県川崎市幸区鹿島田1-8-42",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yakiniku-ushikozo",
+     "nameJa": "焼肉うしこぞう",
+     "nameZh": "燒肉 Ushikozo",
+     "nameEn": "Yakiniku Ushikozo",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "aliases": [
+      "うしこぞう"
+     ],
+     "branchSlug": "kawasaki",
+     "branchJa": "川崎",
+     "address": "神奈川県川崎市川崎区小川町5-10 チネピット 1F",
+     "reviewNote": "The reel says 小川町5-8. The shop's own site says 5-10."
+    }
+   ]
   }
  ]
 }
