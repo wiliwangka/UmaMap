@@ -14046,6 +14046,522 @@
      "address": "東京都台東区上野5-27-8"
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shelbyscafediary/video/7499648228934159623",
+   "creator": {
+    "name": "Shelby's Cafe Diary",
+    "url": "https://www.tiktok.com/@shelbyscafediary"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:24:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nova-ikejiri",
+     "nameJa": "Nova",
+     "nameZh": "Nova",
+     "nameEn": "Nova",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "パンケーキ",
+       "nameZh": "鬆餅",
+       "nameEn": "Pancakes"
+      }
+     ],
+     "branchSlug": "ikejiri-ohashi",
+     "branchJa": "池尻大橋",
+     "address": "東京都目黒区東山3-14-2 東山共同ビル1F",
+     "price": {
+      "minJpy": 1850
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shelbyscafediary/video/7501134842281692424",
+   "creator": {
+    "name": "Shelby's Cafe Diary",
+    "url": "https://www.tiktok.com/@shelbyscafediary"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:24:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "schoolbus-coffee-stop",
+     "nameJa": "SCHOOLBUS COFFEE STOP",
+     "nameZh": "SCHOOL BUS COFFEE STOP",
+     "nameEn": "School Bus Coffee Stop",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ビスケット",
+       "nameZh": "美式比司吉",
+       "nameEn": "Biscuit"
+      },
+      {
+       "nameJa": "アフォガート",
+       "nameZh": "阿芙佳朵",
+       "nameEn": "Affogato"
+      }
+     ],
+     "aliases": [
+      "SCHOOL BUS COFFEE STOP",
+      "SCHOOL BUS COFFEE STOP NAKAMEGURO"
+     ],
+     "branchSlug": "nakameguro",
+     "branchJa": "中目黒",
+     "address": "東京都目黒区青葉台3-18-9 1F",
+     "price": {
+      "minJpy": 680,
+      "maxJpy": 1250
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shelbyscafediary/video/7497043528539704583",
+   "creator": {
+    "name": "Shelby's Cafe Diary",
+    "url": "https://www.tiktok.com/@shelbyscafediary"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:24:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hal-cafe-ikejiri",
+     "nameJa": "H.A.L. CAFE",
+     "nameZh": "H.A.L. cafe",
+     "nameEn": "H.A.L. cafe",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "BLTプレート",
+       "nameZh": "BLT拼盤",
+       "nameEn": "BLT plate"
+      }
+     ],
+     "address": "東京都目黒区大橋2-4-3",
+     "price": {
+      "minJpy": 1680
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@stephytries/video/7394754108047068424",
+   "creator": {
+    "name": "Stephy",
+    "url": "https://www.tiktok.com/@stephytries"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:24:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "chukasoba-tomita",
+     "nameJa": "中華蕎麦 とみ田",
+     "nameZh": "中華蕎麥 富田",
+     "nameEn": "Chuka Soba Tomita",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "aliases": [
+      "とみ田"
+     ],
+     "branchSlug": "matsudo-honten",
+     "branchJa": "松戸本店",
+     "address": "千葉県松戸市松戸1339"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@thegrubfather/video/7208233298269621547",
+   "creator": {
+    "name": "thegrubfather",
+    "url": "https://www.tiktok.com/@thegrubfather"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:24:26Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-nagi",
+     "nameJa": "すごい煮干ラーメン凪",
+     "nameZh": "超濃小魚乾拉麵 凪",
+     "nameEn": "Ramen Nagi",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "煮干ラーメン",
+       "nameZh": "小魚乾拉麵",
+       "nameEn": "Dried sardine ramen"
+      }
+     ],
+     "branchSlug": "golden-gai-honkan",
+     "branchJa": "新宿ゴールデン街店 本館",
+     "address": "東京都新宿区歌舞伎町1-1-10 2F",
+     "reviewNote": "The reel only says Nagi in Golden Gai. The annex next to Golden Gai closed in 2023, so this is the main shop, the only one left there."
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@japanbyfood/video/7426326888148126997",
+   "creator": {
+    "name": "Japan byFood",
+    "url": "https://www.tiktok.com/@japanbyfood"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hotenkaku",
+     "nameJa": "鵬天閣",
+     "nameZh": "鵬天閣",
+     "nameEn": "Hotenkaku",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "焼き小籠包",
+       "nameZh": "生煎小籠包",
+       "nameEn": "Pan-fried soup dumplings"
+      }
+     ],
+     "branchSlug": "shinkan",
+     "branchJa": "新館",
+     "address": "神奈川県横浜市中区山下町192-15"
+    },
+    {
+     "restaurantSlug": "ocho-chinatown",
+     "nameJa": "王朝",
+     "nameZh": "王朝",
+     "nameEn": "Ocho",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "北京ダック巻",
+       "nameZh": "北京烤鴨捲",
+       "nameEn": "Peking duck roll"
+      }
+     ],
+     "address": "神奈川県横浜市中区山下町78-6",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "koumen-chinatown",
+     "nameJa": "紅棉",
+     "nameZh": "紅棉",
+     "nameEn": "Koumen",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "エッグタルト",
+       "nameZh": "蛋塔",
+       "nameEn": "Egg tart"
+      }
+     ],
+     "aliases": [
+      "紅綿"
+     ],
+     "address": "神奈川県横浜市中区山下町190",
+     "price": {
+      "minJpy": 250
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chonkyabg/video/7454369967321009439",
+   "creator": {
+    "name": "chonkyABG 🍔💨",
+    "url": "https://www.tiktok.com/@chonkyabg"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "grill-bon-ginza",
+     "nameJa": "グリル梵",
+     "nameZh": "Grill 梵",
+     "nameEn": "Grill Bon",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ビーフヘレカツサンド",
+       "nameZh": "炸牛菲力三明治",
+       "nameEn": "Beef fillet cutlet sandwich"
+      }
+     ],
+     "aliases": [
+      "新世界グリル梵"
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "銀座店",
+     "address": "東京都中央区銀座7-14-1 荏原実業第一ビル1F",
+     "price": {
+      "minJpy": 3500,
+      "maxJpy": 7000
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@thefoodinbox/video/7368768036045606151",
+   "creator": {
+    "name": "Food Inbox | Kat and Alex 🍜",
+    "url": "https://www.tiktok.com/@thefoodinbox"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "age3",
+     "nameJa": "Age.3",
+     "nameZh": "Age.3 炸三明治",
+     "nameEn": "Age.3",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "揚げサンド",
+       "nameZh": "炸吐司三明治",
+       "nameEn": "Fried cream sandwich"
+      }
+     ],
+     "aliases": [
+      "Age.3 Ginza"
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "GINZA",
+     "address": "東京都中央区銀座1-24-11 杉浦ビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@jacksdiningroom/video/7566194116640427319",
+   "creator": {
+    "name": "Jack’s Dining Room",
+    "url": "https://www.tiktok.com/@jacksdiningroom"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "age3",
+     "nameJa": "Age.3",
+     "nameZh": "Age.3 炸三明治",
+     "nameEn": "Age.3",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "揚げサンド",
+       "nameZh": "炸吐司三明治",
+       "nameEn": "Fried cream sandwich"
+      }
+     ],
+     "aliases": [
+      "Age.3 Ginza"
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "GINZA",
+     "address": "東京都中央区銀座1-24-11 杉浦ビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@sugoimart/video/7328589877455473927",
+   "creator": {
+    "name": "Sugoi Mart Shop",
+    "url": "https://www.tiktok.com/@sugoimart"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "age3",
+     "nameJa": "Age.3",
+     "nameZh": "Age.3 炸三明治",
+     "nameEn": "Age.3",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "揚げサンド",
+       "nameZh": "炸吐司三明治",
+       "nameEn": "Fried cream sandwich"
+      }
+     ],
+     "aliases": [
+      "Age.3 Ginza"
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "GINZA",
+     "address": "東京都中央区銀座1-24-11 杉浦ビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@postcardsfromayana/video/7536941323799006477",
+   "creator": {
+    "name": "Yana | Travel + Running 🌟",
+    "url": "https://www.tiktok.com/@postcardsfromayana"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tsujita",
+     "nameJa": "つじ田",
+     "nameZh": "Tsujita",
+     "nameEn": "Tsujita",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "aliases": [
+      "つじ田 日本橋人形町店"
+     ],
+     "branchSlug": "nihonbashi-ningyocho",
+     "branchJa": "日本橋人形町店",
+     "address": "東京都中央区日本橋人形町3-8-2 人形町ミハマビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ayan_.n/video/7395715655137348870",
+   "creator": {
+    "name": "ayan_n",
+    "url": "https://www.tiktok.com/@ayan_.n"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tendon-kaneko-hannosuke",
+     "nameJa": "日本橋 天丼 金子半之助",
+     "nameZh": "日本橋 天丼 金子半之助",
+     "nameEn": "Tendon Kaneko Hannosuke",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "江戸前天丼",
+       "nameZh": "江戶前天婦羅蓋飯",
+       "nameEn": "Edo-style tempura rice bowl"
+      }
+     ],
+     "aliases": [
+      "金子半之助"
+     ],
+     "branchSlug": "nihonbashi-honten",
+     "branchJa": "日本橋本店",
+     "address": "東京都中央区日本橋室町1-11-15"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@japanesefoods_/video/7243665611157540097",
+   "creator": {
+    "name": "JAPANESE FOOD",
+    "url": "https://www.tiktok.com/@japanesefoods_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hanayama-udon",
+     "nameJa": "花山うどん",
+     "nameZh": "花山烏龍麵",
+     "nameEn": "Hanayama Udon",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "鬼ひも川",
+       "nameZh": "超寬扁烏龍麵",
+       "nameEn": "Extra-wide flat udon"
+      }
+     ],
+     "branchSlug": "nihonbashi",
+     "branchJa": "日本橋店",
+     "address": "東京都中央区日本橋2-10-12"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mogumogu_food/video/7303140211276451079",
+   "creator": {
+    "name": "MOGUMOGU FOOD",
+    "url": "https://www.tiktok.com/@mogumogu_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "taniya-ningyocho",
+     "nameJa": "谷や",
+     "nameZh": "谷屋（讚岐烏龍麵）",
+     "nameEn": "Taniya",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "讃岐うどん",
+       "nameZh": "讚岐烏龍麵",
+       "nameEn": "Sanuki udon"
+      }
+     ],
+     "branchSlug": "ningyocho",
+     "branchJa": "人形町",
+     "address": "東京都中央区日本橋人形町2-15-17 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@jeremyjacobowitz/video/7241666490959711530",
+   "creator": {
+    "name": "Jeremy Jacobowitz Brunch Boys",
+    "url": "https://www.tiktok.com/@jeremyjacobowitz"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:26:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "seirinkan",
+     "nameJa": "聖林館",
+     "nameZh": "聖林館",
+     "nameEn": "Seirinkan",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ピッツァ",
+       "nameZh": "披薩",
+       "nameEn": "Pizza"
+      }
+     ],
+     "address": "東京都目黒区上目黒2-6-4",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
