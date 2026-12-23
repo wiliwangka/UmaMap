@@ -11562,6 +11562,110 @@
      "address": "神奈川県鎌倉市小町1-5-10",
      "singleBranch": true,
      "reviewNote": "Its own site and the searches show one shop only, and OpenStreetMap has it 12 m from the address. It waits only because its name ends in 店."
+    },
+    {
+     "restaurantSlug": "kanmidokoro-kamakura",
+     "nameJa": "甘味処 鎌倉",
+     "nameZh": "甘味處 鎌倉",
+     "nameEn": "Kanmidokoro Kamakura",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "わらび餅ティラミス",
+       "nameZh": "蕨餅提拉米蘇",
+       "nameEn": "Warabi mochi tiramisu"
+      }
+     ],
+     "branchSlug": "kamakura-komachi-dori",
+     "branchJa": "鎌倉小町通り店",
+     "aliases": [
+      "甘味処鎌倉"
+     ],
+     "address": "神奈川県鎌倉市雪ノ下1-6-8"
+    },
+    {
+     "restaurantSlug": "toshimaya-setokoji",
+     "nameJa": "豊島屋 瀬戸小路",
+     "nameZh": "豐島屋 瀨戶小路",
+     "nameEn": "Toshimaya Setokoji",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "ワッフル",
+       "nameZh": "鬆餅",
+       "nameEn": "Waffle"
+      }
+     ],
+     "aliases": [
+      "瀬戸小路"
+     ],
+     "address": "神奈川県鎌倉市小町2-7-26",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "arbre-noir-yakumi",
+     "nameJa": "アルブルノワールヤクミ",
+     "nameZh": "Arbre Noir YAKUMI",
+     "nameEn": "Arbre Noir YAKUMI",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "鎌倉焼き",
+       "nameZh": "鎌倉燒",
+       "nameEn": "Kamakura-yaki"
+      }
+     ],
+     "aliases": [
+      "アルブルノワール ヤクミ",
+      "arbrenoir YAKUMI"
+     ],
+     "address": "神奈川県鎌倉市雪ノ下1-8-39",
+     "reviewNote": "The reel gives 80 yen for one Kamakura-yaki; another listing says 90 yen.",
+     "price": {
+      "minJpy": 80
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yonenoya-kamakura",
+     "nameJa": "米乃家",
+     "nameZh": "米乃家",
+     "nameEn": "Yonenoya",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "たい焼き",
+       "nameZh": "鯛魚燒",
+       "nameEn": "Taiyaki"
+      }
+     ],
+     "branchSlug": "kamakura-komachi-dori",
+     "branchJa": "鎌倉小町通り店",
+     "aliases": [
+      "たい焼き米乃家"
+     ],
+     "address": "神奈川県鎌倉市小町2-8-10",
+     "reviewNote": "No sign of closure, but no dated 2026 source for this branch either."
+    },
+    {
+     "restaurantSlug": "naniwaya-kamakura",
+     "nameJa": "鎌倉 浪花家",
+     "nameZh": "鎌倉 浪花家",
+     "nameEn": "Kamakura Naniwaya",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "たい焼き",
+       "nameZh": "鯛魚燒",
+       "nameEn": "Taiyaki"
+      }
+     ],
+     "aliases": [
+      "鎌倉浪花家",
+      "たい焼き 鎌倉浪花家"
+     ],
+     "address": "神奈川県鎌倉市小町1-7-8 TAK鎌倉ビル 1F",
+     "singleBranch": true
     }
    ]
   },
