@@ -19992,6 +19992,1428 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_ramen0/video/7392197165625478418",
+   "creator": {
+    "name": "しょう🍜東京ラーメン日記",
+    "url": "https://www.tiktok.com/@tokyo_ramen0"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-hayashi-shibuya",
+     "nameJa": "らーめん はやし",
+     "nameZh": "拉麵 Hayashi",
+     "nameEn": "Ramen Hayashi",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "味玉らーめん",
+       "nameZh": "溏心蛋拉麵",
+       "nameEn": "Ramen with seasoned egg"
+      }
+     ],
+     "aliases": [
+      "はやし",
+      "らーめんはやし"
+     ],
+     "address": "東京都渋谷区道玄坂1-14-9 ソシアル道玄坂 1F",
+     "price": {
+      "minJpy": 1100
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.2021/video/7516149739599973648",
+   "creator": {
+    "name": "千葉グルメ",
+    "url": "https://www.tiktok.com/@chiba.2021"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ore-no-ikiru-michi",
+     "nameJa": "俺の生きる道",
+     "nameZh": "俺の生きる道",
+     "nameEn": "Ore no Ikiru Michi",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "二郎系拉麵",
+       "nameEn": "Jiro-style ramen"
+      },
+      {
+       "nameJa": "汁なし",
+       "nameZh": "乾拌麵",
+       "nameEn": "Brothless ramen"
+      }
+     ],
+     "branchSlug": "chiba",
+     "branchJa": "千葉駅店",
+     "address": "千葉県千葉市中央区新田町1-4 江沢ビル 1F",
+     "price": {
+      "minJpy": 1150,
+      "maxJpy": 1550
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.drive/video/7438179378628005128",
+   "creator": {
+    "name": "ちばドライブ",
+    "url": "https://www.tiktok.com/@chiba.drive"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "taishu-sakaba-maruha",
+     "nameJa": "大衆酒場 まるは",
+     "nameZh": "大眾酒場 Maruha",
+     "nameEn": "Taishu Sakaba Maruha",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "牛モツ煮",
+       "nameZh": "燉牛雜",
+       "nameEn": "Stewed beef offal"
+      },
+      {
+       "nameJa": "肉吸い",
+       "nameZh": "牛肉清湯",
+       "nameEn": "Beef soup"
+      },
+      {
+       "nameJa": "牛タンシチュー",
+       "nameZh": "燉牛舌",
+       "nameEn": "Beef tongue stew"
+      }
+     ],
+     "address": "千葉県千葉市中央区富士見2-8-15",
+     "reviewNote": "The reel gives the address 2-8-15; most listing sites give 2-8-12.",
+     "price": {
+      "minJpy": 380,
+      "maxJpy": 580
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.2021/video/7473794045790178567",
+   "creator": {
+    "name": "千葉グルメ",
+    "url": "https://www.tiktok.com/@chiba.2021"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shiina-shokudo",
+     "nameJa": "椎名食堂",
+     "nameZh": "椎名食堂",
+     "nameEn": "Shiina Shokudo",
+     "category": "unagi",
+     "dishes": [
+      {
+       "nameJa": "うな丼",
+       "nameZh": "鰻魚丼",
+       "nameEn": "Eel rice bowl"
+      },
+      {
+       "nameJa": "うな重",
+       "nameZh": "鰻魚飯",
+       "nameEn": "Eel over rice"
+      },
+      {
+       "nameJa": "カツ丼",
+       "nameZh": "豬排丼",
+       "nameEn": "Katsudon"
+      },
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "address": "千葉県成田市猿山1331-2",
+     "price": {
+      "minJpy": 350,
+      "maxJpy": 2500
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitama_matome/video/7552873589872086280",
+   "creator": {
+    "name": "さいたまとめ | 埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitama_matome"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "komorebi-shokudo-plus",
+     "nameJa": "こもれび食堂＋",
+     "nameZh": "Komorebi 食堂＋",
+     "nameEn": "Komorebi Shokudo Plus",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "一汁五菜のこもれびプラスプレート",
+       "nameZh": "一湯五菜套餐",
+       "nameEn": "Komorebi Plus plate"
+      },
+      {
+       "nameJa": "かぼちゃのチーズケーキ 豆腐クリーム添え",
+       "nameZh": "南瓜起司蛋糕佐豆腐鮮奶油",
+       "nameEn": "Pumpkin cheesecake with tofu cream"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "aliases": [
+      "こもれび食堂",
+      "こもれび食堂+"
+     ],
+     "address": "埼玉県さいたま市浦和区仲町2-16-15 ATビル 1F",
+     "price": {
+      "minJpy": 500,
+      "maxJpy": 1480
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitamannsai/video/7594788256798018837",
+   "creator": {
+    "name": "タク|埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitamannsai"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "urawa-sushiworks",
+     "nameJa": "浦和SUSHIWORKS",
+     "nameZh": "浦和 SUSHIWORKS",
+     "nameEn": "Urawa SUSHIWORKS",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "寿司食べ放題",
+       "nameZh": "壽司吃到飽",
+       "nameEn": "All-you-can-eat sushi"
+      }
+     ],
+     "aliases": [
+      "寿司ワークス",
+      "SUSHI WORKS 浦和店"
+     ],
+     "address": "埼玉県さいたま市浦和区仲町1-11-3 小林ビル B1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitamagourmet1/video/7488478367809850630",
+   "creator": {
+    "name": "埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitamagourmet1"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "urawa-sushiworks",
+     "nameJa": "浦和SUSHIWORKS",
+     "nameZh": "浦和 SUSHIWORKS",
+     "nameEn": "Urawa SUSHIWORKS",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "寿司食べ放題",
+       "nameZh": "壽司吃到飽",
+       "nameEn": "All-you-can-eat sushi"
+      }
+     ],
+     "aliases": [
+      "寿司ワークス",
+      "SUSHI WORKS 浦和店"
+     ],
+     "address": "埼玉県さいたま市浦和区仲町1-11-3 小林ビル B1F",
+     "price": {
+      "minJpy": 5500
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "pisola",
+     "nameJa": "PISOLA",
+     "nameZh": "PISOLA",
+     "nameEn": "PISOLA",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "食べ飲み放題",
+       "nameZh": "吃到飽喝到飽",
+       "nameEn": "All you can eat and drink"
+      }
+     ],
+     "aliases": [
+      "ピソラ"
+     ],
+     "branchSlug": "iruma",
+     "branchJa": "入間インター店",
+     "address": "埼玉県入間市小谷田872-4",
+     "price": {
+      "minJpy": 3199,
+      "maxJpy": 4299
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitamagourmet1/video/7417437355742694673",
+   "creator": {
+    "name": "埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitamagourmet1"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "udokichi",
+     "nameJa": "自家製うどん うどきち",
+     "nameZh": "自家製烏龍麵 Udokichi",
+     "nameEn": "Udokichi",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "肉汁うどん",
+       "nameZh": "肉汁沾麵烏龍麵",
+       "nameEn": "Udon with pork dipping broth"
+      },
+      {
+       "nameJa": "ウルトラもち麺",
+       "nameZh": "超彈牙麵",
+       "nameEn": "Ultra-chewy noodles"
+      },
+      {
+       "nameJa": "ミニ角煮丼",
+       "nameZh": "迷你滷肉丼",
+       "nameEn": "Mini braised pork bowl"
+      }
+     ],
+     "aliases": [
+      "うどきち"
+     ],
+     "address": "埼玉県所沢市和ケ原1-691-62",
+     "reviewNote": "One listing site shows it as temporarily closed, without a date.",
+     "price": {
+      "minJpy": 1150
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@komasi/video/7227482357056474370",
+   "creator": {
+    "name": "食べて埼玉",
+    "url": "https://www.tiktok.com/@komasi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kappo-mihara",
+     "nameJa": "割烹みはら",
+     "nameZh": "割烹 Mihara",
+     "nameEn": "Kappo Mihara",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "日替わりランチ",
+       "nameZh": "午間定食",
+       "nameEn": "Set lunch"
+      }
+     ],
+     "aliases": [
+      "和食処 みはら",
+      "割烹 みはら"
+     ],
+     "address": "埼玉県入間市扇町屋1-10-11",
+     "price": {
+      "minJpy": 990
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@aya.saitamaseibu/video/7716829629738241298",
+   "creator": {
+    "name": "あや🍑埼玉西部発▶︎子連れおでかけ",
+    "url": "https://www.tiktok.com/@aya.saitamaseibu"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hoshi-kobo",
+     "nameJa": "Patisserie Hoshi kobo",
+     "nameZh": "星工房（甜點店）",
+     "nameEn": "Patisserie Hoshi Kobo",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "いちごロール",
+       "nameZh": "草莓蛋糕捲",
+       "nameEn": "Strawberry roll cake"
+      },
+      {
+       "nameJa": "シャインレアチーズ",
+       "nameZh": "麝香葡萄生起司蛋糕",
+       "nameEn": "Shine Muscat rare cheesecake"
+      },
+      {
+       "nameJa": "バスクチーズケーキ",
+       "nameZh": "巴斯克起司蛋糕",
+       "nameEn": "Basque cheesecake"
+      },
+      {
+       "nameJa": "シュークリーム",
+       "nameZh": "泡芙",
+       "nameEn": "Cream puff"
+      }
+     ],
+     "aliases": [
+      "星工房",
+      "Hoshi Kobo"
+     ],
+     "address": "埼玉県入間市狭山台1-14-15",
+     "price": {
+      "minJpy": 307,
+      "maxJpy": 672
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kohno_japan_food/video/7371748049795747079",
+   "creator": {
+    "name": "KOHNO JAPAN FOOD",
+    "url": "https://www.tiktok.com/@kohno_japan_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "miura-misaki-ko",
+     "nameJa": "三浦三崎港",
+     "nameZh": "三浦三崎港（迴轉壽司）",
+     "nameEn": "Miura Misaki Ko",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "中落ち軍艦",
+       "nameZh": "鮪魚中落軍艦壽司",
+       "nameEn": "Nakaochi tuna gunkan"
+      },
+      {
+       "nameJa": "穴子軍艦",
+       "nameZh": "星鰻軍艦壽司",
+       "nameEn": "Conger eel gunkan"
+      },
+      {
+       "nameJa": "シーフードサラダ",
+       "nameZh": "海鮮沙拉",
+       "nameEn": "Seafood salad"
+      }
+     ],
+     "aliases": [
+      "まぐろ問屋 三浦三崎港",
+      "廻転寿司 三浦三崎港"
+     ],
+     "branchSlug": "ueno",
+     "branchJa": "上野店",
+     "address": "東京都台東区上野6-12-14",
+     "price": {
+      "minJpy": 110,
+      "maxJpy": 390
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@cafelife_7/video/7455674297873337607",
+   "creator": {
+    "name": "ゆき | オシャレカフェ✨【神奈川・東京】",
+    "url": "https://www.tiktok.com/@cafelife_7"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "salon-de-biogance-cafe",
+     "nameJa": "Salon de BIOGANCE Cafe",
+     "nameZh": "Salon de BIOGANCE Cafe",
+     "nameEn": "Salon de BIOGANCE Cafe",
+     "category": "cafe",
+     "dishes": [],
+     "branchSlug": "yokohama-minatomirai",
+     "branchJa": "横浜みなとみらい店",
+     "address": "神奈川県横浜市中区新港1-3-1 MARINE&WALK YOKOHAMA 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bunnytokyo/video/7248639240244940033",
+   "creator": {
+    "name": "bunnytokyo",
+    "url": "https://www.tiktok.com/@bunnytokyo"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bar-trench",
+     "nameJa": "Bar Trench",
+     "nameZh": "Bar Trench",
+     "nameEn": "Bar Trench",
+     "category": "other",
+     "dishes": [],
+     "aliases": [
+      "バー トレンチ",
+      "Bar TRENCH"
+     ],
+     "address": "東京都渋谷区恵比寿西1-5-8 DISビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mioteriyaki/video/7366237305092181281",
+   "creator": {
+    "name": "mioteriyaki",
+    "url": "https://www.tiktok.com/@mioteriyaki"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-kindenmaru",
+     "nameJa": "らーめん金伝丸",
+     "nameZh": "拉麵 金傳丸",
+     "nameEn": "Ramen Kindenmaru",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "aliases": [
+      "金伝丸",
+      "Kindenmaru"
+     ],
+     "branchSlug": "shibuya-dogenzaka",
+     "branchJa": "渋谷道玄坂店",
+     "address": "東京都渋谷区道玄坂2-9-2 渋専連ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@navito_halal/video/7489108975833632018",
+   "creator": {
+    "name": "NAVITO",
+    "url": "https://www.tiktok.com/@navito_halal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "halal-wagyu-naruto",
+     "nameJa": "HALAL WAGYU YAKINIKU NARUTO",
+     "nameZh": "清真和牛燒肉 鳴門",
+     "nameEn": "Halal Wagyu Yakiniku Naruto",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "ハラール和牛焼肉",
+       "nameZh": "清真和牛燒肉",
+       "nameEn": "Halal wagyu yakiniku"
+      }
+     ],
+     "aliases": [
+      "HALAL WAGYU YAKINIKU & RAMEN NARUTO -鳴門-",
+      "HALAL WAGYU -鳴門-NARUTO"
+     ],
+     "address": "東京都渋谷区宇田川町13-8 ちとせ会館 2F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@navito_halal/video/7442274660139437328",
+   "creator": {
+    "name": "NAVITO",
+    "url": "https://www.tiktok.com/@navito_halal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ninja-yakiniku",
+     "nameJa": "忍者焼肉",
+     "nameZh": "忍者燒肉",
+     "nameEn": "Ninja Yakiniku",
+     "category": "yakiniku",
+     "dishes": [],
+     "aliases": [
+      "浅草忍者焼肉"
+     ],
+     "branchSlug": "asakusa",
+     "branchJa": "浅草店",
+     "address": "東京都台東区浅草1-16-11 The room浅草 7F"
+    },
+    {
+     "restaurantSlug": "yoshis-passion",
+     "nameJa": "Halal Japanese Curry Yoshi's Passion",
+     "nameZh": "清真日式咖哩 Yoshi's Passion",
+     "nameEn": "Halal Japanese Curry Yoshi's Passion",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "ハラール日本風カレー",
+       "nameZh": "清真日式咖哩",
+       "nameEn": "Halal Japanese curry"
+      }
+     ],
+     "aliases": [
+      "Yoshi's Passion"
+     ],
+     "address": "東京都台東区浅草3-22-1",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@navito_halal/video/7573650068155141396",
+   "creator": {
+    "name": "NAVITO",
+    "url": "https://www.tiktok.com/@navito_halal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ginza-no-steak",
+     "nameJa": "銀座のステーキ",
+     "nameZh": "銀座牛排",
+     "nameEn": "Ginza Steak",
+     "category": "wagyu",
+     "dishes": [
+      {
+       "nameJa": "A5和牛霜降りステーキコース",
+       "nameZh": "A5 和牛霜降牛排套餐",
+       "nameEn": "A5 Wagyu Shimofuri Steak Course"
+      }
+     ],
+     "aliases": [
+      "Ginza Steak",
+      "銀座ステーキ"
+     ],
+     "branchSlug": "ebisu",
+     "branchJa": "恵比寿店",
+     "address": "東京都渋谷区恵比寿南1-16-8 恵比寿ホリックホテル 1F",
+     "price": {
+      "minJpy": 14000
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@halalfoodinjapan/video/7494584255079664914",
+   "creator": {
+    "name": "Halal Food in Japan",
+    "url": "https://www.tiktok.com/@halalfoodinjapan"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "halal-vegan-ramen-dattebayo",
+     "nameJa": "HALAL AND VEGAN RAMEN DATTEBAYO!",
+     "nameZh": "清真純素拉麵 DATTEBAYO!",
+     "nameEn": "Halal and Vegan Ramen Dattebayo!",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ハラールラーメン",
+       "nameZh": "清真拉麵",
+       "nameEn": "Halal ramen"
+      }
+     ],
+     "aliases": [
+      "ハラール&ビガンラーメンだってばよ！"
+     ],
+     "address": "東京都台東区花川戸2-15-6 第一サンライズマンション 102",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@panda._.gourmett/video/7362829125805034759",
+   "creator": {
+    "name": "グルメ旅🐼ぱんだ",
+    "url": "https://www.tiktok.com/@panda._.gourmett"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "fufu-hanten",
+     "nameJa": "フーフー飯店",
+     "nameZh": "Fufu 飯店",
+     "nameEn": "Fufu Hanten",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "淡麗中華そば",
+       "nameZh": "清爽中華麵",
+       "nameEn": "Light chuka soba"
+      },
+      {
+       "nameJa": "エビ炒飯",
+       "nameZh": "蝦仁炒飯",
+       "nameEn": "Shrimp fried rice"
+      },
+      {
+       "nameJa": "点心盛り合わせ",
+       "nameZh": "點心拼盤",
+       "nameEn": "Dim sum platter"
+      },
+      {
+       "nameJa": "黒酢豚",
+       "nameZh": "黑醋糖醋豬肉",
+       "nameEn": "Black vinegar pork"
+      }
+     ],
+     "payment": [
+      "cash",
+      "card",
+      "qr"
+     ],
+     "branchSlug": "kameari",
+     "branchJa": "亀有",
+     "address": "東京都葛飾区亀有3-25-1",
+     "price": {
+      "minJpy": 480,
+      "maxJpy": 1280
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@uzami_chan_/video/7544722329457233170",
+   "creator": {
+    "name": "うざみ",
+    "url": "https://www.tiktok.com/@uzami_chan_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-menmaru",
+     "nameJa": "らぁめん めん○",
+     "nameZh": "拉麵 Menmaru",
+     "nameEn": "Ramen Menmaru",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "らぁめん",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "aliases": [
+      "らぁめん めんまる"
+     ],
+     "address": "東京都台東区浅草2-15-2",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chihana_hitomi/video/7376585409955892488",
+   "creator": {
+    "name": "ひとみん@東京発デート旅",
+    "url": "https://www.tiktok.com/@chihana_hitomi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tomoya-kamakura",
+     "nameJa": "大仏焼き ともや",
+     "nameZh": "大佛燒 Tomoya",
+     "nameEn": "Tomoya",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "大仏焼き",
+       "nameZh": "大佛燒",
+       "nameEn": "Daibutsu-yaki"
+      }
+     ],
+     "aliases": [
+      "ともや"
+     ],
+     "address": "神奈川県鎌倉市雪ノ下1-6-8",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "wasai-yakura",
+     "nameJa": "和彩 八倉",
+     "nameZh": "和彩 八倉",
+     "nameEn": "Wasai Yakura",
+     "category": "kaisendon",
+     "dishes": [
+      {
+       "nameJa": "明太マヨチーズ",
+       "nameZh": "明太子美乃滋起司",
+       "nameEn": "Mentaiko mayo cheese"
+      }
+     ],
+     "aliases": [
+      "八倉",
+      "和彩八倉"
+     ],
+     "address": "神奈川県鎌倉市小町2-7-28 2F",
+     "reviewNote": "The company's site has a notice of a temporary closure without a date that I could read.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kamakura-mameya",
+     "nameJa": "鎌倉まめや",
+     "nameZh": "鎌倉 Mameya（豆菓子）",
+     "nameEn": "Kamakura Mameya",
+     "category": "other",
+     "dishes": [],
+     "branchSlug": "komachi-dori",
+     "branchJa": "小町通り店",
+     "address": "神奈川県鎌倉市雪ノ下1-5-38"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyooishii/video/7474524438713650450",
+   "creator": {
+    "name": "だいき編集長の東京グルメ",
+    "url": "https://www.tiktok.com/@tokyooishii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "robata-akatsuki",
+     "nameJa": "炉ばた 暁",
+     "nameZh": "爐端燒 曉",
+     "nameEn": "Robata Akatsuki",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "炉ばた暁"
+     ],
+     "branchSlug": "akasaka",
+     "branchJa": "赤坂店",
+     "address": "東京都港区赤坂3-12-2 赤坂慶和ビル 1F"
+    },
+    {
+     "restaurantSlug": "nk-sobaya-no-nikai",
+     "nameJa": "NK 蕎麦屋の二階",
+     "nameZh": "NK 蕎麥屋的二樓",
+     "nameEn": "NK Sobaya no Nikai",
+     "category": "soba",
+     "dishes": [],
+     "aliases": [
+      "NK蕎麦屋の二階"
+     ],
+     "address": "東京都港区赤坂2-17-73 赤坂MIビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "washoku-no-aramasa",
+     "nameJa": "和食のあらまさ",
+     "nameZh": "和食 Aramasa",
+     "nameEn": "Washoku no Aramasa",
+     "category": "izakaya",
+     "dishes": [],
+     "address": "東京都港区赤坂2-9-2 ウェイタワーズ 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "nihonshu-to-sakana-yukari",
+     "nameJa": "日本酒ト肴 縁",
+     "nameZh": "日本酒與酒肴 緣",
+     "nameEn": "Nihonshu to Sakana Yukari",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "日本酒ト肴縁"
+     ],
+     "address": "東京都港区赤坂2-10-13 成光ビル 2F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyooishii/video/7242281818446220545",
+   "creator": {
+    "name": "だいき編集長の東京グルメ",
+    "url": "https://www.tiktok.com/@tokyooishii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "jidoriya-koshitantan",
+     "nameJa": "地鶏や 虎視眈々",
+     "nameZh": "地雞屋 虎視眈眈",
+     "nameEn": "Jidoriya Koshitantan",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "チキン南蛮",
+       "nameZh": "南蠻雞",
+       "nameEn": "Chicken nanban"
+      }
+     ],
+     "aliases": [
+      "虎視眈々"
+     ],
+     "address": "東京都渋谷区宇田川町10-2 新東京ビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "carta-ikebukuro",
+     "nameJa": "お肉と牡蠣のお店 CARTA",
+     "nameZh": "肉與牡蠣 CARTA",
+     "nameEn": "CARTA",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チキン南蛮",
+       "nameZh": "南蠻雞",
+       "nameEn": "Chicken nanban"
+      }
+     ],
+     "aliases": [
+      "肉と牡蠣carta",
+      "CARTA"
+     ],
+     "branchSlug": "ikebukuro",
+     "branchJa": "池袋店",
+     "address": "東京都豊島区池袋2-73-4 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7458264444624342290",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sangokuya",
+     "nameJa": "三國家",
+     "nameZh": "三國家（家系拉麵）",
+     "nameEn": "Sangokuya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "家系ラーメン",
+       "nameZh": "家系拉麵",
+       "nameEn": "Iekei ramen"
+      }
+     ],
+     "aliases": [
+      "ラーメン三國家"
+     ],
+     "branchSlug": "kannai",
+     "branchJa": "関内店",
+     "address": "神奈川県横浜市中区伊勢佐木町1-3-7"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hamoni_jp/video/7561741946125896978",
+   "creator": {
+    "name": "HAMONI JAPAN",
+    "url": "https://www.tiktok.com/@hamoni_jp"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "santon",
+     "nameJa": "中国家庭料理 山東",
+     "nameZh": "中國家庭料理 山東",
+     "nameEn": "Santon",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "三色水餃子",
+       "nameZh": "三色水餃",
+       "nameEn": "Three-colour boiled dumplings"
+      },
+      {
+       "nameJa": "魯味",
+       "nameZh": "滷味",
+       "nameEn": "Lu wei braised platter"
+      }
+     ],
+     "aliases": [
+      "山東"
+     ],
+     "branchSlug": "no2",
+     "branchJa": "2号店",
+     "address": "神奈川県横浜市中区山下町143-3",
+     "price": {
+      "minJpy": 1100,
+      "maxJpy": 1300
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7477548783601978640",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sapporo-ramen-koguma",
+     "nameJa": "札幌ラーメン こぐま",
+     "nameZh": "札幌拉麵 Koguma",
+     "nameEn": "Sapporo Ramen Koguma",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "牛乳ラーメン",
+       "nameZh": "牛奶拉麵",
+       "nameEn": "Milk ramen"
+      },
+      {
+       "nameJa": "味噌ラーメン",
+       "nameZh": "味噌拉麵",
+       "nameEn": "Miso ramen"
+      },
+      {
+       "nameJa": "醤油ラーメン",
+       "nameZh": "醬油拉麵",
+       "nameEn": "Soy sauce ramen"
+      }
+     ],
+     "aliases": [
+      "札幌ラーメンこぐま"
+     ],
+     "address": "神奈川県藤沢市藤沢110",
+     "price": {
+      "minJpy": 580,
+      "maxJpy": 730
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shun_921s/video/7457754923615276306",
+   "creator": {
+    "name": "神奈川・東京グルメと料理｜しゅん",
+    "url": "https://www.tiktok.com/@shun_921s"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yonaka-soba",
+     "nameJa": "ラーメン処 よなかそば",
+     "nameZh": "拉麵處 Yonaka Soba",
+     "nameEn": "Ramen-dokoro Yonaka Soba",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "チャーシュー玉子チャーハン",
+       "nameZh": "叉燒蛋炒飯",
+       "nameEn": "Char siu and egg fried rice"
+      },
+      {
+       "nameJa": "サンマーメン",
+       "nameZh": "生碼麵",
+       "nameEn": "Sanma-men"
+      },
+      {
+       "nameJa": "ドデカ鳥の唐揚げ",
+       "nameZh": "巨大炸雞塊",
+       "nameEn": "Giant fried chicken"
+      }
+     ],
+     "aliases": [
+      "らーめん処よなかそば"
+     ],
+     "address": "神奈川県藤沢市打戻1898-3",
+     "price": {
+      "minJpy": 200,
+      "maxJpy": 850
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_lab_jp/video/7512021797026548999",
+   "creator": {
+    "name": "グルメラボ【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_lab_jp"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-shop",
+     "nameJa": "ラーメンショップ",
+     "nameZh": "Ramen Shop",
+     "nameEn": "Ramen Shop",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "branchSlug": "ishikawa",
+     "branchJa": "石川店",
+     "address": "神奈川県藤沢市石川636-7",
+     "reviewNote": "One unreliable web page says that it closed in April 2026. Check before adding."
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7435955407945796885",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tendon-no-iwamatsu",
+     "nameJa": "天丼の岩松",
+     "nameZh": "天丼 岩松",
+     "nameEn": "Tendon no Iwamatsu",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "天丼",
+       "nameZh": "天婦羅丼",
+       "nameEn": "Tendon"
+      }
+     ],
+     "address": "神奈川県横須賀市大滝町2-14",
+     "price": {
+      "minJpy": 800
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7378124908158586113",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakitori-sagamiya-yokosuka",
+     "nameJa": "相模屋",
+     "nameZh": "相模屋（烤雞串）",
+     "nameEn": "Sagamiya",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "ひなどり",
+       "nameZh": "雛雞串",
+       "nameEn": "Young chicken skewer"
+      },
+      {
+       "nameJa": "ぼんぼち",
+       "nameZh": "雞屁股串",
+       "nameEn": "Bonbochi chicken tail skewer"
+      },
+      {
+       "nameJa": "タン",
+       "nameZh": "豬舌串",
+       "nameEn": "Tongue skewer"
+      }
+     ],
+     "aliases": [
+      "焼鳥 相模屋",
+      "やきとり相模屋"
+     ],
+     "address": "神奈川県横須賀市若松町1-1",
+     "reviewNote": "A news article without a readable year says that it closed for remodelling and would reopen on 19 December.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitamagourmet1/video/7694231511012216072",
+   "creator": {
+    "name": "埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitamagourmet1"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "soka-jiro",
+     "nameJa": "大衆うお酒場 そうか二郎",
+     "nameZh": "大眾魚酒場 草加二郎",
+     "nameEn": "Taishu Uosakaba Soka Jiro",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "お造り5点盛り",
+       "nameZh": "五種生魚片拼盤",
+       "nameEn": "Five-kind sashimi platter"
+      },
+      {
+       "nameJa": "秘にぎり5貫",
+       "nameZh": "特選握壽司 5 貫",
+       "nameEn": "Five-piece nigiri set"
+      },
+      {
+       "nameJa": "マグロ串焼き",
+       "nameZh": "烤鮪魚串",
+       "nameEn": "Grilled tuna skewers"
+      },
+      {
+       "nameJa": "サバガリマキ",
+       "nameZh": "鯖魚薑片捲",
+       "nameEn": "Mackerel and ginger roll"
+      }
+     ],
+     "aliases": [
+      "そうか二郎"
+     ],
+     "address": "埼玉県草加市金明町379-13",
+     "price": {
+      "minJpy": 600,
+      "maxJpy": 2000
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yaokiya_78/video/7260416816890006785",
+   "creator": {
+    "name": "7 8",
+    "url": "https://www.tiktok.com/@yaokiya_78"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "salvador-kokubunji",
+     "nameJa": "町中華Salvador",
+     "nameZh": "町中華 Salvador",
+     "nameEn": "Machi-chuka Salvador",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "一軒目中華salvador",
+      "ワインと中華 Salvador",
+      "Salvador －サルバドール－"
+     ],
+     "address": "東京都国分寺市本町2-8-4",
+     "reviewNote": "The reel uses its former name, 一軒目中華 Salvador.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ebinanavi/video/7516813085655534856",
+   "creator": {
+    "name": "えびなび",
+    "url": "https://www.tiktok.com/@ebinanavi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "restaurant-bon-atsugi",
+     "nameJa": "レストランBON",
+     "nameZh": "Restaurant BON",
+     "nameEn": "Restaurant BON",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ビッグパフェ",
+       "nameZh": "巨無霸聖代",
+       "nameEn": "Big parfait"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "aliases": [
+      "Cafe Restaurant BON",
+      "CAFE RESTAURANT BON"
+     ],
+     "address": "神奈川県厚木市中町2-4-13 B1F",
+     "price": {
+      "minJpy": 4500
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chii.gourmet.kiroku/video/7413270188650482962",
+   "creator": {
+    "name": "ちい / 市川市民の食べ歩き日記。",
+    "url": "https://www.tiktok.com/@chii.gourmet.kiroku"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "chonan-montaichio",
+     "nameJa": "長男、もんたいちお",
+     "nameZh": "長男、Montaichio",
+     "nameEn": "Chonan, Montaichio",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "みたらし醤油油そば",
+       "nameZh": "御手洗醬油油拌麵",
+       "nameEn": "Mitarashi soy abura soba"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "aliases": [
+      "長男もんたいちお"
+     ],
+     "address": "千葉県市川市八幡4-4-9 山ビル 1F",
+     "reviewNote": "The dish in the reel is sold only on Thursdays.",
+     "price": {
+      "minJpy": 950
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.drive/video/7279736004163030274",
+   "creator": {
+    "name": "ちばドライブ",
+    "url": "https://www.tiktok.com/@chiba.drive"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T16:18:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "the-oc-motoyawata",
+     "nameJa": "The O.C",
+     "nameZh": "The O.C",
+     "nameEn": "The O.C",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "バスクチーズケーキ",
+       "nameZh": "巴斯克起司蛋糕",
+       "nameEn": "Basque cheesecake"
+      },
+      {
+       "nameJa": "NYチーズケーキ",
+       "nameZh": "紐約起司蛋糕",
+       "nameEn": "New York cheesecake"
+      },
+      {
+       "nameJa": "タルト",
+       "nameZh": "水果塔",
+       "nameEn": "Tart"
+      }
+     ],
+     "address": "千葉県市川市南八幡4-17-19 ORBIS COURT 1F",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }

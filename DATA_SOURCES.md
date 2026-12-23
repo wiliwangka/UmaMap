@@ -45,7 +45,7 @@ YouTube policy also requires API data to be refreshed or deleted within 30 days 
 The public Overpass servers were overloaded during setup (502/504). For heavier use, download a Geofabrik extract instead.
 
 ## Dataset
-`pipeline/seeds/reels.json`: 480 reels (469 TikTok, 11 YouTube Shorts). 203 of them, naming 215 places, are in the published data: 197 in Japanese, 4 in English and 2 in Traditional Chinese. The others name places that wait in the review queue. The first dataset came from two blogs and individual videos; it is retired.
+`pipeline/seeds/reels.json`: 515 reels (504 TikTok, 11 YouTube Shorts). 212 of them, naming 223 places, are in the published data: 206 in Japanese, 4 in English and 2 in Traditional Chinese. The others name places that wait in the review queue. The first dataset came from two blogs and individual videos; it is retired.
 
 ## Competitors
 | Product | What it does | Gap UmaMap targets |
