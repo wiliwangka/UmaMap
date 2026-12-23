@@ -4536,6 +4536,44 @@
       "minJpy": 500
      },
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kagawa-ippuku",
+     "nameJa": "香川一福",
+     "nameZh": "香川一福",
+     "nameEn": "Kagawa Ippuku",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "うどん",
+       "nameZh": "烏龍麵",
+       "nameEn": "Udon"
+      }
+     ],
+     "branchSlug": "kanda-honten",
+     "branchJa": "神田本店",
+     "address": "東京都千代田区内神田1-18-11 東京ロイヤルプラザ 102"
+    },
+    {
+     "restaurantSlug": "udon-yamacho",
+     "nameJa": "うどん山長",
+     "nameZh": "烏龍麵 山長",
+     "nameEn": "Udon Yamacho",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "うどん",
+       "nameZh": "烏龍麵",
+       "nameEn": "Udon"
+      }
+     ],
+     "aliases": [
+      "うどん 山長",
+      "山長"
+     ],
+     "branchSlug": "ebisu",
+     "branchJa": "恵比寿",
+     "address": "東京都渋谷区恵比寿1-1-5 恵比寿オークビル 1F"
     }
    ]
   },
@@ -9387,6 +9425,404 @@
      "branchSlug": "hatchobori",
      "branchJa": "八丁堀店",
      "address": "東京都中央区八丁堀4-2-1"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ryo_onoma/video/7384665057826819345",
+   "creator": {
+    "name": "簡単に褒めない男🤤",
+    "url": "https://www.tiktok.com/@ryo_onoma"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:16:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tonki-meguro",
+     "nameJa": "とんき",
+     "nameZh": "Tonki",
+     "nameEn": "Tonki",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "ロースかつ定食",
+       "nameZh": "炸豬里肌定食",
+       "nameEn": "Pork loin cutlet set"
+      }
+     ],
+     "branchSlug": "honten",
+     "branchJa": "目黒本店",
+     "address": "東京都目黒区下目黒1-1-2"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@franklinthewoman/video/7302426272016354561",
+   "creator": {
+    "name": "Frankie",
+    "url": "https://www.tiktok.com/@franklinthewoman"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:16:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tabanenoshi-asakusa",
+     "nameJa": "浅草茶屋 たばねのし",
+     "nameZh": "淺草茶屋 Tabanenoshi",
+     "nameEn": "Asakusa Chaya Tabanenoshi",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "和クレープ",
+       "nameZh": "和風可麗餅",
+       "nameEn": "Japanese-style crepe"
+      }
+     ],
+     "branchSlug": "asakusa-honten",
+     "branchJa": "浅草本店",
+     "address": "東京都台東区浅草2-7-7"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7257099029635534082",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:16:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "cafe-binggo",
+     "nameJa": "CAFE BINGGO",
+     "nameZh": "CAFE BINGGO",
+     "nameEn": "CAFE BINGGO",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "aliases": [
+      "カフェビンゴ"
+     ],
+     "address": "東京都新宿区百人町2-2-3 TRN新大久保ビル 2F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "fruits-cafe-pomp",
+     "nameJa": "フルーツカフェpomp",
+     "nameZh": "水果咖啡 pomp",
+     "nameEn": "Fruits Cafe pomp",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "address": "東京都中央区日本橋人形町2-21-4 加藤ビル 1F",
+     "reviewNote": "The reel says a reservation by direct message is needed.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ancredore",
+     "nameJa": "Tokyo Shave Ice アンカードレ",
+     "nameZh": "Tokyo Shave Ice Ancredore",
+     "nameEn": "Tokyo Shave Ice Ancredore",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "aliases": [
+      "アンカードレ"
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都千代田区神田三崎町3-3-25",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7392956513536478480",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:16:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "cafe-binggo",
+     "nameJa": "CAFE BINGGO",
+     "nameZh": "CAFE BINGGO",
+     "nameEn": "CAFE BINGGO",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "aliases": [
+      "カフェビンゴ"
+     ],
+     "address": "東京都新宿区百人町2-2-3 TRN新大久保ビル 2F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "fruits-cafe-pomp",
+     "nameJa": "フルーツカフェpomp",
+     "nameZh": "水果咖啡 pomp",
+     "nameEn": "Fruits Cafe pomp",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "address": "東京都中央区日本橋人形町2-21-4 加藤ビル 1F",
+     "reviewNote": "The reel says a reservation by direct message is needed.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ancredore",
+     "nameJa": "Tokyo Shave Ice アンカードレ",
+     "nameZh": "Tokyo Shave Ice Ancredore",
+     "nameEn": "Tokyo Shave Ice Ancredore",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "aliases": [
+      "アンカードレ"
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都千代田区神田三崎町3-3-25",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "himitsudo",
+     "nameJa": "ひみつ堂",
+     "nameZh": "Himitsudo",
+     "nameEn": "Himitsudo",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "branchSlug": "yanaka-honten",
+     "branchJa": "谷中本店",
+     "address": "東京都台東区谷中3-11-18",
+     "price": {
+      "minJpy": 2400
+     }
+    },
+    {
+     "restaurantSlug": "sabo-okuno-shibuya",
+     "nameJa": "茶房オクノシブヤ",
+     "nameZh": "茶房 Okuno Shibuya",
+     "nameEn": "Sabo Okuno Shibuya",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "丸ごと白桃レアチーズタルト",
+       "nameZh": "整顆白桃生乳酪塔刨冰",
+       "nameEn": "Whole white peach no-bake cheese tart shaved ice"
+      }
+     ],
+     "address": "東京都渋谷区神山町7-15 ホワイトハイム大嵩 102",
+     "price": {
+      "minJpy": 2970
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "miyanoya-harajuku",
+     "nameJa": "生かき氷 ミヤノ家",
+     "nameZh": "生刨冰 Miyanoya",
+     "nameEn": "Nama Kakigori Miyanoya",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "aliases": [
+      "ミヤノ家"
+     ],
+     "branchSlug": "harajuku",
+     "branchJa": "原宿店",
+     "address": "東京都渋谷区神宮前1-8-6 玉上ビル 1F",
+     "price": {
+      "minJpy": 2980
+     }
+    },
+    {
+     "restaurantSlug": "sakurasaku-asakusa",
+     "nameJa": "サクラ咲",
+     "nameZh": "Sakurasaku",
+     "nameEn": "Sakurasaku",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "branchSlug": "asakusa",
+     "branchJa": "浅草店",
+     "address": "東京都台東区雷門1-9-2 雷門ウェストビル 1F",
+     "price": {
+      "minJpy": 2500
+     }
+    },
+    {
+     "restaurantSlug": "necogoori",
+     "nameJa": "Tokyo Shave Ice ネコゴオリ",
+     "nameZh": "Tokyo Shave Ice Necogoori",
+     "nameEn": "Tokyo Shave Ice Necogoori",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "桃のかき氷",
+       "nameZh": "水蜜桃刨冰",
+       "nameEn": "Peach shaved ice"
+      }
+     ],
+     "aliases": [
+      "Tokyo Shave Ice necogoori",
+      "ネコゴオリ"
+     ],
+     "address": "東京都品川区南大井6-11-10",
+     "price": {
+      "minJpy": 2400
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ryo_onoma/video/7533506565555358984",
+   "creator": {
+    "name": "簡単に褒めない男🤤",
+    "url": "https://www.tiktok.com/@ryo_onoma"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:16:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "monja-moheji",
+     "nameJa": "月島もんじゃ もへじ",
+     "nameZh": "月島文字燒 Moheji",
+     "nameEn": "Tsukishima Monja Moheji",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "もんじゃ焼き",
+       "nameZh": "文字燒",
+       "nameEn": "Monjayaki"
+      }
+     ],
+     "aliases": [
+      "もんじゃもへじ"
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "東京都中央区月島3-16-9 リノスタイル月島 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gensen_gurume/video/7384368332218043665",
+   "creator": {
+    "name": "厳選グルメ〖東京グルメ〗",
+    "url": "https://www.tiktok.com/@gensen_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:16:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tenyoshi-kamata",
+     "nameJa": "天義",
+     "nameZh": "天義",
+     "nameEn": "Tenyoshi",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "天丼",
+       "nameZh": "天婦羅丼",
+       "nameEn": "Tempura rice bowl"
+      }
+     ],
+     "address": "東京都大田区西蒲田7-67-11",
+     "price": {
+      "minJpy": 900
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gurume_tokage/video/7356578308630367506",
+   "creator": {
+    "name": "東京おとこ飯",
+    "url": "https://www.tiktok.com/@gurume_tokage"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:16:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "oniyanma",
+     "nameJa": "おにやんま",
+     "nameZh": "Oniyanma",
+     "nameEn": "Oniyanma",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "とり天うどん",
+       "nameZh": "炸雞天婦羅烏龍麵",
+       "nameEn": "Chicken tempura udon"
+      }
+     ],
+     "branchSlug": "nippori",
+     "branchJa": "日暮里店",
+     "address": "東京都荒川区西日暮里2-18-5 川島ビル 1F",
+     "price": {
+      "minJpy": 520
+     }
     }
    ]
   }
