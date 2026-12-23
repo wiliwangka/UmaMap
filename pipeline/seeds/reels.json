@@ -12034,6 +12034,34 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_uni_japan_/video/7200297358570179841",
+   "creator": {
+    "name": "グルメ大学【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_uni_japan_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T12:49:34Z",
+   "candidates": [
+    {
+     "restaurantSlug": "asakusa-menchi",
+     "nameJa": "浅草メンチ",
+     "nameZh": "淺草炸肉餅",
+     "nameEn": "Asakusa Menchi",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "メンチカツ",
+       "nameZh": "炸肉餅",
+       "nameEn": "Minced meat cutlet"
+      }
+     ],
+     "address": "東京都台東区浅草2-3-3",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
