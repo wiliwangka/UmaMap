@@ -3251,6 +3251,883 @@
      "address": "神奈川県横浜市中区山下町78-6"
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@1996ramen/video/7448918602197044488",
+   "creator": {
+    "name": "らぁ麺が好きすぎる人(ゆうき)🍜",
+    "url": "https://www.tiktok.com/@1996ramen"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "misokko-hook",
+     "nameJa": "味噌っ子ふっく",
+     "nameZh": "味噌っ子 Fukku",
+     "nameEn": "Misokko Fukku",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "味噌ラーメン",
+       "nameZh": "味噌拉麵",
+       "nameEn": "Miso ramen"
+      }
+     ],
+     "address": "東京都杉並区上荻2-40-11 四面道ビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gensen_gurume/video/7466020800341019911",
+   "creator": {
+    "name": "厳選グルメ〖東京グルメ〗",
+    "url": "https://www.tiktok.com/@gensen_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "saien-kameido",
+     "nameJa": "菜苑",
+     "nameZh": "菜苑（中華料理）",
+     "nameEn": "Saien",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都江東区亀戸3-1-8"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@rinrincandy/video/7378450627397045522",
+   "creator": {
+    "name": "リンリン15秒グルメ",
+    "url": "https://www.tiktok.com/@rinrincandy"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "saien-kameido",
+     "nameJa": "菜苑",
+     "nameZh": "菜苑（中華料理）",
+     "nameEn": "Saien",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都江東区亀戸3-1-8 飯沼ビル"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@komasi/video/7387710661003971848",
+   "creator": {
+    "name": "食べて埼玉",
+    "url": "https://www.tiktok.com/@komasi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "marufuku-kitaurawa",
+     "nameJa": "丸福",
+     "nameZh": "丸福",
+     "nameEn": "Marufuku",
+     "category": "ramen",
+     "dishes": [],
+     "address": "埼玉県さいたま市浦和区領家5-5-2",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.2021/video/7583333475529362706",
+   "creator": {
+    "name": "千葉グルメ",
+    "url": "https://www.tiktok.com/@chiba.2021"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "dairen-funabashi",
+     "nameJa": "大輦",
+     "nameZh": "大輦（中華料理）",
+     "nameEn": "Dairen",
+     "category": "other",
+     "dishes": [],
+     "address": "千葉県船橋市本町4-20-17",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yuma__gourmet/video/7476013776752463112",
+   "creator": {
+    "name": "ゆまグルメ【千葉グルメ】",
+    "url": "https://www.tiktok.com/@yuma__gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-kaizan",
+     "nameJa": "ラーメンかいざん",
+     "nameZh": "Kaizan 拉麵",
+     "nameEn": "Ramen Kaizan",
+     "category": "ramen",
+     "dishes": [],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "千葉県習志野市谷津6-21-4"
+    },
+    {
+     "restaurantSlug": "shinasoba-komuro",
+     "nameJa": "支那ソバ小むろ",
+     "nameZh": "支那蕎麥 小室",
+     "nameEn": "Shinasoba Komuro",
+     "category": "ramen",
+     "dishes": [],
+     "address": "千葉県市川市末広1-18-13",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "sugitaya",
+     "nameJa": "杉田家",
+     "nameZh": "杉田家",
+     "nameEn": "Sugitaya",
+     "category": "ramen",
+     "dishes": [],
+     "branchSlug": "chiba-yuko",
+     "branchJa": "千葉祐光店",
+     "aliases": [
+      "ラーメン 杉田家"
+     ],
+     "address": "千葉県千葉市中央区祐光4-17-7"
+    },
+    {
+     "restaurantSlug": "tonikaku",
+     "nameJa": "兎に角",
+     "nameZh": "兔に角",
+     "nameEn": "Tonikaku",
+     "category": "ramen",
+     "dishes": [],
+     "branchSlug": "matsudo",
+     "branchJa": "松戸店",
+     "address": "千葉県松戸市根本462"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyooishii/video/7572892322648755474",
+   "creator": {
+    "name": "だいき編集長の東京グルメ",
+    "url": "https://www.tiktok.com/@tokyooishii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kikanbo",
+     "nameJa": "カラシビ味噌らー麺 鬼金棒",
+     "nameZh": "鬼金棒（麻辣味噌拉麵）",
+     "nameEn": "Karashibi Miso Ramen Kikanbo",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "カラシビ味噌らー麺",
+       "nameZh": "麻辣味噌拉麵",
+       "nameEn": "Spicy numbing miso ramen"
+      }
+     ],
+     "branchSlug": "ikebukuro",
+     "branchJa": "池袋店",
+     "address": "東京都豊島区東池袋1-13-14"
+    },
+    {
+     "restaurantSlug": "hanada",
+     "nameJa": "麺処 花田",
+     "nameZh": "麵處 花田",
+     "nameEn": "Menya Hanada",
+     "category": "ramen",
+     "dishes": [],
+     "branchSlug": "ikebukuro",
+     "branchJa": "池袋店",
+     "aliases": [
+      "麺処 花田"
+     ],
+     "address": "東京都豊島区東池袋1-23-8 東池袋ISKビル 1F"
+    },
+    {
+     "restaurantSlug": "kizunaya",
+     "nameJa": "皇綱家",
+     "nameZh": "皇綱家",
+     "nameEn": "Kizunaya",
+     "category": "ramen",
+     "dishes": [],
+     "branchSlug": "ikebukuro",
+     "branchJa": "池袋本店",
+     "address": "東京都豊島区西池袋1-18-1 五光ビル 1F"
+    },
+    {
+     "restaurantSlug": "tasakaya",
+     "nameJa": "味噌麺処 田坂屋",
+     "nameZh": "味噌麵處 田坂屋",
+     "nameEn": "Miso Mendokoro Tasakaya",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都豊島区西池袋3-30-2 フェリース西池袋 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kinnikuchiwawa/video/7636720380006157589",
+   "creator": {
+    "name": "筋肉チワワ【東京ラーメン】",
+    "url": "https://www.tiktok.com/@kinnikuchiwawa"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "maruta-koganei",
+     "nameJa": "自家製麺 まる太",
+     "nameZh": "自家製麵 Maruta",
+     "nameEn": "Jikaseimen Maruta",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都小金井市貫井北町3-31-15",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "hi-fat-noodle-butchers",
+     "nameJa": "Hi-Fat Noodle BUTCHER’S",
+     "nameZh": "Hi-Fat Noodle BUTCHER’S",
+     "nameEn": "Hi-Fat Noodle BUTCHER’S",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都葛飾区東新小岩3-1-5 たつみ橋マンション 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ramen-ikedaya",
+     "nameJa": "ラーメン 池田屋",
+     "nameZh": "拉麵 池田屋",
+     "nameEn": "Ramen Ikedaya",
+     "category": "ramen",
+     "dishes": [],
+     "branchSlug": "takadanobaba",
+     "branchJa": "高田馬場店",
+     "address": "東京都新宿区下落合1-3-13 工藤ビル 1F"
+    },
+    {
+     "restaurantSlug": "edomondo",
+     "nameJa": "えどもんど",
+     "nameZh": "Edomondo",
+     "nameEn": "Edomondo",
+     "category": "ramen",
+     "dishes": [],
+     "branchSlug": "nishinippori",
+     "branchJa": "西日暮里",
+     "address": "東京都荒川区西日暮里5-31-9"
+    },
+    {
+     "restaurantSlug": "jikaseimen-no11",
+     "nameJa": "自家製麺 No11",
+     "nameZh": "自家製麵 No11",
+     "nameEn": "Jikaseimen No11",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都板橋区大山金井町14-12",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yojinbo",
+     "nameJa": "用心棒",
+     "nameZh": "用心棒",
+     "nameEn": "Yojinbo",
+     "category": "ramen",
+     "dishes": [],
+     "branchSlug": "jimbocho",
+     "branchJa": "神保町店",
+     "address": "東京都千代田区神田神保町2-2-21 土田ビル 1F"
+    },
+    {
+     "restaurantSlug": "senrigan",
+     "nameJa": "千里眼",
+     "nameZh": "千里眼",
+     "nameEn": "Senrigan",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都目黒区駒場4-6-8 佐藤ビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "menya-hero",
+     "nameJa": "麺屋 HERO",
+     "nameZh": "麵屋 HERO",
+     "nameEn": "Menya HERO",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都豊島区駒込1-39-5 駅前Sビル B1F",
+     "reviewNote": "The reel gives the old address. The shop moved on 2026-11-18; new address from akabane-shinbun.com.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@non.aldesuga.nanika/video/7429717014790278417",
+   "creator": {
+    "name": "のんある男子東京ランチ飯〜烏龍茶ありますか〜",
+    "url": "https://www.tiktok.com/@non.aldesuga.nanika"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kanda-ramen-waizu",
+     "nameJa": "神田ラーメンわいず",
+     "nameZh": "神田拉麵 Waizu",
+     "nameEn": "Kanda Ramen Waizu",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "のり玉ラーメン",
+       "nameZh": "海苔溏心蛋拉麵",
+       "nameEn": "Ramen with nori and egg"
+      }
+     ],
+     "price": {
+      "minJpy": 1250
+     },
+     "address": "東京都千代田区内神田3-9-6 大熊ビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7462312181690830098",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yatai-ramen-shunyacchan",
+     "nameJa": "屋台ラーメン しゅんやっちゃん",
+     "nameZh": "屋台拉麵 Shunyacchan",
+     "nameEn": "Yatai Ramen Shunyacchan",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "チャーシューメン",
+       "nameZh": "叉燒麵",
+       "nameEn": "Char siu ramen"
+      }
+     ],
+     "price": {
+      "minJpy": 950
+     },
+     "address": "東京都八王子市初沢町1277-8",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yumuken_gourmet/video/7440774542844300562",
+   "creator": {
+    "name": "ゆむけんグルメ",
+    "url": "https://www.tiktok.com/@yumuken_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yatai-ramen-shunyacchan",
+     "nameJa": "屋台ラーメン しゅんやっちゃん",
+     "nameZh": "屋台拉麵 Shunyacchan",
+     "nameEn": "Yatai Ramen Shunyacchan",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "チャーシューメン",
+       "nameZh": "叉燒麵",
+       "nameEn": "Char siu ramen"
+      }
+     ],
+     "address": "東京都八王子市初沢町1277-8",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_lab_jp/video/7495319288333487378",
+   "creator": {
+    "name": "グルメラボ【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_lab_jp"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yatai-ramen-shunyacchan",
+     "nameJa": "屋台ラーメン しゅんやっちゃん",
+     "nameZh": "屋台拉麵 Shunyacchan",
+     "nameEn": "Yatai Ramen Shunyacchan",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都八王子市初沢町1277-8",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7442305990650842386",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yoshimuraya",
+     "nameJa": "家系総本山 吉村家",
+     "nameZh": "家系總本山 吉村家",
+     "nameEn": "Iekei Souhonzan Yoshimuraya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "家系拉麵",
+       "nameEn": "Iekei ramen"
+      }
+     ],
+     "address": "神奈川県横浜市西区岡野1-6-31",
+     "aliases": [
+      "吉村家"
+     ],
+     "reviewNote": "The reel says 岡野1-6-4; news articles about the 2023 move say 岡野1-6-31.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@jrmeshitero_sa_sen/video/7374092532898221330",
+   "creator": {
+    "name": "JR飯テロさー線",
+    "url": "https://www.tiktok.com/@jrmeshitero_sa_sen"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hifumiya",
+     "nameJa": "一二三家",
+     "nameZh": "一二三家",
+     "nameEn": "Hifumiya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "家系ラーメン",
+       "nameZh": "家系拉麵",
+       "nameEn": "Iekei ramen"
+      }
+     ],
+     "branchSlug": "kamoi",
+     "branchJa": "鴨居本店",
+     "address": "神奈川県横浜市都筑区池辺町4704-102"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_lab_jp/video/7534672688934210823",
+   "creator": {
+    "name": "グルメラボ【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_lab_jp"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yokohama-iekei-junya",
+     "nameJa": "横浜家系ラーメン じゅん家",
+     "nameZh": "橫濱家系拉麵 Junya",
+     "nameEn": "Yokohama Iekei Ramen Junya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "家系ラーメン",
+       "nameZh": "家系拉麵",
+       "nameEn": "Iekei ramen"
+      }
+     ],
+     "aliases": [
+      "じゅん家"
+     ],
+     "address": "神奈川県藤沢市稲荷520",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@1996ramen/video/7617745876336905480",
+   "creator": {
+    "name": "らぁ麺が好きすぎる人(ゆうき)🍜",
+    "url": "https://www.tiktok.com/@1996ramen"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "jadoya",
+     "nameJa": "邪道家",
+     "nameZh": "邪道家",
+     "nameEn": "Jadoya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "家系ラーメン",
+       "nameZh": "家系拉麵",
+       "nameEn": "Iekei ramen"
+      }
+     ],
+     "aliases": [
+      "ラーメン邪道家"
+     ],
+     "address": "神奈川県川崎市幸区南加瀬4-13-4",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@joker_gourmet/video/7373971008845352200",
+   "creator": {
+    "name": "ジョーカーグルメ【Japan Food Travel】",
+    "url": "https://www.tiktok.com/@joker_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ikoma-zushi",
+     "nameJa": "いこま寿司",
+     "nameZh": "Ikoma 壽司",
+     "nameEn": "Ikoma Zushi",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "にぎり寿司ランチ",
+       "nameZh": "握壽司午餐",
+       "nameEn": "Nigiri sushi lunch"
+      }
+     ],
+     "price": {
+      "minJpy": 500,
+      "maxJpy": 800
+     },
+     "address": "東京都世田谷区松原6-4-5",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7548378246648302856",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ojiichan-no-daidokoro",
+     "nameJa": "おじいちゃんの台所",
+     "nameZh": "爺爺的廚房（定食）",
+     "nameEn": "Ojiichan no Daidokoro",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "オムハヤシ",
+       "nameZh": "蛋包飯佐燉牛肉醬",
+       "nameEn": "Omelette rice with hayashi sauce"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "aliases": [
+      "定食屋 おじいちゃんの台所"
+     ],
+     "price": {
+      "minJpy": 1350
+     },
+     "address": "神奈川県横浜市磯子区中原1-4-15",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@1996ramen/video/7376926251354737927",
+   "creator": {
+    "name": "らぁ麺が好きすぎる人(ゆうき)🍜",
+    "url": "https://www.tiktok.com/@1996ramen"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-takanome",
+     "nameJa": "鷹の目",
+     "nameZh": "鷹之目",
+     "nameEn": "Takanome",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "まぜそば",
+       "nameZh": "乾拌麵",
+       "nameEn": "Mazesoba (soupless noodles)"
+      }
+     ],
+     "branchSlug": "meidaimae",
+     "branchJa": "明大前店",
+     "aliases": [
+      "ラーメン鷹の目"
+     ],
+     "price": {
+      "minJpy": 920
+     },
+     "address": "東京都世田谷区松原2-45-2"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7468982909140094226",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "nameEn": "Hannari Inari",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "だし巻きたまご",
+       "nameZh": "高湯玉子燒",
+       "nameEn": "Dashi rolled omelette"
+      }
+     ],
+     "branchSlug": "kamakura-honten",
+     "branchJa": "鎌倉小町通り本店",
+     "aliases": [
+      "はんなりいなり"
+     ],
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@1996ramen/video/7389172055448505607",
+   "creator": {
+    "name": "らぁ麺が好きすぎる人(ゆうき)🍜",
+    "url": "https://www.tiktok.com/@1996ramen"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hotate-biyori",
+     "nameJa": "Tokyo Style Noodle ほたて日和",
+     "nameZh": "Tokyo Style Noodle 帆立日和",
+     "nameEn": "Tokyo Style Noodle Hotate Biyori",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "特製帆立の昆布水つけ麺(黒)",
+       "nameZh": "特製帆立昆布水沾麵（黑）",
+       "nameEn": "Special scallop tsukemen in kombu water (black)"
+      }
+     ],
+     "aliases": [
+      "ほたて日和"
+     ],
+     "price": {
+      "minJpy": 1600
+     },
+     "address": "東京都千代田区神田佐久間町2-25",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7319847889776282882",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sankoen-noge",
+     "nameJa": "三幸苑",
+     "nameZh": "三幸苑（中華料理）",
+     "nameEn": "Sankoen",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ちゃーめん",
+       "nameZh": "炒麵（Chamen）",
+       "nameEn": "Chamen (fried noodles)"
+      },
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      },
+      {
+       "nameJa": "タンメン",
+       "nameZh": "蔬菜湯麵",
+       "nameEn": "Tanmen"
+      }
+     ],
+     "address": "神奈川県横浜市中区野毛町3-135 中屋ビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@1996ramen/video/7398448819937037576",
+   "creator": {
+    "name": "らぁ麺が好きすぎる人(ゆうき)🍜",
+    "url": "https://www.tiktok.com/@1996ramen"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shibuya-chops",
+     "nameJa": "渋谷まぜそばチョップス",
+     "nameZh": "澀谷乾拌麵 Chops",
+     "nameEn": "Mazesoba Shibuya Chops",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "醤油豚骨ラーメン",
+       "nameZh": "醬油豚骨拉麵",
+       "nameEn": "Soy pork bone ramen"
+      }
+     ],
+     "aliases": [
+      "まぜそば 渋谷 チョップス",
+      "チョップス 渋谷店"
+     ],
+     "price": {
+      "minJpy": 1330
+     },
+     "address": "東京都渋谷区宇田川町26-3 サンルイビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@captain.o.gourmet/video/7378523249207987463",
+   "creator": {
+    "name": "captain.o.gourmet",
+    "url": "https://www.tiktok.com/@captain.o.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "garden-house-crafts",
+     "nameJa": "GARDEN HOUSE CRAFTS",
+     "nameZh": "GARDEN HOUSE CRAFTS",
+     "nameEn": "GARDEN HOUSE CRAFTS",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "塩バターメロンパン",
+       "nameZh": "鹽奶油菠蘿包",
+       "nameEn": "Salted butter melon bun"
+      },
+      {
+       "nameJa": "スクランブルエッグプレート",
+       "nameZh": "炒蛋早餐盤",
+       "nameEn": "Scrambled egg plate"
+      }
+     ],
+     "branchSlug": "daikanyama",
+     "branchJa": "代官山",
+     "price": {
+      "minJpy": 285,
+      "maxJpy": 990
+     },
+     "address": "東京都渋谷区代官山町13-1 LOG ROAD DAIKANYAMA 5号棟"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@non.aldesuga.nanika/video/7395219606811462919",
+   "creator": {
+    "name": "のんある男子東京ランチ飯〜烏龍茶ありますか〜",
+    "url": "https://www.tiktok.com/@non.aldesuga.nanika"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edomondo",
+     "nameJa": "えどもんど",
+     "nameZh": "Edomondo",
+     "nameEn": "Edomondo",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "branchSlug": "nishinippori",
+     "branchJa": "西日暮里",
+     "address": "東京都荒川区西日暮里5-31-9"
+    }
+   ]
   }
  ]
 }
