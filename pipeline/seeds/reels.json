@@ -15479,6 +15479,449 @@
      "branchSlug": "kamakura-komachi",
      "branchJa": "鎌倉小町通り店",
      "address": "神奈川県鎌倉市小町2-2-21"
+    },
+    {
+     "restaurantSlug": "kamakura-akimoto",
+     "nameJa": "秋本",
+     "nameZh": "秋本",
+     "nameEn": "Akimoto",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "しらす丼",
+       "nameZh": "魩仔魚丼",
+       "nameEn": "Shirasu (whitebait) rice bowl"
+      },
+      {
+       "nameJa": "天ぷら",
+       "nameZh": "天婦羅",
+       "nameEn": "Tempura"
+      }
+     ],
+     "aliases": [
+      "鎌倉 秋本"
+     ],
+     "address": "神奈川県鎌倉市小町1-6-15 アイザ鎌倉3F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@eatswithkayli/video/7337621268948192519",
+   "creator": {
+    "name": "kayli | food & travel 🇯🇵🇦🇺",
+    "url": "https://www.tiktok.com/@eatswithkayli"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:39:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "higuma-doughnuts-coffee-wrights",
+     "nameJa": "HIGUMA Doughnuts × Coffee Wrights",
+     "nameZh": "HIGUMA Doughnuts × Coffee Wrights",
+     "nameEn": "Higuma Doughnuts × Coffee Wrights",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "シナモンシュガードーナツ",
+       "nameZh": "肉桂糖甜甜圈",
+       "nameEn": "Cinnamon sugar doughnut"
+      },
+      {
+       "nameJa": "きなこドーナツ",
+       "nameZh": "黃豆粉甜甜圈",
+       "nameEn": "Kinako doughnut"
+      }
+     ],
+     "branchSlug": "omotesando",
+     "branchJa": "表参道",
+     "address": "東京都渋谷区神宮前4-9-13 ミナガワビレッジ",
+     "price": {
+      "minJpy": 320
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7377757180704886017",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:39:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tsurumigawabashi-motsuniku",
+     "nameJa": "鶴見川橋もつ肉店",
+     "nameZh": "鶴見川橋內臟燒肉店",
+     "nameEn": "Tsurumigawabashi Motsunikuten",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "牛レバーの炙り",
+       "nameZh": "炙烤牛肝",
+       "nameEn": "Self-grilled beef liver"
+      }
+     ],
+     "address": "神奈川県横浜市鶴見区鶴見中央2-9-15",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyooishii/video/7536815554007534855",
+   "creator": {
+    "name": "だいき編集長の東京グルメ",
+    "url": "https://www.tiktok.com/@tokyooishii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shinpo-nishiogikubo",
+     "nameJa": "しんぽ",
+     "nameZh": "Shinpo",
+     "nameEn": "Shinpo",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "刺身盛り合わせ",
+       "nameZh": "綜合生魚片",
+       "nameEn": "Assorted sashimi"
+      },
+      {
+       "nameJa": "マグロ巻き",
+       "nameZh": "鮪魚卷",
+       "nameEn": "Tuna roll"
+      }
+     ],
+     "address": "東京都杉並区松庵3-38-14",
+     "reviewNote": "One old listing page is marked closed, others show it open. Please check before adding.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "maguroya-makocchan",
+     "nameJa": "鮪屋まこっちゃん",
+     "nameZh": "鮪屋 Makocchan",
+     "nameEn": "Maguroya Makocchan",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "味噌鮪刺し",
+       "nameZh": "味噌鮪魚生魚片",
+       "nameEn": "Miso tuna sashimi"
+      }
+     ],
+     "address": "東京都杉並区西荻北2-3-1",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yakitori-ebisu",
+     "nameJa": "やきとり戎",
+     "nameZh": "燒鳥 戎",
+     "nameEn": "Yakitori Ebisu",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "おまかせ5本盛り",
+       "nameZh": "主廚精選五串",
+       "nameEn": "Five assorted skewers"
+      },
+      {
+       "nameJa": "牛モツ煮込豆腐",
+       "nameZh": "牛雜燉豆腐",
+       "nameEn": "Stewed beef offal with tofu"
+      }
+     ],
+     "branchSlug": "nishiogikubo-minami",
+     "branchJa": "西荻窪南口店",
+     "address": "東京都杉並区西荻南3-11-5",
+     "reviewNote": "Yahoo! Map gives 西荻南3-25-9, the reel and other listings 西荻南3-11-5."
+    },
+    {
+     "restaurantSlug": "nikomiya-fujisan",
+     "nameJa": "煮こみや 富士山",
+     "nameZh": "燉煮屋 富士山",
+     "nameEn": "Nikomiya Fujisan",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "煮込み",
+       "nameZh": "燉牛雜",
+       "nameEn": "Nikomi stew"
+      }
+     ],
+     "aliases": [
+      "西荻窪富士山"
+     ],
+     "address": "東京都杉並区西荻南3-25-6",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "amaterasu-nishiogikubo",
+     "nameJa": "天照",
+     "nameZh": "天照",
+     "nameEn": "Amaterasu",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "チキン南蛮",
+       "nameZh": "南蠻炸雞",
+       "nameEn": "Chicken nanban"
+      },
+      {
+       "nameJa": "宮崎じどっこ炭火焼き",
+       "nameZh": "宮崎土雞炭火燒",
+       "nameEn": "Charcoal-grilled Miyazaki jidori chicken"
+      }
+     ],
+     "aliases": [
+      "西荻窪天照"
+     ],
+     "address": "東京都杉並区西荻北3-13-12 ルビーアート1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kichijoji_gourmet/video/7499675685443718407",
+   "creator": {
+    "name": "吉グル（吉祥寺グルメ）",
+    "url": "https://www.tiktok.com/@kichijoji_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "uchoku-kichijoji",
+     "nameJa": "迂直",
+     "nameZh": "迂直",
+     "nameEn": "Uchoku",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "鰹昆布出汁つけ麺",
+       "nameZh": "鰹魚昆布高湯沾麵",
+       "nameEn": "Bonito and kelp broth tsukemen"
+      }
+     ],
+     "address": "東京都武蔵野市吉祥寺本町1-8-16 コピス吉祥寺A館B1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_foods/video/7376949458388487442",
+   "creator": {
+    "name": "東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo_foods"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "aito-denki-mochi",
+     "nameJa": "あいと電氣餅店",
+     "nameZh": "Aito 電氣餅店",
+     "nameEn": "Aito Denki Mochi",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "生大福",
+       "nameZh": "生大福",
+       "nameEn": "Fresh daifuku"
+      },
+      {
+       "nameJa": "みたらし餅",
+       "nameZh": "醬油糰子麻糬",
+       "nameEn": "Mitarashi mochi"
+      }
+     ],
+     "address": "東京都渋谷区富ヶ谷1-3-4 川端ハイツ1F",
+     "price": {
+      "minJpy": 180,
+      "maxJpy": 380
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@artofvictoriaying/video/7236482041179622702",
+   "creator": {
+    "name": "Victoria Ying",
+    "url": "https://www.tiktok.com/@artofvictoriaying"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shibuichi-bakery",
+     "nameJa": "SHIBUichi BAKERY",
+     "nameZh": "SHIBUichi BAKERY",
+     "nameEn": "Shibuichi Bakery",
+     "category": "bakery",
+     "dishes": [],
+     "address": "東京都渋谷区渋谷1-23-26 網野ビル1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@timeouttokyo/video/7294543673335811330",
+   "creator": {
+    "name": "Time Out Tokyo",
+    "url": "https://www.tiktok.com/@timeouttokyo"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "daco",
+     "nameJa": "dacō",
+     "nameZh": "dacō",
+     "nameEn": "Dacō",
+     "category": "bakery",
+     "dishes": [],
+     "aliases": [
+      "ダコー"
+     ],
+     "branchSlug": "sakurashinmachi",
+     "branchJa": "桜新町",
+     "address": "東京都世田谷区桜新町2-10-17 日平会館1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@japanguide/video/7277839909812047105",
+   "creator": {
+    "name": "Flip Japan | Travel Agency🇯🇵",
+    "url": "https://www.tiktok.com/@japanguide"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "motsuyaki-kamiya-shinjuku",
+     "nameJa": "もつ焼き カミヤ",
+     "nameZh": "內臟燒 Kamiya",
+     "nameEn": "Motsuyaki Kamiya",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "もつ焼き",
+       "nameZh": "烤內臟串",
+       "nameEn": "Motsuyaki (grilled offal skewers)"
+      }
+     ],
+     "aliases": [
+      "カミヤ",
+      "新宿カミヤ"
+     ],
+     "address": "東京都新宿区歌舞伎町1-11-3 加藤ビル1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@vylovesfood/video/7380975538514545927",
+   "creator": {
+    "name": "Vylovesfood 🇻🇳🇦🇺",
+    "url": "https://www.tiktok.com/@vylovesfood"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sushi-itsumi-akasaka",
+     "nameJa": "鮨 いつみ",
+     "nameZh": "鮨 Itsumi",
+     "nameEn": "Sushi Itsumi",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "おまかせ寿司",
+       "nameZh": "主廚發辦壽司",
+       "nameEn": "Omakase sushi"
+      }
+     ],
+     "address": "東京都港区赤坂3-20-9 赤坂千切屋ビルB1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@umaimise/video/7654145670005247253",
+   "creator": {
+    "name": "本当にうまい店",
+    "url": "https://www.tiktok.com/@umaimise"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tokusen-asakusa",
+     "nameJa": "徳仙",
+     "nameZh": "德仙",
+     "nameEn": "Tokusen",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "カツ丼",
+       "nameZh": "豬排丼",
+       "nameEn": "Katsudon"
+      },
+      {
+       "nameJa": "天丼",
+       "nameZh": "天婦羅丼",
+       "nameEn": "Tendon"
+      }
+     ],
+     "address": "東京都台東区浅草2-4-4",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@baebae_gurume/video/7436614010620906759",
+   "creator": {
+    "name": "りゅうグルメ│映えグルメ",
+    "url": "https://www.tiktok.com/@baebae_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "mamemono-to-taiyaki",
+     "nameJa": "まめものとたい焼き",
+     "nameZh": "Mamemono to Taiyaki",
+     "nameEn": "Mamemono to Taiyaki",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "あんバターたい焼き",
+       "nameZh": "紅豆奶油鯛魚燒",
+       "nameEn": "Red bean and butter taiyaki"
+      }
+     ],
+     "branchSlug": "ikebukuro-sunshine-city",
+     "branchJa": "池袋サンシャインシティ店",
+     "address": "東京都豊島区東池袋1-28-10 サンシャインシティ アルパ B1",
+     "price": {
+      "minJpy": 400
+     }
     }
    ]
   }
