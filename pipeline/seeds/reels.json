@@ -28620,6 +28620,517 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yuuuuto38/video/7333551303014092039",
+   "creator": {
+    "name": "毎日甘いもの食べたい",
+    "url": "https://www.tiktok.com/@yuuuuto38"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:21:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sahsya-kanetanaka",
+     "nameJa": "茶洒 金田中",
+     "nameZh": "茶洒 金田中（和風咖啡）",
+     "nameEn": "Sahsya Kanetanaka",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "いちご大福",
+       "nameZh": "草莓大福",
+       "nameEn": "Strawberry daifuku"
+      }
+     ],
+     "aliases": [
+      "茶洒金田中",
+      "サーシャ カネタナカ"
+     ],
+     "address": "東京都港区北青山3-6-1 オーク表参道 2F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ark-2nd-shinjuku",
+     "nameJa": "Meat&Cheese Ark 2nd",
+     "nameZh": "Meat&Cheese Ark 2nd（芝加哥披薩）",
+     "nameEn": "Meat & Cheese Ark 2nd",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "エビシカゴピザ",
+       "nameZh": "鮮蝦芝加哥披薩",
+       "nameEn": "Shrimp Chicago pizza"
+      }
+     ],
+     "aliases": [
+      "Ark2nd",
+      "ARK 2nd",
+      "シカゴピザ&スフレオムレツ Meat&Cheese Ark 2nd"
+     ],
+     "branchSlug": "shinjuku",
+     "branchJa": "新宿店",
+     "address": "東京都新宿区歌舞伎町1-6-6 橋本ビル 2F"
+    },
+    {
+     "restaurantSlug": "chanoma-ikebukuro",
+     "nameJa": "Chanoma",
+     "nameZh": "Chanoma（古民家咖啡）",
+     "nameEn": "Chanoma",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "濃厚抹茶テリーヌ",
+       "nameZh": "濃厚抹茶凍糕",
+       "nameEn": "Rich matcha terrine"
+      }
+     ],
+     "aliases": [
+      "チャノマ"
+     ],
+     "address": "東京都豊島区西池袋5-12-3",
+     "reviewNote": "Not the same shop as chano-ma in Lumine Ikebukuro. The reel names only the shop and Ikebukuro; the matcha terrine is this shop's.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "cbc-omotesando",
+     "nameJa": "CBC",
+     "nameZh": "CBC（表參道咖啡）",
+     "nameEn": "CBC",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ブリュレバスクチーズケーキ",
+       "nameZh": "焦糖巴斯克起司蛋糕",
+       "nameEn": "Brulee Basque cheesecake"
+      }
+     ],
+     "aliases": [
+      "CBC coffee",
+      "シービーシー",
+      "CBC Coffee&Beef&Carnivale"
+     ],
+     "address": "東京都港区南青山5-11-24 B1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "wagyu-sanshimai",
+     "nameJa": "和牛 三姉妹",
+     "nameZh": "和牛 三姊妹",
+     "nameEn": "Wagyu Sanshimai",
+     "category": "wagyu",
+     "dishes": [
+      {
+       "nameJa": "三姉妹御膳",
+       "nameZh": "三姊妹御膳",
+       "nameEn": "Sanshimai set meal"
+      }
+     ],
+     "aliases": [
+      "和牛三姉妹"
+     ],
+     "address": "東京都台東区上野6-5-7 JUNビル 2F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "hatoya-asakusa",
+     "nameJa": "八十八 浅草",
+     "nameZh": "八十八 淺草",
+     "nameEn": "Hatoya Asakusa",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "アイスのせ苺抹茶ラテ",
+       "nameZh": "冰淇淋草莓抹茶拿鐵",
+       "nameEn": "Strawberry matcha latte with ice cream"
+      }
+     ],
+     "aliases": [
+      "八十八浅草"
+     ],
+     "address": "東京都台東区花川戸2-14-3",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "marutoyo-tsukiji",
+     "nameJa": "丸豊",
+     "nameZh": "丸豐（築地飯糰）",
+     "nameEn": "Marutoyo",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "巨大マグロ太巻き",
+       "nameZh": "巨大鮪魚太卷",
+       "nameEn": "Giant tuna futomaki"
+      }
+     ],
+     "aliases": [
+      "おにぎり丸豊",
+      "おにぎり屋 丸豊",
+      "築地 丸豊"
+     ],
+     "address": "東京都中央区築地4-9-9",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "mont-nom",
+     "nameJa": "MONT-NOM",
+     "nameZh": "MONT-NOM（自由之丘麵包店）",
+     "nameEn": "MONT-NOM",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "抹茶クロワッサン",
+       "nameZh": "抹茶可頌",
+       "nameEn": "Matcha croissant"
+      }
+     ],
+     "aliases": [
+      "モンノン",
+      "MONT NOM"
+     ],
+     "address": "東京都目黒区自由が丘1-24-16",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shitamachi.gourmet/video/7376572926444735745",
+   "creator": {
+    "name": "東京下町グルメ",
+    "url": "https://www.tiktok.com/@shitamachi.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:21:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "adachiya-manpuku",
+     "nameJa": "足立屋萬福",
+     "nameZh": "足立屋萬福（町中華）",
+     "nameEn": "Adachiya Manpuku",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "黒チャーハン",
+       "nameZh": "黑炒飯",
+       "nameEn": "Black fried rice"
+      }
+     ],
+     "aliases": [
+      "中華料理 萬福 足立屋",
+      "足立屋 萬福"
+     ],
+     "address": "東京都足立区足立3-2-12",
+     "price": {
+      "minJpy": 750
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "tenryu-kitaayase",
+     "nameJa": "天龍",
+     "nameZh": "天龍（町中華）",
+     "nameEn": "Tenryu",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "カツ丼",
+       "nameZh": "豬排丼",
+       "nameEn": "Katsudon"
+      }
+     ],
+     "aliases": [
+      "中華料理 天龍"
+     ],
+     "address": "東京都足立区加平3-14-9",
+     "reviewNote": "Sources differ between Kahei 3-14-9 and 3-14-14.",
+     "price": {
+      "minJpy": 850
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kenryu-kitasenju",
+     "nameJa": "中華料理 建龍",
+     "nameZh": "中華料理 建龍",
+     "nameEn": "Kenryu",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "肉そば",
+       "nameZh": "肉絲湯麵",
+       "nameEn": "Pork noodle soup"
+      }
+     ],
+     "aliases": [
+      "建龍"
+     ],
+     "address": "東京都足立区柳原2-15-3",
+     "price": {
+      "minJpy": 730
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7629272821050510600",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:21:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "new-tomochin-ramen",
+     "nameJa": "新橋ニューともちんラーメン",
+     "nameZh": "新橋 New Tomochin 拉麵",
+     "nameEn": "Shimbashi New Tomochin Ramen",
+     "category": "ramen",
+     "dishes": [],
+     "aliases": [
+      "ニューともちんラーメン",
+      "新橋ニューともちん"
+     ],
+     "branchSlug": "shimbashi",
+     "branchJa": "新橋店",
+     "address": "東京都港区新橋2-20-15 新橋駅前ビル1号館 B1F"
+    },
+    {
+     "restaurantSlug": "chiechan-ramen",
+     "nameJa": "ちえちゃんラーメン",
+     "nameZh": "Chiechan 拉麵",
+     "nameEn": "Chiechan Ramen",
+     "category": "ramen",
+     "dishes": [],
+     "aliases": [
+      "神田ちえちゃんラーメン"
+     ],
+     "address": "東京都千代田区鍛冶町2-13-7",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kumachan-ramen",
+     "nameJa": "クマちゃんラーメン",
+     "nameZh": "Kumachan 拉麵",
+     "nameEn": "Kumachan Ramen",
+     "category": "ramen",
+     "dishes": [],
+     "aliases": [
+      "新宿小滝橋 クマちゃんラーメン"
+     ],
+     "address": "東京都新宿区西新宿7-5-6 新宿ダイカンプラザ756 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "etchan-ramen",
+     "nameJa": "えっちゃんラーメン。",
+     "nameZh": "Etchan 拉麵",
+     "nameEn": "Etchan Ramen",
+     "category": "ramen",
+     "dishes": [],
+     "aliases": [
+      "えっちゃんラーメン"
+     ],
+     "address": "東京都新宿区歌舞伎町1-15-8 丸雄ビル 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "haruchan-ramen",
+     "nameJa": "はるちゃんラーメン",
+     "nameZh": "Haruchan 拉麵",
+     "nameEn": "Haruchan Ramen",
+     "category": "ramen",
+     "dishes": [],
+     "aliases": [
+      "新橋はるちゃんラーメン"
+     ],
+     "branchSlug": "shimbashi",
+     "branchJa": "新橋店",
+     "address": "東京都港区新橋2-20-15 新橋駅前ビル1号館 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yuuuuto38/video/7634483223850011911",
+   "creator": {
+    "name": "毎日甘いもの食べたい",
+    "url": "https://www.tiktok.com/@yuuuuto38"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:21:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tonkatsu-maruhichi",
+     "nameJa": "とんかつ丸七",
+     "nameZh": "炸豬排 丸七",
+     "nameEn": "Tonkatsu Maruhichi",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "極厚焼きカツ丼",
+       "nameZh": "超厚煎豬排丼",
+       "nameEn": "Extra-thick 600 g katsudon"
+      }
+     ],
+     "aliases": [
+      "とんかつ 丸七"
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "東京都江東区門前仲町1-12-5"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyooishii/video/7353575025045228817",
+   "creator": {
+    "name": "だいき編集長の東京グルメ",
+    "url": "https://www.tiktok.com/@tokyooishii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:21:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "zauo",
+     "nameJa": "釣船茶屋 ざうお",
+     "nameZh": "釣船茶屋 Zauo（釣魚居酒屋）",
+     "nameEn": "Zauo Fishing Restaurant",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "ざうお",
+      "釣魚船屋ざうお"
+     ],
+     "branchSlug": "shinjuku",
+     "branchJa": "新宿店",
+     "address": "東京都新宿区西新宿3-2-9 新宿ワシントンホテル 1F",
+     "price": {
+      "minJpy": 4500
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@penchan_vlog/video/7500131042188168455",
+   "creator": {
+    "name": "penchan",
+    "url": "https://www.tiktok.com/@penchan_vlog"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:21:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "rokumei-coffee",
+     "nameJa": "ロクメイコーヒー",
+     "nameZh": "鹿鳴咖啡 Rokumei Coffee",
+     "nameEn": "Rokumei Coffee",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "クロワッサン＋ドリンク",
+       "nameZh": "可頌附飲料",
+       "nameEn": "Croissant with a drink"
+      }
+     ],
+     "aliases": [
+      "ROKUMEI COFFEE CO.",
+      "ロクメイコーヒー グランスタ丸の内店"
+     ],
+     "branchSlug": "gransta-marunouchi",
+     "branchJa": "グランスタ丸の内店",
+     "address": "東京都千代田区丸の内1-9-1",
+     "price": {
+      "minJpy": 820,
+      "maxJpy": 920
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@gourmet_uni/video/7285658125447859458",
+   "creator": {
+    "name": "グルメ大学【JAPAN】",
+    "url": "https://www.tiktok.com/@gourmet_uni"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:21:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "onigiri-bongo",
+     "nameJa": "おにぎり ぼんご",
+     "nameZh": "飯糰 Bongo",
+     "nameEn": "Onigiri Bongo",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都豊島区北大塚2-27-5",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kakida-sushi",
+     "nameJa": "かきだ鮨",
+     "nameZh": "Kakida 壽司（舊名 有樂町Kakida）",
+     "nameEn": "Kakida Sushi",
+     "category": "sushi",
+     "dishes": [],
+     "aliases": [
+      "有楽町かきだ",
+      "Yurakucho Kakida"
+     ],
+     "branchSlug": "shinjuku",
+     "branchJa": "新宿総本店",
+     "address": "東京都渋谷区代々木2-2-1 19F",
+     "reviewNote": "The reel uses the old name, Yurakucho Kakida. A booking site now lists the shop as Kakida Sushi Shinjuku main shop."
+    },
+    {
+     "restaurantSlug": "ginza-yoshizawa",
+     "nameJa": "銀座吉澤",
+     "nameZh": "銀座吉澤（壽喜燒）",
+     "nameEn": "Ginza Yoshizawa",
+     "category": "wagyu",
+     "dishes": [],
+     "aliases": [
+      "銀座 吉澤",
+      "吉澤",
+      "銀座吉澤 肉処"
+     ],
+     "address": "東京都中央区銀座1-20-8",
+     "reviewNote": "The reel gives the old address, Ginza 3-9-19. The shop moved to Ginza 1-20-8 in July 2024.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "katsuo-shokudo",
+     "nameJa": "かつお食堂",
+     "nameZh": "鰹魚食堂",
+     "nameEn": "Katsuo Shokudo",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都渋谷区鶯谷町7-12 GranDuo渋谷 B1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "hanayama-udon",
+     "nameJa": "花山うどん",
+     "nameZh": "花山烏龍麵",
+     "nameEn": "Hanayama Udon",
+     "category": "udon",
+     "dishes": [],
+     "aliases": [
+      "五代目 花山うどん"
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "銀座店",
+     "address": "東京都中央区銀座3-14-13 第一厚生館ビル 1F"
+    }
+   ]
   }
  ]
 }
