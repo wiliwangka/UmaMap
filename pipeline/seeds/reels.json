@@ -12380,6 +12380,673 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@greenonionbun/video/7233945284932373802",
+   "creator": {
+    "name": "Tiffany Luke | @greenonionbun",
+    "url": "https://www.tiktok.com/@greenonionbun"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "obana-minamisenju",
+     "nameJa": "尾花",
+     "nameZh": "尾花",
+     "nameEn": "Obana",
+     "category": "unagi",
+     "dishes": [
+      {
+       "nameJa": "うな重",
+       "nameZh": "鰻魚飯",
+       "nameEn": "Grilled eel on rice"
+      }
+     ],
+     "address": "東京都荒川区南千住5-33-1",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@travel.japan_together/video/7411442984207568146",
+   "creator": {
+    "name": "Travel Japan Together",
+    "url": "https://www.tiktok.com/@travel.japan_together"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "okinaan-ueno",
+     "nameJa": "翁庵",
+     "nameZh": "翁庵",
+     "nameEn": "Okinaan",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "そば",
+       "nameZh": "蕎麥麵",
+       "nameEn": "Soba"
+      }
+     ],
+     "address": "東京都台東区東上野3-39-8",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hommathefoodie/video/7513612547673656606",
+   "creator": {
+    "name": "HOMMA",
+    "url": "https://www.tiktok.com/@hommathefoodie"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tonkatsu-hinata",
+     "nameJa": "とんかつ ひなた",
+     "nameZh": "炸豬排 Hinata",
+     "nameEn": "Tonkatsu Hinata",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "とんかつ",
+       "nameZh": "炸豬排",
+       "nameEn": "Pork cutlet"
+      }
+     ],
+     "aliases": [
+      "Tonkatsu Hinata"
+     ],
+     "address": "東京都新宿区高田馬場2-13-9",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "lamb-ne-shinjuku",
+     "nameJa": "Lamb ne",
+     "nameZh": "Lamb ne（羊肉燒肉）",
+     "nameEn": "Lamb ne",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "ラムハンバーグステーキ",
+       "nameZh": "羊肉漢堡排",
+       "nameEn": "Lamb hamburg steak"
+      }
+     ],
+     "aliases": [
+      "ラム焼肉専門店 lamb ne"
+     ],
+     "address": "東京都新宿区新宿3-28-15 TRN新宿ビル 4F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "no-meat-no-life-5go",
+     "nameJa": "NO MEAT, NO LIFE. 5go",
+     "nameZh": "NO MEAT, NO LIFE. 5go",
+     "nameEn": "NO MEAT, NO LIFE. 5go",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "ユッケ",
+       "nameZh": "生拌牛肉",
+       "nameEn": "Yukke (raw beef)"
+      }
+     ],
+     "aliases": [
+      "NO MEAT, NO LIFE.5go"
+     ],
+     "address": "東京都新宿区西新宿7-16-4 Concierge髙橋 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@lukemcameron/video/7338367121782492423",
+   "creator": {
+    "name": "Luke Cameron",
+    "url": "https://www.tiktok.com/@lukemcameron"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "the-matcha-tokyo",
+     "nameJa": "THE MATCHA TOKYO",
+     "nameZh": "THE MATCHA TOKYO",
+     "nameEn": "THE MATCHA TOKYO",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶ラテ",
+       "nameZh": "抹茶拿鐵",
+       "nameEn": "Matcha latte"
+      }
+     ],
+     "branchSlug": "omotesando",
+     "branchJa": "表参道",
+     "address": "東京都渋谷区神宮前5-11-13"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@dianasaridewii/video/7291448709840178433",
+   "creator": {
+    "name": "Diana Sari Dewi",
+    "url": "https://www.tiktok.com/@dianasaridewii"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "the-matcha-tokyo",
+     "nameJa": "THE MATCHA TOKYO",
+     "nameZh": "THE MATCHA TOKYO",
+     "nameEn": "THE MATCHA TOKYO",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶アイスクリーム",
+       "nameZh": "抹茶冰淇淋",
+       "nameEn": "Matcha ice cream"
+      }
+     ],
+     "branchSlug": "shinjuku",
+     "branchJa": "新宿",
+     "aliases": [
+      "Matcha Tokyo"
+     ],
+     "address": "東京都新宿区新宿4-1-6 NEWoMan新宿 1F",
+     "price": {
+      "minJpy": 600
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@cherrysgoods/video/7505750347252550920",
+   "creator": {
+    "name": "cherrysgoods 🍒",
+    "url": "https://www.tiktok.com/@cherrysgoods"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ocha-room-ashita-itoen",
+     "nameJa": "ocha room ashita ITOEN",
+     "nameZh": "ocha room ashita ITOEN",
+     "nameEn": "ocha room ashita ITOEN",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶わらび餅",
+       "nameZh": "抹茶蕨餅",
+       "nameEn": "Matcha warabi mochi"
+      },
+      {
+       "nameJa": "抹茶ラテ",
+       "nameZh": "抹茶拿鐵",
+       "nameEn": "Matcha latte"
+      }
+     ],
+     "address": "東京都渋谷区渋谷2-24-12 渋谷スクランブルスクエア 10F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "matsubaya-saryo",
+     "nameJa": "松葉屋茶寮",
+     "nameZh": "松葉屋茶寮",
+     "nameEn": "Matsubaya Saryo",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶",
+       "nameZh": "抹茶",
+       "nameEn": "Matcha"
+      },
+      {
+       "nameJa": "ほうじ茶ラテ",
+       "nameZh": "焙茶拿鐵",
+       "nameEn": "Hojicha latte"
+      }
+     ],
+     "address": "東京都港区南青山5-4-27 Barbizon104 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "omotesando-chachanoma",
+     "nameJa": "表参道 茶茶の間",
+     "nameZh": "表參道 茶茶之間",
+     "nameEn": "Omotesando Chachanoma",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "アイス抹茶ラテ",
+       "nameZh": "冰抹茶拿鐵",
+       "nameEn": "Iced matcha latte"
+      }
+     ],
+     "aliases": [
+      "茶茶の間"
+     ],
+     "address": "東京都渋谷区神宮前5-13-14",
+     "reviewNote": "The shop's own website says it now opens Thursday to Sunday only, with tea seats from 13:00 to 16:00, and that the earlier cafe service ended in December 2023. The dishes in the reel may have changed.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@thefoodinbox/video/7358726821841620231",
+   "creator": {
+    "name": "Food Inbox | Kat and Alex 🍜",
+    "url": "https://www.tiktok.com/@thefoodinbox"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kainan-hanten-chinatown",
+     "nameJa": "海南飯店",
+     "nameZh": "海南飯店",
+     "nameEn": "Kainan Hanten",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ごま団子",
+       "nameZh": "芝麻球",
+       "nameEn": "Sesame ball"
+      }
+     ],
+     "address": "神奈川県横浜市中区山下町146",
+     "price": {
+      "minJpy": 100
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@travel.japan_together/video/7427447086314048776",
+   "creator": {
+    "name": "Travel Japan Together",
+    "url": "https://www.tiktok.com/@travel.japan_together"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "chukaichi-ryuo",
+     "nameJa": "中華一 龍王",
+     "nameZh": "中華一 龍王",
+     "nameEn": "Chukaichi Ryuo",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      },
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      },
+      {
+       "nameJa": "チャーハン",
+       "nameZh": "炒飯",
+       "nameEn": "Fried rice"
+      }
+     ],
+     "address": "神奈川県横浜市西区南幸1-5-24 相鉄ジョイナス 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@harapeko_jpn/video/7413708114005937416",
+   "creator": {
+    "name": "はらぺこグルメ日記(ぺこグルメ)",
+    "url": "https://www.tiktok.com/@harapeko_jpn"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edo-yakiniku",
+     "nameJa": "江戸焼肉",
+     "nameZh": "江戶燒肉",
+     "nameEn": "Edo Yakiniku",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "牛タン",
+       "nameZh": "牛舌",
+       "nameEn": "Beef tongue"
+      }
+     ],
+     "address": "東京都中央区銀座6-6-5 HULIC &New GINZA NAMIKI6 4F",
+     "reviewNote": "One booking page showed this shop as resting in June 2026, but no page says it closed. Please check that it is open.",
+     "price": {
+      "minJpy": 33000
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wagyu_journal/video/7374770073472437521",
+   "creator": {
+    "name": "WAGYU JOURNAL【和牛ジャーナル】",
+    "url": "https://www.tiktok.com/@wagyu_journal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:32:52Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-jambo-hanare",
+     "nameJa": "焼肉ジャンボ はなれ",
+     "nameZh": "燒肉 Jambo Hanare",
+     "nameEn": "Yakiniku Jambo Hanare",
+     "category": "yakiniku",
+     "dishes": [],
+     "address": "東京都文京区本郷3-27-9",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ushimatsu-nishiazabu",
+     "nameJa": "うし松",
+     "nameZh": "燒肉 うし松",
+     "nameEn": "Ushimatsu",
+     "category": "yakiniku",
+     "dishes": [],
+     "aliases": [
+      "焼肉 うし松"
+     ],
+     "address": "東京都港区西麻布3-13-14 LA・RES西麻布 B1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "yoroniku-tokyo",
+     "nameJa": "YORONIKU TOKYO",
+     "nameZh": "YORONIKU TOKYO",
+     "nameEn": "YORONIKU TOKYO",
+     "category": "yakiniku",
+     "dishes": [],
+     "branchSlug": "azabudai-hills",
+     "branchJa": "麻布台ヒルズ",
+     "address": "東京都港区麻布台1-3-1 麻布台ヒルズ タワープラザ 3F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@itsjulianmu/video/7602066668705058079",
+   "creator": {
+    "name": "Julian Mu",
+    "url": "https://www.tiktok.com/@itsjulianmu"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-jambo-hanare",
+     "nameJa": "焼肉ジャンボ はなれ",
+     "nameZh": "燒肉 Jambo Hanare",
+     "nameEn": "Yakiniku Jambo Hanare",
+     "category": "yakiniku",
+     "dishes": [],
+     "address": "東京都文京区本郷3-27-9",
+     "reviewNote": "The reel's text gives this address. Its location tag shows the Hongo shop next door, at 3-38-1.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@qk0501/video/7540252055651290375",
+   "creator": {
+    "name": "qk東京グルメ/東京ビュッフェ食べ放題",
+    "url": "https://www.tiktok.com/@qk0501"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:04Z",
+   "candidates": [
+    {
+     "restaurantSlug": "inshotei-ueno",
+     "nameJa": "韻松亭",
+     "nameZh": "韻松亭",
+     "nameEn": "Inshotei",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "花籠膳 月",
+       "nameZh": "花籠膳 月",
+       "nameEn": "Hanakago-zen set lunch"
+      }
+     ],
+     "address": "東京都台東区上野公園4-59",
+     "price": {
+      "minJpy": 3000
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bunnytokyo/video/7270492135974096135",
+   "creator": {
+    "name": "bunnytokyo",
+    "url": "https://www.tiktok.com/@bunnytokyo"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kyourakutei-kagurazaka",
+     "nameJa": "蕎楽亭",
+     "nameZh": "蕎樂亭",
+     "nameEn": "Kyourakutei",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "十割そば",
+       "nameZh": "十割蕎麥麵",
+       "nameEn": "100% buckwheat soba"
+      }
+     ],
+     "address": "東京都新宿区神楽坂3-6",
+     "price": {
+      "minJpy": 1000,
+      "maxJpy": 3000
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hommathefoodie/video/7315591134045195566",
+   "creator": {
+    "name": "HOMMA",
+    "url": "https://www.tiktok.com/@hommathefoodie"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "donku-ebisu",
+     "nameJa": "どんく",
+     "nameZh": "Donku",
+     "nameEn": "Donku",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "チキンカツ",
+       "nameZh": "炸雞排",
+       "nameEn": "Chicken cutlet"
+      },
+      {
+       "nameJa": "ちゃんぽん",
+       "nameZh": "強棒麵",
+       "nameEn": "Champon"
+      }
+     ],
+     "address": "東京都渋谷区恵比寿西1-14-2 サンライズビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@thefoodinbox/video/7418839509627849992",
+   "creator": {
+    "name": "Food Inbox | Kat and Alex 🍜",
+    "url": "https://www.tiktok.com/@thefoodinbox"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "benizuru-asakusa",
+     "nameJa": "紅鶴",
+     "nameZh": "紅鶴",
+     "nameEn": "Benitsuru",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "パンケーキ",
+       "nameZh": "鬆餅",
+       "nameEn": "Pancakes"
+      }
+     ],
+     "address": "東京都台東区西浅草2-1-11",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@japanbyfood/video/7473793705837628688",
+   "creator": {
+    "name": "Japan byFood",
+    "url": "https://www.tiktok.com/@japanbyfood"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kyuei-tsukishima",
+     "nameJa": "久栄",
+     "nameZh": "月島久榮",
+     "nameEn": "Kyuei",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "メロンパン",
+       "nameZh": "菠蘿麵包",
+       "nameEn": "Melonpan"
+      }
+     ],
+     "aliases": [
+      "月島久栄"
+     ],
+     "address": "東京都中央区月島1-21-3",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "arteria-bakery",
+     "nameJa": "アルテリア・ベーカリー",
+     "nameZh": "Arteria Bakery",
+     "nameEn": "Arteria Bakery",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "メロンパン",
+       "nameZh": "菠蘿麵包",
+       "nameEn": "Melonpan"
+      }
+     ],
+     "branchSlug": "zoshigaya",
+     "branchJa": "雑司が谷店",
+     "address": "東京都豊島区雑司が谷2-7-13"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wheretofindme/video/7572322138586107139",
+   "creator": {
+    "name": "Maz | Hotels & Travel",
+    "url": "https://www.tiktok.com/@wheretofindme"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nakasei-asakusa",
+     "nameJa": "中清",
+     "nameZh": "中清",
+     "nameEn": "Nakasei",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "天ぷら",
+       "nameZh": "天婦羅",
+       "nameEn": "Tempura"
+      }
+     ],
+     "aliases": [
+      "天麩羅 中清"
+     ],
+     "address": "東京都台東区浅草1-39-13",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@her.atlas/video/7356102047357259050",
+   "creator": {
+    "name": "Caitlin",
+    "url": "https://www.tiktok.com/@her.atlas"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:10:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yuu-onigiri-kamakura",
+     "nameJa": "羽根つき焼きおにぎり 由-yuu-",
+     "nameZh": "由 -yuu-（冰花烤飯糰）",
+     "nameEn": "Yuu Onigiri",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "羽根つき焼きおにぎり",
+       "nameZh": "冰花烤飯糰",
+       "nameEn": "Pressed grilled onigiri"
+      }
+     ],
+     "aliases": [
+      "YUU ONIGIRI"
+     ],
+     "address": "神奈川県鎌倉市小町2-7-31",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
