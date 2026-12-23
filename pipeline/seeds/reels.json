@@ -27884,6 +27884,519 @@
      }
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shibuya_gourmet_miship/video/7481941420421434631",
+   "creator": {
+    "name": "東京ディナー【公式】",
+    "url": "https://www.tiktok.com/@shibuya_gourmet_miship"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gohanya-isshin",
+     "nameJa": "ごはんや一芯",
+     "nameZh": "Gohanya Isshin（日式定食）",
+     "nameEn": "Gohanya Isshin",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "豚角煮定食",
+       "nameZh": "滷豬五花定食",
+       "nameEn": "Braised pork belly set"
+      }
+     ],
+     "aliases": [
+      "ごはんや 一芯",
+      "ごはんや一芯 代官山",
+      "ごはんや 一芯 代官山"
+     ],
+     "branchSlug": "daikanyama",
+     "branchJa": "代官山",
+     "payment": [
+      "card",
+      "qr"
+     ],
+     "address": "東京都渋谷区猿楽町30-3 ツインビル代官山A棟 B1F",
+     "price": {
+      "minJpy": 2300
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shibuya_gourmet_miship/video/7507069286511316232",
+   "creator": {
+    "name": "東京ディナー【公式】",
+    "url": "https://www.tiktok.com/@shibuya_gourmet_miship"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "niihao-hatagaya",
+     "nameJa": "您好",
+     "nameZh": "您好（餃子）",
+     "nameEn": "Ni Hao",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "水餃子",
+       "nameZh": "水餃",
+       "nameEn": "Boiled gyoza"
+      },
+      {
+       "nameJa": "焼餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Pan-fried gyoza"
+      },
+      {
+       "nameJa": "揚餃子",
+       "nameZh": "炸餃子",
+       "nameEn": "Deep-fried gyoza"
+      }
+     ],
+     "aliases": [
+      "ニイハオ",
+      "您好（ニイハオ）",
+      "Ni Hao"
+     ],
+     "payment": [
+      "card",
+      "ic",
+      "qr"
+     ],
+     "address": "東京都渋谷区西原2-27-4 升本酒店 2F",
+     "price": {
+      "minJpy": 1300
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shibuya_gourmet_miship/video/7493487379299241223",
+   "creator": {
+    "name": "東京ディナー【公式】",
+    "url": "https://www.tiktok.com/@shibuya_gourmet_miship"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "chaco-amemiya",
+     "nameJa": "CHACOあめみや",
+     "nameZh": "CHACO Amemiya（炭火牛排）",
+     "nameEn": "Chaco Amemiya",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ヒレブロック",
+       "nameZh": "菲力牛排",
+       "nameEn": "Fillet steak block"
+      },
+      {
+       "nameJa": "リブブロック",
+       "nameZh": "肋眼牛排",
+       "nameEn": "Rib steak block"
+      }
+     ],
+     "aliases": [
+      "チャコあめみや",
+      "CHACO AMEMIYA"
+     ],
+     "payment": [
+      "card",
+      "qr"
+     ],
+     "address": "東京都渋谷区千駄ヶ谷1-7-12 B1F",
+     "price": {
+      "minJpy": 7000,
+      "maxJpy": 7999
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@_umaimon_gourmet/video/7500536996973071623",
+   "creator": {
+    "name": "東京感動グルメ",
+    "url": "https://www.tiktok.com/@_umaimon_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "flaneur-shibuya",
+     "nameJa": "フラヌール",
+     "nameZh": "Flaneur（咖哩）",
+     "nameEn": "Flaneur",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "ステーキカレー",
+       "nameZh": "牛排咖哩",
+       "nameEn": "Steak curry"
+      }
+     ],
+     "aliases": [
+      "カレーの店 フラヌール",
+      "Flaneur"
+     ],
+     "address": "東京都渋谷区道玄坂2-17-5 やなぎやビル 1F",
+     "price": {
+      "minJpy": 1650
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@highcosper_gourmet/video/7537976603503054087",
+   "creator": {
+    "name": "東京コスパグルメ／関東グルメ【公式】",
+    "url": "https://www.tiktok.com/@highcosper_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "flaneur-shibuya",
+     "nameJa": "フラヌール",
+     "nameZh": "Flaneur（咖哩）",
+     "nameEn": "Flaneur",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "ステーキカレー",
+       "nameZh": "牛排咖哩",
+       "nameEn": "Steak curry"
+      }
+     ],
+     "aliases": [
+      "カレーの店 フラヌール",
+      "Flaneur"
+     ],
+     "address": "東京都渋谷区道玄坂2-17-5 やなぎやビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@moto_gurume/video/7458960584202112277",
+   "creator": {
+    "name": "東京大人グルメ|もと",
+    "url": "https://www.tiktok.com/@moto_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "flaneur-shibuya",
+     "nameJa": "フラヌール",
+     "nameZh": "Flaneur（咖哩）",
+     "nameEn": "Flaneur",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "ステーキカレー",
+       "nameZh": "牛排咖哩",
+       "nameEn": "Steak curry"
+      }
+     ],
+     "aliases": [
+      "カレーの店 フラヌール",
+      "Flaneur"
+     ],
+     "address": "東京都渋谷区道玄坂2-17-5 やなぎやビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_foods/video/7206605035860512001",
+   "creator": {
+    "name": "東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo_foods"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "fu-teishokuya",
+     "nameJa": "ふ定食屋",
+     "nameZh": "Fu 定食屋",
+     "nameEn": "Fu Teishokuya",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都渋谷区恵比寿4-5-23 ルイシャトレ恵比寿 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mogumogu_miyurin/video/7383339967918902548",
+   "creator": {
+    "name": "カフェ巡りちゃん🐷🤍",
+    "url": "https://www.tiktok.com/@mogumogu_miyurin"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "salon-de-louis",
+     "nameJa": "Salon de Louis",
+     "nameZh": "Salon de Louis（韓系咖啡廳）",
+     "nameEn": "Salon de Louis",
+     "category": "cafe",
+     "dishes": [],
+     "aliases": [
+      "サロンドルイ",
+      "サロンド ルイ ジュエリーカフェ",
+      "Salon de Louis Jewelry Cafe"
+     ],
+     "address": "東京都渋谷区猿楽町2-8",
+     "reviewNote": "The newest article found about it is about two years old. Check that it is still open.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hiyamugico/video/7441218801699458325",
+   "creator": {
+    "name": "東京最新グルメ",
+    "url": "https://www.tiktok.com/@hiyamugico"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "totorou-3",
+     "nameJa": "ととろう3",
+     "nameZh": "Totorou 3（海鮮居酒屋）",
+     "nameEn": "Totorou 3",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "痛風ユッケ",
+       "nameZh": "痛風生拌",
+       "nameEn": "Tsūfū yukhoe"
+      },
+      {
+       "nameJa": "5種盛和風カルパッチョ",
+       "nameZh": "五種和風生魚薄片",
+       "nameEn": "Japanese-style carpaccio of five fish"
+      },
+      {
+       "nameJa": "土鍋 伝説の鮭といくら",
+       "nameZh": "鮭魚與鮭魚卵土鍋飯",
+       "nameEn": "Clay-pot rice with salmon and roe"
+      }
+     ],
+     "address": "東京都目黒区上目黒2-7-4 コートモデリア 101",
+     "reviewNote": "A post by another creator says that the shop does not publish its address. This reel and several listings do give it.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shibuya_gourmet_miship/video/7699354258449108242",
+   "creator": {
+    "name": "東京ディナー【公式】",
+    "url": "https://www.tiktok.com/@shibuya_gourmet_miship"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:37Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sumibiyaki-serinu",
+     "nameJa": "炭火焼き せり～ぬ",
+     "nameZh": "炭火燒 Serinu（燒肉）",
+     "nameEn": "Sumibiyaki Serinu",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "タンと特選A5銘柄牛ヒレ＆ユッケ食べ放題コース",
+       "nameZh": "牛舌、A5菲力與生拌牛肉吃到飽",
+       "nameEn": "All-you-can-eat tongue, A5 fillet and yukhoe course"
+      }
+     ],
+     "aliases": [
+      "せり～ぬ",
+      "炭火焼き せり〜ぬ"
+     ],
+     "payment": [
+      "cash",
+      "card"
+     ],
+     "address": "東京都目黒区鷹番2-19-3",
+     "reviewNote": "The location tag of the reel is at Takaban 3-chome 2, but the caption says 2-19-3. The listings found did not show the address.",
+     "price": {
+      "minJpy": 8778
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shibuya_gourmet_miship/video/7482695130919488775",
+   "creator": {
+    "name": "東京ディナー【公式】",
+    "url": "https://www.tiktok.com/@shibuya_gourmet_miship"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shin-chuka",
+     "nameJa": "真中華",
+     "nameZh": "真中華（中式便當）",
+     "nameEn": "Shin Chuka",
+     "category": "other",
+     "dishes": [],
+     "branchSlug": "dogenzaka",
+     "branchJa": "道玄坂店",
+     "payment": [
+      "cash",
+      "qr"
+     ],
+     "address": "東京都渋谷区道玄坂1-20-2 オリエンタル道玄坂 102",
+     "price": {
+      "minJpy": 580
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7472742093618793735",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "manjok-hyang-jokbal",
+     "nameJa": "マンジョッオヒャンジョッパル・ソベッチャカンジャンケジャン",
+     "nameZh": "滿足五香豬腳・醬油蟹（韓國料理）",
+     "nameEn": "Manjok Ohyang Jokbal & Ganjang Gejang",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "カンジャンケジャン",
+       "nameZh": "醬油蟹",
+       "nameEn": "Ganjang gejang (soy-marinated crab)"
+      }
+     ],
+     "branchSlug": "ebisu",
+     "branchJa": "ebisu",
+     "address": "東京都渋谷区恵比寿1-16-31 QUAL Ebisu 1A"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@madebymusashi/video/7466518586006228254",
+   "creator": {
+    "name": "Jasmine & Musashi",
+    "url": "https://www.tiktok.com/@madebymusashi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ayagawa-ebisu",
+     "nameJa": "綾川",
+     "nameZh": "綾川（手打拉麵）",
+     "nameEn": "Ayagawa",
+     "category": "ramen",
+     "dishes": [],
+     "aliases": [
+      "手打 親鶏中華そば 綾川",
+      "手打ち親鶏中華そば綾川",
+      "Ayagawa"
+     ],
+     "branchSlug": "ebisu",
+     "branchJa": "恵比寿",
+     "address": "東京都渋谷区恵比寿1-21-18 ライツ恵比寿 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@navito_halal/video/7330946199542844680",
+   "creator": {
+    "name": "NAVITO",
+    "url": "https://www.tiktok.com/@navito_halal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "menya-honolu",
+     "nameJa": "麺屋帆のる",
+     "nameZh": "麵屋帆のる（清真拉麵）",
+     "nameEn": "Honolu Ramen",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ハラールラーメン",
+       "nameZh": "清真拉麵",
+       "nameEn": "Halal ramen"
+      }
+     ],
+     "aliases": [
+      "麺屋 帆のる",
+      "Honolu Ebisu Halal Ramen",
+      "Halal Ramen Honolu",
+      "Honolu Ramen Ebisu"
+     ],
+     "branchSlug": "ebisu",
+     "branchJa": "恵比寿店",
+     "address": "東京都渋谷区恵比寿南1-23-1 アメリカ橋ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hommathefoodie/video/7486126218908126510",
+   "creator": {
+    "name": "HOMMA",
+    "url": "https://www.tiktok.com/@hommathefoodie"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:58:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "mitoya-ikebukuro",
+     "nameJa": "ミトヤ",
+     "nameZh": "Mitoya 定食屋",
+     "nameEn": "Mitoya",
+     "category": "other",
+     "dishes": [],
+     "aliases": [
+      "ランチハウス ミトヤ",
+      "ランチハウスミトヤ"
+     ],
+     "address": "東京都豊島区西池袋3-30-10 久保ビル 1F",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
