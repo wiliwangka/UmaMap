@@ -15924,6 +15924,383 @@
      }
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7399963170103758096",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:59:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ore-no-ikiru-michi",
+     "nameJa": "俺の生きる道",
+     "nameZh": "俺の生きる道",
+     "nameEn": "Ore no Ikiru Michi",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "二郎系拉麵",
+       "nameEn": "Jiro-style ramen"
+      }
+     ],
+     "branchSlug": "kannai-marinard",
+     "branchJa": "関内マリナード地下街店",
+     "address": "神奈川県横浜市中区港町5-24-2",
+     "price": {
+      "minJpy": 1000
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@sakuraisama_hungry/video/7316463867670908161",
+   "creator": {
+    "name": "都内お得グルメ@10秒リール",
+    "url": "https://www.tiktok.com/@sakuraisama_hungry"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:54:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ushiwaka-monzen-nakacho",
+     "nameJa": "炭火焼肉 牛和鹿",
+     "nameZh": "炭火燒肉 牛和鹿",
+     "nameEn": "Sumibi Yakiniku Ushiwaka",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "近江牛ランチ",
+       "nameZh": "近江牛午餐",
+       "nameEn": "Omi beef lunch"
+      }
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "東京都江東区門前仲町2-9-5 あずまビル2F",
+     "price": {
+      "minJpy": 1200
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@rino_ohtaku/video/7554330308879895816",
+   "creator": {
+    "name": "りの | 大田区サンポット ▶︎▶︎ 大田区の魅力を発信",
+    "url": "https://www.tiktok.com/@rino_ohtaku"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:59:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bistro-tetete",
+     "nameJa": "bistro tetete",
+     "nameZh": "bistro tetete",
+     "nameEn": "Bistro Tetete",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都大田区山王1-42-11 ザ・プレシャス大森山王1F",
+     "price": {
+      "minJpy": 3000
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "choi-oden",
+     "nameJa": "ちょいおでん",
+     "nameZh": "Choi Oden 關東煮",
+     "nameEn": "Choi Oden",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "おでん（大根）",
+       "nameZh": "關東煮（白蘿蔔）",
+       "nameEn": "Oden (daikon radish)"
+      }
+     ],
+     "branchSlug": "omori",
+     "branchJa": "大森店",
+     "address": "東京都大田区大森北1-12-1 大森北一ハイツ1F"
+    },
+    {
+     "restaurantSlug": "udonya-kohaku",
+     "nameJa": "うどん屋 こはく",
+     "nameZh": "烏龍麵屋 Kohaku",
+     "nameEn": "Udonya Kohaku",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "うどんと小丼",
+       "nameZh": "烏龍麵配小丼飯",
+       "nameEn": "Udon with a small rice bowl"
+      }
+     ],
+     "branchSlug": "omori",
+     "branchJa": "大森店",
+     "address": "東京都大田区大森北1-33-4 湯建大森北1F",
+     "price": {
+      "minJpy": 1100
+     }
+    },
+    {
+     "restaurantSlug": "shusai-tanaka-omori",
+     "nameJa": "酒彩 たなか",
+     "nameZh": "酒彩 Tanaka",
+     "nameEn": "Shusai Tanaka",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "ランチ御膳",
+       "nameZh": "午間套餐",
+       "nameEn": "Lunch set"
+      }
+     ],
+     "address": "東京都大田区大森北1-29-9 MSDビル1F",
+     "price": {
+      "minJpy": 1800
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@myplhachiouji802/video/7291882302311763202",
+   "creator": {
+    "name": "八王子地元情報サイト「まいぷれ八王子」",
+    "url": "https://www.tiktok.com/@myplhachiouji802"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:59:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hachioji-kaisuke",
+     "nameJa": "八王子 貝介",
+     "nameZh": "八王子 貝介",
+     "nameEn": "Hachioji Kaisuke",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "貝三種盛り",
+       "nameZh": "三種貝類拼盤",
+       "nameEn": "Three-shellfish platter"
+      },
+      {
+       "nameJa": "痛風鍋",
+       "nameZh": "痛風鍋（牡蠣、白子、鮟鱇魚肝）",
+       "nameEn": "Tsufu nabe (oyster, milt and monkfish liver hot pot)"
+      }
+     ],
+     "payment": [
+      "card",
+      "ic",
+      "qr"
+     ],
+     "address": "東京都八王子市三崎町6-15 清水ビル1F",
+     "reviewNote": "The reel is by a local shop-listing site (Mypl Hachioji), so it may be promotion, although it carries no ad label. The reel says the shop does not take cash.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@chiba.2021/video/7544279452872707346",
+   "creator": {
+    "name": "千葉グルメ",
+    "url": "https://www.tiktok.com/@chiba.2021"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:59:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "motsuyaki-tonton-funabashi",
+     "nameJa": "もつ焼 登運とん",
+     "nameZh": "內臟燒 登運とん",
+     "nameEn": "Motsuyaki Tonton",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "もつ焼き",
+       "nameZh": "烤內臟串",
+       "nameEn": "Motsuyaki (grilled offal skewers)"
+      }
+     ],
+     "address": "千葉県船橋市本町5-1-2",
+     "reviewNote": "A shop with a similar name, 登幸とん, stands nearby at 本町5-6-19.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "taishu-sakaba-takeuchi",
+     "nameJa": "大衆酒場 竹うち",
+     "nameZh": "大眾酒場 竹うち",
+     "nameEn": "Taishu Sakaba Takeuchi",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "もつ煮込み",
+       "nameZh": "燉內臟",
+       "nameEn": "Stewed offal"
+      },
+      {
+       "nameJa": "海鮮",
+       "nameZh": "海鮮",
+       "nameEn": "Seafood"
+      }
+     ],
+     "aliases": [
+      "竹うち"
+     ],
+     "branchSlug": "funabashi",
+     "branchJa": "船橋店",
+     "address": "千葉県船橋市本町4-39-5"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@komasi/video/7300212734455598338",
+   "creator": {
+    "name": "食べて埼玉",
+    "url": "https://www.tiktok.com/@komasi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:59:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "garakuta-gakko-omiya",
+     "nameJa": "らぅ麺 ガラ喰楽学校",
+     "nameZh": "拉麵 Garakuta Gakko",
+     "nameEn": "Ramen Garakuta Gakko",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "炙りチャーシューのラーメン",
+       "nameZh": "炙燒叉燒拉麵",
+       "nameEn": "Ramen with seared chashu"
+      }
+     ],
+     "aliases": [
+      "ガラ喰楽学校"
+     ],
+     "address": "埼玉県さいたま市大宮区桜木町1-4-3 いちまるきゅうビル1F",
+     "reviewNote": "No listing from 2026 confirms that it is open. The newest sign found is the shop's own blog from August 2024.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@indocurryko/video/7628545167007436052",
+   "creator": {
+    "name": "印度カリー子",
+    "url": "https://www.tiktok.com/@indocurryko"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "dari-ochanomizu",
+     "nameJa": "ダーリ",
+     "nameZh": "Dari",
+     "nameEn": "Dari",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "ほうれん草チキンカレーとナン",
+       "nameZh": "菠菜雞肉咖哩配饢",
+       "nameEn": "Spinach chicken curry with naan"
+      }
+     ],
+     "address": "東京都文京区湯島2-2-8 林ビル2F",
+     "price": {
+      "minJpy": 500
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitama_matome/video/7463830299110116616",
+   "creator": {
+    "name": "さいたまとめ | 埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitama_matome"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:52:06Z",
+   "candidates": [
+    {
+     "restaurantSlug": "naya-saryo-meguru",
+     "nameJa": "納屋茶寮 MEGURU",
+     "nameZh": "納屋茶寮 MEGURU",
+     "nameEn": "Naya Saryo Meguru",
+     "category": "cafe",
+     "dishes": [],
+     "address": "埼玉県所沢市下富157-1",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "bakery-england-street",
+     "nameJa": "BAKERY ENGLAND STREET",
+     "nameZh": "BAKERY ENGLAND STREET",
+     "nameEn": "Bakery England Street",
+     "category": "bakery",
+     "dishes": [],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "埼玉県所沢市山口5122",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "musashino-sankyo",
+     "nameJa": "武蔵野山居",
+     "nameZh": "武藏野山居",
+     "nameEn": "Musashino Sankyo",
+     "category": "other",
+     "dishes": [],
+     "address": "埼玉県所沢市若狭2-2639-3",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@itshelenmelon/video/7488070755985542430",
+   "creator": {
+    "name": "itshelenmelon",
+    "url": "https://www.tiktok.com/@itshelenmelon"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:59:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakitori-sei-arakicho",
+     "nameJa": "焼鳥 清",
+     "nameZh": "燒鳥 清",
+     "nameEn": "Yakitori Sei",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "焼鳥おまかせコース",
+       "nameZh": "燒鳥主廚發辦套餐",
+       "nameEn": "Yakitori omakase course"
+      }
+     ],
+     "aliases": [
+      "Yakitori Sei"
+     ],
+     "address": "東京都新宿区荒木町7-3",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
