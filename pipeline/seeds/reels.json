@@ -25115,6 +25115,535 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shibuya_gourmet_miship/video/7447834730239659271",
+   "creator": {
+    "name": "東京ディナー【公式】",
+    "url": "https://www.tiktok.com/@shibuya_gourmet_miship"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tengu-daihall",
+     "nameJa": "てんぐ大ホール",
+     "nameZh": "天狗大 Hall（大眾酒場）",
+     "nameEn": "Tengu Daihall",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "ローーング海老天タルタル串",
+       "nameZh": "超長炸蝦塔塔醬串",
+       "nameEn": "Extra-long shrimp tempura skewer with tartar sauce"
+      },
+      {
+       "nameJa": "がっちりチャーシュー焼き飯",
+       "nameZh": "厚切叉燒炒飯",
+       "nameEn": "Char siu fried rice"
+      },
+      {
+       "nameJa": "いくら焼き飯",
+       "nameZh": "鮭魚卵炒飯",
+       "nameEn": "Salmon roe fried rice"
+      },
+      {
+       "nameJa": "牡蠣",
+       "nameZh": "牡蠣",
+       "nameEn": "Oysters"
+      }
+     ],
+     "payment": [
+      "card",
+      "ic",
+      "qr"
+     ],
+     "aliases": [
+      "大衆食堂 てんぐ大ホール"
+     ],
+     "branchSlug": "shibuya-center-gai-2",
+     "branchJa": "渋谷センター街2号店",
+     "address": "東京都渋谷区宇田川町26-9 渋谷センター街・太田ビル B1F",
+     "price": {
+      "minJpy": 352,
+      "maxJpy": 1089
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yaokiya_78/video/7402915599094942983",
+   "creator": {
+    "name": "7 8",
+    "url": "https://www.tiktok.com/@yaokiya_78"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "two-piece-shibuya",
+     "nameJa": "ツーピース",
+     "nameZh": "Two Piece（居酒屋）",
+     "nameEn": "Two Piece",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "居酒屋ツーピース"
+     ],
+     "address": "東京都渋谷区円山町20-5 グランドネス渋谷 2F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shinjuku_land/video/7357276927532469511",
+   "creator": {
+    "name": "新宿グルメ",
+    "url": "https://www.tiktok.com/@shinjuku_land"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "grill-de-viento",
+     "nameJa": "Grill de Viento",
+     "nameZh": "Grill de Viento（漢堡排午餐）",
+     "nameEn": "Grill de Viento",
+     "category": "hamburg_steak",
+     "dishes": [
+      {
+       "nameJa": "Wハンバーグ",
+       "nameZh": "雙份漢堡排",
+       "nameEn": "Double hamburg steak"
+      },
+      {
+       "nameJa": "モコモコ",
+       "nameZh": "夏威夷漢堡排飯",
+       "nameEn": "Loco moco"
+      }
+     ],
+     "aliases": [
+      "グリルドビエント",
+      "グリル ド ビエント"
+     ],
+     "branchSlug": "nishi-shinjuku",
+     "branchJa": "西新宿店",
+     "address": "東京都新宿区西新宿7-15-13 西新宿MTビル 2F",
+     "price": {
+      "minJpy": 950,
+      "maxJpy": 990
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tamaran.gurume/video/7381821826286095632",
+   "creator": {
+    "name": "たまらんグルメ",
+    "url": "https://www.tiktok.com/@tamaran.gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sulpan-shinjuku",
+     "nameJa": "スルパン",
+     "nameZh": "Sulpan（韓國料理）",
+     "nameEn": "Sulpan",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ヤンニョムセウ&カンジャンセウ定食",
+       "nameZh": "辣醃蝦與醬油蝦定食",
+       "nameEn": "Yangnyeom and soy-marinated shrimp set meal"
+      },
+      {
+       "nameJa": "ヤンニョムケジャン&カンジャンケジャン定食",
+       "nameZh": "辣醃蟹與醬油蟹定食",
+       "nameEn": "Yangnyeom and soy-marinated crab set meal"
+      }
+     ],
+     "address": "東京都新宿区新宿3-20-1 嶋田ビル B1F",
+     "price": {
+      "minJpy": 1580
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7486038993591651591",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yamyam-ginza",
+     "nameJa": "ヤムヤム",
+     "nameZh": "Yam Yam（泰國料理）",
+     "nameEn": "Yam Yam",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "スペシャルランチ",
+       "nameZh": "特製午餐",
+       "nameEn": "Special lunch"
+      }
+     ],
+     "aliases": [
+      "タイ・イサーン料理ヤムヤム",
+      "タイ・イサーン料理ヤムヤム 銀座",
+      "タイイーサン料理 ヤムヤム"
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "銀座店",
+     "address": "東京都中央区銀座3-12-16 保立ビル 1F",
+     "price": {
+      "minJpy": 999
+     }
+    },
+    {
+     "restaurantSlug": "mizutaki-toyomitsu",
+     "nameJa": "水炊き とよみつ",
+     "nameZh": "水炊鍋 Toyomitsu",
+     "nameEn": "Mizutaki Toyomitsu",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "とり天",
+       "nameZh": "雞肉天婦羅",
+       "nameEn": "Chicken tempura"
+      }
+     ],
+     "aliases": [
+      "とよみつ",
+      "水炊きとよみつ"
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "銀座店",
+     "address": "東京都中央区銀座7-8-19 東京ビルディング 2F",
+     "price": {
+      "minJpy": 1000
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7466055227955744007",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "paris-wine-shokudo",
+     "nameJa": "パリのワイン食堂",
+     "nameZh": "巴黎葡萄酒食堂",
+     "nameEn": "Paris no Wine Shokudo",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "プリフィックスランチ",
+       "nameZh": "自選套餐午餐",
+       "nameEn": "Prix fixe lunch"
+      },
+      {
+       "nameJa": "アンガス牛のステーキ",
+       "nameZh": "安格斯牛排",
+       "nameEn": "Angus beef steak"
+      },
+      {
+       "nameJa": "高貴なプリン",
+       "nameZh": "高貴布丁",
+       "nameEn": "Custard pudding"
+      }
+     ],
+     "address": "東京都中央区銀座3-13-11 銀座芦澤ビル 1F",
+     "price": {
+      "minJpy": 1210,
+      "maxJpy": 2090
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@0141tokyo/video/7541702031266893074",
+   "creator": {
+    "name": "おいしい東京",
+    "url": "https://www.tiktok.com/@0141tokyo"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakitori-ippon-plus-tokyo",
+     "nameJa": "焼鳥IPPON⁺ Tokyo",
+     "nameZh": "串燒 IPPON⁺ Tokyo",
+     "nameEn": "Yakitori Ippon+ Tokyo",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "おばんざいランチ",
+       "nameZh": "京都家常菜午餐",
+       "nameEn": "Obanzai lunch"
+      },
+      {
+       "nameJa": "西京漬け焼魚",
+       "nameZh": "西京漬烤魚",
+       "nameEn": "Grilled miso-marinated fish"
+      },
+      {
+       "nameJa": "豚角煮",
+       "nameZh": "滷豬五花",
+       "nameEn": "Braised pork belly"
+      }
+     ],
+     "address": "東京都中央区京橋3-9-6 G・M-3ビル1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@_dora8ki_/video/7492718804955303175",
+   "creator": {
+    "name": "𝕐𝕦 𓍯 推し活カフェグルメ",
+    "url": "https://www.tiktok.com/@_dora8ki_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nanatea-tsutsumi",
+     "nameJa": "NANATEA & Tsutsumi",
+     "nameZh": "NANATEA & Tsutsumi",
+     "nameEn": "Nanatea & Tsutsumi",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ナナイロムース",
+       "nameZh": "七彩慕斯",
+       "nameEn": "Nanairo mousse"
+      },
+      {
+       "nameJa": "ナナイロマカロン",
+       "nameZh": "七彩馬卡龍",
+       "nameEn": "Nanairo macaron"
+      },
+      {
+       "nameJa": "レモネード",
+       "nameZh": "檸檬水",
+       "nameEn": "Lemonade"
+      }
+     ],
+     "payment": [
+      "cash",
+      "card",
+      "ic"
+     ],
+     "aliases": [
+      "ナナティーアンドツツミ",
+      "NANATEA and Tsutsumi",
+      "NANATEA"
+     ],
+     "address": "東京都港区北青山3-15-5",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@_dora8ki_/video/7490117620822199607",
+   "creator": {
+    "name": "𝕐𝕦 𓍯 推し活カフェグルメ",
+    "url": "https://www.tiktok.com/@_dora8ki_"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "lilly-cafe-harajuku",
+     "nameJa": "lilly cafe",
+     "nameZh": "lilly cafe",
+     "nameEn": "Lilly Cafe",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "アフタヌーンティーセット",
+       "nameZh": "下午茶套餐",
+       "nameEn": "Afternoon tea set"
+      }
+     ],
+     "payment": [
+      "cash",
+      "card",
+      "ic"
+     ],
+     "aliases": [
+      "リルリリーカフェ",
+      "lilLilly cafe"
+     ],
+     "address": "東京都渋谷区神宮前6-15-5 2F",
+     "reviewNote": "The afternoon tea in the reel was for a limited time.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@inaiiiip/video/7262339598146096402",
+   "creator": {
+    "name": "Inapp",
+    "url": "https://www.tiktok.com/@inaiiiip"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "lotus-omotesando",
+     "nameJa": "LOTUS",
+     "nameZh": "LOTUS（咖啡廳）",
+     "nameEn": "Lotus",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ケーキ",
+       "nameZh": "蛋糕",
+       "nameEn": "Cake"
+      }
+     ],
+     "aliases": [
+      "ロータス",
+      "カフェロータス",
+      "CAFE LOTUS"
+     ],
+     "address": "東京都渋谷区神宮前4-6-8",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ikebukurogourmet/video/7418872983810247943",
+   "creator": {
+    "name": "池袋グルメ【公式】/ 豊島区",
+    "url": "https://www.tiktok.com/@ikebukurogourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "toriton",
+     "nameJa": "回転寿し トリトン",
+     "nameZh": "迴轉壽司 Toriton",
+     "nameEn": "Toriton",
+     "category": "sushi",
+     "dishes": [],
+     "aliases": [
+      "トリトン",
+      "回転寿司トリトン"
+     ],
+     "branchSlug": "ikebukuro-tobu",
+     "branchJa": "池袋東武店",
+     "address": "東京都豊島区西池袋1-1-25 東武百貨店 11F"
+    },
+    {
+     "restaurantSlug": "tenka-sushi",
+     "nameJa": "天下寿司",
+     "nameZh": "天下壽司",
+     "nameEn": "Tenka Sushi",
+     "category": "sushi",
+     "dishes": [],
+     "branchSlug": "ikebukuro",
+     "branchJa": "池袋店",
+     "address": "東京都豊島区西池袋1-40-5 名取ビル 1F",
+     "reviewNote": "No closing notice found, but only one listing (Yahoo! Maps) turned up in the check on 2026-12-23."
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@ikebukurogourmet/video/7374391127241264401",
+   "creator": {
+    "name": "池袋グルメ【公式】/ 豊島区",
+    "url": "https://www.tiktok.com/@ikebukurogourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tendon-fuji",
+     "nameJa": "天丼ふじ",
+     "nameZh": "天丼 Fuji",
+     "nameEn": "Tendon Fuji",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "特製天丼",
+       "nameZh": "特製天丼",
+       "nameEn": "Special tendon"
+      }
+     ],
+     "aliases": [
+      "天丼 ふじ"
+     ],
+     "address": "東京都豊島区西池袋1-28-6",
+     "price": {
+      "minJpy": 1100
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@komasi/video/7283879401345862914",
+   "creator": {
+    "name": "食べて埼玉",
+    "url": "https://www.tiktok.com/@komasi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T17:19:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "katsuzen-kawagoe",
+     "nameJa": "麺処 かつ善",
+     "nameZh": "麵處 Katsuzen",
+     "nameEn": "Mendokoro Katsuzen",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "塩ラーメン",
+       "nameZh": "鹽味拉麵",
+       "nameEn": "Salt ramen"
+      },
+      {
+       "nameJa": "チャーシュー",
+       "nameZh": "叉燒",
+       "nameEn": "Char siu"
+      }
+     ],
+     "aliases": [
+      "かつ善",
+      "麺処かつ善"
+     ],
+     "address": "埼玉県川越市鯨井544-1",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }

@@ -4,9 +4,9 @@ For the next coding session. Read ARCHITECTURE.md first, then this file.
 
 ## State (2026-12-23)
 - **Reels only.** Recommendations come from TikTok videos and YouTube Shorts, read one at a time and written to `pipeline/seeds/reels.json`. No Instagram or Facebook reels were found, because searching there needs a login. The old blog and video seeds are in `data/inputs/retired/`.
-- **In the data:** 239 recommended places with 229 reels (218 TikTok, 11 YouTube Shorts), and the places around Ueno Station.
+- **In the data:** 240 recommended places with 231 reels (220 TikTok, 11 YouTube Shorts), and the places around Ueno Station.
 - **Area covered:** Tokyo and nearby: Yokohama, Kawasaki, Kamakura, Saitama and Chiba. OpenStreetMap data covers 35.24 to 35.96 north and 139.28 to 140.16 east. The website and the review page accept positions from 138.90 east, so the far west has no map data.
-- **Review queue:** 583 collected places wait for the owner. Earlier, the owner approved the last 34 places together in chat on 2026-12-23, without checking each one. Seven of their pins are accurate only to the block (海の幸 翔, ラーメン 雷, すし横, 駅弁屋 祭, 麺屋 周郷, できたて屋, おにやんま). That approval covers those 34 only: the owner decides every new place in the queue.
+- **Review queue:** 596 collected places wait for the owner. Earlier, the owner approved the last 34 places together in chat on 2026-12-23, without checking each one. Seven of their pins are accurate only to the block (海の幸 翔, ラーメン 雷, すし横, 駅弁屋 祭, 麺屋 周郷, できたて屋, おにやんま). That approval covers those 34 only: the owner decides every new place in the queue.
 - **Collection in progress:** see COLLECTION.md for the areas left.
 - **Interface:** Traditional Chinese, English and Japanese, switched in the header. Reels are links; nothing plays in the site.
 - **Branch names read from free text are paused** after four failed reviews and wait for the owner's decision. A branch with a facility word in front (架空亭 ルミネ 仮町店) is read only partly but trusted as certain, and a branch followed by other text (架空亭 仮町店 2F) is missed. Reel entries state their branch in `branchSlug`, so they are not affected. Do not bring blogs back before this is fixed. `umamap area` uses `NameMatcher.own_branch` from this work, so keep it whatever is decided.
