@@ -4247,6 +4247,27 @@
      ],
      "address": "千葉県柏市東1-2-45",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "double-six-kashiwa",
+     "nameJa": "66(ダブルシックス)",
+     "nameZh": "66 Double Six 漢堡",
+     "nameEn": "66 Double Six",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "佐世保スタイルのバーガー",
+       "nameZh": "佐世保風漢堡",
+       "nameEn": "Sasebo-style burger"
+      }
+     ],
+     "aliases": [
+      "66",
+      "66 Double Six",
+      "ダブルシックス"
+     ],
+     "address": "千葉県柏市中央町4-25",
+     "singleBranch": true
     }
    ]
   },
@@ -4574,6 +4595,123 @@
      "branchSlug": "ebisu",
      "branchJa": "恵比寿",
      "address": "東京都渋谷区恵比寿1-1-5 恵比寿オークビル 1F"
+    },
+    {
+     "restaurantSlug": "menchirashi",
+     "nameJa": "麺散",
+     "nameZh": "麵散",
+     "nameEn": "Menchirashi",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "カルボナーラうどん",
+       "nameZh": "培根蛋奶烏龍麵",
+       "nameEn": "Carbonara udon"
+      },
+      {
+       "nameJa": "明太子",
+       "nameZh": "明太子",
+       "nameEn": "Cod roe topping"
+      }
+     ],
+     "address": "東京都渋谷区神宮前6-13-7 グランドオム 1F",
+     "price": {
+      "minJpy": 950
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "sato-yosuke",
+     "nameJa": "佐藤養助",
+     "nameZh": "佐藤養助",
+     "nameEn": "Sato Yosuke",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "天ぷらせいろ 二味",
+       "nameZh": "天婦羅冷烏龍麵（雙味沾醬）",
+       "nameEn": "Cold Inaniwa udon with tempura and two dips"
+      }
+     ],
+     "aliases": [
+      "銀座佐藤養助",
+      "銀座 佐藤養助"
+     ],
+     "branchSlug": "ginza",
+     "branchJa": "銀座店",
+     "address": "東京都中央区銀座6-4-17 出井本館1F",
+     "price": {
+      "minJpy": 2400
+     }
+    },
+    {
+     "restaurantSlug": "sumita-akabane",
+     "nameJa": "すみた",
+     "nameZh": "Sumita 讚岐烏龍麵",
+     "nameEn": "Sumita",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "親子ぶっかけ",
+       "nameZh": "雞肉雞蛋天婦羅冷烏龍麵",
+       "nameEn": "Cold udon with chicken and egg tempura"
+      }
+     ],
+     "aliases": [
+      "手打うどん すみた",
+      "手打ちうどん すみた"
+     ],
+     "address": "東京都北区志茂2-52-8",
+     "price": {
+      "minJpy": 1200
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "shodai-ebisu",
+     "nameJa": "初代",
+     "nameZh": "酒彩蕎麥 初代",
+     "nameEn": "Shodai",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "初代の白いカレーうどん",
+       "nameZh": "初代白色咖哩烏龍麵",
+       "nameEn": "White curry udon"
+      }
+     ],
+     "aliases": [
+      "酒彩蕎麦 初代",
+      "酒彩蕎麦初代"
+     ],
+     "branchSlug": "ebisu",
+     "branchJa": "恵比寿店",
+     "address": "東京都渋谷区恵比寿南1-1-10 サウスコラム小林1F",
+     "price": {
+      "minJpy": 1210
+     }
+    },
+    {
+     "restaurantSlug": "udonya-shinbori",
+     "nameJa": "新堀",
+     "nameZh": "烏龍麵屋 新堀",
+     "nameEn": "Shinbori",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "釜玉めんたい+バター+パルメザン",
+       "nameZh": "明太子奶油起司釜玉烏龍麵",
+       "nameEn": "Udon with egg, cod roe, butter and parmesan"
+      }
+     ],
+     "aliases": [
+      "うどん屋 新堀"
+     ],
+     "address": "東京都渋谷区千駄ヶ谷5-23-9 モルフォ1F",
+     "price": {
+      "minJpy": 1300
+     },
+     "singleBranch": true
     }
    ]
   },
@@ -5231,6 +5369,66 @@
      },
      "address": "東京都千代田区神田鍛冶町3-5-4",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "motsuyaki-nonki-kanda",
+     "nameJa": "神田 もつ焼のんき",
+     "nameZh": "神田 內臟燒烤 Nonki",
+     "nameEn": "Motsuyaki Nonki Kanda",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "たん刺",
+       "nameZh": "生豬舌片",
+       "nameEn": "Tongue sashimi"
+      },
+      {
+       "nameJa": "しろたれ",
+       "nameZh": "醬烤豬大腸",
+       "nameEn": "Grilled intestine with sauce"
+      }
+     ],
+     "payment": [
+      "card"
+     ],
+     "aliases": [
+      "もつ焼のんき 神田"
+     ],
+     "address": "東京都千代田区神田鍛冶町3-7 八光ビル 1F",
+     "price": {
+      "minJpy": 240,
+      "maxJpy": 680
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "aji-no-fue",
+     "nameJa": "味の笛",
+     "nameZh": "味之笛",
+     "nameEn": "Aji no Fue",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "刺身2点盛",
+       "nameZh": "生魚片雙拼",
+       "nameEn": "Two-kind sashimi plate"
+      },
+      {
+       "nameJa": "越後の地酒 飲み比べ",
+       "nameZh": "越後地酒試飲組",
+       "nameEn": "Echigo sake tasting set"
+      }
+     ],
+     "payment": [
+      "ic"
+     ],
+     "branchSlug": "kanda",
+     "branchJa": "神田店",
+     "address": "東京都千代田区鍛冶町2-13",
+     "price": {
+      "minJpy": 450,
+      "maxJpy": 550
+     }
     }
    ]
   },
@@ -5317,6 +5515,36 @@
      "branchSlug": "asagaya",
      "branchJa": "阿佐ヶ谷店",
      "address": "東京都杉並区阿佐谷南2-16-9"
+    },
+    {
+     "restaurantSlug": "platinum-meat-shimbashi",
+     "nameJa": "プラチナミート",
+     "nameZh": "Platinum Meat 肉酒場",
+     "nameEn": "Platinum Meat",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "和牛レバ刺2倍盛",
+       "nameZh": "雙倍和牛生肝",
+       "nameEn": "Double wagyu liver sashimi"
+      }
+     ],
+     "payment": [
+      "card",
+      "ic",
+      "qr"
+     ],
+     "aliases": [
+      "肉バル グリル＆バーベキュー プラチナミート",
+      "グリル＆バーベキュー プラチナミート"
+     ],
+     "branchSlug": "shimbashi",
+     "branchJa": "新橋",
+     "address": "東京都港区新橋2-12-8 GEMS新橋 1F",
+     "price": {
+      "minJpy": 2700,
+      "maxJpy": 3600
+     }
     }
    ]
   },
@@ -5353,6 +5581,24 @@
      "dishes": [],
      "address": "東京都足立区千住2-65",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "akamaruya",
+     "nameJa": "アカマル屋",
+     "nameZh": "Akamaruya",
+     "nameEn": "Akamaruya",
+     "category": "izakaya",
+     "dishes": [],
+     "aliases": [
+      "大衆酒場 アカマル屋"
+     ],
+     "branchSlug": "kitasenju-shukubamachi",
+     "branchJa": "北千住宿場町通り店",
+     "address": "東京都足立区千住3-68-12",
+     "price": {
+      "minJpy": 2000,
+      "maxJpy": 3000
+     }
     }
    ]
   },
@@ -5802,6 +6048,23 @@
       "ジャガジャガ"
      ],
      "address": "東京都渋谷区道玄坂2-18-2",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "udono-kokoro",
+     "nameJa": "桜柏料理 うどの 心",
+     "nameZh": "櫻柏料理 Udono Kokoro",
+     "nameEn": "Udono Kokoro",
+     "category": "izakaya",
+     "dishes": [],
+     "payment": [
+      "card"
+     ],
+     "aliases": [
+      "うどの 心",
+      "うどの"
+     ],
+     "address": "東京都千代田区神田神保町2-18 第2鈴木ビル 1階",
      "singleBranch": true
     }
    ]
@@ -6572,6 +6835,19 @@
       "ホルモン焼肉 8"
      ],
      "address": "東京都港区西麻布1-4-25 1F"
+    },
+    {
+     "restaurantSlug": "rambo-azabujuban",
+     "nameJa": "ランボー",
+     "nameZh": "燒肉 Rambo",
+     "nameEn": "Rambo",
+     "category": "yakiniku",
+     "dishes": [],
+     "aliases": [
+      "新鮮ホルモン ランボー"
+     ],
+     "address": "東京都港区麻布十番2-4-2 2F",
+     "singleBranch": true
     }
    ]
   },
@@ -8765,6 +9041,46 @@
      ],
      "address": "東京都目黒区上目黒2-37-12 コンフォート中目黒 1F",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "the-innocent-carvery",
+     "nameJa": "The INNOCENT CARVERY",
+     "nameZh": "The INNOCENT CARVERY",
+     "nameEn": "The Innocent Carvery",
+     "category": "yakiniku",
+     "dishes": [],
+     "aliases": [
+      "イノセント カーベリー"
+     ],
+     "address": "東京都港区西麻布1-4-28",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "azabu-kumasan",
+     "nameJa": "麻布 kumasan",
+     "nameZh": "麻布 kumasan",
+     "nameEn": "Azabu Kumasan",
+     "category": "yakiniku",
+     "dishes": [],
+     "aliases": [
+      "麻布kumasan"
+     ],
+     "address": "東京都港区麻布十番2-18-8 B1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "nishiazabu-yakiniku-x",
+     "nameJa": "西麻布 焼肉 X",
+     "nameZh": "西麻布 燒肉 X",
+     "nameEn": "Nishiazabu Yakiniku X (Ten)",
+     "category": "yakiniku",
+     "dishes": [],
+     "aliases": [
+      "焼肉X",
+      "西麻布 焼肉X ～TEN～"
+     ],
+     "address": "東京都港区西麻布1-4-46 B1F",
+     "singleBranch": true
     }
    ]
   },
@@ -10324,6 +10640,26 @@
      ],
      "address": "東京都渋谷区渋谷1-24-2 渋谷朱ビル 3F",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "jidoriya-goku-hana",
+     "nameJa": "地鶏屋ごくう 華",
+     "nameZh": "地雞屋 Goku 華",
+     "nameEn": "Jidoriya Goku Hana",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "焼鳥",
+       "nameZh": "燒鳥",
+       "nameEn": "Yakitori"
+      }
+     ],
+     "branchSlug": "shimbashi",
+     "branchJa": "新橋店",
+     "aliases": [
+      "地鶏屋ごくう 華"
+     ],
+     "address": "東京都港区新橋2-13-3 杉田ビル 2F"
     }
    ]
   },
@@ -16757,6 +17093,227 @@
      "price": {
       "minJpy": 1500,
       "maxJpy": 3000
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kitchen_taro/video/7458984042713664786",
+   "creator": {
+    "name": "キッチンタロー",
+    "url": "https://www.tiktok.com/@kitchen_taro"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:19:28Z",
+   "candidates": [
+    {
+     "restaurantSlug": "motsuyaki-den",
+     "nameJa": "もつ焼 でん",
+     "nameZh": "內臟燒烤 Den",
+     "nameEn": "Motsuyaki Den",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "はつ刺",
+       "nameZh": "豬心刺身",
+       "nameEn": "Heart sashimi"
+      },
+      {
+       "nameJa": "たん",
+       "nameZh": "烤豬舌",
+       "nameEn": "Grilled tongue"
+      },
+      {
+       "nameJa": "てっぽう",
+       "nameZh": "烤豬直腸",
+       "nameEn": "Grilled rectum (teppo)"
+      }
+     ],
+     "aliases": [
+      "もつ焼き でん",
+      "もつ焼でん"
+     ],
+     "branchSlug": "suidobashi",
+     "branchJa": "水道橋店",
+     "address": "東京都千代田区神田三崎町2-12-7 静山ビル 1F",
+     "price": {
+      "minJpy": 180,
+      "maxJpy": 580
+     },
+     "payment": [
+      "cash_only"
+     ]
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7501268477613804818",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ore-no-sosaku-ramen-kiwamiya",
+     "nameJa": "俺の創作らぁめん 極や",
+     "nameZh": "俺の創作拉麵 極や",
+     "nameEn": "Ore no Sosaku Ramen Kiwamiya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "特製らぁめん",
+       "nameZh": "特製拉麵",
+       "nameEn": "Special ramen"
+      }
+     ],
+     "aliases": [
+      "俺の創作らぁめん 極みや"
+     ],
+     "address": "東京都千代田区神田神保町1-4-6 クロサワビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yopi5563/video/7476450797732285703",
+   "creator": {
+    "name": "YOPi【東京カフェ＆グルメ】",
+    "url": "https://www.tiktok.com/@yopi5563"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "koenji-flat",
+     "nameJa": "パンとビストロ 高円寺FLAT",
+     "nameZh": "麵包與小酒館 高圓寺 FLAT",
+     "nameEn": "Koenji Flat",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "とろとろオムレツプレート",
+       "nameZh": "滑嫩歐姆蛋拼盤",
+       "nameEn": "Soft omelette plate"
+      },
+      {
+       "nameJa": "おかわり自由のパン盛り合わせ",
+       "nameZh": "麵包拼盤（可續）",
+       "nameEn": "Refillable bread basket"
+      }
+     ],
+     "aliases": [
+      "高円寺FLAT"
+     ],
+     "address": "東京都杉並区高円寺南3-70-1",
+     "price": {
+      "minJpy": 495,
+      "maxJpy": 1848
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kei_kawasakigurume/video/7345464026060557576",
+   "creator": {
+    "name": "確認用",
+    "url": "https://www.tiktok.com/@kei_kawasakigurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T09:50:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tell-me-shukugawara",
+     "nameJa": "テル・ミー",
+     "nameZh": "喫茶 Tell Me",
+     "nameEn": "Tell Me",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "クリームソーダ",
+       "nameZh": "冰淇淋蘇打",
+       "nameEn": "Cream soda"
+      }
+     ],
+     "aliases": [
+      "テルミー"
+     ],
+     "address": "神奈川県川崎市多摩区宿河原2-29-13",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@shitamachi.gourmet/video/7330218539481173250",
+   "creator": {
+    "name": "東京下町グルメ",
+    "url": "https://www.tiktok.com/@shitamachi.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:27:35Z",
+   "candidates": [
+    {
+     "restaurantSlug": "seiya-ramen",
+     "nameJa": "せい家",
+     "nameZh": "家系拉麵 Seiya",
+     "nameEn": "Seiya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "家系ラーメン",
+       "nameZh": "家系拉麵",
+       "nameEn": "Iekei ramen"
+      }
+     ],
+     "aliases": [
+      "らーめん せい家"
+     ],
+     "branchSlug": "gotanno",
+     "branchJa": "五反野店",
+     "address": "東京都足立区弘道1-1-17",
+     "price": {
+      "minJpy": 650
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7323913246426008833",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:02:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yokohama-kujira",
+     "nameJa": "横濱くじら",
+     "nameZh": "橫濱鯨魚料理 Kujira",
+     "nameEn": "Yokohama Kujira",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "くじらユッケ",
+       "nameZh": "生拌鯨魚肉",
+       "nameEn": "Whale tartare"
+      }
+     ],
+     "aliases": [
+      "横浜くじら"
+     ],
+     "address": "神奈川県横浜市中区宮川町2-29",
+     "price": {
+      "minJpy": 1000
      },
      "singleBranch": true
     }
