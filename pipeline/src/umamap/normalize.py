@@ -24,11 +24,14 @@ def nfkc(text: str) -> str:
     return unicodedata.normalize("NFKC", text)
 
 
+def _japanese_spelling(text: str) -> str:
+    """NFKC, kanji variants and dash variants."""
+    return _DASHES.sub("-", nfkc(text).translate(_VARIANTS)).replace("丸之内", "丸の内")
+
+
 def to_japanese(text: str) -> str:
-    """NFKC, kanji variants, repeated-character mark and dash variants."""
-    text = _DASHES.sub("-", nfkc(text).translate(_VARIANTS))
-    text = text.replace("丸之内", "丸の内")
-    return re.sub(r"(.)々", r"\1\1", text)
+    """The same, with the repeated-character mark written out. For comparing names."""
+    return re.sub(r"(.)々", r"\1\1", _japanese_spelling(text))
 
 
 def fold_kana(text: str) -> str:
@@ -295,7 +298,9 @@ _ADDRESS = re.compile(
 
 def parse_address(raw: str) -> Address | None:
     """Split an address in Tokyo or a neighbouring prefecture. None for any other, and without a number."""
-    text = re.sub(r"\s+", " ", to_japanese(raw).translate(_ADDRESS_VARIANTS)).strip()
+    # Official addresses keep the mark: 代々木, 等々力. Chinese sources write the character twice.
+    text = _japanese_spelling(raw).translate(_ADDRESS_VARIANTS).replace("代代木", "代々木").replace("等等力", "等々力")
+    text = re.sub(r"\s+", " ", text).strip()
     text = re.sub(rf"({_PREFECTURES})\s*", r"\1", text)
     # Spaces between ward, town and number are layout, not content.
     text = re.sub(r"(?<=[都県郡区市町村])\s+(?=\S)", "", text)
