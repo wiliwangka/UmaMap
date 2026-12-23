@@ -16,8 +16,10 @@ Every area below has been searched with the queries in "Method", and the last tw
 
 Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). **TikTok: collecting by Claude is paused since 2026-12-23.** [TikTok's robots.txt](https://www.tiktok.com/robots.txt), first read that day, disallows the whole site for Claude's agents by name (`ClaudeBot`, `Claude-User`, `Claude-SearchBot`, `anthropic-ai`). The project brief says to respect robots rules. The TikTok reels already in the seeds were read before that, one page at a time in the built-in browser and 47 by a script. Do not open TikTok video, tag, topic or profile pages with Claude's tools, whatever the browser. The owner decides how to go on: the owner opens links, or YouTube Shorts are found through the official YouTube API.
 
+YouTube Shorts are the source for now. Search `<area> グルメ #shorts 【住所】東京都<ward> 【店名】` on youtube.com; many descriptions give the shop's name and address. Skip a Short with a paid label or `#PR`. A description can be copied from a longer video, so link only shops that the Short itself names or shows.
+
 ## Progress
-2026-12-23: 561 places on the map, 372 waiting for the owner.
+2026-12-23: 565 places on the map, 387 waiting for the owner.
 
 What works best:
 - Round-up reels name five or more places with addresses. Good accounts: `tokyooishii` and `kinnikuchiwawa` (Tokyo), `mitsuyocchi` (Noge, Yokohama), `komasi`, `saitamannsai` and `saitamagourmet1` (Saitama), `chiba.2021`, `chiba.drive` and `yuma__gourmet` (Chiba), `machida1gourmet` (Machida), `wolf.0313` and `joker_gourmet`.

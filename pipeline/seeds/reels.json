@@ -29206,6 +29206,583 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5n9q8Li_KcA",
+   "creator": {
+    "url": "https://www.youtube.com/@wackytv01"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-04",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramenya-shima",
+     "nameJa": "らぁ麺や 嶋",
+     "nameZh": "拉麵屋 嶋",
+     "nameEn": "Ramenya Shima",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "特上しおらぁ麺",
+       "nameZh": "特上鹽味拉麵",
+       "nameEn": "Special shio ramen"
+      }
+     ],
+     "address": "東京都渋谷区本町3-41-12",
+     "aliases": [
+      "らぁ麺や嶋",
+      "Ramen-ya Shima"
+     ],
+     "price": {
+      "minJpy": 2050
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/6VdFQjKW47E",
+   "creator": {
+    "url": "https://www.youtube.com/@%E3%81%9F%E3%81%8F%E3%82%B0%E3%83%AB%E3%83%A1%E6%B1%A0%E8%A2%8B%E6%96%B0%E5%AE%BF"
+   },
+   "language": "ja",
+   "publishedAt": "2025-09-18",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-shop-maruka",
+     "nameJa": "ラーメンショップ◯化",
+     "nameZh": "Ramen Shop ◯化（Maruka）",
+     "nameEn": "Ramen Shop Maruka",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ネギチャーシュー麺",
+       "nameZh": "蔥花叉燒麵",
+       "nameEn": "Green onion chashu ramen"
+      },
+      {
+       "nameJa": "ネギチャーシュー丼",
+       "nameZh": "蔥花叉燒飯",
+       "nameEn": "Green onion chashu rice bowl"
+      }
+     ],
+     "address": "東京都豊島区西池袋3-33-17",
+     "branchSlug": "ikebukuro",
+     "branchJa": "池袋店",
+     "payment": [
+      "cash_only"
+     ],
+     "aliases": [
+      "ラーメンショップ〇化",
+      "ラーメンショップ○化"
+     ],
+     "price": {
+      "minJpy": 450,
+      "maxJpy": 1200
+     }
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/3QMxbU7Yb3M",
+   "creator": {
+    "url": "https://www.youtube.com/@toma_toma_hawk"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-10",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ikebukuro-ramen-fukuro",
+     "nameJa": "池袋ラーメン梟",
+     "nameZh": "池袋拉麵 梟",
+     "nameEn": "Ikebukuro Ramen Fukuro",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "address": "東京都豊島区東池袋1-38-1 シャトー豊島 101",
+     "aliases": [
+      "池袋ラーメン 梟",
+      "わいず一門 池袋ラーメン梟"
+     ],
+     "price": {
+      "minJpy": 950
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Tamwxri28lg",
+   "creator": {
+    "url": "https://www.youtube.com/@nightingaledance"
+   },
+   "language": "ja",
+   "publishedAt": "2023-10-28",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "maruka-udon",
+     "nameJa": "丸香",
+     "nameZh": "丸香（讚岐烏龍麵）",
+     "nameEn": "Maruka",
+     "category": "udon",
+     "dishes": [],
+     "address": "東京都千代田区神田小川町3-16-1 ニュー駿河台ビル 1F",
+     "aliases": [
+      "うどん 丸香"
+     ],
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "bondy",
+     "nameJa": "ボンディ",
+     "nameZh": "Bondy 歐風咖哩",
+     "nameEn": "Bondy",
+     "category": "curry",
+     "dishes": [],
+     "address": "東京都千代田区神田神保町2-3 神田古書センター 2F",
+     "branchSlug": "jimbocho",
+     "branchJa": "神保町本店",
+     "aliases": [
+      "欧風カレー ボンディ",
+      "欧風カレー ボンディ 神保町本店",
+      "欧風カレーボンディ"
+     ]
+    },
+    {
+     "restaurantSlug": "manten-jimbocho",
+     "nameJa": "ライスカレー まんてん",
+     "nameZh": "咖哩飯 Manten",
+     "nameEn": "Rice Curry Manten",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "ライスカレー",
+       "nameZh": "咖哩飯",
+       "nameEn": "Rice curry"
+      }
+     ],
+     "address": "東京都千代田区神田神保町1-54",
+     "aliases": [
+      "まんてん"
+     ],
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "chantoya-coconut-curry",
+     "nameJa": "チャントーヤココナッツカリー",
+     "nameZh": "Chantoya 椰香咖哩",
+     "nameEn": "Chantoya Coconut Curry",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "ココナッツカリー",
+       "nameZh": "椰香咖哩",
+       "nameEn": "Coconut curry"
+      }
+     ],
+     "address": "東京都千代田区神田小川町3-28-7 昇龍館ビル 1F",
+     "aliases": [
+      "チャントーヤ・ココナッツカリー",
+      "チャントーヤ ココナッツカリー",
+      "チャントーヤ"
+     ],
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ebimaru-ramen",
+     "nameJa": "海老丸らーめん",
+     "nameZh": "海老丸拉麵",
+     "nameEn": "Ebimaru Ramen",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都千代田区西神田2-1-13 エイト 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "menya-33",
+     "nameJa": "麺屋33",
+     "nameZh": "麵屋33",
+     "nameEn": "Menya 33",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "address": "東京都千代田区神田神保町1-44 1F",
+     "aliases": [
+      "麺屋３３"
+     ],
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "gonokami-suisan",
+     "nameJa": "五ノ神水産",
+     "nameZh": "五之神水產",
+     "nameEn": "Gonokami Suisan",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都千代田区神田多町2-9-6",
+     "aliases": [
+      "鮮魚らーめん 五ノ神水産"
+     ],
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "tsujita-miso-no-sho",
+     "nameJa": "つじ田 味噌の章",
+     "nameZh": "辻田 味噌之章",
+     "nameEn": "Tsujita Miso no Sho",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都千代田区神田小川町1-1-23 イルヴィアーレ神田小川町 1F",
+     "branchSlug": "ogawamachi",
+     "branchJa": "小川町店",
+     "aliases": [
+      "つじ田 味噌の章 小川町店"
+     ]
+    },
+    {
+     "restaurantSlug": "misachiya",
+     "nameJa": "食堂 みさち屋",
+     "nameZh": "食堂 Misachiya",
+     "nameEn": "Shokudo Misachiya",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都千代田区神田神保町1-1-17 東京堂神保町第3ビル B1F",
+     "aliases": [
+      "みさち屋",
+      "食堂みさち屋"
+     ],
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "uotama-jimbocho",
+     "nameJa": "魚玉",
+     "nameZh": "魚玉",
+     "nameEn": "Uotama",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都千代田区神田神保町1-32",
+     "aliases": [
+      "お食事処 魚玉"
+     ],
+     "reviewNote": "No closure report was found, and no report from 2026 that it is open either.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/NYp8N6-n7BU",
+   "creator": {
+    "url": "https://www.youtube.com/@ChrisEatsEverywhere"
+   },
+   "language": "en",
+   "publishedAt": "2025-07-05",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yamate-ramen",
+     "nameJa": "山手ラーメン",
+     "nameZh": "山手拉麵",
+     "nameEn": "Yamate Ramen",
+     "category": "ramen",
+     "dishes": [],
+     "address": "東京都渋谷区富ヶ谷2-21-13",
+     "aliases": [
+      "ラーメン山手",
+      "山手らーめん",
+      "Ramen Yamate"
+     ],
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "renge-no-gotoku",
+     "nameJa": "蓮華の五徳",
+     "nameZh": "蓮華之五德",
+     "nameEn": "Renge no Gotoku",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "担々麺",
+       "nameZh": "擔擔麵",
+       "nameEn": "Tantanmen"
+      }
+     ],
+     "address": "東京都渋谷区桜丘町16-7",
+     "aliases": [
+      "Renge no Gotoku",
+      "RENGE NO GOTOKU"
+     ],
+     "reviewNote": "No closure report was found, and no report from 2026 that it is open either.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "dogenzaka-mammoth",
+     "nameJa": "道玄坂マンモス",
+     "nameZh": "道玄坂 Mammoth",
+     "nameEn": "Dogenzaka Mammoth",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "address": "東京都渋谷区道玄坂2-10-1",
+     "aliases": [
+      "道玄坂 マンモス"
+     ],
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ramen-hayashi-shibuya",
+     "nameJa": "らーめん はやし",
+     "nameZh": "拉麵 Hayashi",
+     "nameEn": "Ramen Hayashi",
+     "category": "ramen",
+     "dishes": [],
+     "aliases": [
+      "はやし",
+      "らーめんはやし"
+     ],
+     "address": "東京都渋谷区道玄坂1-14-9 ソシアル道玄坂 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/lWYf9wiQdo4",
+   "creator": {
+    "url": "https://www.youtube.com/@mahina_punahele"
+   },
+   "language": "ja",
+   "publishedAt": "2025-02-22",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kikuya-nakamise",
+     "nameJa": "喜久屋",
+     "nameZh": "喜久屋",
+     "nameEn": "Kikuya",
+     "category": "dessert",
+     "dishes": [],
+     "address": "東京都台東区浅草1-20-1",
+     "reviewNote": "No closure report was found, and no report from 2026 that it is open either.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "terakoya-honpo",
+     "nameJa": "寺子屋本舗",
+     "nameZh": "寺子屋本舖",
+     "nameEn": "Terakoya Honpo",
+     "category": "street_food",
+     "dishes": [],
+     "address": "東京都台東区浅草1-20-1",
+     "aliases": [
+      "おかき処 寺子屋本舗",
+      "おかき処寺子屋本舗"
+     ],
+     "reviewNote": "A chain; the reel gives the address but no branch name. No report from 2026 that this branch is open was found."
+    },
+    {
+     "restaurantSlug": "honke-bairindo",
+     "nameJa": "本家 梅林堂",
+     "nameZh": "本家 梅林堂",
+     "nameEn": "Honke Bairindo",
+     "category": "dessert",
+     "dishes": [],
+     "address": "東京都台東区浅草1-18-1",
+     "aliases": [
+      "本家梅林堂"
+     ],
+     "reviewNote": "No closure report was found, and no report from 2026 that it is open either.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "asakusa-kibidango-azuma",
+     "nameJa": "浅草きびだんご あづま",
+     "nameZh": "淺草糯黍糰子 Azuma",
+     "nameEn": "Asakusa Kibidango Azuma",
+     "category": "street_food",
+     "dishes": [],
+     "aliases": [
+      "きびだんご あづま"
+     ],
+     "address": "東京都台東区浅草1-18-1",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kameju",
+     "nameJa": "御菓子司 亀十",
+     "nameZh": "御菓子司 龜十",
+     "nameEn": "Kameju",
+     "category": "dessert",
+     "dishes": [],
+     "address": "東京都台東区雷門2-18-11",
+     "aliases": [
+      "亀十"
+     ],
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/7tnPFrP4EiY",
+   "creator": {
+    "url": "https://www.youtube.com/@meiten_gourmet"
+   },
+   "language": "ja",
+   "publishedAt": "2025-06-09",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kumachan-ramen",
+     "nameJa": "クマちゃんラーメン",
+     "nameZh": "Kumachan 拉麵",
+     "nameEn": "Kumachan Ramen",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "中華そば",
+       "nameZh": "中華麵",
+       "nameEn": "Chuka soba"
+      }
+     ],
+     "aliases": [
+      "新宿小滝橋 クマちゃんラーメン"
+     ],
+     "address": "東京都新宿区西新宿7-5-6 新宿ダイカンプラザ756 1F",
+     "singleBranch": true,
+     "payment": [
+      "cash_only"
+     ]
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/FsagnQ5sMkY",
+   "creator": {
+    "url": "https://www.youtube.com/@yuuuuto38"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-14",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kotobuki-seian",
+     "nameJa": "寿清庵",
+     "nameZh": "壽清庵",
+     "nameEn": "Kotobuki Seian",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "宇治クレープ",
+       "nameZh": "宇治抹茶可麗餅",
+       "nameEn": "Uji matcha crepe"
+      }
+     ],
+     "address": "東京都台東区浅草2-7-21",
+     "singleBranch": true,
+     "price": {
+      "minJpy": 950
+     }
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/SaUYUxBC0LI",
+   "creator": {
+    "url": "https://www.youtube.com/@Foodtripjapan"
+   },
+   "language": "ja",
+   "publishedAt": "2023-07-10",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "benizuru-asakusa",
+     "nameJa": "紅鶴",
+     "nameZh": "紅鶴",
+     "nameEn": "Benitsuru",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "蜂蜜とバターのパンケーキ",
+       "nameZh": "蜂蜜奶油鬆餅",
+       "nameEn": "Honey and butter pancakes"
+      },
+      {
+       "nameJa": "ベーコンと目玉焼きのパンケーキ",
+       "nameZh": "培根煎蛋鬆餅",
+       "nameEn": "Bacon and fried egg pancakes"
+      }
+     ],
+     "address": "東京都台東区西浅草2-1-11",
+     "singleBranch": true,
+     "price": {
+      "minJpy": 1600,
+      "maxJpy": 2200
+     }
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/FcsZcmrZj8s",
+   "creator": {
+    "url": "https://www.youtube.com/@kanagawagourmet"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-10",
+   "checkedAt": "2026-12-23T19:50:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ryumai-yokohama",
+     "nameJa": "龍味",
+     "nameZh": "龍味",
+     "nameEn": "Ryumai",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      },
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      }
+     ],
+     "address": "神奈川県横浜市西区北幸1-1-8 エキニア横浜B1F",
+     "singleBranch": true,
+     "price": {
+      "minJpy": 350,
+      "maxJpy": 850
+     }
+    }
+   ]
   }
  ]
 }
