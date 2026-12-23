@@ -40,7 +40,7 @@ $0 once and $0 a month. [Requests to static files are free and unlimited](https:
 
 | [Free plan limit](https://developers.cloudflare.com/pages/platform/limits/) | UmaMap on 2026-12-23 |
 |---|---|
-| 20,000 files | 18 |
+| 20,000 files | 19 |
 | 25 MiB per file | largest is 1 MB |
 | 500 builds a month | none, because we build on this Mac |
 
@@ -70,7 +70,7 @@ DIST="$OLD/umamap/web/dist"
 Replace `COMMIT` with the commit's id. Then run the `find` check, `cd "$(mktemp -d)"` and the deploy command from section 1.
 
 ### Take the site offline
-The site installs a service worker, which keeps a copy of the site in each visitor's browser so it also opens without a connection. After an update or a rollback, visitors get the right version on their next visit. **If you only delete the project, people who have visited before keep seeing their old copy**, and we can no longer change that. So first replace the site with a page that removes the copy:
+The site installs a service worker, which keeps a copy of the site in each visitor's browser so it also opens without a connection. After an update or a rollback, visitors get the right version on their next visit. **If you only delete the project, people who have visited before keep seeing their old copy**, and we can no longer change that. So first replace the site with a page that removes the copy. Run this in the project's root folder:
 ```bash
 OFF="$(mktemp -d)"
 cat > "$OFF/index.html" <<'END'
@@ -79,6 +79,7 @@ cat > "$OFF/index.html" <<'END'
 <title>UmaMap</title>
 <p>UmaMap is offline.</p>
 END
+cp web/public/404.html "$OFF/404.html"
 cat > "$OFF/sw.js" <<'END'
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
@@ -120,7 +121,7 @@ curl -sS -o /dev/null -D - "$SITE/" | grep -iE '^(content-security-policy|x-cont
 
 The last command must print all four headers, with the values in `web/public/_headers`.
 
-For a few seconds after an upload, a new file can still be missing on some of Cloudflare's servers. Without `web/public/404.html`, Pages would answer with the home page and status 200, and the browser or the site's offline copy could keep that as the map file. For the same reason `_headers` sets no long storage time for `/assets/`. The deployments up to `4b71c70d` do not have this fix. Going back to one of them can bring the fault back.
+For a few seconds after an upload, a new file can still be missing on some of Cloudflare's servers. Without `web/public/404.html`, Pages would answer with the home page and status 200, and the browser or the site's offline copy could keep that as the map file. For the same reason `_headers` sets no long storage time for `/assets/`. The deployments up to `4b71c70d` do not have this fix. Going back to one of them can bring the fault back. The protection starts only with the upload **after** the one that adds `404.html`, because servers that have not switched yet still answer in the old way. So if the live version has no `404.html`, first upload that same version with `404.html` and `_headers` added, wait until `/assets/no-such-file.js` answers 404 every time, and then upload the new one.
 
 Check that the live data is the data you built. Both lines must show the same code:
 ```bash
@@ -144,3 +145,4 @@ Not in use. On 2026-12-23 the dashboard said the project was disconnected from t
 - 2026-12-23: first deployment, by direct upload from commit `c08a04f`, approved by the owner. 29 places and 35 reels. The checks in section 5 passed, and the site was tried in Chrome's and Safari's engines at phone size.
 - 2026-12-23: second deployment (`dc6c2794`) from commit `1806af1`, approved by the owner. 63 places and 68 reels.
 - 2026-12-23: third deployment (`4b71c70d`) from commit `9738a3b`, approved by the owner. 550 places and 448 reels. A browser that opened the site about ten seconds after the upload got the home page instead of the map file and kept it: "The map did not load". New visitors were fine a few minutes later. Wait a few minutes before opening the site after an upload.
+- 2026-12-23: fourth and fifth deployment, approved by the owner. `846bbf45` is the third version (commit `9738a3b`) with only `404.html` and the new `_headers` added, so that the next upload was protected. `a6527c2f` from commit `5b77ed9` followed a few minutes later: 812 places and 628 reels. Every live file matched the build, and the site was opened in Chrome's and Safari's engines in all three languages: map drawn, list filled, no fault.
