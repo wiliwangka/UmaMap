@@ -13047,6 +13047,704 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hommathefoodie/video/7512479219755060510",
+   "creator": {
+    "name": "HOMMA",
+    "url": "https://www.tiktok.com/@hommathefoodie"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:16:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "negiya-heikichi",
+     "nameJa": "葱や平吉",
+     "nameZh": "蔥屋平吉",
+     "nameEn": "Negiya Heikichi",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "葱料理",
+       "nameZh": "青蔥料理",
+       "nameEn": "Green onion dishes"
+      }
+     ],
+     "branchSlug": "shibuya-udagawacho",
+     "branchJa": "渋谷宇田川町店",
+     "address": "東京都渋谷区宇田川町36-18"
+    },
+    {
+     "restaurantSlug": "ikura-omurice",
+     "nameJa": "はんばーぐ&おむらいすのお店 いくら",
+     "nameZh": "漢堡排與蛋包飯 Ikura",
+     "nameEn": "Hamburg & Omurice Ikura",
+     "category": "hamburg_steak",
+     "dishes": [
+      {
+       "nameJa": "ハンバーグオムライス",
+       "nameZh": "漢堡排蛋包飯",
+       "nameEn": "Hamburg steak omurice"
+      }
+     ],
+     "branchSlug": "shibuya",
+     "branchJa": "渋谷店",
+     "address": "東京都渋谷区円山町5-3 MIEUX渋谷 1F"
+    },
+    {
+     "restaurantSlug": "udon-yamacho",
+     "nameJa": "うどん山長",
+     "nameZh": "烏龍麵 山長",
+     "nameEn": "Udon Yamacho",
+     "category": "udon",
+     "dishes": [
+      {
+       "nameJa": "うどん",
+       "nameZh": "烏龍麵",
+       "nameEn": "Udon"
+      }
+     ],
+     "aliases": [
+      "うどん 山長",
+      "山長"
+     ],
+     "branchSlug": "ebisu",
+     "branchJa": "恵比寿",
+     "address": "東京都渋谷区恵比寿1-1-5 恵比寿オークビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@travel.japan_together/video/7416649838642728200",
+   "creator": {
+    "name": "Travel Japan Together",
+    "url": "https://www.tiktok.com/@travel.japan_together"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:16:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shinjuku-tamagoken",
+     "nameJa": "新宿たまごけん",
+     "nameZh": "新宿 Tamagoken 蛋包飯",
+     "nameEn": "Shinjuku Tamagoken",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "オムライス",
+       "nameZh": "蛋包飯",
+       "nameEn": "Omurice"
+      }
+     ],
+     "aliases": [
+      "神田たまごけん",
+      "神田たまごけん 西新宿店"
+     ],
+     "address": "東京都新宿区西新宿1-19-2 第一セイコービル B1F",
+     "reviewNote": "The reel calls it Kanda Tamago Ken in Shinjuku. The chain's own website says the former Nishi-Shinjuku shop is now called Shinjuku Tamagoken.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "imagawa-shokudo",
+     "nameJa": "いまがわ食堂",
+     "nameZh": "今川食堂",
+     "nameEn": "Imagawa Shokudo",
+     "category": "kaisendon",
+     "dishes": [
+      {
+       "nameJa": "ごまさば丼",
+       "nameZh": "芝麻鯖魚丼",
+       "nameEn": "Sesame mackerel rice bowl"
+      }
+     ],
+     "branchSlug": "nishishinjuku",
+     "branchJa": "西新宿店",
+     "address": "東京都新宿区西新宿7-9-15 ダイカンプラザビジネス清田ビル2F"
+    },
+    {
+     "restaurantSlug": "teuchisoba-watanabe",
+     "nameJa": "手打蕎麦 渡邊",
+     "nameZh": "手打蕎麥麵 渡邊",
+     "nameEn": "Watanabe Soba",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "そば",
+       "nameZh": "蕎麥麵",
+       "nameEn": "Soba"
+      }
+     ],
+     "address": "東京都新宿区西新宿1-12-10 八洋ビル1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@japanbyfood/video/7634574995905088786",
+   "creator": {
+    "name": "Japan byFood",
+    "url": "https://www.tiktok.com/@japanbyfood"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:16:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gyoza-no-fukuho",
+     "nameJa": "餃子の福包",
+     "nameZh": "餃子之福包",
+     "nameEn": "Gyoza no Fukuho",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      }
+     ],
+     "branchSlug": "shinjuku",
+     "branchJa": "新宿店",
+     "address": "東京都新宿区新宿2-8-6 KDX新宿286ビル1F"
+    },
+    {
+     "restaurantSlug": "ramen-matsui",
+     "nameJa": "RAMEN MATSUI",
+     "nameZh": "RAMEN MATSUI",
+     "nameEn": "RAMEN MATSUI",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "address": "東京都新宿区四谷4-25-10 ダイアパレス御苑前 B-2",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "taiyaki-wakaba",
+     "nameJa": "たいやき わかば",
+     "nameZh": "鯛魚燒 Wakaba",
+     "nameEn": "Taiyaki Wakaba",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "たい焼き",
+       "nameZh": "鯛魚燒",
+       "nameEn": "Taiyaki"
+      }
+     ],
+     "aliases": [
+      "わかば たい焼き"
+     ],
+     "address": "東京都新宿区若葉1-10 小沢ビル1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ramen-afro-beats",
+     "nameJa": "RAMEN AFRO BEATS",
+     "nameZh": "Ramen Afro Beats",
+     "nameEn": "Ramen Afro Beats",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "address": "東京都新宿区新宿1-16-10",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@nickandhelmi/video/7223342714694274306",
+   "creator": {
+    "name": "Nick & Helmi | Travel & Food",
+    "url": "https://www.tiktok.com/@nickandhelmi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:16:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tempura-abe",
+     "nameJa": "天ぷら 阿部",
+     "nameZh": "天婦羅 阿部",
+     "nameEn": "Tempura Abe",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "天ぷらコース",
+       "nameZh": "天婦羅套餐",
+       "nameEn": "Tempura course"
+      }
+     ],
+     "aliases": [
+      "てんぷら 阿部"
+     ],
+     "branchSlug": "ginza-honten",
+     "branchJa": "本店",
+     "address": "東京都中央区銀座4-3-7 スバルビルB1F",
+     "price": {
+      "minJpy": 5500
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@nickandhelmi/video/7274181195859086594",
+   "creator": {
+    "name": "Nick & Helmi | Travel & Food",
+    "url": "https://www.tiktok.com/@nickandhelmi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:16:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ginza-katsukami",
+     "nameJa": "銀座かつかみ",
+     "nameZh": "銀座 Katsukami",
+     "nameEn": "Ginza Katsukami",
+     "category": "tonkatsu",
+     "dishes": [
+      {
+       "nameJa": "とんかつコース",
+       "nameZh": "炸豬排套餐",
+       "nameEn": "Tonkatsu course"
+      }
+     ],
+     "address": "東京都中央区銀座5-6-10 銀座ミヤコビル5F",
+     "price": {
+      "minJpy": 3800,
+      "maxJpy": 9900
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@withbrandon/video/7441716979561499947",
+   "creator": {
+    "name": "brandon",
+    "url": "https://www.tiktok.com/@withbrandon"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:16:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "raw-sugar-roast",
+     "nameJa": "Raw Sugar Roast",
+     "nameZh": "Raw Sugar Roast",
+     "nameEn": "Raw Sugar Roast",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "コーヒー",
+       "nameZh": "咖啡",
+       "nameEn": "Coffee"
+      }
+     ],
+     "address": "東京都世田谷区宮坂3-9-4 アルカディア経堂1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7283802798196559106",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:16:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "taimu-sakuragicho",
+     "nameJa": "海鮮肉炉端 大夢",
+     "nameZh": "海鮮肉爐端燒 大夢",
+     "nameEn": "Taimu",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "ブリしゃぶ",
+       "nameZh": "鰤魚涮涮鍋",
+       "nameEn": "Yellowtail shabu-shabu"
+      },
+      {
+       "nameJa": "北海わっぱ飯",
+       "nameZh": "北海道木盒飯",
+       "nameEn": "Hokkaido wappa rice"
+      }
+     ],
+     "address": "神奈川県横浜市中区桜木町1-1-7 コレットマーレ7F",
+     "payment": [
+      "card",
+      "ic",
+      "qr"
+     ],
+     "price": {
+      "minJpy": 5000
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@timeouttokyo/video/7303848581520297217",
+   "creator": {
+    "name": "Time Out Tokyo",
+    "url": "https://www.tiktok.com/@timeouttokyo"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kalpasi-gelateria",
+     "nameJa": "Curry Spice Gelateria KALPASI",
+     "nameZh": "Curry Spice Gelateria KALPASI",
+     "nameEn": "Curry Spice Gelateria KALPASI",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "カレー",
+       "nameZh": "咖哩",
+       "nameEn": "Curry"
+      },
+      {
+       "nameJa": "スパイスジェラート",
+       "nameZh": "香料義式冰淇淋",
+       "nameEn": "Spice gelato"
+      }
+     ],
+     "address": "東京都世田谷区北沢2-12-2 サウスウェーブ下北沢1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "bagel-cafe-88",
+     "nameJa": "BAGEL CAFE 88",
+     "nameZh": "BAGEL CAFE 88",
+     "nameEn": "Bagel Cafe 88",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "ベーグル",
+       "nameZh": "貝果",
+       "nameEn": "Bagels"
+      }
+     ],
+     "address": "東京都世田谷区北沢2-27-12 林ビル1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "trois-chambres",
+     "nameJa": "トロワ・シャンブル",
+     "nameZh": "Trois Chambres 咖啡館",
+     "nameEn": "Cafe Trois Chambres",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "コーヒー",
+       "nameZh": "咖啡",
+       "nameEn": "Coffee"
+      }
+     ],
+     "aliases": [
+      "カフェ トロワ・シャンブル"
+     ],
+     "address": "東京都世田谷区代沢5-36-14 湯浅ビル2F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@blake.in.tokyo/video/7276696604495645994",
+   "creator": {
+    "name": "blake in tokyo 🇯🇵",
+    "url": "https://www.tiktok.com/@blake.in.tokyo"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ponipirika",
+     "nameJa": "スープカレー ポニピリカ",
+     "nameZh": "湯咖哩 Ponipirika",
+     "nameEn": "Ponipirika",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "スープカレー",
+       "nameZh": "湯咖哩",
+       "nameEn": "Soup curry"
+      }
+     ],
+     "aliases": [
+      "ポニピリカ",
+      "Ponipirika"
+     ],
+     "address": "東京都世田谷区北沢2-8-8 赤煉瓦ビル 2F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@anotherwelshfoodblog/video/7371516948183649552",
+   "creator": {
+    "name": "AWFB | Another Welsh Food Blog",
+    "url": "https://www.tiktok.com/@anotherwelshfoodblog"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "rojiura-curry-samurai",
+     "nameJa": "Rojiura Curry SAMURAI.",
+     "nameZh": "Rojiura Curry SAMURAI.",
+     "nameEn": "Rojiura Curry SAMURAI.",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "20品目の野菜カレー",
+       "nameZh": "20種蔬菜湯咖哩",
+       "nameEn": "20 vegetable curry"
+      }
+     ],
+     "branchSlug": "shimokitazawa",
+     "branchJa": "下北沢店",
+     "address": "東京都世田谷区北沢3-31-14"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bubby.eats/video/7269592117264092462",
+   "creator": {
+    "name": "Bubby Eats",
+    "url": "https://www.tiktok.com/@bubby.eats"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "flippers",
+     "nameJa": "FLIPPER'S",
+     "nameZh": "FLIPPER'S",
+     "nameEn": "FLIPPER'S",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "パンケーキ",
+       "nameZh": "舒芙蕾鬆餅",
+       "nameEn": "Souffle pancakes"
+      }
+     ],
+     "branchSlug": "shimokitazawa",
+     "branchJa": "下北沢店",
+     "address": "東京都世田谷区北沢2-26-20 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@arnoldloh/video/7477160228937616648",
+   "creator": {
+    "name": "Arnold Loh",
+    "url": "https://www.tiktok.com/@arnoldloh"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kitchen-nankai",
+     "nameJa": "キッチン南海",
+     "nameZh": "Kitchen 南海",
+     "nameEn": "Kitchen Nankai",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "カツカレー",
+       "nameZh": "炸豬排咖哩",
+       "nameEn": "Katsu curry"
+      }
+     ],
+     "branchSlug": "jimbocho",
+     "branchJa": "神保町店",
+     "address": "東京都千代田区神田神保町1-39-8"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@navito_halal/video/7375684607234100498",
+   "creator": {
+    "name": "NAVITO",
+    "url": "https://www.tiktok.com/@navito_halal"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "torkari",
+     "nameJa": "トルカリ",
+     "nameZh": "Torkari（孟加拉料理）",
+     "nameEn": "Torkari",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "バングラデシュ料理",
+       "nameZh": "孟加拉料理",
+       "nameEn": "Bangladeshi food"
+      }
+     ],
+     "branchSlug": "jimbocho",
+     "branchJa": "神保町店",
+     "address": "東京都千代田区神田神保町2-34 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@seefoodstagram/video/7254600612686449925",
+   "creator": {
+    "name": "Seefoodstagram",
+    "url": "https://www.tiktok.com/@seefoodstagram"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "mutekiya",
+     "nameJa": "無敵家",
+     "nameZh": "無敵家",
+     "nameEn": "Mutekiya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "address": "東京都豊島区南池袋1-17-1 崎本ビル1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hommathefoodie/video/7416015629901139231",
+   "creator": {
+    "name": "HOMMA",
+    "url": "https://www.tiktok.com/@hommathefoodie"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tokyo-underground-ramen-ganja",
+     "nameJa": "TOKYO UNDERGROUND RAMEN 頑者",
+     "nameZh": "TOKYO UNDERGROUND RAMEN 頑者",
+     "nameEn": "Tokyo Underground Ramen Ganja",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "aliases": [
+      "頑者"
+     ],
+     "address": "東京都豊島区西池袋1-1-30 東武ホープセンター B1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@celinxoxong/video/7337999262128606471",
+   "creator": {
+    "name": "celinxoxong",
+    "url": "https://www.tiktok.com/@celinxoxong"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hikiniku-to-come",
+     "nameJa": "挽肉と米",
+     "nameZh": "挽肉與米",
+     "nameEn": "Hikiniku to Come",
+     "category": "hamburg_steak",
+     "dishes": [
+      {
+       "nameJa": "ハンバーグ",
+       "nameZh": "漢堡排",
+       "nameEn": "Hamburg steak"
+      }
+     ],
+     "branchSlug": "kichijoji",
+     "branchJa": "吉祥寺",
+     "address": "東京都武蔵野市吉祥寺本町2-8-3 1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@nickandhelmi/video/7331676745151548674",
+   "creator": {
+    "name": "Nick & Helmi | Travel & Food",
+    "url": "https://www.tiktok.com/@nickandhelmi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:17:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hikiniku-to-come",
+     "nameJa": "挽肉と米",
+     "nameZh": "挽肉與米",
+     "nameEn": "Hikiniku to Come",
+     "category": "hamburg_steak",
+     "dishes": [
+      {
+       "nameJa": "ハンバーグ",
+       "nameZh": "漢堡排",
+       "nameEn": "Hamburg steak"
+      }
+     ],
+     "branchSlug": "kichijoji",
+     "branchJa": "吉祥寺",
+     "address": "東京都武蔵野市吉祥寺本町2-8-3 1F"
+    },
+    {
+     "restaurantSlug": "kichijoji-satou",
+     "nameJa": "吉祥寺さとう",
+     "nameZh": "吉祥寺 Satou",
+     "nameEn": "Kichijoji Satou",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "元祖丸メンチカツ",
+       "nameZh": "元祖圓形炸肉餅",
+       "nameEn": "Round minced meat cutlet"
+      }
+     ],
+     "address": "東京都武蔵野市吉祥寺本町1-1-8",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
