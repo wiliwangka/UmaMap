@@ -6666,6 +6666,639 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7339451869808413953",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:44:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tsukemen-kuriyama",
+     "nameJa": "くり山",
+     "nameZh": "栗山（沾麵）",
+     "nameEn": "Kuriyama",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "branchSlug": "hakuraku",
+     "branchJa": "白楽",
+     "address": "神奈川県横浜市神奈川区六角橋1-17-29"
+    },
+    {
+     "restaurantSlug": "tsukemen-san-san-ki",
+     "nameJa": "つけめん 三三㐂",
+     "nameZh": "沾麵 三三㐂",
+     "nameEn": "Tsukemen Sansanki",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "aliases": [
+      "三三七",
+      "つけめん玉 三三㐂"
+     ],
+     "address": "神奈川県川崎市川崎区小川町9-7",
+     "reviewNote": "The reel writes the name as 三三七.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "tsukemen-hamamomiji",
+     "nameJa": "つけ麺 はま紅葉",
+     "nameZh": "沾麵 濱紅葉",
+     "nameEn": "Tsukemen Hamamomiji",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "address": "神奈川県横浜市中区長者町9-140",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "akazonae-kawasaki",
+     "nameJa": "赤備",
+     "nameZh": "赤備（沾麵）",
+     "nameEn": "Akazonae",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "address": "神奈川県川崎市川崎区砂子2-2-1",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "tsukemen-gyoku",
+     "nameJa": "つけめん 玉",
+     "nameZh": "沾麵 玉",
+     "nameEn": "Tsukemen Gyoku",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "aliases": [
+      "つけめん玉"
+     ],
+     "address": "神奈川県川崎市川崎区追分町6-12",
+     "reviewNote": "The reel says ten minutes by bus from Kawasaki Station, which fits the main shop."
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@non.aldesuga.nanika/video/7362557041719725328",
+   "creator": {
+    "name": "のんある男子東京ランチ飯〜烏龍茶ありますか〜",
+    "url": "https://www.tiktok.com/@non.aldesuga.nanika"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:44:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "misoya-hachiro-shoten",
+     "nameJa": "味噌屋八郎商店",
+     "nameZh": "味噌屋八郎商店",
+     "nameEn": "Misoya Hachiro Shoten",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "味噌ラーメン",
+       "nameZh": "味噌拉麵",
+       "nameEn": "Miso ramen"
+      }
+     ],
+     "branchSlug": "shinjuku",
+     "branchJa": "新宿店",
+     "address": "東京都新宿区西新宿7-5-5"
+    },
+    {
+     "restaurantSlug": "asahi-chonaikai",
+     "nameJa": "あさひ町内会",
+     "nameZh": "朝日町內會（味噌拉麵）",
+     "nameEn": "Asahi Chonaikai",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "味噌ラーメン",
+       "nameZh": "味噌拉麵",
+       "nameEn": "Miso ramen"
+      }
+     ],
+     "address": "東京都板橋区板橋3-5-1 リビオタワー板橋 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "oshima-funabori",
+     "nameJa": "大島",
+     "nameZh": "大島（味噌拉麵）",
+     "nameEn": "Oshima",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "味噌ラーメン",
+       "nameZh": "味噌拉麵",
+       "nameEn": "Miso ramen"
+      }
+     ],
+     "address": "東京都江戸川区船堀6-7-13",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7278252842182331655",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:44:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kisaburo-nojo",
+     "nameJa": "喜三郎農場",
+     "nameZh": "喜三郎農場",
+     "nameEn": "Kisaburo Nojo",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "卵かけご飯食べ放題",
+       "nameZh": "生蛋拌飯吃到飽",
+       "nameEn": "All-you-can-eat egg over rice"
+      }
+     ],
+     "address": "東京都文京区千石1-23-11",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7317593308602092807",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:44:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tensuke-koenji",
+     "nameJa": "天すけ",
+     "nameZh": "天 Suke（天婦羅）",
+     "nameEn": "Tensuke",
+     "category": "tempura",
+     "dishes": [],
+     "address": "東京都杉並区高円寺北3-22-7 プラザ高円寺 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@wolf.0313/video/7343555495782894866",
+   "creator": {
+    "name": "ウルフ🐺バズグルメクリエイター",
+    "url": "https://www.tiktok.com/@wolf.0313"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:44:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "omusubi-teshima",
+     "nameJa": "おむすび てしま",
+     "nameZh": "飯糰 Teshima",
+     "nameEn": "Omusubi Teshima",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "おにぎり",
+       "nameZh": "飯糰",
+       "nameEn": "Rice balls"
+      }
+     ],
+     "aliases": [
+      "おにぎりてしま"
+     ],
+     "address": "東京都調布市仙川町1-12-12",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7632605182525787399",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:48:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sasanoya",
+     "nameJa": "ささのや",
+     "nameZh": "笹之屋（鶯谷）",
+     "nameEn": "Sasanoya",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "焼き鳥",
+       "nameZh": "烤雞肉串",
+       "nameEn": "Yakitori"
+      }
+     ],
+     "address": "東京都台東区根岸1-3-20",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "takezawa-shoten",
+     "nameJa": "竹沢商店",
+     "nameZh": "竹澤商店",
+     "nameEn": "Takezawa Shoten",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "焼き鳥",
+       "nameZh": "烤雞肉串",
+       "nameEn": "Yakitori"
+      }
+     ],
+     "branchSlug": "sunamachi-ginza",
+     "branchJa": "砂町銀座店",
+     "address": "東京都江東区北砂4-40-11"
+    },
+    {
+     "restaurantSlug": "toritada-shoten",
+     "nameJa": "鳥忠商店",
+     "nameZh": "鳥忠商店",
+     "nameEn": "Toritada Shoten",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "焼き鳥",
+       "nameZh": "烤雞肉串",
+       "nameEn": "Yakitori"
+      }
+     ],
+     "address": "東京都品川区中延2-6-23",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "namazuya-ishikawadai",
+     "nameJa": "鯰屋",
+     "nameZh": "鯰屋",
+     "nameEn": "Namazuya",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "焼き鳥",
+       "nameZh": "烤雞肉串",
+       "nameEn": "Yakitori"
+      }
+     ],
+     "address": "東京都大田区東雪谷3-19-17",
+     "reviewNote": "A standing bar in a corner of the poultry shop 鳥岡商店. The address comes only from the reel.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7424785491842845970",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:48:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "curry-station-niagara",
+     "nameJa": "カレーステーション ナイアガラ",
+     "nameZh": "咖哩車站 Niagara",
+     "nameEn": "Curry Station Niagara",
+     "category": "curry",
+     "dishes": [
+      {
+       "nameJa": "カレーライス",
+       "nameZh": "咖哩飯",
+       "nameEn": "Curry and rice"
+      }
+     ],
+     "aliases": [
+      "ナイアガラ"
+     ],
+     "address": "東京都目黒区祐天寺1-21-2",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7205160254143745281",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:48:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "niku-no-maekawa",
+     "nameJa": "肉のまえかわ",
+     "nameZh": "肉之前川",
+     "nameEn": "Niku no Maekawa",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "焼き鳥",
+       "nameZh": "烤雞肉串",
+       "nameEn": "Yakitori"
+      }
+     ],
+     "address": "東京都品川区東大井5-2-9",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7566586059560078612",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:48:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bubuka",
+     "nameJa": "ぶぶか",
+     "nameZh": "Bubuka",
+     "nameEn": "Bubuka",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "油そば",
+       "nameZh": "油拌麵",
+       "nameEn": "Aburasoba"
+      }
+     ],
+     "branchSlug": "kichijoji-kitaguchi",
+     "branchJa": "吉祥寺北口店",
+     "address": "東京都武蔵野市吉祥寺本町1-7-1"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@nozokimi0610/video/7329806218720021778",
+   "creator": {
+    "name": "覗き見グルメツアー",
+    "url": "https://www.tiktok.com/@nozokimi0610"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:48:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "aburasoba-suzunoki",
+     "nameJa": "油そば 鈴の木",
+     "nameZh": "油拌麵 鈴之木",
+     "nameEn": "Aburasoba Suzunoki",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "油そば",
+       "nameZh": "油拌麵",
+       "nameEn": "Aburasoba"
+      }
+     ],
+     "address": "東京都豊島区池袋2-18-2 オーロラビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7655232495104822549",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:49:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "izakaya-kamon",
+     "nameJa": "居酒屋 花門",
+     "nameZh": "居酒屋 花門",
+     "nameEn": "Izakaya Kamon",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "オムライス",
+       "nameZh": "蛋包飯",
+       "nameEn": "Omurice"
+      }
+     ],
+     "aliases": [
+      "花門",
+      "居酒屋 花門 comeon"
+     ],
+     "address": "東京都板橋区上板橋3-6-7",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7275723146949397762",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:49:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "dairyuken-ebisu",
+     "nameJa": "恵比寿 大龍軒",
+     "nameZh": "惠比壽 大龍軒",
+     "nameEn": "Ebisu Dairyuken",
+     "category": "other",
+     "dishes": [],
+     "aliases": [
+      "大龍軒"
+     ],
+     "address": "東京都渋谷区恵比寿南2-3-15 インペリアルビル 1F",
+     "reviewNote": "The reel names the shop and Ebisu. The address comes from listings.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@japanbyfood/video/7623769984606489863",
+   "creator": {
+    "name": "Japan byFood",
+    "url": "https://www.tiktok.com/@japanbyfood"
+   },
+   "language": "en",
+   "checkedAt": "2026-12-23T10:49:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "meguro-sanya",
+     "nameJa": "目黒三谷",
+     "nameZh": "目黑三谷",
+     "nameEn": "Meguro Sanya",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "焼き鳥",
+       "nameZh": "烤雞肉串",
+       "nameEn": "Yakitori"
+      }
+     ],
+     "aliases": [
+      "目黒 三谷"
+     ],
+     "address": "東京都目黒区鷹番3-14-6",
+     "reviewNote": "The exact address comes only from the reel.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7503887025980886290",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:49:45Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shimbashi-teinei",
+     "nameJa": "新橋 ていねい",
+     "nameZh": "新橋 Teinei（牛肉飯）",
+     "nameEn": "Shimbashi Teinei",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "牛めし",
+       "nameZh": "牛肉飯",
+       "nameEn": "Beef bowl"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都港区新橋5-8-13",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7447796351405935890",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:51:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ichiyoshi-soba",
+     "nameJa": "一由そば",
+     "nameZh": "一由蕎麥",
+     "nameEn": "Ichiyoshi Soba",
+     "category": "soba",
+     "dishes": [],
+     "address": "東京都荒川区西日暮里2-26-8",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@bassy_gurume/video/7424098229035289874",
+   "creator": {
+    "name": "ばっしー | 東京お得グルメ",
+    "url": "https://www.tiktok.com/@bassy_gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:51:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nihonbashi-ichiri",
+     "nameJa": "黒毛和牛とお出汁 日本橋 いちり",
+     "nameZh": "黑毛和牛與高湯 日本橋 Ichiri",
+     "nameEn": "Nihonbashi Ichiri",
+     "category": "wagyu",
+     "dishes": [
+      {
+       "nameJa": "黒毛和牛すき焼き",
+       "nameZh": "黑毛和牛壽喜燒",
+       "nameEn": "Wagyu sukiyaki"
+      }
+     ],
+     "address": "東京都中央区日本橋本町1-1-5 日本橋TNビル 1F",
+     "reviewNote": "The reel shows the first location (室町1-11-16). The shop reopened at this address on 2025-11-29.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@oneperson_gourmet/video/7324285439941119240",
+   "creator": {
+    "name": "東京激ウマグルメ/お一人様グルメ",
+    "url": "https://www.tiktok.com/@oneperson_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T10:51:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "okujo-yatai-chuka-rinrin",
+     "nameJa": "屋上屋台中華 りんりん",
+     "nameZh": "屋頂攤販中華 Rinrin",
+     "nameEn": "Rooftop Yatai Chinese Rinrin",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都港区新橋2-9-12 第二蟹江ビル 3F",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
