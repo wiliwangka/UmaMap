@@ -5683,6 +5683,33 @@
      "price": {
       "minJpy": 750
      }
+    },
+    {
+     "restaurantSlug": "junkissa-oka",
+     "nameJa": "純喫茶 丘",
+     "nameZh": "純喫茶 丘",
+     "nameEn": "Junkissa Oka",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ピラフ",
+       "nameZh": "西式炒飯",
+       "nameEn": "Pilaf"
+      },
+      {
+       "nameJa": "ナポリタン",
+       "nameZh": "拿坡里義大利麵",
+       "nameEn": "Napolitan spaghetti"
+      }
+     ],
+     "aliases": [
+      "丘"
+     ],
+     "address": "東京都台東区上野6-5-3 尾中ビルB1F",
+     "price": {
+      "minJpy": 750
+     },
+     "singleBranch": true
     }
    ]
   },
@@ -9496,6 +9523,35 @@
      "branchSlug": "asakusa-honten",
      "branchJa": "浅草本店",
      "address": "東京都台東区浅草2-7-7"
+    },
+    {
+     "restaurantSlug": "hatcoffee",
+     "nameJa": "HATCOFFEE",
+     "nameZh": "HATCOFFEE",
+     "nameEn": "Hatcoffee",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ラテアート",
+       "nameZh": "拿鐵拉花",
+       "nameEn": "Custom latte art"
+      }
+     ],
+     "address": "東京都台東区寿3-15-6 TCRE上野浅草102",
+     "reviewNote": "A travel listing shows it as not operating at the moment (date unknown). Please check before adding.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "mominoki-house-ueno",
+     "nameJa": "もみの気ハウス",
+     "nameZh": "Mominoki House 足湯咖啡",
+     "nameEn": "Mominoki House",
+     "category": "cafe",
+     "dishes": [],
+     "branchSlug": "ueno",
+     "branchJa": "上野店",
+     "address": "東京都台東区上野4-5-2",
+     "reviewNote": "A foot-bath cafe and massage shop, not mainly a place to eat."
     }
    ]
   },
@@ -10084,6 +10140,23 @@
      ],
      "address": "東京都台東区花川戸2-14-3",
      "singleBranch": true
+    },
+    {
+     "restaurantSlug": "tokyo-curry-pan",
+     "nameJa": "東京カレーパン",
+     "nameZh": "東京咖哩麵包",
+     "nameEn": "Tokyo Curry Pan",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "チーズカレーパン",
+       "nameZh": "起司咖哩麵包",
+       "nameEn": "Cheese curry bread"
+      }
+     ],
+     "branchSlug": "asakusa-kaminarimon",
+     "branchJa": "浅草雷門店",
+     "address": "東京都台東区浅草1-20-4"
     }
    ]
   },
@@ -11732,6 +11805,16 @@
       }
      ],
      "address": "東京都台東区浅草1-31-1",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "asakusa-kohakudo",
+     "nameJa": "浅草琥珀堂",
+     "nameZh": "淺草琥珀堂",
+     "nameEn": "Asakusa Kohakudo",
+     "category": "dessert",
+     "dishes": [],
+     "address": "東京都台東区浅草1-35-8",
      "singleBranch": true
     }
    ]
@@ -16298,6 +16381,258 @@
       "Yakitori Sei"
      ],
      "address": "東京都新宿区荒木町7-3",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@muni_gurume_japan/video/7323933865251310849",
+   "creator": {
+    "name": "むにぐるめ（唯一無二の絶品グルメ）",
+    "url": "https://www.tiktok.com/@muni_gurume_japan"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T15:03:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "akimp-oshiage",
+     "nameJa": "akim'p",
+     "nameZh": "akim'p",
+     "nameEn": "Akim'p",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "プリン",
+       "nameZh": "布丁",
+       "nameEn": "Custard pudding"
+      }
+     ],
+     "aliases": [
+      "アキンプ"
+     ],
+     "address": "東京都墨田区業平4-8-7 1F",
+     "reviewNote": "It moved to this address in October 2023. The reel is from January 2024.",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "mijinko-yushima",
+     "nameJa": "自家焙煎珈琲 みじんこ",
+     "nameZh": "自家烘焙咖啡 Mijinko",
+     "nameEn": "Mijinko",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "プリン",
+       "nameZh": "布丁",
+       "nameEn": "Custard pudding"
+      }
+     ],
+     "aliases": [
+      "みじんこ"
+     ],
+     "address": "東京都文京区湯島2-9-10 湯島三組ビル1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "kissa-satella",
+     "nameJa": "喫茶サテラ",
+     "nameZh": "喫茶 Satella",
+     "nameEn": "Kissa Satella",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "プリン",
+       "nameZh": "布丁",
+       "nameEn": "Custard pudding"
+      }
+     ],
+     "aliases": [
+      "satella"
+     ],
+     "address": "東京都渋谷区渋谷1-7-5 青山セブンハイツ1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "egg-baby-cafe",
+     "nameJa": "エッグベイビーカフェ",
+     "nameZh": "egg baby cafe",
+     "nameEn": "Egg Baby Cafe",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "プリン",
+       "nameZh": "布丁",
+       "nameEn": "Custard pudding"
+      }
+     ],
+     "aliases": [
+      "egg baby cafe",
+      "Egg Baby Café"
+     ],
+     "address": "東京都台東区上野5-10-9",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "depot-tokyo-station",
+     "nameJa": "DEPOT",
+     "nameZh": "DEPOT",
+     "nameEn": "Depot",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "プリン",
+       "nameZh": "布丁",
+       "nameEn": "Custard pudding"
+      }
+     ],
+     "address": "東京都千代田区丸の内1-9-1 グランスタ東京B1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@thefoodinbox/video/7294854239791156498",
+   "creator": {
+    "name": "Food Inbox | Kat and Alex 🍜",
+    "url": "https://www.tiktok.com/@thefoodinbox"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T15:03:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "asakusa-kibidango-azuma",
+     "nameJa": "浅草きびだんご あづま",
+     "nameZh": "淺草糯黍糰子 Azuma",
+     "nameEn": "Asakusa Kibidango Azuma",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "きびだんご",
+       "nameZh": "糯黍糰子",
+       "nameEn": "Kibidango (millet dumplings)"
+      },
+      {
+       "nameJa": "冷やし抹茶",
+       "nameZh": "冰抹茶",
+       "nameEn": "Iced matcha"
+      }
+     ],
+     "aliases": [
+      "きびだんご あづま"
+     ],
+     "address": "東京都台東区浅草1-18-1",
+     "price": {
+      "minJpy": 200,
+      "maxJpy": 400
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "ginkado-asakusa",
+     "nameJa": "銀花堂",
+     "nameZh": "銀花堂",
+     "nameEn": "Ginkado",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "いちご大福",
+       "nameZh": "草莓大福",
+       "nameEn": "Strawberry daifuku"
+      }
+     ],
+     "aliases": [
+      "Ginkado"
+     ],
+     "address": "東京都台東区浅草1-30-1",
+     "price": {
+      "minJpy": 400,
+      "maxJpy": 850
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@highcosper_gourmet/video/7394384495165656336",
+   "creator": {
+    "name": "東京コスパグルメ／関東グルメ【公式】",
+    "url": "https://www.tiktok.com/@highcosper_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T15:03:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tempura-sumitomo-nakano",
+     "nameJa": "天ぷら 住友",
+     "nameZh": "天婦羅 住友",
+     "nameEn": "Tempura Sumitomo",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "天ぷら",
+       "nameZh": "天婦羅",
+       "nameEn": "Tempura"
+      }
+     ],
+     "address": "東京都中野区中野5-52-15 中野ブロードウェイ2F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7474157958532697352",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T15:03:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "pot-pot-hall",
+     "nameJa": "ポポホー",
+     "nameZh": "煲煲好",
+     "nameEn": "Pot Pot Hall",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ワンタン麺",
+       "nameZh": "雲吞麵",
+       "nameEn": "Wonton noodles"
+      }
+     ],
+     "aliases": [
+      "POT POT HALL",
+      "煲煲好"
+     ],
+     "address": "東京都中央区銀座7-2-18 コリドー街1F",
+     "price": {
+      "minJpy": 1000,
+      "maxJpy": 2000
+     },
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "manyoken-ningyocho",
+     "nameJa": "万葉軒",
+     "nameZh": "萬葉軒",
+     "nameEn": "Manyoken",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ワンタン麺",
+       "nameZh": "雲吞麵",
+       "nameEn": "Wonton noodles"
+      }
+     ],
+     "aliases": [
+      "万葉軒 ワンタン麺&香港飲茶Dining"
+     ],
+     "address": "東京都中央区日本橋人形町3-7-10 日本橋DOLL-3 1F",
      "singleBranch": true
     }
    ]
