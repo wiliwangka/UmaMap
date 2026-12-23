@@ -9075,6 +9075,320 @@
      "reviewNote": "The reel says 小川町5-8. The shop's own site says 5-10."
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@umaimise/video/7339466167892856071",
+   "creator": {
+    "name": "本当にうまい店",
+    "url": "https://www.tiktok.com/@umaimise"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:13:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shochan-asakusa",
+     "nameJa": "正ちゃん",
+     "nameZh": "正ちゃん",
+     "nameEn": "Shochan",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "牛煮込み",
+       "nameZh": "燉牛筋",
+       "nameEn": "Beef stew"
+      }
+     ],
+     "address": "東京都台東区浅草2-7-13",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@joker_gourmet/video/7467109969284943122",
+   "creator": {
+    "name": "ジョーカーグルメ【Japan Food Travel】",
+    "url": "https://www.tiktok.com/@joker_gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:13:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "pinocchio-oyama",
+     "nameJa": "ピノキオ",
+     "nameZh": "Pinocchio",
+     "nameEn": "Pinocchio",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ホットケーキ",
+       "nameZh": "厚鬆餅",
+       "nameEn": "Hotcakes"
+      }
+     ],
+     "aliases": [
+      "コーヒーショップ ピノキオ"
+     ],
+     "address": "東京都板橋区大山金井町16-8",
+     "reviewNote": "The reel gives the name, the hotcakes and the price, but its place tag points to another Oyama in Kagoshima by mistake.",
+     "price": {
+      "minJpy": 550
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tamaran.gurume/video/7388873224332791048",
+   "creator": {
+    "name": "たまらんグルメ",
+    "url": "https://www.tiktok.com/@tamaran.gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:13:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kairaku-ikebukuro",
+     "nameJa": "開楽",
+     "nameZh": "開樂",
+     "nameEn": "Kairaku",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "ジャンボ餃子",
+       "nameZh": "巨大煎餃",
+       "nameEn": "Jumbo gyoza"
+      }
+     ],
+     "aliases": [
+      "開楽本店"
+     ],
+     "branchSlug": "honten",
+     "branchJa": "本店",
+     "address": "東京都豊島区南池袋1-27-2"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@muni_gurume_japan/video/7285269064816020738",
+   "creator": {
+    "name": "むにぐるめ（唯一無二の絶品グルメ）",
+    "url": "https://www.tiktok.com/@muni_gurume_japan"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:13:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "3-stars-pancake",
+     "nameJa": "3 STARS PANCAKE",
+     "nameZh": "3 STARS PANCAKE",
+     "nameEn": "3 STARS PANCAKE",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "パンケーキ",
+       "nameZh": "鬆餅",
+       "nameEn": "Pancakes"
+      }
+     ],
+     "aliases": [
+      "スリースターズパンケーキ"
+     ],
+     "address": "神奈川県川崎市中原区市ノ坪128-1 Prima SK 武蔵小杉 201",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "cafe-accueil",
+     "nameJa": "カフェ アクイーユ",
+     "nameZh": "Cafe Accueil",
+     "nameEn": "Cafe Accueil",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "パンケーキ",
+       "nameZh": "鬆餅",
+       "nameEn": "Pancakes"
+      }
+     ],
+     "aliases": [
+      "アクイーユ",
+      "cafe accueil"
+     ],
+     "branchSlug": "ebisu",
+     "branchJa": "恵比寿",
+     "address": "東京都渋谷区恵比寿西2-10-10 エレガンテヴィータ 1F"
+    },
+    {
+     "restaurantSlug": "benizuru-asakusa",
+     "nameJa": "紅鶴",
+     "nameZh": "紅鶴",
+     "nameEn": "Benitsuru",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "パンケーキ",
+       "nameZh": "鬆餅",
+       "nameEn": "Pancakes"
+      }
+     ],
+     "address": "東京都台東区西浅草2-1-11",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@yopi5563/video/7486857984954404101",
+   "creator": {
+    "name": "YOPi【東京カフェ＆グルメ】",
+    "url": "https://www.tiktok.com/@yopi5563"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:13:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bakery-bank",
+     "nameJa": "bank",
+     "nameZh": "Bakery bank",
+     "nameEn": "Bakery bank",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "パン",
+       "nameZh": "麵包",
+       "nameEn": "Bread"
+      }
+     ],
+     "aliases": [
+      "Bakery bank"
+     ],
+     "address": "東京都中央区日本橋兜町6-7",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "eteco-bread",
+     "nameJa": "eteco bread",
+     "nameZh": "eteco bread",
+     "nameEn": "eteco bread",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "パン",
+       "nameZh": "麵包",
+       "nameEn": "Bread"
+      }
+     ],
+     "aliases": [
+      "エテコ ブレッド"
+     ],
+     "address": "東京都世田谷区代沢2-42-7",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "te-cor-gentil",
+     "nameJa": "Te cor gentil",
+     "nameZh": "Te cor gentil",
+     "nameEn": "Te cor gentil",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "パン",
+       "nameZh": "麵包",
+       "nameEn": "Bread"
+      }
+     ],
+     "aliases": [
+      "テコールジャンティ"
+     ],
+     "address": "東京都港区麻布十番2-18-8 グランルーブル麻布十番 1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "main-mano",
+     "nameJa": "ブーランジェリー&カフェ マンマーノ",
+     "nameZh": "Main Mano",
+     "nameEn": "Main Mano",
+     "category": "bakery",
+     "dishes": [
+      {
+       "nameJa": "パン",
+       "nameZh": "麵包",
+       "nameEn": "Bread"
+      }
+     ],
+     "aliases": [
+      "マンマーノ"
+     ],
+     "address": "東京都渋谷区西原3-6-5 MH代々木上原 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kissa_memory/video/7502739318730018055",
+   "creator": {
+    "name": "りん | 純喫茶備忘録",
+    "url": "https://www.tiktok.com/@kissa_memory"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:13:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bianka-nishiogikubo",
+     "nameJa": "びあん香",
+     "nameZh": "Bianka",
+     "nameEn": "Bianka",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "びあん香ケーキ",
+       "nameZh": "玫瑰冰淇淋蛋糕",
+       "nameEn": "Bianka cake with a rose made of ice cream"
+      }
+     ],
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都杉並区西荻北2-3-1",
+     "price": {
+      "minJpy": 600
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@salty_gourmets/video/7470821187136916743",
+   "creator": {
+    "name": "ソルティ【オモウマ東京グルメ】",
+    "url": "https://www.tiktok.com/@salty_gourmets"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:13:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "soba-no-suehiro",
+     "nameJa": "そばのスエヒロ",
+     "nameZh": "蕎麥 Suehiro",
+     "nameEn": "Soba no Suehiro",
+     "category": "soba",
+     "dishes": [
+      {
+       "nameJa": "天ぷらそば",
+       "nameZh": "天婦羅蕎麥",
+       "nameEn": "Tempura soba"
+      }
+     ],
+     "branchSlug": "hatchobori",
+     "branchJa": "八丁堀店",
+     "address": "東京都中央区八丁堀4-2-1"
+    }
+   ]
   }
  ]
 }
