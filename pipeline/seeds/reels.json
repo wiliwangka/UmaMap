@@ -16636,6 +16636,131 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@itsjeffandmel/video/7267685906251812097",
+   "creator": {
+    "name": "itsjeffandmel",
+    "url": "https://www.tiktok.com/@itsjeffandmel"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T15:46:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hakushu-shibuya",
+     "nameJa": "白秋",
+     "nameZh": "神戶鐵板燒 白秋",
+     "nameEn": "Kobe Teppanyaki Hakushu",
+     "category": "wagyu",
+     "dishes": [],
+     "aliases": [
+      "神戸鉄板焼 白秋"
+     ],
+     "address": "東京都渋谷区桜丘町17-10 MCDビル 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@hommathefoodie/video/7192732223605509422",
+   "creator": {
+    "name": "HOMMA",
+    "url": "https://www.tiktok.com/@hommathefoodie"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T15:46:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "minatoya-takoyaki",
+     "nameJa": "みなとや",
+     "nameZh": "Minatoya 章魚燒",
+     "nameEn": "Minatoya",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "たこ焼き",
+       "nameZh": "章魚燒",
+       "nameEn": "Takoyaki"
+      }
+     ],
+     "aliases": [
+      "みなとや食品"
+     ],
+     "address": "東京都台東区上野4-1-9",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@thefoodinbox/video/7479336558999440647",
+   "creator": {
+    "name": "Food Inbox | Kat and Alex 🍜",
+    "url": "https://www.tiktok.com/@thefoodinbox"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T15:46:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "marion-crepes",
+     "nameJa": "マリオンクレープ",
+     "nameZh": "Marion Crepes",
+     "nameEn": "Marion Crepes",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "クレープ",
+       "nameZh": "可麗餅",
+       "nameEn": "Crepe"
+      }
+     ],
+     "aliases": [
+      "Marion Crepes"
+     ],
+     "branchSlug": "harajuku-takeshita",
+     "branchJa": "原宿竹下通り店",
+     "address": "東京都渋谷区神宮前1-6-15 ジュネスビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo.gourmet/video/7489766264571776262",
+   "creator": {
+    "name": "気ままに東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo.gourmet"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T15:46:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "the-god-diner-ueno",
+     "nameJa": "The God Diner",
+     "nameZh": "The God Diner",
+     "nameEn": "The God Diner",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "プルドポークバーガー",
+       "nameZh": "手撕豬肉漢堡",
+       "nameEn": "Pulled pork burger"
+      }
+     ],
+     "payment": [
+      "cash",
+      "card",
+      "ic"
+     ],
+     "address": "東京都台東区上野6-10-22 2F",
+     "price": {
+      "minJpy": 1500,
+      "maxJpy": 3000
+     },
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
