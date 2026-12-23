@@ -10271,6 +10271,261 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@crispytendertv/video/7252510274719141121",
+   "creator": {
+    "name": "bobbysfoodtour",
+    "url": "https://www.tiktok.com/@crispytendertv"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:25:29Z",
+   "candidates": [
+    {
+     "restaurantSlug": "harajuku-gyozaro",
+     "nameJa": "原宿餃子楼",
+     "nameZh": "原宿餃子樓",
+     "nameEn": "Harajuku Gyozaro",
+     "category": "gyoza",
+     "dishes": [
+      {
+       "nameJa": "餃子",
+       "nameZh": "煎餃",
+       "nameEn": "Gyoza"
+      }
+     ],
+     "aliases": [
+      "原宿餃子樓"
+     ],
+     "address": "東京都渋谷区神宮前6-2-4",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@k8suniquetravelfinds/video/7338146580723191070",
+   "creator": {
+    "name": "K8’s Unique Travel Finds 🔎",
+    "url": "https://www.tiktok.com/@k8suniquetravelfinds"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:25:29Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tatsunoya-shinjuku",
+     "nameJa": "龍の家",
+     "nameZh": "龍之家",
+     "nameEn": "Ramen Tatsunoya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "aliases": [
+      "ラーメン龍の家"
+     ],
+     "branchSlug": "shinjuku-otakibashi",
+     "branchJa": "新宿小滝橋通り店",
+     "address": "東京都新宿区西新宿7-4-5 冨士野ビル 1F"
+    },
+    {
+     "restaurantSlug": "pap-coffee",
+     "nameJa": "PAP.COFFEE",
+     "nameZh": "PAP.COFFEE",
+     "nameEn": "PAP.COFFEE",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "コーヒー",
+       "nameZh": "咖啡",
+       "nameEn": "Coffee"
+      }
+     ],
+     "address": "東京都渋谷区神宮前1-10-6 セリジェ神宮前 102",
+     "reviewNote": "No closure report, but also no listing dated 2026 was found.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@taberu.nanarin/video/7379230423643082002",
+   "creator": {
+    "name": "ななりん",
+    "url": "https://www.tiktok.com/@taberu.nanarin"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:25:29Z",
+   "candidates": [
+    {
+     "restaurantSlug": "lao-jiu-pu",
+     "nameJa": "老酒舗",
+     "nameZh": "老酒舖",
+     "nameEn": "Laojiupu",
+     "category": "other",
+     "dishes": [],
+     "address": "東京都台東区上野5-10-12",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@oyster_blog/video/7418504857709055249",
+   "creator": {
+    "name": "おいすたー・まほ🦪",
+    "url": "https://www.tiktok.com/@oyster_blog"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:25:29Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kutora-sakaba",
+     "nameJa": "くとら酒場",
+     "nameZh": "Kutora 酒場",
+     "nameEn": "Kutora Sakaba",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "生牡蠣",
+       "nameZh": "生蠔",
+       "nameEn": "Raw oysters"
+      }
+     ],
+     "address": "東京都台東区上野6-7-4",
+     "reviewNote": "Listed by the Ameyoko shopping street, but no listing dated 2026 was found.",
+     "price": {
+      "minJpy": 1000
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7339105735508282626",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:25:29Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shinki-noge",
+     "nameJa": "伸喜",
+     "nameZh": "伸喜",
+     "nameEn": "Shinki",
+     "category": "yakitori",
+     "dishes": [
+      {
+       "nameJa": "かわ",
+       "nameZh": "烤雞皮串",
+       "nameEn": "Chicken skin skewers"
+      }
+     ],
+     "address": "神奈川県横浜市中区野毛町2-80",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@travel.japan_together/video/7472725369557241095",
+   "creator": {
+    "name": "Travel Japan Together",
+    "url": "https://www.tiktok.com/@travel.japan_together"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:25:29Z",
+   "candidates": [
+    {
+     "restaurantSlug": "nakayoshi-shibuya",
+     "nameJa": "土鍋炊ごはん なかよし",
+     "nameZh": "土鍋飯 Nakayoshi",
+     "nameEn": "Donabe Gohan Nakayoshi",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "定食",
+       "nameZh": "定食",
+       "nameEn": "Set meal"
+      }
+     ],
+     "aliases": [
+      "なかよし"
+     ],
+     "branchSlug": "shibuya-stream",
+     "branchJa": "渋谷ストリーム店",
+     "address": "東京都渋谷区渋谷3-21-3 渋谷ストリーム B棟 2F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@kanagawa_food/video/7372927077475044609",
+   "creator": {
+    "name": "横浜グルメ/神奈川グルメ【公式】",
+    "url": "https://www.tiktok.com/@kanagawa_food"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T11:25:29Z",
+   "candidates": [
+    {
+     "restaurantSlug": "alibaba-kiyoken",
+     "nameJa": "ビアレストラン 亜利巴\"巴\"",
+     "nameZh": "崎陽軒 啤酒餐廳 亞利巴巴",
+     "nameEn": "Beer Restaurant Alibaba (Kiyoken)",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "シウマイ食べ放題",
+       "nameZh": "燒賣吃到飽",
+       "nameEn": "All-you-can-eat shumai"
+      }
+     ],
+     "aliases": [
+      "亜利巴\"巴\""
+     ],
+     "address": "神奈川県横浜市西区高島2-13-12 B1F",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "hokuriku-gappa",
+     "nameJa": "廻らない寿司 北陸がっぱ",
+     "nameZh": "不迴轉壽司 北陸Gappa",
+     "nameEn": "Hokuriku Gappa",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "寿司",
+       "nameZh": "壽司",
+       "nameEn": "Sushi"
+      }
+     ],
+     "aliases": [
+      "北陸がっぱ"
+     ],
+     "address": "神奈川県川崎市川崎区小川町2-12",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "sakura-yokohama",
+     "nameJa": "和食居酒屋 咲くら",
+     "nameZh": "和食居酒屋 Sakura",
+     "nameEn": "Washoku Izakaya Sakura",
+     "category": "izakaya",
+     "dishes": [],
+     "branchSlug": "yokohama",
+     "branchJa": "横浜店",
+     "address": "神奈川県横浜市神奈川区鶴屋町2-17-1 相鉄岩崎学園ビル B1F"
+    }
+   ]
   }
  ]
 }
