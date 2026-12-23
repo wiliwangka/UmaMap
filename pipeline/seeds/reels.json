@@ -28397,6 +28397,229 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@akane0726/video/7502778539276537095",
+   "creator": {
+    "name": "あかねちゃんねる⋆東京おしゃれグルメ⋆",
+    "url": "https://www.tiktok.com/@akane0726"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ranburu-shinjuku",
+     "nameJa": "名曲・珈琲 新宿 らんぶる",
+     "nameZh": "名曲・咖啡 新宿 Ranburu",
+     "nameEn": "Ranburu",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "卵とツナのサンドセット",
+       "nameZh": "雞蛋鮪魚三明治套餐",
+       "nameEn": "Egg and tuna sandwich set"
+      },
+      {
+       "nameJa": "シナモントースト",
+       "nameZh": "肉桂吐司",
+       "nameEn": "Cinnamon toast"
+      }
+     ],
+     "aliases": [
+      "らんぶる",
+      "新宿 らんぶる",
+      "名曲・珈琲 らんぶる",
+      "Ranburu"
+     ],
+     "address": "東京都新宿区新宿3-31-3",
+     "price": {
+      "minJpy": 1500
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@akane0726/video/7482368643985198354",
+   "creator": {
+    "name": "あかねちゃんねる⋆東京おしゃれグルメ⋆",
+    "url": "https://www.tiktok.com/@akane0726"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "cafe-arles-shinjuku",
+     "nameJa": "カフェアルル",
+     "nameZh": "Café Arles（老喫茶店）",
+     "nameEn": "Café Arles",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "ナポリタン",
+       "nameZh": "拿坡里義大利麵",
+       "nameEn": "Napolitan spaghetti"
+      },
+      {
+       "nameJa": "オムライス",
+       "nameZh": "蛋包飯",
+       "nameEn": "Omurice"
+      }
+     ],
+     "aliases": [
+      "カフェ アルル",
+      "CAFE ARLES"
+     ],
+     "address": "東京都新宿区新宿5-10-8 1F",
+     "price": {
+      "minJpy": 770,
+      "maxJpy": 850
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mashup_kabukicho/video/7223654266412518664",
+   "creator": {
+    "name": "東急歌舞伎町タワー｜MASH UP! KABUKICHO",
+    "url": "https://www.tiktok.com/@mashup_kabukicho"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "coffee-times-shinjuku",
+     "nameJa": "珈琲タイムス",
+     "nameZh": "咖啡 Times",
+     "nameEn": "Coffee Times",
+     "category": "cafe",
+     "dishes": [],
+     "aliases": [
+      "珈琲 タイムス"
+     ],
+     "address": "東京都新宿区新宿3-35-11",
+     "reviewNote": "The shop's own site says that the building is old and that it can't be enjoyed for much longer. Check from time to time that it is still open.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@0141tokyo/video/7551362443511893266",
+   "creator": {
+    "name": "おいしい東京",
+    "url": "https://www.tiktok.com/@0141tokyo"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shokudo-wata",
+     "nameJa": "食堂わた",
+     "nameZh": "食堂 Wata（和食）",
+     "nameEn": "Shokudo Wata",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "おばんざい定食",
+       "nameZh": "家常小菜定食",
+       "nameEn": "Set meal of small side dishes"
+      },
+      {
+       "nameJa": "さんまの塩焼き定食",
+       "nameZh": "鹽烤秋刀魚定食",
+       "nameEn": "Salt-grilled saury set"
+      }
+     ],
+     "address": "東京都新宿区新宿1-19-11 クサマビル1F",
+     "price": {
+      "minJpy": 1600,
+      "maxJpy": 1800
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@uniko__gurume/video/7388405232184888592",
+   "creator": {
+    "name": "うに子 東京のITベンチャーOL",
+    "url": "https://www.tiktok.com/@uniko__gurume"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-ikedaya",
+     "nameJa": "ラーメン 池田屋",
+     "nameZh": "拉麵 池田屋",
+     "nameEn": "Ramen Ikedaya",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "ラーメン",
+       "nameZh": "拉麵",
+       "nameEn": "Ramen"
+      }
+     ],
+     "aliases": [
+      "ラーメン池田屋"
+     ],
+     "branchSlug": "takadanobaba",
+     "branchJa": "高田馬場店",
+     "payment": [
+      "cash_only"
+     ],
+     "address": "東京都新宿区下落合1-3-13 工藤ビル 1F",
+     "price": {
+      "minJpy": 1400
+     }
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_foods/video/7484565385447083280",
+   "creator": {
+    "name": "東京グルメ",
+    "url": "https://www.tiktok.com/@tokyo_foods"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T19:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "niku-to-men",
+     "nameJa": "肉＆麺",
+     "nameZh": "肉＆麵（韓式炸醬麵）",
+     "nameEn": "Niku & Men",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ジャージャー麺",
+       "nameZh": "炸醬麵",
+       "nameEn": "Jajangmyeon (black bean noodles)"
+      },
+      {
+       "nameJa": "酢豚",
+       "nameZh": "糖醋肉",
+       "nameEn": "Tangsuyuk (sweet and sour pork)"
+      }
+     ],
+     "aliases": [
+      "肉&麺"
+     ],
+     "address": "東京都新宿区大久保1-12-24",
+     "price": {
+      "minJpy": 1700
+     },
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
