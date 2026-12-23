@@ -27300,6 +27300,179 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@rinrincandy/video/7190325827698052353",
+   "creator": {
+    "name": "リンリン15秒グルメ",
+    "url": "https://www.tiktok.com/@rinrincandy"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "caffe-michelangelo",
+     "nameJa": "カフェ・ミケランジェロ",
+     "nameZh": "Caffè Michelangelo",
+     "nameEn": "Caffe Michelangelo",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "クリームブリュレ",
+       "nameZh": "法式焦糖布丁",
+       "nameEn": "Creme brulee"
+      }
+     ],
+     "aliases": [
+      "カフェミケランジェロ",
+      "Caffe Michelangelo"
+     ],
+     "address": "東京都渋谷区猿楽町29-3",
+     "reviewNote": "The caption gives the name and Daikanyama but no address. The address comes from the listings.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@mitsuyocchi/video/7654521203062738196",
+   "creator": {
+    "name": "横浜野毛みっちゃんねるmini",
+    "url": "https://www.tiktok.com/@mitsuyocchi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "takibi-to-hitsuji",
+     "nameJa": "焚火と羊",
+     "nameZh": "焚火與羊（成吉思汗烤羊肉）",
+     "nameEn": "Takibi to Hitsuji",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "生ラムジンギスカン",
+       "nameZh": "生羊肉成吉思汗烤肉",
+       "nameEn": "Fresh lamb jingisukan"
+      },
+      {
+       "nameJa": "ラムスパイスキーマカレー",
+       "nameZh": "羊肉香料肉末咖哩",
+       "nameEn": "Lamb spice keema curry"
+      }
+     ],
+     "address": "神奈川県横浜市中区野毛町2-72-1 野毛中央通りビル 3F",
+     "price": {
+      "minJpy": 980,
+      "maxJpy": 2300
+     },
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@komasi/video/7458586240162532616",
+   "creator": {
+    "name": "食べて埼玉",
+    "url": "https://www.tiktok.com/@komasi"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hikawa-satei",
+     "nameJa": "氷川茶庭",
+     "nameZh": "冰川茶庭",
+     "nameEn": "Hikawa Satei",
+     "category": "cafe",
+     "dishes": [],
+     "aliases": [
+      "HIKAWA SATEI"
+     ],
+     "address": "埼玉県さいたま市大宮区高鼻町4-1 武蔵一宮氷川神社境内",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tomo_saitamacafe/video/7365400997763599623",
+   "creator": {
+    "name": "埼玉カフェごはん_tomo",
+    "url": "https://www.tiktok.com/@tomo_saitamacafe"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "letter-gelato",
+     "nameJa": "LETTER",
+     "nameZh": "LETTER（義式冰淇淋）",
+     "nameEn": "Letter",
+     "category": "dessert",
+     "dishes": [
+      {
+       "nameJa": "ジェラート",
+       "nameZh": "義式冰淇淋",
+       "nameEn": "Gelato"
+      }
+     ],
+     "payment": [
+      "ic"
+     ],
+     "aliases": [
+      "LETTER gelato",
+      "レター"
+     ],
+     "address": "埼玉県さいたま市南区文蔵2-25-23",
+     "reviewNote": "No closing notice found, but the check on 2026-12-23 found no information from 2026.",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@saitamagourmet1/video/7501083670095203602",
+   "creator": {
+    "name": "埼玉グルメ",
+    "url": "https://www.tiktok.com/@saitamagourmet1"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T18:01:49Z",
+   "candidates": [
+    {
+     "restaurantSlug": "etsubo-omiya",
+     "nameJa": "古民家居酒屋 笑壺",
+     "nameZh": "古民家居酒屋 笑壺",
+     "nameEn": "Kominka Izakaya Etsubo",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "肉じゃが",
+       "nameZh": "馬鈴薯燉肉",
+       "nameEn": "Nikujaga stew"
+      },
+      {
+       "nameJa": "いくらの土鍋ご飯",
+       "nameZh": "鮭魚卵土鍋飯",
+       "nameEn": "Clay-pot rice with salmon roe"
+      }
+     ],
+     "payment": [
+      "cash",
+      "card",
+      "ic",
+      "qr"
+     ],
+     "aliases": [
+      "笑壺"
+     ],
+     "address": "埼玉県さいたま市大宮区仲町1-33-3 つるやビル 1F",
+     "singleBranch": true
+    }
+   ]
   }
  ]
 }
