@@ -40,6 +40,8 @@ test.describe('published dataset', () => {
     const response = page.waitForResponse('**/data/umamap.json')
     await page.goto('/')
     const { branches } = (await (await response).json()) as Dataset
+    // Opens every place in turn (about 0.15 s each), so the limit grows with the map instead of staying at 30 s.
+    test.setTimeout(30_000 + branches.length * 500)
     for (const b of branches) {
       await page.locator(`#places [data-branch="${b.id}"]`).click()
       const detail = page.getByRole('article')
