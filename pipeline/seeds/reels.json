@@ -14562,6 +14562,313 @@
      "singleBranch": true
     }
    ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@tokyo_food_en/video/7392251302316723457",
+   "creator": {
+    "name": "TOKYO FOOD",
+    "url": "https://www.tiktok.com/@tokyo_food_en"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:31:27Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tensuke-koenji",
+     "nameJa": "天すけ",
+     "nameZh": "天 Suke（天婦羅）",
+     "nameEn": "Tensuke",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "玉子ランチ",
+       "nameZh": "炸半熟蛋天婦羅定食",
+       "nameEn": "Egg tempura lunch"
+      }
+     ],
+     "address": "東京都杉並区高円寺北3-22-7 プラザ高円寺 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@atoyamash_na/video/7274928611059273006",
+   "creator": {
+    "name": "atoyamash_na",
+    "url": "https://www.tiktok.com/@atoyamash_na"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:31:27Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tensuke-koenji",
+     "nameJa": "天すけ",
+     "nameZh": "天 Suke（天婦羅）",
+     "nameEn": "Tensuke",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "玉子ランチ",
+       "nameZh": "炸半熟蛋天婦羅定食",
+       "nameEn": "Egg tempura lunch"
+      }
+     ],
+     "address": "東京都杉並区高円寺北3-22-7 プラザ高円寺 1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@housecawfee/video/7380353415479610654",
+   "creator": {
+    "name": "housecawfee",
+    "url": "https://www.tiktok.com/@housecawfee"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:31:27Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-motoyama",
+     "nameJa": "焼肉もとやま",
+     "nameZh": "燒肉 Motoyama",
+     "nameEn": "Yakiniku Motoyama",
+     "category": "yakiniku",
+     "dishes": [
+      {
+       "nameJa": "焼肉",
+       "nameZh": "燒肉",
+       "nameEn": "Yakiniku"
+      }
+     ],
+     "branchSlug": "shinjuku",
+     "branchJa": "新宿店",
+     "address": "東京都新宿区西新宿7-10-12 2F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@seeshots/video/7351292786265672961",
+   "creator": {
+    "name": "Chester See",
+    "url": "https://www.tiktok.com/@seeshots"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:31:27Z",
+   "candidates": [
+    {
+     "restaurantSlug": "udatsu-sushi",
+     "nameJa": "宇田津 鮨",
+     "nameZh": "宇田津 鮨",
+     "nameEn": "Udatsu Sushi",
+     "category": "sushi",
+     "dishes": [
+      {
+       "nameJa": "おまかせ寿司",
+       "nameZh": "主廚發辦壽司",
+       "nameEn": "Omakase sushi"
+      }
+     ],
+     "address": "東京都目黒区上目黒2-48-10",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "sowado",
+     "nameJa": "創和堂",
+     "nameZh": "創和堂",
+     "nameEn": "Sowado",
+     "category": "izakaya",
+     "dishes": [
+      {
+       "nameJa": "ハムカツ",
+       "nameZh": "炸火腿排",
+       "nameEn": "Ham cutlet"
+      },
+      {
+       "nameJa": "炭火焼き魚",
+       "nameZh": "炭烤魚",
+       "nameEn": "Charcoal-grilled fish"
+      }
+     ],
+     "address": "東京都渋谷区広尾1-12-15 リバーサイドビル1F",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@grtamara/video/7316563616566627617",
+   "creator": {
+    "name": "grtamara",
+    "url": "https://www.tiktok.com/@grtamara"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:31:27Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gyukatsu-motomura",
+     "nameJa": "牛かつもと村",
+     "nameZh": "牛かつもと村（炸牛排）",
+     "nameEn": "Gyukatsu Motomura",
+     "category": "gyukatsu",
+     "dishes": [
+      {
+       "nameJa": "牛かつ",
+       "nameZh": "炸牛排",
+       "nameEn": "Gyukatsu"
+      }
+     ],
+     "branchSlug": "akihabara",
+     "branchJa": "秋葉原店",
+     "address": "東京都千代田区外神田1-15-18 奥山ビルB1F"
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@locavore.eats/video/7426887355509853441",
+   "creator": {
+    "name": "Aleana & AG",
+    "url": "https://www.tiktok.com/@locavore.eats"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:31:27Z",
+   "candidates": [
+    {
+     "restaurantSlug": "fuglen-asakusa",
+     "nameJa": "FUGLEN ASAKUSA",
+     "nameZh": "FUGLEN ASAKUSA",
+     "nameEn": "Fuglen Asakusa",
+     "category": "cafe",
+     "dishes": [
+      {
+       "nameJa": "コーヒー",
+       "nameZh": "咖啡",
+       "nameEn": "Coffee"
+      }
+     ],
+     "aliases": [
+      "Fuglen"
+     ],
+     "address": "東京都台東区浅草2-6-15",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "asakusa-menchi",
+     "nameJa": "浅草メンチ",
+     "nameZh": "淺草炸肉餅",
+     "nameEn": "Asakusa Menchi",
+     "category": "street_food",
+     "dishes": [
+      {
+       "nameJa": "メンチカツ",
+       "nameZh": "炸肉餅",
+       "nameEn": "Minced meat cutlet"
+      }
+     ],
+     "address": "東京都台東区浅草2-3-3",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "asakusa-unana",
+     "nameJa": "浅草うなな",
+     "nameZh": "淺草Unana",
+     "nameEn": "Asakusa Unana",
+     "category": "unagi",
+     "dishes": [
+      {
+       "nameJa": "うなぎおにぎり",
+       "nameZh": "鰻魚飯糰",
+       "nameEn": "Eel rice ball"
+      }
+     ],
+     "address": "東京都台東区浅草2-7-21",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "suzukien-asakusa",
+     "nameJa": "壽々喜園",
+     "nameZh": "壽壽喜園",
+     "nameEn": "Suzukien",
+     "category": "matcha",
+     "dishes": [
+      {
+       "nameJa": "抹茶ジェラート",
+       "nameZh": "抹茶義式冰淇淋",
+       "nameEn": "Matcha gelato"
+      }
+     ],
+     "branchSlug": "asakusa-honten",
+     "branchJa": "浅草本店",
+     "address": "東京都台東区浅草3-4-3"
+    },
+    {
+     "restaurantSlug": "tempura-ichikawa",
+     "nameJa": "天ぷらいちかわ",
+     "nameZh": "天婦羅 Ichikawa",
+     "nameEn": "Tempura Ichikawa",
+     "category": "tempura",
+     "dishes": [
+      {
+       "nameJa": "天ぷら",
+       "nameZh": "天婦羅",
+       "nameEn": "Tempura"
+      }
+     ],
+     "address": "東京都台東区千束1-1-12",
+     "singleBranch": true
+    },
+    {
+     "restaurantSlug": "chanko-kawasaki",
+     "nameJa": "ちゃんこ 川崎",
+     "nameZh": "相撲火鍋 川崎",
+     "nameEn": "Chanko Kawasaki",
+     "category": "other",
+     "dishes": [
+      {
+       "nameJa": "ちゃんこ鍋",
+       "nameZh": "相撲火鍋",
+       "nameEn": "Chanko nabe"
+      }
+     ],
+     "aliases": [
+      "ちゃんこ川崎"
+     ],
+     "address": "東京都墨田区両国2-13-1",
+     "singleBranch": true
+    }
+   ]
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@eatswithkayli/video/7340961426732780808",
+   "creator": {
+    "name": "kayli | food & travel 🇯🇵🇦🇺",
+    "url": "https://www.tiktok.com/@eatswithkayli"
+   },
+   "language": "ja",
+   "checkedAt": "2026-12-23T14:31:27Z",
+   "candidates": [
+    {
+     "restaurantSlug": "rokurinsha",
+     "nameJa": "六厘舎",
+     "nameZh": "六厘舍",
+     "nameEn": "Rokurinsha",
+     "category": "ramen",
+     "dishes": [
+      {
+       "nameJa": "つけ麺",
+       "nameZh": "沾麵",
+       "nameEn": "Tsukemen"
+      }
+     ],
+     "branchSlug": "tokyo-ramen-street",
+     "branchJa": "東京ラーメンストリート店",
+     "address": "東京都千代田区丸の内1-9-1 東京駅一番街 B1F 東京ラーメンストリート内"
+    }
+   ]
   }
  ]
 }
