@@ -1,3 +1,5 @@
+import { useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
 import type { Reel } from '../data'
 import { formatDate, languageName, placeName, reelPlatform, type Key } from '../i18n'
 import { videoSearchUrl } from '../lib/url'
@@ -75,15 +77,29 @@ function ReelItem({ platform, url, title, by, byUrl, language = null, publishedA
   )
 }
 
+/** Some places have dozens. */
+const AT_FIRST = 8
+
 export function Reels({ branch }: { branch: Branch }) {
   const { t } = useT()
+  const [all, setAll] = useState(false)
+  const reels = useReels(branch)
+  const list = useRef<HTMLUListElement>(null)
+  const showAll = () => {
+    flushSync(() => setAll(true))
+    // Reading goes on at the first new reel, because the button is gone.
+    list.current?.children[AT_FIRST]?.querySelector('a')?.focus()
+  }
   return (
     <Block title={t('sources')}>
-      <ul className="space-y-4">
-        {useReels(branch).map(({ post, creator }) => (
+      <ul ref={list} className="space-y-4">
+        {(all ? reels : reels.slice(0, AT_FIRST)).map(({ post, creator }) => (
           <ReelItem key={post.id} platform={post.platform} url={post.url} title={post.title} language={post.language} publishedAt={post.publishedAt} by={creator.name} byUrl={creator.url} />
         ))}
       </ul>
+      {!all && reels.length > AT_FIRST && (
+        <button type="button" onClick={showAll} className="btn mt-4 w-full">{t('allReels', { n: reels.length })}</button>
+      )}
     </Block>
   )
 }

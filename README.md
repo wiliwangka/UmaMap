@@ -33,10 +33,11 @@ Open the reel, read it, and add the link to `data/inputs/manual_links.json` with
 Needs `YOUTUBE_API_KEY` in `.env`.
 ```bash
 uv run --env-file ../.env umamap scan-channels --searches 20
+uv run umamap look-up --lookups 3000
 uv run umamap link-shorts
 uv run --env-file ../.env umamap run
 ```
-The first command reads whole channels and compares each description with our places and OpenStreetMap. Check a sample of its matches in `data/work/channel_matches.json` before the second command, which writes the certain matches to `pipeline/seeds/youtube_channels.json`. `--new` and `--labelled` add shops that are not listed yet. Details are in [COLLECTION.md](COLLECTION.md).
+The first command reads whole channels and compares each description with our places and OpenStreetMap. The second looks up the addresses that are still open, one a second. Check a sample of the matches in `data/work/channel_matches.json` before the third command, which writes the certain matches to `pipeline/seeds/youtube_channels.json`. `--new` and `--labelled` add shops that are not listed yet. Details are in [COLLECTION.md](COLLECTION.md).
 
 Optional keys go in `.env`, copied from `.env.example`. Nothing requires one.
 

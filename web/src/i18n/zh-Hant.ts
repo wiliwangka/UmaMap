@@ -55,7 +55,7 @@ export const zhHant = {
   reasonVerified: '地址已與 OpenStreetMap 比對', reasonSingle: '目前只有一位創作者推薦',
   sources: '推薦這家店的短影音', watchOn: '在 {p} 觀看',
   publishedOn: '{d} 發布',
-  moreReels: '+{n} 則短影音，打開「{name}」', reelLanguage: '{l}內容',
+  allReels: '顯示全部 {n} 則短影音', moreReels: '+{n} 則短影音，打開「{name}」', reelLanguage: '{l}內容',
   dishes: '推薦料理', info: '店家資訊', price: '價格', priceFrom: '¥{a} 起', priceRange: '¥{a}–{b}', approx: '約 {v}', priceNote: '價格條件：', pricePost: '提到價格的短影音',
   hours: '營業時間', hoursUnparsed: '營業時間（原始資料）', hoursSourceOsm: '來源：OpenStreetMap', hoursSourcePost: '來源：推薦短影音', hoursSourceOfficial: '來源：官方網站', checkedOn: '{d} 確認', today: '今天', dayClosed: '公休',
   hoursNote: '{source}，{date}',

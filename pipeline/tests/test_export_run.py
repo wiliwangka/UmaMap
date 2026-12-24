@@ -33,6 +33,13 @@ def test_running_twice_changes_nothing(world):
     assert db.execute("SELECT COUNT(*) FROM jobs WHERE status = 'ok'").fetchone()[0] == 2
 
 
+def test_the_newest_reel_of_a_place_comes_first(world):
+    days = {1: "2026-01-05", 2: None, 3: "2026-11-05"}
+    world.seed(*(post(n, [candidate()], publishedAt=d and f"{d}T00:00:00Z") for n, d in days.items()))
+    run(world.cfg, world.http, only=SEEDS)
+    assert [m["postId"][-1] for m in dataset(world)["branches"][0]["mentions"]] == ["3", "1", "2"]
+
+
 def test_removed_seed_disappears(world):
     world.seed(post(1, [candidate(price={"minJpy": 500})]), post(2, [candidate()]))
     run(world.cfg, world.http, only=SEEDS)

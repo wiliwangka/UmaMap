@@ -889,11 +889,26 @@ def _one_shop(a: dict, b: dict) -> bool:
 
 def _judge_again(finder: Finder, matches: dict[str, dict]) -> None:
     """Our own list has grown since. A channel's own shop stays out, also when its older videos have been dropped."""
-    for vid, e in matches.items():
+    # The newest first: a run can look up only so many addresses.
+    for vid, e in sorted(matches.items(), key=lambda item: item[1]["publishedAt"], reverse=True):
         if e["reason"] != _OWN:
             matches[vid] = _entry(finder, e, e["channelUrl"])
     _same_labels(matches)
     _own_shops(matches)
+
+
+def look_up(cfg: Config, gsi_http: Http, lookups: int = LOOKUPS) -> dict:
+    """Judge the found Shorts again and look up the addresses they wait for. YouTube is not asked: no key needed."""
+    matches = purge(cfg)
+    gsi = Gsi(cfg.gsi_cache_path, _Limited(gsi_http, lookups), cfg.now_iso)
+    _judge_again(Finder(cfg, load(cfg.osm_dir), gsi), matches)
+    _save(_matches_path(cfg), matches)
+    return {"inFile": _in_file(matches), "gsi": gsi.error or "ok", "file": str(_matches_path(cfg))}
+
+
+def _in_file(matches: dict[str, dict]) -> dict[str, int]:
+    status = Counter(m["status"] for m in matches.values())
+    return {k: status[k] for k in ("linked", "new", "labelled", "unclear", "waiting")}
 
 
 def scan(
@@ -951,9 +966,8 @@ def scan(
     except SourceBlocked as exc:
         out["status"], out["stopped"] = "partial", str(exc)
     save()
-    status = Counter(m["status"] for m in matches.values())
     return out | {
-        "inFile": {k: status[k] for k in ("linked", "new", "labelled", "unclear", "waiting")}, "skipped": dict(skipped),
+        "inFile": _in_file(matches), "skipped": dict(skipped),
         "unitsUsed": scanner.units, "gsi": gsi.error or "ok", "file": str(_matches_path(cfg)),
     }  # fmt: skip
 
@@ -1058,7 +1072,7 @@ def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool =
     return {
         "status": "ok", "added": len(good), "refused": refused, "inSeedFile": len(posts) + len(good),
         "newPlacesNotAdded": sum(status[k] for k in {"new", "labelled"} - {*wanted}), "unclear": status["unclear"],
-        "deletedByHand": deleted, "file": str(path),
+        "waiting": status["waiting"], "deletedByHand": deleted, "file": str(path),
     }  # fmt: skip
 
 
@@ -1087,7 +1101,10 @@ def _has_moved(finder: Finder, m: dict, unlisted: list[dict]) -> str | None:
             and branches_agree(c.get("branchJa"), branch) is not False
         )
 
-    for c in (p["candidate"] for p in m["places"]):
+    def with_address(match: dict) -> list[dict]:  # a listed shop can be found by its branch alone
+        return [p["candidate"] for p in match["places"] if p["candidate"].get("address")]
+
+    for c in with_address(m):
         key = parse_address(c["address"]).key
         for p in finder.known:
             if p.addresses and key not in p.addresses and same(c, p.names, p.branch):
@@ -1095,7 +1112,7 @@ def _has_moved(finder: Finder, m: dict, unlisted: list[dict]) -> str | None:
         for other in unlisted:
             if (other["publishedAt"], other["url"]) <= (m["publishedAt"], m["url"]):
                 continue
-            for o in (p["candidate"] for p in other["places"]):
+            for o in with_address(other):
                 if parse_address(o["address"]).key != key and same(c, [o["nameJa"]], o.get("branchJa")):
                     return f"a newer Short gives {c['nameJa']} the address {o['address']}"
     return None

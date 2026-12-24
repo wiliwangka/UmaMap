@@ -170,8 +170,13 @@ def test_the_shop_itself_knows_best_that_it_has_moved(world, scan):
     """Its own video is not used, but the old address is not either."""
     world.places["8-8-8"] = (35.7000 + 900 / 111_195, 139.7000)
     world.osm([fake_poi(1, "架空亭"), fake_poi(2, "見本食堂", 900)])
+    world.seed(post(1, [candidate(branchJa="仮町店", branchSlug="karimachi")]))
     scan(video(1, f"見本食堂\n{OLD}", day="2026-11-01"))
     assert only(world)["status"] == "new"
+    # Another shop's own video, about a listed branch, and without an address.
+    scan(video(3, title="架空亭 仮町店", day="2026-12-02"), name="架空亭 公式")
+    its_own = saved(world)[vid(3)]
+    assert "its own" in its_own["reason"] and "address" not in its_own["places"][0]["candidate"]
     scan(video(2, f"移転しました\n🏠：見本食堂\n{AT}", day="2026-12-01"), name="見本食堂 公式")
     assert saved(world)[vid(2)]["status"] == "unclear"
     out = link_shorts(world.cfg, include_new=True, include_labelled=True)

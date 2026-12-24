@@ -225,8 +225,8 @@ describe('links', () => {
 
 describe('reels of a place', () => {
   const reels = (data: typeof fixture) => indexDataset(data).recommenders.get('fixture-branch-0')?.reels.map((r) => r.post.id)
-  it('start with one from each platform and keep the given order otherwise', () => {
-    expect(reels(reelsFixture)).toEqual(['tt', 'reel', 'fb', 'short', 'tt-2', '0', '1'].map((id) => `fixture-post-${id}`))
+  it('start with one from each platform, then one from each creator, and keep the given order otherwise', () => {
+    expect(reels(reelsFixture)).toEqual(['tt', 'reel', 'fb', 'short', '0', '1', 'tt-2'].map((id) => `fixture-post-${id}`))
   })
   it('are listed once, however often a place is mentioned in one', () => {
     const [first, ...others] = fixture.branches

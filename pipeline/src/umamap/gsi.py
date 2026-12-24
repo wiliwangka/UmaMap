@@ -31,7 +31,8 @@ class Gsi:
         self.http = http  # None means offline: cache only
         self.now_iso = now_iso
         self.cache: dict = {}
-        self.error: str | None = None
+        self.error: str | None = None  # the last failure, also when later addresses were answered
+        self.failures = 0  # in a row
         if cache_path.exists():
             self.cache = json.loads(cache_path.read_text(encoding="utf-8"))
 
@@ -44,7 +45,7 @@ class Gsi:
         return judge(address, entry["results"], entry["retrievedAt"])
 
     def _fetch(self, query: str) -> dict | None:
-        if self.http is None or self.error:
+        if self.http is None or self.failures >= 3:
             return None
         try:
             response = self.http.get(URL, params={"q": query})
@@ -59,9 +60,11 @@ class Gsi:
                 for f in response.json()[:20]
             ]
         except (SourceBlocked, FetchError, ValueError, KeyError, TypeError, IndexError) as exc:
-            # Do not cache failures, and stop asking for the rest of this run.
+            # Do not cache failures. One address may be the problem, but after three in a row it is the service.
             self.error = str(exc) or type(exc).__name__
+            self.failures = 3 if isinstance(exc, SourceBlocked) else self.failures + 1
             return None
+        self.failures = 0
         entry = {"retrievedAt": self.now_iso(), "results": results}
         self.cache[query] = entry
         self._save()
@@ -70,7 +73,10 @@ class Gsi:
     def _save(self) -> None:
         self.cache_path.parent.mkdir(parents=True, exist_ok=True)
         tmp = self.cache_path.with_suffix(".tmp")
-        tmp.write_text(json.dumps(self.cache, ensure_ascii=False, indent=0), encoding="utf-8")
+        with open(tmp, "w", encoding="utf-8") as f:
+            f.write(json.dumps(self.cache, ensure_ascii=False, indent=0))
+            f.flush()
+            os.fsync(f.fileno())  # thousands of times on a drive that can be unplugged
         os.replace(tmp, self.cache_path)
 
 

@@ -454,6 +454,17 @@ def test_an_address_located_only_to_the_block_is_not_enough(world):
     assert linked(data) == {} and "block" in out["unmatched"][0]["why"]
 
 
+def test_the_reason_is_not_the_failure_of_another_address(world):
+    answers(world)
+    found = {"geometry": {"coordinates": [LNG, LAT]}, "properties": {"title": "東京都架空区見本町1丁目2番"}}
+    world.routes["msearch.gsi.go.jp"] = lambda r: httpx.Response(
+        503 if r.url.params["q"].endswith("1-2-3") else 200, json=[found]
+    )
+    out = go(world, video(1), video(2, ("架空亭", "東京都架空区見本町1-2-4")))[1]
+    why = {row["url"]: row["why"] for row in out["unmatched"]}
+    assert "503" in why[TIKTOK.format(1)] and "block" in why[TIKTOK.format(2)]
+
+
 def test_right_branch_is_chosen_next_to_another_branch(world):
     answers(world)
     world.osm([fake_poi(1, "架空亭", 10, branch="別館"), fake_poi(2, "架空亭", 50, branch="見本店")])

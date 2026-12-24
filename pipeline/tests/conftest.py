@@ -84,8 +84,8 @@ class World:
     def _handle(self, request: httpx.Request) -> httpx.Response:
         self.requests.append(request)
         host = request.url.host
-        if host in self.routes:
-            return self.routes[host](request)
+        if host in self.routes and (answer := self.routes[host](request)) is not None:
+            return answer
         if host == "msearch.gsi.go.jp":
             query = request.url.params["q"]
             where = self.places.get(query.split("見本町")[-1])

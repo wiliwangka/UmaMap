@@ -53,7 +53,7 @@ export const ja: Messages = {
   reasonVerified: '住所をOpenStreetMapと照合済み', reasonSingle: '紹介しているクリエイターはまだ1人です',
   sources: 'このお店を紹介しているショート動画', watchOn: '{p}で見る',
   publishedOn: '{d}投稿',
-  moreReels: '+{n}本のショート動画、「{name}」を開く', reelLanguage: '{l}',
+  allReels: '{n}本すべて表示', moreReels: '+{n}本のショート動画、「{name}」を開く', reelLanguage: '{l}',
   dishes: 'おすすめ料理', info: '店舗情報', price: '価格', priceFrom: '¥{a}から', priceRange: '¥{a}–{b}', approx: '約{v}', priceNote: '価格の条件（中国語）：', pricePost: '価格がわかるショート動画',
   hours: '営業時間', hoursUnparsed: '営業時間（元データ）', hoursSourceOsm: '情報源：OpenStreetMap', hoursSourcePost: '情報源：紹介しているショート動画', hoursSourceOfficial: '情報源：公式サイト', checkedOn: '{d}確認', today: '今日', dayClosed: '休み',
   hoursNote: '{source}、{date}',

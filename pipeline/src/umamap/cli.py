@@ -9,7 +9,7 @@ import sys
 from . import db as database
 from . import osm
 from .area import run_area
-from .channels import PAGES, link_shorts, scan
+from .channels import LOOKUPS, PAGES, link_shorts, look_up, scan
 from .config import Config
 from .export import ExportRefused, export
 from .http import FetchError, Http, SourceBlocked
@@ -37,6 +37,8 @@ def _parser() -> argparse.ArgumentParser:
     channels = sub.add_parser("scan-channels", help="read whole YouTube channels and match their Shorts (needs a key)")
     channels.add_argument("--pages", type=int, default=PAGES, help="pages of 50 videos per channel (%(default)s)")
     channels.add_argument("--searches", type=int, default=0, help="also search for new channels, this many times")
+    waiting = sub.add_parser("look-up", help="look up the addresses that found Shorts wait for (one a second, no key)")
+    waiting.add_argument("--lookups", type=int, default=LOOKUPS, help="at most this many (%(default)s)")
     link = sub.add_parser("link-shorts", help="write the certain matches of scan-channels to the seeds")
     link.add_argument(
         "--new", action="store_true", help="also places that only OpenStreetMap has. Search for closures first"
@@ -61,6 +63,9 @@ def _step(cfg: Config, args: argparse.Namespace) -> object:
     if args.command == "area":
         with lock(cfg):
             return run_area(cfg, http, args.id, args.force)
+    if args.command == "look-up":
+        with lock(cfg):
+            return look_up(cfg, http, args.lookups)
     if args.command == "link-shorts":
         with lock(cfg):
             return link_shorts(cfg, args.new, args.labelled)

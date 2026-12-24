@@ -96,7 +96,7 @@ def build(db: sqlite3.Connection, cfg: Config) -> dict:
         mentions = db.execute(
             """SELECT m.post_id, m.timestamp_seconds, p.creator_id, p.platform, p.published_at
                FROM mentions m JOIN posts p ON p.id = m.post_id
-               WHERE m.branch_id = ? AND p.available = 1 ORDER BY m.post_id, m.id""",
+               WHERE m.branch_id = ? AND p.available = 1 ORDER BY p.published_at DESC, m.post_id, m.id""",
             (b["id"],),
         ).fetchall()
         if not mentions:

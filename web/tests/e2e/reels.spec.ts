@@ -11,9 +11,9 @@ const REELS = [
   { id: 'reel', platform: 'Instagram', by: 'Fixture Creator I', href: 'https://www.instagram.com/reel/AAAAAAAAAAA/' },
   { id: 'fb', platform: 'Facebook', by: 'Fixture Creator F', href: 'https://www.facebook.com/reel/1234567890123456' },
   { id: 'short', platform: 'YouTube Shorts', by: 'Fixture Creator Y', href: 'https://www.youtube.com/shorts/CCCCCCCCCCC' },
-  { id: 'tt-2', platform: 'TikTok', by: 'Fixture Creator T', href: 'https://www.tiktok.com/@fixture/video/1234567890123456780' },
   { id: '0', platform: 'YouTube Shorts', by: 'Fixture Creator A', href: 'https://www.youtube.com/shorts/AAAAAAAAAAA' },
   { id: '1', platform: 'Instagram', by: 'Fixture Creator B', href: 'https://www.instagram.com/reel/BBBBBBBBBBB/' },
+  { id: 'tt-2', platform: 'TikTok', by: 'Fixture Creator T', href: 'https://www.tiktok.com/@fixture/video/1234567890123456780' },
 ]
 const WATCH = { 'zh-Hant': (p: string) => `在 ${p} 觀看`, en: (p: string) => `Watch on ${p}`, ja: (p: string) => `${p}で見る` }
 const MORE = { 'zh-Hant': '+4 則短影音，打開「試験食堂 0号」', en: '+4 more reels, open Fixture Diner 0', ja: '+4本のショート動画、「試験食堂 0号」を開く' }
@@ -153,9 +153,9 @@ test.describe('reels of an opened place', () => {
     await open(page, '/?r=fixture-branch-0', reelsFixture)
     const items = reelList(page)
     await expect(items.nth(0)).toHaveText('Fixture Creator TTikTok在 TikTok 觀看')
-    await expect(items.nth(5)).toHaveText('Fixture Creator AYouTube Shorts繁體中文內容2026年11月1日 發布Fixture reel在 YouTube Shorts 觀看')
-    await expect(items.nth(5).getByText('Fixture reel')).toHaveAttribute('lang', 'zh-Hant')
-    await expect(items.nth(6)).toHaveText('Fixture Creator BInstagram日文內容在 Instagram 觀看')
+    await expect(items.nth(4)).toHaveText('Fixture Creator AYouTube Shorts繁體中文內容2026年11月1日 發布Fixture reel在 YouTube Shorts 觀看')
+    await expect(items.nth(4).getByText('Fixture reel')).toHaveAttribute('lang', 'zh-Hant')
+    await expect(items.nth(5)).toHaveText('Fixture Creator BInstagram日文內容在 Instagram 觀看')
     const { violations } = await new AxeBuilder({ page }).include('article').analyze()
     expect(violations).toEqual([])
   })
@@ -164,8 +164,8 @@ test.describe('reels of an opened place', () => {
     await context.route(/tiktok/, (r) => r.fulfill({ contentType: 'text/html', body: 'stub' }))
     await open(page, '/?r=fixture-branch-0', reelsFixture)
     const tab = context.waitForEvent('page')
-    await reelList(page).nth(4).getByRole('link', { name: '在 TikTok 觀看' }).click()
-    await expect(await tab).toHaveURL(REELS[4]?.href ?? '')
+    await reelList(page).nth(6).getByRole('link', { name: '在 TikTok 觀看' }).click()
+    await expect(await tab).toHaveURL(REELS[6]?.href ?? '')
     await expect(page).toHaveURL(/\?r=fixture-branch-0$/)
     await expect(page.getByRole('article')).toBeVisible()
   })
@@ -195,6 +195,19 @@ test.describe('reels of an opened place', () => {
     await expect(page.getByRole('article').getByText('提到價格的短影音')).toHaveCount(0)
     await page.goto('/?area=ueno&p=fixture-osm-1')
     await expect(page.getByRole('article').locator('a.btn-main')).toHaveCount(2)
+  })
+
+  test('are eight at first when a place has more, and a button shows the rest', async ({ page }) => {
+    const more = Array.from({ length: 5 }, (_, i) => ({ ...reelsFixture.posts[0], id: `fixture-more-${i}`, url: `https://www.youtube.com/shorts/DDDDDDDDDD${i}` }))
+    await open(page, '/?r=fixture-branch-0', {
+      ...reelsFixture, posts: [...reelsFixture.posts, ...more],
+      branches: reelsFixture.branches.map((b, i) => (i !== 0 ? b : { ...b, mentions: [...b.mentions, ...more.map((p) => ({ postId: p.id, timestampSeconds: null }))] })),
+    })
+    await expect(reelList(page)).toHaveCount(8)
+    await page.getByRole('button', { name: '顯示全部 12 則短影音' }).press('Enter')
+    await expect(reelList(page)).toHaveCount(12)
+    await expect(reelList(page).nth(8).getByRole('link').first()).toBeFocused()
+    await expect(page.getByRole('button', { name: /顯示全部/ })).toHaveCount(0)
   })
 
   test('call a link that a visitor sent in by its platform', async ({ page }) => {

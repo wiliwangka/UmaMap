@@ -19,11 +19,14 @@ export interface Indexed {
 
 const byId = <T extends { id: string }>(items: T[]) => new Map(items.map((i) => [i.id, i]))
 
-/** One from each platform first, so the few in a list entry are not all from the same one. */
-function mixed(reels: Reel[]): Reel[] {
-  const seen = new Set<ReelPlatform>()
-  const first = reels.filter(({ post }) => !seen.has(post.platform) && seen.add(post.platform))
-  return [...first, ...reels.filter((r) => !first.includes(r))]
+/** The data has the newest first. One from each platform and then one from each creator come before anybody's second. */
+function mixed(newest: Reel[]): Reel[] {
+  const seen = new Set<string>()
+  const first = newest.filter(({ post }) => !seen.has(post.platform) && seen.add(post.platform))
+  first.forEach(({ creator }) => seen.add(creator.id))
+  const second = newest.filter((r) => !seen.has(r.creator.id) && seen.add(r.creator.id))
+  const used = new Set([...first, ...second])
+  return [...used, ...newest.filter((r) => !used.has(r))]
 }
 
 export function indexDataset(data: Dataset): Indexed {

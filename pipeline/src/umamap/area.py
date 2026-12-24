@@ -373,7 +373,8 @@ class PlaceFinder:
             return None, "the address needs its prefecture"  # no city in Tokyo has wards
         where = self.gsi.locate(parsed)
         if where.level != "building":
-            return None, f"the address was not located to the building (GSI: {self.gsi.error or where.level})"
+            why = self.gsi.error if where.level == "unavailable" else where.level
+            return None, f"the address was not located to the building (GSI: {why})"
         branch, clear = self.names.own_branch([name])
         if not clear:
             return None, "the name does not show which branch it is"

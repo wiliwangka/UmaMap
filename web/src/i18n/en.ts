@@ -54,7 +54,7 @@ export const en: Messages = {
   reasonVerified: 'Address compared with OpenStreetMap', reasonSingle: 'Only one creator so far',
   sources: 'Reels recommending this place', watchOn: 'Watch on {p}',
   publishedOn: 'Posted {d}',
-  moreReels: '+{n} more {n|reel|reels}, open {name}', reelLanguage: 'In {l}',
+  allReels: 'Show all {n} reels', moreReels: '+{n} more {n|reel|reels}, open {name}', reelLanguage: 'In {l}',
   dishes: 'Recommended dishes', info: 'Details', price: 'Price', priceFrom: 'From ¥{a}', priceRange: '¥{a}–{b}', approx: 'about {v}', priceNote: 'Condition (in Chinese): ', pricePost: 'Reel that mentions the price',
   hours: 'Opening hours', hoursUnparsed: 'Opening hours (raw data)', hoursSourceOsm: 'Source: OpenStreetMap', hoursSourcePost: 'Source: recommending reel', hoursSourceOfficial: 'Source: official site', checkedOn: 'checked {d}', today: 'Today', dayClosed: 'Closed',
   hoursNote: '{source}, {date}',

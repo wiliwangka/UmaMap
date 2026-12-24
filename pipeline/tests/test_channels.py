@@ -8,7 +8,7 @@ from conftest import candidate, fake_poi, post
 
 from umamap import db as database
 from umamap.adapters.files import SeedsAdapter
-from umamap.channels import SEEDS, addresses, link_shorts, scan
+from umamap.channels import SEEDS, addresses, link_shorts, look_up, scan
 from umamap.http import FetchError
 from umamap.run import run
 
@@ -191,6 +191,42 @@ def test_an_address_that_cannot_be_looked_up_waits_for_the_next_run(world, chann
     assert channel(video(1, text))["inFile"]["waiting"] == 1
     del world.routes["msearch.gsi.go.jp"]
     assert channel(video(1, text))["inFile"] == {"linked": 0, "new": 1, "labelled": 0, "unclear": 0, "waiting": 0}
+
+
+def test_waiting_addresses_are_looked_up_without_youtube_and_the_newest_first(world, channel):
+    names = {2: "見本食堂", 3: "仮食堂"}
+    world.osm([fake_poi(1, "架空亭"), *(fake_poi(n, name, 300 * n) for n, name in names.items())])
+    for n in names:
+        world.places[f"{n}-9-9"] = (35.7000 + 300 * n / 111_195, 139.7000)
+    world.routes["msearch.gsi.go.jp"] = lambda r: httpx.Response(500)
+    channel(*(video(n, f"{x}\n東京都架空区見本町{n}-9-9", day=f"2026-11-0{n}") for n, x in names.items()))
+    del world.routes["msearch.gsi.go.jp"], world.cfg.env["YOUTUBE_API_KEY"]
+    world.requests.clear()
+    out = look_up(world.cfg, world.http, lookups=1)
+    assert out["inFile"]["new"] == out["inFile"]["waiting"] == 1 and "limit" in out["gsi"]
+    assert saved(world)[vid(3)]["status"] == "new"
+    assert {r.url.host for r in world.requests} == {"msearch.gsi.go.jp"}
+    out = look_up(world.cfg, world.http)
+    assert out["inFile"]["new"] == 2 and out["gsi"] == "ok"
+
+
+def test_one_address_that_fails_does_not_stop_the_others_but_an_outage_does(world, channel):
+    for n in range(2, 8):
+        world.places[f"{n}-9-9"] = (35.7000 + 300 * n / 111_195, 139.7000)
+    world.osm([fake_poi(1, "架空亭"), *(fake_poi(n, f"見本食堂{n}", 300 * n) for n in range(2, 8))])
+    asked, bad = [], {"2-9-9", "4-9-9", "6-9-9"}
+
+    def answer(request):
+        asked.append(request.url.params["q"][-5:])
+        return httpx.Response(400) if asked[-1] in bad else None
+
+    world.routes["msearch.gsi.go.jp"] = answer
+    out = channel(*(video(n, f"見本食堂{n}\n東京都架空区見本町{n}-9-9") for n in range(2, 8)))
+    assert out["inFile"]["waiting"] == 3 and out["gsi"] != "ok" and len(set(asked)) == 6
+    world.cfg.gsi_cache_path.unlink()
+    bad |= {f"{n}-9-9" for n in range(2, 8)}
+    asked.clear()
+    assert look_up(world.cfg, world.http)["inFile"]["waiting"] == 6 and len(set(asked)) == 3
 
 
 def test_without_a_key_nothing_is_asked(world, channel):
