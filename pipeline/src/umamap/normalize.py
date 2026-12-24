@@ -70,7 +70,9 @@ _HONORIFICS = re.compile(r"^(?:名代|元祖|[二三四五六七八九十]代目
 SUB_UNITS = ("喫茶室",)
 # Endings that name a branch, and endings in 店 that say what kind of shop it is instead.
 _BRANCH_ENDINGS = ("店", "別館", "本館", "新館", "別邸")
-_SHOP_WORDS = ("商店", "飯店", "料理店", "茶店", "珈琲店", "酒店", "専門店", "売店", "菓子店", "の店")
+# Those that belong to the name of a single shop. 商店 is often a chain, and 専門店 only describes the shop.
+TRADES = ("飯店", "肉店", "魚店", "煎店")
+_SHOP_WORDS = (*TRADES, "商店", "料理店", "茶店", "珈琲店", "酒店", "専門店", "売店", "菓子店", "の店")
 # Endings that name a branch also without a space or a place in front.
 _KNOWN_BRANCHES = ("総本店", "本店", "別館", "本館", "新館", "別邸")
 # 東仮町店 is not 仮町店. When such a character comes before a known place, it is kept with the branch.

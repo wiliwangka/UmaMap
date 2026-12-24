@@ -120,6 +120,35 @@ def test_a_shop_from_the_map_is_new_and_needs_a_flag(world, channel):
     assert entry == [{"nameJa": "見本食堂", "category": "other", "address": "東京都架空区見本町9-9-9"}]
 
 
+@pytest.mark.parametrize(
+    ("name", "added"),
+    [("見本飯店", 1), ("見本精肉店", 1), ("見本生煎店", 1), ("見本商店", 0), ("見本焼肉店", 0), ("見本仮町店", 0)],
+)
+def test_a_trade_that_ends_like_a_branch(world, channel, name, added):
+    """飯店 is part of the name. 商店 is often a chain, so its branch must be known."""
+    world.osm([fake_poi(1, "架空亭"), fake_poi(2, name, 500)])
+    world.places["9-9-9"] = (35.7000 + 500 / 111_195, 139.7000)
+    channel(video(1, f"{name}\n東京都架空区見本町9-9-9", title=name))
+    assert saved(world)[vid(1)]["status"] == "new"
+    assert link_shorts(world.cfg, include_new=True)["added"] == added
+    if added:
+        rebuild(world)
+        branches = json.loads(world.cfg.dataset_path.read_text(encoding="utf-8"))["branches"]
+        assert sorted((b["nameJa"], len(b["mentions"])) for b in branches) == sorted([("架空亭", 1), (name, 1)])
+
+
+def test_a_trade_name_at_two_addresses_stays_out(world, channel):
+    world.osm([fake_poi(1, "架空亭"), fake_poi(2, "見本飯店", 500), fake_poi(3, "見本飯店", 2000)])
+    world.places["9-9-9"] = (35.7000 + 500 / 111_195, 139.7000)
+    world.places["8-8-8"] = (35.7000 + 2000 / 111_195, 139.7000)
+    channel(
+        video(1, "見本飯店\n東京都架空区見本町9-9-9", day="2026-12-01"),
+        video(2, "見本飯店\n東京都架空区見本町8-8-8", day="2026-12-10"),
+    )
+    out = link_shorts(world.cfg, include_new=True)
+    assert out["added"] == 1 and "a newer Short gives" in out["refused"][0]
+
+
 def test_a_shop_at_the_address_of_a_listed_one_is_left_to_a_person(world, channel):
     world.osm([fake_poi(1, "架空亭"), fake_poi(2, "見本食堂")])
     channel(video(1, "見本食堂\n東京都架空区見本町1-2-3"))

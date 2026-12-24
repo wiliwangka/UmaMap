@@ -9,6 +9,7 @@ from pydantic import Field, ValidationError
 
 from ..config import json_files
 from ..models import Candidate, Model, SourceCollection, SourceCreator, SourcePost, Url
+from ..normalize import TRADES
 from ..store import canonical_url
 from . import Context, Result
 
@@ -17,11 +18,14 @@ def split_names(candidates: list[Candidate]) -> tuple[list[Candidate], list[str]
     """The usable candidates, and a message for each one whose name seems to end in a branch.
 
     In a file written by hand the branch belongs in branchJa. Then nothing has to read it out of the name.
-    singleBranch is for a name that only one shop has, like a 商店 without branches.
+    singleBranch is for a name that only one shop has, like a 商店 without branches. 紫金飯店 does not need it, but
+    焼肉店 only describes a shop, like 専門店.
     """
     good, refused = [], []
     for c in candidates:
-        if (c.name_ja or "").endswith("店") and not c.branch_ja and c.single_branch is not True:
+        name = c.name_ja or ""
+        whole = name.endswith(TRADES) and not name.endswith("焼肉店")
+        if name.endswith("店") and not whole and not c.branch_ja and c.single_branch is not True:
             refused.append(
                 f"{c.name_ja}: put the branch in branchJa. If there is only one shop of that name, "
                 "give singleBranch true instead"
