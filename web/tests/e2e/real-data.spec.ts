@@ -97,7 +97,8 @@ test.describe('published dataset', () => {
     await expect(page.getByText(`推薦 ${branches.length} 間，其他 ${expected} 間`)).toBeVisible()
     await expect(page.getByText('資料格式錯誤', { exact: false })).toHaveCount(0)
     const rows = page.locator('#places [data-place]')
-    const more = page.getByRole('button', { name: /^再顯示/ })
+    // Not by role: with thousands of rows, each such lookup takes a second.
+    const more = page.locator('button', { hasText: /^再顯示/ })
     while (await more.count()) await more.click()
     await expect(rows).toHaveCount(expected)
     await expect(page.locator('#places')).not.toContainText(/undefined|null|NaN/)

@@ -38,10 +38,10 @@ If a command fails or asks something this page does not mention, stop.
 ## 2. Cost
 $0 once and $0 a month. [Requests to static files are free and unlimited](https://developers.cloudflare.com/pages/functions/pricing/).
 
-| [Free plan limit](https://developers.cloudflare.com/pages/platform/limits/) | UmaMap on 2026-12-23 |
+| [Free plan limit](https://developers.cloudflare.com/pages/platform/limits/) | UmaMap on 2026-12-24 |
 |---|---|
 | 20,000 files | 19 |
-| 25 MiB per file | largest is 1 MB |
+| 25 MiB per file | largest is 5 MB |
 | 500 builds a month | none, because we build on this Mac |
 
 Adding server code (Pages Functions) would bring in a daily request limit. The site has none.

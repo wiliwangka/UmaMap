@@ -35,5 +35,6 @@
   {"name": "横濱家駒岡店", "address": "神奈川県横浜市鶴見区駒岡5-2-8", "checkedAt": "2026-12-24", "reason": "closed on 2025-09-20", "source": "https://tsunashima.love/close/yokohamaya-komaokaten-heiten/"},
   {"name": "つけ麺まるや", "address": "神奈川県横浜市旭区笹野台1-1-45", "checkedAt": "2026-12-24", "reason": "closed; its own site said so on 2026-05-01", "source": "https://tukemen-maruya.com/category/notice/"},
   {"name": "Jin Din Rou", "address": "東京都渋谷区恵比寿4-3-1", "checkedAt": "2026-12-24", "reason": "closed at present: a fault in the building stopped service in September 2026, and no news of a reopening was found", "source": "https://jin-din-rou.net/news/1764/"},
-  {"name": "らーめん影武者", "address": "東京都千代田区外神田3-4-16", "checkedAt": "2026-12-24", "reason": "unclear: Yahoo Maps shows it as closed, an article of March 2026 as open", "source": "https://map.yahoo.co.jp/v3/place/vsbA1uUF9vQ"}
+  {"name": "らーめん影武者", "address": "東京都千代田区外神田3-4-16", "checkedAt": "2026-12-24", "reason": "unclear: Yahoo Maps shows it as closed, an article of March 2026 as open", "source": "https://map.yahoo.co.jp/v3/place/vsbA1uUF9vQ"},
+  {"name": "SOBOONG", "address": "東京都新宿区大久保2-32-23", "checkedAt": "2026-12-24", "reason": "moved to 百人町2-1-4 next to Shin-Okubo Station around early 2025", "source": "https://ameblo.jp/hanatare-korea/entry-12883937254.html"}
 ]
