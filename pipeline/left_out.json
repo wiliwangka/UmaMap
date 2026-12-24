@@ -7,5 +7,13 @@
   {"name": "中古タイヤ市場 相模原店 自販機コーナー", "address": "神奈川県相模原市南区下溝2661-1", "checkedAt": "2026-12-24", "reason": "vending machines at a tyre shop, not a restaurant", "source": "https://www.youtube.com/shorts/WaGw5szF77Y"},
   {"name": "天吉屋 新宿店", "address": "東京都新宿区西新宿1-26-2", "checkedAt": "2026-12-24", "reason": "closed on 2026-06-30", "source": "https://mrs.living.jp/tokyo/newopen/article/6891861"},
   {"name": "Atelier Matcha", "address": "東京都中央区日本橋人形町1-5-8", "checkedAt": "2026-12-24", "reason": "moved to Ginza in November 2023", "source": "https://san-tatsu.jp/articles/122943/"},
-  {"name": "横濱丿貫", "address": "神奈川県横浜市西区高島2-14-9", "checkedAt": "2026-12-24", "reason": "unclear: no source newer than five years for this branch", "source": "https://magazine.vacan.com/archives/3813"}
+  {"name": "横濱丿貫", "address": "神奈川県横浜市西区高島2-14-9", "checkedAt": "2026-12-24", "reason": "unclear: no source newer than five years for this branch", "source": "https://magazine.vacan.com/archives/3813"},
+  {"name": "ろく月", "address": "東京都台東区浅草橋2-4-5", "checkedAt": "2026-12-23", "reason": "closed there in October 2026, because the building is being replaced", "source": "https://taito-media.tokyo.jp/archives/1908"},
+  {"name": "Soak", "address": "東京都渋谷区神宮前6-20-10", "checkedAt": "2026-12-23", "reason": "open in summer only; the next season is said to start in July 2027", "source": "https://soaks.tokyo/"},
+  {"name": "新宿駆け込み餃子", "address": "東京都新宿区歌舞伎町1-17-12", "checkedAt": "2026-12-23", "reason": "has been called 新宿火消し餃子 since 2026-06-01, and its own site gives another address", "source": "https://www.hikeshi-gyoza.com/single-post/shinjuku-hikeshi-gyoza-renewal-open"},
+  {"name": "the 3rd Burger", "address": "東京都新宿区西新宿7-10-5", "checkedAt": "2026-12-23", "reason": "the hotel it is in has suspended business", "source": "https://shinjukunews.com/53745"},
+  {"name": "WPÜ Café", "address": "東京都新宿区西新宿7-10-5", "checkedAt": "2026-12-23", "reason": "the hotel it is in has suspended business", "source": "https://shinjukunews.com/53745"},
+  {"name": "素多亜", "address": "東京都新宿区新宿3-17-20", "checkedAt": "2026-12-23", "reason": "other listings say 新宿3-17-24", "source": "https://map.yahoo.co.jp/v3/place/1a2mH5pfgdo"},
+  {"name": "くら寿司", "address": "東京都目黒区上目黒1-20-2", "checkedAt": "2026-12-23", "reason": "its own site lists no shop at this address", "source": "https://www.kurasushi.co.jp/mutenkura/kanto/"},
+  {"name": "豊島屋菓寮", "address": "神奈川県鎌倉市小町2-9-20", "checkedAt": "2026-12-23", "reason": "closed for repairs until late December 2026; look again in January 2027", "source": "https://www.hato.co.jp/shop/hatokoji"}
 ]

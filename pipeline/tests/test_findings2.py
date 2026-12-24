@@ -2,6 +2,7 @@
 
 import json
 import sqlite3
+from dataclasses import replace
 from datetime import UTC, datetime
 
 import httpx
@@ -322,3 +323,69 @@ def test_approved_submission_stays_out_of_gate_evidence(world):
     approve(world, "mention:", attachTo="fixture-kakutei")
     assert go(world, only=BOTH) == {}
     assert queue(world) == {"branch:fixture-kakutei": ["no_osm_match"]}
+
+
+# ---------------------------------------------------------------- several reels of a listed shop at one rough address
+
+OLD_TOWN = FIELDS | {"address": "東京都架空区見本町145"}
+
+
+def shop(**extra):
+    return candidate(numbers="145", restaurantSlug="fixture-shop", **extra)
+
+
+@pytest.mark.parametrize("names", [
+    [{"branchJa": "本館店", "branchSlug": "honkan"}, {"branchJa": "別館店", "branchSlug": "bekkan"}],
+    [{"branchSlug": "1f"}, {"branchSlug": "b1"}],
+    [{"branchJa": "本館店"}, {"branchJa": "別館店"}],
+])  # fmt: skip
+def test_two_branches_at_one_address_stay_two(world, names):
+    go(world, *(post(n, [shop(**extra)]) for n, extra in enumerate(names)))
+    assert len(queue(world)) == 2
+
+
+def test_a_new_reel_joins_the_approved_place(world):
+    go(world, post(1, [shop(singleBranch=True)]))
+    approve(world, "branch:fixture-shop", **OLD_TOWN)
+    places = go(world, post(1, [shop(singleBranch=True)]), post(2, [shop(singleBranch=True)]))
+    assert [len(p["mentions"]) for p in places.values()] == [2] and queue(world) == {}
+
+
+def test_the_rejection_of_a_duplicate_does_not_remove_the_approved_place(world):
+    duplicate = shop() | {"restaurantSlug": None}
+    go(world, post(1, [shop()]), post(2, [duplicate]))
+    approve(world, "branch:fixture-shop", **OLD_TOWN)
+    approve(world, "branch:b-", action="reject")
+    assert set(go(world)) == {"fixture-shop"}
+    assert set(go(world, post(1, [shop()]), post(2, [shop()]))) == {"fixture-shop"}
+
+
+def test_a_published_place_keeps_its_id_when_others_join_it(world):
+    """GSI could not find the address of two entries at first. Then it turned out to be the same place."""
+    world.routes["msearch.gsi.go.jp"] = lambda r: httpx.Response(503) if r.url.params["q"].endswith("1-2-4") else None
+    world.places["1-2-4"] = (LAT, LNG)
+    others = [post(n, [candidate(numbers="1-2-4") | {"restaurantSlug": None}]) for n in (2, 3)]
+    assert set(go(world, post(1, [candidate()]), *others)) == {"fixture-kakutei"} and len(queue(world)) == 1
+    del world.routes["msearch.gsi.go.jp"]
+    assert [(k, len(p["mentions"])) for k, p in go(world).items()] == [("fixture-kakutei", 3)]
+
+
+def test_the_oldest_of_several_waiting_places_keeps_its_id(world):
+    """It may have been on the map until the others made it unclear."""
+    world.osm([])
+    world.places["1-2-4"] = (LAT, LNG)
+    world.routes["msearch.gsi.go.jp"] = lambda r: httpx.Response(503) if r.url.params["q"].endswith("1-2-4") else None
+    old, others = candidate(numbers="1-2-4"), candidate() | {"restaurantSlug": None}
+    go(world, post(1, [old]))
+    world.cfg = replace(world.cfg, now=lambda: datetime(2026, 12, 23, 12, 0, tzinfo=UTC))
+    go(world, post(1, [old]), post(2, [others]), post(3, [others]))
+    assert len(queue(world)) == 2
+    del world.routes["msearch.gsi.go.jp"]
+    go(world)
+    assert set(queue(world)) == {"branch:fixture-kakutei"}
+
+
+def test_an_unclear_name_does_not_pull_a_clear_place_into_the_queue(world):
+    clear, unclear = post(1, [candidate()]), post(2, [candidate("架空亭架空南口店", singleBranch=True)])
+    assert set(go(world, clear)) == {"fixture-kakutei"}
+    assert set(go(world, clear, unclear)) == {"fixture-kakutei"}

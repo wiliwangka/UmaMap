@@ -138,6 +138,15 @@ def test_two_restaurants_with_one_address_go_to_review(world):
     assert all("shared_address" in reasons for reasons in queue.values()) and len(queue) == 2
 
 
+@pytest.mark.parametrize(("name", "numbers"), [("架空亭", "145"), ("架空もつ肉店", "1-2-3"), ("架空もつ肉店", "145")])
+def test_reels_of_a_listed_shop_with_one_address_are_one_place(world, name, numbers):
+    """145 is a whole address in some old towns, and もつ肉店 looks like a branch."""
+    shop = candidate(name, numbers, restaurantSlug="fixture-shop", singleBranch=True)
+    world.seed(post(1, [shop]), post(2, [shop]), post(3, [shop]))
+    branches, queue = go(world)
+    assert len(branches) + len(queue) == 1
+
+
 def test_gsi_outage_queues_and_is_retried(world):
     world.routes["msearch.gsi.go.jp"] = lambda r: httpx.Response(503)
     world.seed(post(1, [candidate()]))

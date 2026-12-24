@@ -177,6 +177,12 @@ class Summary:
         return self.__dict__.copy()
 
 
+def _listed(m: Mention) -> tuple | None:
+    """What our own list says the place is."""
+    c = m.candidate
+    return (c.restaurant_slug, c.branch_slug, m.address.key) if c.restaurant_slug and m.address else None
+
+
 class Resolver:
     def __init__(self, db: sqlite3.Connection, osm: Osm, gsi: Gsi, now_iso: str, previous_added: dict[str, str]):
         self.db, self.osm, self.gsi, self.now_iso = db, osm, gsi, now_iso
@@ -210,11 +216,17 @@ class Resolver:
 
         The name must always be similar, and two different branch names never belong together.
         """
+        # Our own list says which shop it is, so 矢来町123 is enough, although GSI knows it only roughly.
+        # Joined with a name that leaves the branch open, a clear one would go to review too.
+        agreement = {branches_agree(mention.branch, name) for name in cluster.branch_names}
+        key = _listed(mention)
+        alike = mention.branch_clear == cluster.branch_clear and False not in agreement
+        if key and alike and key in map(_listed, cluster.evidence):
+            return 3
         if not (mention.branch_clear and cluster.branch_clear):
             return 0
         if not self.names.similar(mention.candidate.names(), cluster.names(), mention.branch, cluster.branch_name):
             return 0
-        agreement = {branches_agree(mention.branch, name) for name in cluster.branch_names}
         if False in agreement:
             return 0
         near = False
@@ -340,16 +352,22 @@ class Resolver:
         for r in assigned.values():
             posts_of.setdefault(r["branch_id"], set()).add(r["post_id"])
 
-        # Every id wants to stay with the cluster that has a valid decision for it, then the most mentions.
+        # Every id wants to stay with the cluster that has a valid decision for it, then the most mentions. When several
+        # become one, what is on the map keeps its id, and the rejection of a duplicate does not take it away. Then the
+        # oldest wins: it may have been on the map before.
+        shown = {r["id"] for r in db.execute("SELECT id FROM branches WHERE status = 'published'")}
+        since = {r["id"]: r["added_at"] or "" for r in db.execute("SELECT id, added_at FROM branches")}
         claims = []
         for n, c in enumerate(clusters):
             for branch_id, count in Counter(
                 assigned[m.id]["branch_id"] for m in c.mentions if m.id in assigned
             ).items():
                 row, valid = self._decision_for(branch_id, c)
-                claims.append((-(row["id"] if valid else 0), -count, n, branch_id))
+                approved = valid and row["decision"] == "approved"
+                rank = 0 if approved else 1 if branch_id in shown else 2 if valid else 3
+                claims.append((rank, -(row["id"] if valid else 0), since.get(branch_id, "~"), -count, n, branch_id))
         taken: set[str] = set()
-        for _, _, n, branch_id in sorted(claims):
+        for *_, n, branch_id in sorted(claims):
             c = clusters[n]
             if branch_id in taken:
                 continue
