@@ -103,7 +103,7 @@ class NameMatcher:
         key = (name, branch or "")
         if key in self._cache:
             return self._cache[key]
-        text = name_key(_HONORIFICS.sub("", fold(name)))
+        text = whole = name_key(_HONORIFICS.sub("", fold(name)))
         if branch:
             suffix = name_key(branch)
             if suffix and text.endswith(suffix) and len(text) - len(suffix) >= 2:
@@ -122,6 +122,11 @@ class NameMatcher:
                     text, changed = text[len(word) :], True
                 elif text.endswith(word):
                     text, changed = text[: -len(word)], True
+        if _is_dish(text):  # only a food word, which every other shop of its kind has too
+            if lead := name_key(name).removesuffix(whole):  # 元祖寿司 is a name of its own
+                text = lead + text
+            else:  # and so is ラーメン 神田店
+                text = whole if not whole or branch_key(branch) in whole else whole + name_key(branch)
         self._cache[key] = text
         return text
 

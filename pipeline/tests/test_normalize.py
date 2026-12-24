@@ -67,6 +67,7 @@ def test_address_outside_the_region(raw):
         ("麵屋翔", "麺屋 翔"), ("とんかつ山家", "トンカツ山家 上野店"), ("淺草炸肉餅", "浅草メンチ"),
         ("壽司三昧", "すしざんまい"), ("Roast Beef 大野", "ローストビーフ大野"), ("Pelican Cafe", "Pelican Café"),
         ("敘敘苑燒肉", "叙々苑"), ("五代目花山烏冬", "花山うどん銀座店"),
+        ("元祖寿司 上野店", "元祖寿司"),
     ],
 )  # fmt: skip
 def test_same_name(a, b):
@@ -81,10 +82,19 @@ def test_same_name(a, b):
         ("大野", "大野屋"),
         ("今半", "今半 別館"),
         ("February Cafe", "February Kitchen"),
+        ("ラーメン上野店", "ラーメン凪"),  # without its place, the first is only a food word
+        ("ラーメン上野店", "らーめん"),
     ],
 )
 def test_different_name(a, b):
     assert not names.similar([a], [b])
+
+
+def test_a_name_of_food_words_keeps_its_branch():
+    assert names.similar(["ラーメン"], ["ラーメン上野店"], "上野店")
+    assert names.similar(["ラーメン"], ["ラーメン上野店"], "上野店", "上野店")
+    assert not names.similar(["ラーメン"], ["ラーメン銀座店"], "上野店")
+    assert not names.similar(["元祖寿司"], ["すし上野店"], "上野店")
 
 
 def test_branch_names():

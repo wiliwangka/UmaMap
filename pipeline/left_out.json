@@ -31,5 +31,9 @@
   {"name": "博多ラーメン しばらく", "address": "東京都中央区日本橋蛎殻町2-14-4", "checkedAt": "2026-12-24", "reason": "closed on 2026-04-30, says its own site", "source": "https://shibaraku-nihonbashi.com/"},
   {"name": "三田製麺所", "address": "東京都渋谷区恵比寿南2-1-12", "checkedAt": "2026-12-24", "reason": "moved to 恵比寿南1-1-11 in 2024 and is now called 恵比寿店", "source": "https://chawanbushi.com/post-2532/"},
   {"name": "支那そば屋 雅", "address": "神奈川県横浜市保土ケ谷区上星川3-3-2", "checkedAt": "2026-12-24", "reason": "closed; 新ラーメンショップ本店 took its place on 2026-03-04", "source": "https://yokohamahodogaya.goguynet.jp/2026/03/16/ramenshop/"},
-  {"name": "らーめんラブル", "address": "東京都世田谷区三軒茶屋2-16-6", "checkedAt": "2026-12-24", "reason": "closed: no service since 2025-05-08", "source": "https://map.yahoo.co.jp/v3/place/pkluhZPeYcQ"}
+  {"name": "らーめんラブル", "address": "東京都世田谷区三軒茶屋2-16-6", "checkedAt": "2026-12-24", "reason": "closed: no service since 2025-05-08", "source": "https://map.yahoo.co.jp/v3/place/pkluhZPeYcQ"},
+  {"name": "横濱家駒岡店", "address": "神奈川県横浜市鶴見区駒岡5-2-8", "checkedAt": "2026-12-24", "reason": "closed on 2025-09-20", "source": "https://tsunashima.love/close/yokohamaya-komaokaten-heiten/"},
+  {"name": "つけ麺まるや", "address": "神奈川県横浜市旭区笹野台1-1-45", "checkedAt": "2026-12-24", "reason": "closed; its own site said so on 2026-05-01", "source": "https://tukemen-maruya.com/category/notice/"},
+  {"name": "Jin Din Rou", "address": "東京都渋谷区恵比寿4-3-1", "checkedAt": "2026-12-24", "reason": "closed at present: a fault in the building stopped service in September 2026, and no news of a reopening was found", "source": "https://jin-din-rou.net/news/1764/"},
+  {"name": "らーめん影武者", "address": "東京都千代田区外神田3-4-16", "checkedAt": "2026-12-24", "reason": "unclear: Yahoo Maps shows it as closed, an article of March 2026 as open", "source": "https://map.yahoo.co.jp/v3/place/vsbA1uUF9vQ"}
 ]
