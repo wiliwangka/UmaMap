@@ -458,6 +458,24 @@ def test_the_names_of_listed_shops_are_searched_in_turn(world, channel):
     assert searched(world) == ["BAKERY MIHON- 仮 架空区", "仮食堂 別町店"]
 
 
+@pytest.mark.parametrize(("food", "read_on"), [(0, False), (1, False), (2, True)])
+def test_the_older_videos_of_a_channel_without_shops_are_not_read(world, channel, food, read_on):
+    videos = [video(n, KNOWN if n < food else "ニュース", day="2026-11-01") for n in range(300)]
+    channel(*videos, size=50, pages=4)
+    channel(*videos, size=50, pages=4)
+    assert any(r.url.params.get("pageToken") == "200" for r in asked(world, "playlistItems")) is read_on
+
+
+def test_a_food_channel_that_is_read_from_the_start_again_keeps_its_older_videos(world, channel):
+    """Its matches are known already, so they are not among the new videos."""
+    videos = [video(n, KNOWN if n < 60 else "日記", day="2026-11-01") for n in range(400)]
+    channel(*videos, size=50, pages=6)
+    (world.cfg.work_dir / "channel_state.json").unlink()
+    channel(*videos, size=50, pages=6)
+    channel(*videos, size=50, pages=6)
+    assert any(r.url.params.get("pageToken") == "300" for r in asked(world, "playlistItems"))
+
+
 def test_a_scan_that_is_killed_keeps_what_was_read_before(world, channel, monkeypatch):
     """Both files, or the channel would count as read without its Shorts."""
     second = "UC" + "z" * 22

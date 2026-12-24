@@ -55,6 +55,7 @@ OSM_RADIUS_M = 150  # the same as in resolve.py
 LEFT_OUT = "left_out.json"  # in pipeline/: shops that have closed, or may have. Old videos keep showing them
 STILL_OPEN = "still_open.json"  # in pipeline/: shops for which a search found no closure, with the day of the search
 RECENT_DAYS = 180  # a new shop needs a Short or such a search that is not older
+NOT_FOOD = 200  # of so many videos of a channel, one in a hundred must point to a shop. If not, it is not read further
 SAVE_SECONDS = 60  # a scan that is killed reads the channels of the last minute again
 OWN_SHOP = 3  # a channel that shows one shop this often, and in a third of its matches, probably belongs to it
 MAX_FAILURES = 3  # in a row, then the run stops
@@ -1008,6 +1009,9 @@ def scan(
                 if isinstance(exc, _Refused):  # a stale page mark would fail again
                     state[channel] = {"tried": cfg.now_iso()}
                 continue
+            shops = len(videos) - len(fresh) + len(hits)  # those that we have already point to one too
+            if len(videos) >= NOT_FOOD and shops * 100 < len(videos):
+                after.pop("backlog", None)  # television news, music: the older videos are not worth the quota
             matches |= {vid: _entry(scanner.finder, base, links[channel]) for vid, base in good.items()}
             skipped += why
             out["channels"] += 1
