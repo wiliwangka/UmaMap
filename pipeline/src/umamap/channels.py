@@ -53,6 +53,7 @@ PAGES = 20  # per channel and run: 1,000 videos
 LOOKUPS = 600  # address lookups per run. GSI gets one a second, so this is ten minutes
 OSM_RADIUS_M = 150  # the same as in resolve.py
 LEFT_OUT = "left_out.json"  # in pipeline/: shops that have closed, or may have. Old videos keep showing them
+SHOP_CHANNELS = "shop_channels.json"  # in pipeline/: channels that belong to a restaurant or its landlord
 STILL_OPEN = "still_open.json"  # in pipeline/: shops for which a search found no closure, with the day of the search
 RECENT_DAYS = 180  # a new shop needs a Short or such a search that is not older
 TWO_SHOPS_DAYS = 60  # videos can go online weeks after the visit, so two addresses must overlap by this much
@@ -101,7 +102,7 @@ _GENERIC = frozenset(map(name_key, (
     "餃子", "売店", "パン屋", "ベーカリー", "グルメ", "ランチ", "ディナー", "テイクアウト", "ラーメン",
     "らーめん",
     "大人気", "人気", "人気店", "名物", "名店", "元祖", "初代", "老舗", "話題", "絶品", "行列", "本店", "王道",
-    "一番", "かつ丼", "串揚げ",
+    "一番", "かつ丼", "串揚げ", "ちゃんこ", "中華食堂",
     "中華そば", "つけ麺", "油そば", "担々麺", "カレーライス", "カレー", "ハンバーグ", "天丼", "牛丼", "海鮮丼",
     "おでん", "もつ焼き", "もつ鍋", "焼きそば", "お好み焼き", "もんじゃ", "もんじゃ焼き", "たこ焼き", "串カツ",
     "唐揚げ", "鉄板焼き", "しゃぶしゃぶ", "すき焼き", "ステーキ", "パスタ", "ピザ", "パン", "スイーツ", "デザート",
@@ -245,6 +246,7 @@ class Finder:
     def __init__(self, cfg: Config, osm: Osm, gsi: Gsi):
         self.osm, self.gsi = osm, gsi
         self.names = NameMatcher({s.name_ja.split("〈")[0] for s in osm.stations})
+        self.shop_channels = _shop_channels(cfg)
         self.today = cfg.now().date().isoformat()
         self.known = self._from_seeds(cfg)
         self.by_address: dict[str, list[Place]] = defaultdict(list)
@@ -852,10 +854,11 @@ def _entry(finder: Finder, base: dict, link: str) -> dict:
         status, places, reason = labelled[0], [labelled[1]], ""
     elif status in ("linked", "new") and (other := _other_name(finder, reading, base, places)):
         status, reason = "unclear", f"the description calls the shop {other}"
-    if status in ("linked", "new", "labelled") and any(
-        _named_after(finder, base.get("channelName", ""), p) for p in places
-    ):
-        status, reason = "unclear", _NAMESAKE
+    if status in ("linked", "new", "labelled"):
+        if base["channel"] in finder.shop_channels:
+            status, reason = "unclear", _LISTED_OWNER
+        elif any(_named_after(finder, base.get("channelName", ""), p) for p in places):
+            status, reason = "unclear", _NAMESAKE
     return {k: v for k, v in base.items() if k not in ("query", "hasAddress")} | {
         "channelUrl": link, "status": status, "reason": reason,
         "places": [
@@ -883,6 +886,9 @@ def _other_name(finder: Finder, reading: Reading, base: dict, places: list[Place
 def _named_after(finder: Finder, channel: str, place: Place) -> bool:
     title = name_key(channel)
     names = {k for n in place.names for k in (name_key(n), finder.names.core(n, place.branch))}
+    # The owner of 架空亭新宿 is called 架空亭.
+    short = {k.removesuffix(p) for k in names for p in finder.names.places if k.endswith(p)}
+    names |= {k for k in short if len(k) >= 3 and not _is_dish(k)}
     names = {k for k in names if len(k) >= 2 and k not in _GENERIC}
     return any(k in title for k in names) or (
         len(title) >= 3 and title not in _GENERIC and any(title in k for k in names)
@@ -891,6 +897,8 @@ def _named_after(finder: Finder, channel: str, place: Place) -> bool:
 
 _OWN = "this channel keeps showing this shop, so it may be its own"
 _NAMESAKE = "the channel has the name of the shop, so it may be its own"
+_LISTED_OWNER = f"{SHOP_CHANNELS} says that this channel belongs to a shop"
+_ITS_OWN = (_OWN, _NAMESAKE, _LISTED_OWNER)
 
 
 def _both(place: dict) -> set[str]:
@@ -1162,7 +1170,7 @@ def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool =
     shops = _shops_by_address(c for f in json_files(cfg.seeds_dir) for c in _read(f, _candidates))
     # A shop's own video is not used, but it knows best that the shop has moved.
     unlisted = [
-        m for m in matches.values() if m["status"] in ("new", "labelled") or m["reason"] in (_OWN, _NAMESAKE)
+        m for m in matches.values() if m["status"] in ("new", "labelled") or m["reason"] in _ITS_OWN
     ]  # fmt: skip
     seen = _seen(cfg, unlisted)
     good, refused, deleted = [], [], 0
@@ -1343,6 +1351,18 @@ def _left_out(cfg: Config) -> list[tuple[str, str, str]]:
     if not path.exists():
         return []
     return _read(path, lambda body: [(name_key(x["name"]), parse_address(x["address"]).key, x["reason"]) for x in body])
+
+
+def _shop_channels(cfg: Config) -> set[str]:
+    path = cfg.pipeline_dir / SHOP_CHANNELS
+
+    def ids(body: list[dict]) -> set[str]:
+        found = {x["channel"] for x in body}
+        if wrong := [c for c in found if not re.fullmatch(r"UC[\w-]{22}", c)]:
+            raise ValueError(f"not a channel id: {wrong[0]}")
+        return found
+
+    return _read(path, ids) if path.exists() else set()
 
 
 def _is_left_out(m: dict, left_out: list[tuple[str, str, str]]) -> str | None:

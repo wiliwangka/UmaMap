@@ -502,6 +502,32 @@ def test_the_channel_of_the_shop_itself_is_not_trusted(world, channel, name):
     assert not (world.cfg.seeds_dir / SEEDS).exists()
 
 
+@pytest.mark.parametrize(("shop", "owner", "status"), [
+    ("架空亭見本", "#架空亭 オーナー【公式】", "unclear"), ("架空亭見本", "見本グルメ", "linked"),
+    ("中華食堂見本", "町中華食堂めぐり", "linked"), ("とんかつ見本", "とんかつ巡り", "linked"),
+])  # fmt: skip
+def test_the_owner_of_a_shop_with_a_station_in_its_name(world, channel, shop, owner, status):
+    """The shop is called 架空亭見本, after the station 見本. The owner writes 架空亭 only."""
+    world.seed(post(1, [candidate(nameJa=shop, singleBranch=True)]))
+    channel(video(1, f"{shop}\n東京都架空区見本町1-2-3"), name=owner)
+    assert only(world)["status"] == status
+
+
+def test_a_channel_that_we_know_to_belong_to_a_shop(world, channel):
+    """Its name does not say so: hirkiya."""
+    known = video(1, "架空亭\n東京都架空区見本町1-2-3")
+    channel(known)
+    assert only(world)["status"] == "linked"
+    listed = [{"channel": CHANNEL, "checkedAt": "2026-12-01", "reason": "belongs to the shop"}]
+    (world.cfg.pipeline_dir / "shop_channels.json").write_text(json.dumps(listed), encoding="utf-8")
+    assert link_shorts(world.cfg)["added"] == 0
+    assert "belongs to a shop" in only(world)["reason"]
+    listed[0]["channel"] = "https://www.youtube.com/@hirkiya"
+    (world.cfg.pipeline_dir / "shop_channels.json").write_text(json.dumps(listed), encoding="utf-8")
+    with pytest.raises(FetchError, match="shop_channels.json"):
+        link_shorts(world.cfg)
+
+
 def test_a_chain_that_shows_each_branch_once_is_not_trusted(world, channel):
     two_branches(world)
     texts = ["架空亭 仮町店\n東京都架空区見本町1-2-3", "架空亭 見本店\n東京都架空区見本町9-9-9", "架空亭 見本店"]
