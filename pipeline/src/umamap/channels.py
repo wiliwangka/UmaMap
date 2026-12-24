@@ -55,6 +55,8 @@ OSM_RADIUS_M = 150  # the same as in resolve.py
 LEFT_OUT = "left_out.json"  # in pipeline/: shops that have closed, or may have. Old videos keep showing them
 STILL_OPEN = "still_open.json"  # in pipeline/: shops for which a search found no closure, with the day of the search
 RECENT_DAYS = 180  # a new shop needs a Short or such a search that is not older
+TWO_SHOPS_DAYS = 60  # videos can go online weeks after the visit, so two addresses must overlap by this much
+TWO_SHOPS_M = 500  # nearer than this, two addresses can be one shop that is written in two ways
 NOT_FOOD = 200  # of so many videos of a channel, one in a hundred must point to a shop. If not, it is not read further
 SAVE_SECONDS = 60  # a scan that is killed reads the channels of the last minute again
 OWN_SHOP = 3  # a channel that shows one shop this often, and in a third of its matches, probably belongs to it
@@ -1162,6 +1164,7 @@ def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool =
     unlisted = [
         m for m in matches.values() if m["status"] in ("new", "labelled") or m["reason"] in (_OWN, _NAMESAKE)
     ]  # fmt: skip
+    seen = _seen(cfg, unlisted)
     good, refused, deleted = [], [], 0
     for status in wanted:
         added = []
@@ -1169,7 +1172,7 @@ def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool =
             if m["url"] in written:
                 deleted += 1
             elif problem := _is_left_out(m, left_out) or (
-                _has_moved(finder, m, unlisted) if status != "linked" else None
+                _has_moved(finder, m, unlisted, seen) if status != "linked" else None
             ):
                 refused.append(f"{m['url']}: {problem}")
             elif status != "linked" and (old := {k for k in _shops_in(m) if last_seen[k] < since}):
@@ -1215,9 +1218,10 @@ def _problem(post: dict, shops: dict) -> str | None:
     return None
 
 
-def _has_moved(finder: Finder, m: dict, unlisted: list[dict]) -> str | None:
+def _has_moved(finder: Finder, m: dict, unlisted: list[dict], seen: dict[tuple, tuple[str, str, str]]) -> str | None:
     """Our list or a newer Short gives the shop another address. Two shops of one name look the same, and are left out
-    too. This does not depend on what this run writes, or the old address would go in the next time."""
+    too, unless both were open at the same time. This does not depend on what this run writes, or the old address would
+    go in the next time."""
 
     def same(c: dict, names: list[str], branch: str | None) -> bool:
         return (
@@ -1229,17 +1233,87 @@ def _has_moved(finder: Finder, m: dict, unlisted: list[dict]) -> str | None:
         return [p["candidate"] for p in match["places"] if p["candidate"].get("address")]
 
     for c in with_address(m):
-        key = parse_address(c["address"]).key
+        key, here = parse_address(c["address"]).key, (c["address"], [c["nameJa"]], c.get("branchJa"))
         for p in finder.known:
             if p.addresses and key not in p.addresses and same(c, p.names, p.branch):
-                return f"{p.label} is listed with the address {next(iter(p.addresses.values()))}"
+                for address in p.addresses.values():
+                    only_one = p.candidate.get("singleBranch")
+                    if only_one or not _two_shops(finder, seen, here, (address, p.names, p.branch)):
+                        return f"{p.label} is listed with the address {address}"
         for other in unlisted:
             if (other["publishedAt"], other["url"]) <= (m["publishedAt"], m["url"]):
                 continue
             for o in with_address(other):
-                if parse_address(o["address"]).key != key and same(c, [o["nameJa"]], o.get("branchJa")):
+                there = o["address"], [o["nameJa"]], o.get("branchJa")
+                if (
+                    parse_address(o["address"]).key != key
+                    and same(c, there[1], there[2])
+                    and not _two_shops(finder, seen, here, there)
+                ):
                     return f"a newer Short gives {c['nameJa']} the address {o['address']}"
     return None
+
+
+def _two_shops(finder: Finder, seen: dict, *shops: tuple[str, list[str], str | None]) -> bool:
+    """Whether the first (address, names, branch) can go on the map beside the other one.
+
+    Each was still in use after the other had turned up. A shop that moves does not do that. One channel can show an old
+    visit months later, so for the first one two channels must say so. One branch has one address: a second one would
+    send the listed place to review."""
+    spans, spots, branches = [], [], []
+    for text, names, branch in shops:
+        address = parse_address(text)
+        days = [seen[address.key, k] for k in map(name_key, names) if (address.key, k) in seen]
+        where = finder.gsi.locate(address)
+        if not days or where.level not in ("building", "block"):
+            return False
+        firsts, lasts, sure = zip(*days, strict=True)
+        spans.append((min(firsts), max(lasts), max(sure)))
+        spots.append((where.lat, where.lng))
+        branches.append(branch or finder.names.own_branch(names)[0])
+    if branches_agree(*branches) or distance_m(*spots[0], *spots[1]) < TWO_SHOPS_M:
+        return False
+    (first, _, sure), (other_first, other_last, _) = spans
+    return _days_between(other_first, sure) >= TWO_SHOPS_DAYS and _days_between(first, other_last) >= TWO_SHOPS_DAYS
+
+
+def _days_between(start: str, end: str) -> int:
+    return (date.fromisoformat(end) - date.fromisoformat(start)).days if end else -1
+
+
+def _seen(cfg: Config, unlisted: list[dict]) -> dict[tuple[str, str], tuple[str, str, str]]:
+    """(address, name) -> the first and the last day on which a video shows the shop there, and the last day that a
+    second channel or a search for a closure confirms (empty without either)."""
+    days: dict[tuple[str, str], dict[str, list[str]]] = defaultdict(lambda: defaultdict(list))
+    searched, search = _searched(cfg), {}
+    posts = [p for f in json_files(cfg.seeds_dir) for p in _read(f, lambda b: b["posts"])]
+    shown = [
+        (p.get("publishedAt"), str(p["creator"].get("url") or p["creator"]), p.get("candidates", [])) for p in posts
+    ]
+    shown += [(m["publishedAt"], m["channelUrl"], [p["candidate"] for p in m["places"]]) for m in unlisted]
+    for day, channel, candidates in shown:
+        for c in candidates:
+            if day and c.get("address") and c.get("nameJa") and (address := parse_address(c["address"])):
+                key = address.key, name_key(c["nameJa"])
+                days[key][channel].append(day[:10])
+                with_branch = key[0], key[1] + name_key(c.get("branchJa") or "")
+                search[key] = max(search.get(key, ""), searched.get(key, ""), searched.get(with_branch, ""))
+    out = {}
+    for key, channels in days.items():
+        newest = [*sorted(map(max, channels.values()), reverse=True), ""]
+        out[key] = min(map(min, channels.values())), max(newest[0], search[key]), max(newest[1], search[key])
+    return out
+
+
+def _searched(cfg: Config) -> dict[tuple[str, str], str]:
+    """(address, name) -> the day of the search in still_open.json that found no closure."""
+    path = cfg.pipeline_dir / STILL_OPEN
+    if not path.exists():
+        return {}
+    return _read(path, lambda body: {
+        (parse_address(x["address"]).key, name_key(x["name"])): date.fromisoformat(x["checkedAt"]).isoformat()
+        for x in body
+    })  # fmt: skip
 
 
 def _shops_in(m: dict) -> list[tuple[str | None, str, str]]:
@@ -1253,12 +1327,7 @@ def _shops_in(m: dict) -> list[tuple[str | None, str, str]]:
 
 def _last_seen(cfg: Config, matches: dict) -> dict[tuple, str]:
     """Shop -> the day of its newest Short, or of the search in still_open.json that found no closure."""
-    path, searched = cfg.pipeline_dir / STILL_OPEN, {}
-    if path.exists():
-        searched = _read(path, lambda body: {
-            (parse_address(x["address"]).key, name_key(x["name"])): date.fromisoformat(x["checkedAt"]).isoformat()
-            for x in body
-        })  # fmt: skip
+    searched = _searched(cfg)
     out: dict[tuple, str] = {}
     for m in matches.values():
         if m["status"] in ("new", "labelled"):

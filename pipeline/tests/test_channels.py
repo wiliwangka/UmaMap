@@ -149,6 +149,79 @@ def test_a_trade_name_at_two_addresses_stays_out(world, channel):
     assert out["added"] == 1 and "a newer Short gives" in out["refused"][0]
 
 
+def from_many_channels(world):
+    """Every saved Short gets a channel of its own."""
+    path = world.cfg.work_dir / "channel_matches.json"
+    matches = saved(world)
+    for n, m in enumerate(matches.values()):
+        m["channelUrl"] = f"https://www.youtube.com/channel/UC{n:022d}"
+    path.write_text(json.dumps(matches), encoding="utf-8")
+
+
+def names_and_reels(world):
+    rebuild(world)
+    branches = json.loads(world.cfg.dataset_path.read_text(encoding="utf-8"))["branches"]
+    return sorted((b["nameJa"], len(b["mentions"])) for b in branches)
+
+
+@pytest.mark.parametrize(("here", "there", "metres", "added"), [
+    (["07-01", "12-01", "12-05"], ["09-01", "09-15"], 2000, 5),  # both in use at the same time: two shops
+    (["07-01", "07-20", "08-01"], ["12-01"], 2000, 1),  # it has moved from here to there
+    (["12-01", "12-10"], ["07-01"], 2000, 2),  # and from there to here
+    (["07-01", "10-01"], ["08-01", "12-01"], 2000, 1),  # the one Short of October shows an old visit
+    (["07-01", "12-01", "12-05"], ["07-10", "07-15"], 2000, 2),  # 14 days are not enough
+    (["07-01", "12-01", "12-05"], ["09-01", "09-15"], 800, 2),  # 300 m apart: one shop with two spellings
+])  # fmt: skip
+def test_two_shops_of_one_name_or_one_that_moved(world, channel, monkeypatch, here, there, metres, added):
+    monkeypatch.setattr("umamap.channels.OWN_SHOP", 99)  # one channel shows them all here
+    name = "見本食堂"
+    world.osm([fake_poi(1, "架空亭"), fake_poi(2, name, 500), fake_poi(3, name, metres)])
+    for numbers, north in (("9-9-9", 500), ("8-8-8", metres)):
+        world.places[numbers] = (35.7000 + north / 111_195, 139.7000)
+    days = [(d, "9-9-9") for d in here] + [(d, "8-8-8") for d in there]
+    channel(*(video(n, f"{name}\n東京都架空区見本町{at}", day=f"2026-{d}") for n, (d, at) in enumerate(days, 1)))
+    assert {m["status"] for m in saved(world).values()} == {"new"}
+    from_many_channels(world)
+    out = link_shorts(world.cfg, include_new=True)
+    assert out["added"] == added, out["refused"]
+    if added == 5:
+        assert names_and_reels(world) == [("架空亭", 1), (name, 2), (name, 3)]
+
+
+@pytest.mark.parametrize(("listed", "branch", "days", "added"), [
+    ({}, None, ["07-20", "12-01", "12-05"], 3),  # a second shop of a listed name
+    ({}, None, ["11-20", "12-01", "12-05"], 0),  # the listed one may have moved there
+    ({"singleBranch": True}, None, ["07-20", "12-01", "12-05"], 0),  # our list says that it is the only one
+    ({"branchJa": "本店"}, "本店", ["07-20", "12-01", "12-05"], 0),  # one branch has one address
+    ({"branchJa": "本店"}, "見本町店", ["11-20", "12-01", "12-05"], 3),
+])  # fmt: skip
+def test_a_second_shop_beside_a_listed_one(world, channel, monkeypatch, listed, branch, days, added):
+    monkeypatch.setattr("umamap.channels.OWN_SHOP", 99)
+    shop = candidate(**listed)
+    world.seed(*(post(n, [shop], publishedAt=f"2026-{d}T00:00:00Z") for n, d in ((1, "07-01"), (2, "10-01"))))
+    world.osm([fake_poi(1, "架空亭"), fake_poi(2, "架空亭", 1500, branch=branch)])
+    world.places["9-9-9"] = (35.7000 + 1500 / 111_195, 139.7000)
+    channel(*(video(n, "架空亭\n東京都架空区見本町9-9-9", day=f"2026-{d}") for n, d in enumerate(days, 1)))
+    assert {m["status"] for m in saved(world).values()} == {"new"}
+    from_many_channels(world)
+    out = link_shorts(world.cfg, include_new=True)
+    assert out["added"] == added, out["refused"]
+    assert names_and_reels(world) == [("架空亭", 2)] + ([("架空亭", 3)] if added else [])
+
+
+@pytest.mark.parametrize(("name", "added"), [("架空亭", 1), ("架空亭 見本町店", 1), ("別の店", 0)])
+def test_a_closure_search_shows_that_a_second_shop_is_there(world, channel, name, added):
+    """One channel alone could show an old visit. The search can be saved with the branch or without it."""
+    dates = ((1, "07-01"), (2, "10-01"))
+    world.seed(*(post(n, [candidate()], publishedAt=f"2026-{d}T00:00:00Z") for n, d in dates))
+    world.osm([fake_poi(1, "架空亭"), fake_poi(2, "架空亭", 1500, branch="見本町店")])
+    world.places["9-9-9"] = (35.7000 + 1500 / 111_195, 139.7000)
+    channel(video(1, "架空亭\n東京都架空区見本町9-9-9", day="2026-07-20"))
+    entry = {"name": name, "address": "東京都架空区見本町9-9-9", "checkedAt": "2026-12-01", "source": "https://e.test"}
+    (world.cfg.pipeline_dir / "still_open.json").write_text(json.dumps([entry]), encoding="utf-8")
+    assert link_shorts(world.cfg, include_new=True)["added"] == added
+
+
 def test_a_shop_at_the_address_of_a_listed_one_is_left_to_a_person(world, channel):
     world.osm([fake_poi(1, "架空亭"), fake_poi(2, "見本食堂")])
     channel(video(1, "見本食堂\n東京都架空区見本町1-2-3"))
