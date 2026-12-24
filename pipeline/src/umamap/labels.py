@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import json
 import re
+from pathlib import Path
 
 from .normalize import nfkc
 
@@ -18,6 +20,9 @@ _PREFECTURE = re.compile(r"^(?:東京|神奈川|埼玉|千葉)\s+(?P<name>.+)$")
 _ADDRESS_MARK = re.compile(r"^[\W_]*(?:住所|所在地|アクセス|場所|address)?[\W_]*$", re.IGNORECASE)
 _BRANCH_IN_BRACKETS = re.compile(r"\s*\((?![^()]*(?:名|人気|専門|料理|新|の)店\))([^()]{2,12}店)\)\s*$")
 _BEHIND = re.compile(r"\s*\([^)]*\)\s*$|(?:\s+|(?<=店))(?:さん|様)\s*$")  # (オオモリケン), (6/10NewOpen), さん
+_AREAS = {a["ja"] for a in json.loads((Path(__file__).parent / "areas.json").read_text(encoding="utf-8"))}
+_IN_FRONT = re.compile(r"^[^\w#&@¥☎📞(\[「『【]+(?=\S)|[\s/|]+$")  # ▶︎架空亭, 🍰 架空亭, 架空亭 /
+_POP_UP = re.compile(r"pop.?up|ポップアップ|期間限定", re.IGNORECASE)
 _NO_NAME = re.compile(
     r"^の[一-龠]|https?:|www\.|[@#]|店舗?(?:情報|詳細|紹介)|(?:お店|詳細|基本|shop)\s*(?:情報|info)|^(?:お店|詳細)|住所|場所"
     r"|営業|定休|電話|アクセス|最寄|駅|エリア|周辺|付近|^(?:access|location|map|address|info|東京)\b"
@@ -54,6 +59,11 @@ def shop_name(title: str, description: str, above: str) -> str | None:
     return name if labelled or text.count(_letters(name)) > 1 else None
 
 
+def is_doubtful(name: str) -> bool:
+    """架空亭【新店 is broken, and a pop-up shop is soon gone. Both still say that the text is about another shop."""
+    return bool(_POP_UP.search(name) or re.search("[【】]", re.sub("【[^【】]*】", "", name)))
+
+
 def _letters(text: str) -> str:
     return re.sub(r"[\W_]+", "", nfkc(text)).lower()
 
@@ -61,6 +71,11 @@ def _letters(text: str) -> str:
 def _clean(name: str) -> str:
     before, name = None, re.sub(r"^(?:名前|名称|店舗?名)\s*:\s*", "", name)
     while name != before:
-        before, name = name, _BRANCH_IN_BRACKETS.sub(r" \1", name.strip(" 「」『』【】\"'"))
-        name = _BEHIND.sub("", name)
+        before, name = name, _BRANCH_IN_BRACKETS.sub(r" \1", name.strip(" 「」『』【】《》〈〉\"'"))
+        name = _IN_FRONT.sub("", _BEHIND.sub("", name))
+        area, _, rest = name.partition("【")  # 新宿【架空亭】, and 新宿 alone is no name
+        name = rest if area.strip() in _AREAS else name
+    for opening, closing in ("《》", "〈〉", "「」", "『』"):  # 見本ホテル「架空亭」 keeps its last mark
+        if name.rfind(opening) > name.rfind(closing):
+            name += closing
     return name

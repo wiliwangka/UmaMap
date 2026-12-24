@@ -15,7 +15,7 @@ import sqlite3
 from collections import Counter, defaultdict
 from collections.abc import Iterable
 from dataclasses import dataclass, field, replace
-from datetime import timedelta
+from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -29,7 +29,7 @@ from .extract.rules import _category
 from .geo import distance_m
 from .gsi import Gsi
 from .http import FetchError, Http, SourceBlocked
-from .labels import shop_name
+from .labels import is_doubtful, shop_name
 from .models import SourceCollection
 from .normalize import (
     Address,
@@ -51,6 +51,8 @@ PAGES = 20  # per channel and run: 1,000 videos
 LOOKUPS = 600  # address lookups per run. GSI gets one a second, so this is ten minutes
 OSM_RADIUS_M = 150  # the same as in resolve.py
 LEFT_OUT = "left_out.json"  # in pipeline/: shops that have closed, or may have. Old videos keep showing them
+STILL_OPEN = "still_open.json"  # in pipeline/: shops for which a search found no closure, with the day of the search
+RECENT_DAYS = 180  # a new shop needs a Short or such a search that is not older
 OWN_SHOP = 3  # a channel that shows one shop this often, and in a third of its matches, probably belongs to it
 MAX_FAILURES = 3  # in a row, then the run stops
 SEEDS = "youtube_channels.json"
@@ -737,7 +739,7 @@ def _labelled(finder: Finder, reading: Reading, base: dict) -> tuple[str, Place]
     description = _own_part(base["description"])
     block = finder._blocks(base["title"], description)[0]
     name = shop_name(base["title"], description, block.before)
-    if not name or not reading.doubts[0].endswith(_SOLVABLE):
+    if not name or is_doubtful(name) or not reading.doubts[0].endswith(_SOLVABLE):
         return None
     key, clear = finder.names.own_branch([name])
     branch = None
@@ -1034,7 +1036,9 @@ def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool =
     known, state = _known(cfg), _state(cfg)
     # What was written before and is gone now was deleted by a person, so it stays out.
     written = {_link(vid) for vid in state.get("written", [])}
-    left_out = _left_out(cfg)
+    left_out, last_seen = _left_out(cfg), _last_seen(cfg, matches)
+    since = (cfg.now() - timedelta(days=RECENT_DAYS)).date().isoformat()
+    not_seen: set[tuple] = set()
     shops = _shops_by_address(c for f in json_files(cfg.seeds_dir) for c in _read(f, _candidates))
     # A shop's own video is not used, but it knows best that the shop has moved.
     unlisted = [
@@ -1050,6 +1054,8 @@ def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool =
                 _has_moved(finder, m, unlisted) if status != "linked" else None
             ):
                 refused.append(f"{m['url']}: {problem}")
+            elif status != "linked" and (old := {k for k in _shops_in(m) if last_seen[k] < since}):
+                not_seen |= old
             else:
                 added.append({
                     "platform": "youtube", "url": m["url"], "creator": {"url": m["channelUrl"]}, "language": "ja",
@@ -1072,7 +1078,7 @@ def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool =
     return {
         "status": "ok", "added": len(good), "refused": refused, "inSeedFile": len(posts) + len(good),
         "newPlacesNotAdded": sum(status[k] for k in {"new", "labelled"} - {*wanted}), "unclear": status["unclear"],
-        "waiting": status["waiting"], "deletedByHand": deleted, "file": str(path),
+        "waiting": status["waiting"], "deletedByHand": deleted, "shopsNotSeenLately": len(not_seen), "file": str(path),
     }  # fmt: skip
 
 
@@ -1116,6 +1122,32 @@ def _has_moved(finder: Finder, m: dict, unlisted: list[dict]) -> str | None:
                 if parse_address(o["address"]).key != key and same(c, [o["nameJa"]], o.get("branchJa")):
                     return f"a newer Short gives {c['nameJa']} the address {o['address']}"
     return None
+
+
+def _shops_in(m: dict) -> list[tuple[str | None, str, str]]:
+    """(address, name, branch) of the shops in a match that are not listed yet."""
+    found = [p["candidate"] for p in m["places"] if not p["known"]]
+    return [(
+        parse_address(c["address"]).key if c.get("address") else None,
+        name_key(c["nameJa"]), name_key(c.get("branchJa") or ""),
+    ) for c in found]  # fmt: skip
+
+
+def _last_seen(cfg: Config, matches: dict) -> dict[tuple, str]:
+    """Shop -> the day of its newest Short, or of the search in still_open.json that found no closure."""
+    path, searched = cfg.pipeline_dir / STILL_OPEN, {}
+    if path.exists():
+        searched = _read(path, lambda body: {
+            (parse_address(x["address"]).key, name_key(x["name"])): date.fromisoformat(x["checkedAt"]).isoformat()
+            for x in body
+        })  # fmt: skip
+    out: dict[tuple, str] = {}
+    for m in matches.values():
+        if m["status"] in ("new", "labelled"):
+            for at, name, branch in _shops_in(m):
+                days = m["publishedAt"][:10], searched.get((at, name), ""), searched.get((at, name + branch), "")
+                out[at, name, branch] = max(out.get((at, name, branch), ""), *days)
+    return out
 
 
 def _left_out(cfg: Config) -> list[tuple[str, str, str]]:

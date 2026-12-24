@@ -54,6 +54,20 @@ def scan(world, channel):  # noqa: F811
     ("🏠：見本ラーメン祭2025\n", None),
     ("📍見本食堂\nとてもおいしい見本食堂です\n", None),
     ("見本食堂\n見本食堂\n", None),
+    ("🏠：▶︎見本食堂\n", "見本食堂"),
+    ("🏠：🥯 見本食堂 仮町店\n", "見本食堂 仮町店"),
+    ("🏠：見本食堂 /\n", "見本食堂"),
+    ("🏠：新宿【見本食堂】\n", "見本食堂"),
+    ("🏠：新宿 【見本食堂】\n", "見本食堂"),
+    ("🏠：《見本食堂》\n", "見本食堂"),
+    ("🏠：&TOKYO\n", "&TOKYO"),
+    ("📍：\n🏠：見本食堂《MihonShokudo》\n", "見本食堂《MihonShokudo》"),
+    ("🏠：見本ホテル 中国料理「架空亭」\n", "見本ホテル 中国料理「架空亭」"),
+    ("🏠：奈。\n", "奈。"),
+    ("🏠：味一番!見本食堂\n", "味一番!見本食堂"),
+    ("🏠：#見本食堂\n", None),
+    ("🏠：新大久保\n", None),
+    ("🏠：▶︎@mihon_shokudo\n", None),
 ])  # fmt: skip
 def test_only_a_label_gives_a_name(text, name):
     assert shop_name("おいしい店", text, text) == name
@@ -102,6 +116,10 @@ def test_a_labelled_shop_waits_for_the_owner(world, scan):
 @pytest.mark.parametrize("text", [
     f"①🏠：見本食堂\n②🏠：仮食堂\n{AT}",
     f"🏠：ラーメン\n{AT}",
+    f"🏠：見本食堂【新店】\n{AT}",
+    f"🏠：【見本食堂】仮町店【新店】\n{AT}",
+    f"🏠：見本食堂 POP UP SHOP\n{AT}",
+    f"🏠：見本食堂 期間限定出店\n{AT}",
     f"🏠：見本食堂\n{AT}\n系列の店は東京都架空区見本町8-8-8",
     f"🏠：架空亭\n{AT}",  # listed at another address, and the branch is not given
     "🏠：見本食堂\n東京都架空区見本町7-7-7",  # an address that GSI does not know
@@ -209,9 +227,78 @@ def test_a_shop_that_is_left_out_does_not_block_its_successor(world, scan):
     assert out["refused"][0].endswith("left out: closed")
 
 
+def test_a_new_shop_needs_a_recent_short_or_a_search(world, scan):
+    """Now is 2026-12-22. An old Short may show a shop that has closed since."""
+    old = video(1, f"🏠：見本食堂\n{AT}", day="2026-06-24")
+    scan(old)
+    out = link_shorts(world.cfg, include_labelled=True)
+    assert (out["added"], out["shopsNotSeenLately"]) == (0, 1)
+
+    path = world.cfg.pipeline_dir / "still_open.json"
+    entry = {"name": "見本食堂", "address": AT, "source": "https://fixture.example/"}
+    path.write_text(json.dumps([entry | {"checkedAt": "2026-06-24"}]))
+    assert link_shorts(world.cfg, include_labelled=True)["added"] == 0
+    path.write_text(json.dumps([entry | {"checkedAt": "2026-12-20"}]))
+    assert link_shorts(world.cfg, include_labelled=True)["added"] == 1
+
+
+@pytest.mark.parametrize(("day", "added"), [("2026-06-25", 1), ("2026-06-24", 0)])
+def test_a_shop_from_openstreetmap_needs_a_recent_short_too(world, scan, day, added):
+    """180 days. These can reach the map without a review."""
+    world.osm([fake_poi(1, "架空亭"), fake_poi(2, "見本食堂", 500)])
+    scan(video(1, f"見本食堂\n{AT}", title="見本食堂", day=day))
+    assert only(world)["status"] == "new"
+    assert link_shorts(world.cfg, include_new=True)["added"] == added
+
+
+@pytest.mark.parametrize("bad", ["2026/12/20", "x", None, 20261220])
+def test_a_search_without_a_proper_day_is_reported(world, scan, bad):
+    scan(video(1, f"🏠：見本食堂\n{AT}", day="2025-01-01"))
+    entry = {"name": "見本食堂", "address": AT, "checkedAt": bad}
+    (world.cfg.pipeline_dir / "still_open.json").write_text(json.dumps([entry]))
+    with pytest.raises(FetchError, match="still_open.json is damaged"):
+        link_shorts(world.cfg)
+
+
+@pytest.mark.parametrize("name", ["見本食堂", "見本食堂 仮町店"])
+def test_a_search_covers_the_branch(world, scan, name):
+    scan(video(1, f"🏠：見本食堂 仮町店\n{AT}", day="2025-01-01"))
+    entry = {"name": name, "address": AT, "checkedAt": "2026-12-20"}
+    (world.cfg.pipeline_dir / "still_open.json").write_text(json.dumps([entry]))
+    assert link_shorts(world.cfg, include_labelled=True)["added"] == 1
+
+
+def test_an_old_branch_does_not_block_the_new_one_at_its_address(world, scan):
+    scan(video(1, f"🏠：見本食堂 仮町店\n{AT}"), video(2, f"🏠：見本食堂 別町店\n{AT}", day="2025-01-01"))
+    link_shorts(world.cfg, include_labelled=True)
+    assert [p["url"][-3:] for p in written(world)] == ["001"]
+
+
+def test_a_recent_short_vouches_for_the_older_ones_of_the_same_shop(world, scan):
+    scan(video(1, f"🏠：見本食堂\n{AT}"), video(2, f"🏠：見本食堂\n{AT}", day="2025-01-01"))
+    assert link_shorts(world.cfg, include_labelled=True)["added"] == 2
+
+
+def test_a_shop_that_was_not_seen_lately_does_not_block_its_successor(world, scan):
+    scan(video(1, f"🏠：仮食堂\n{AT}"), video(2, f"🏠：見本食堂\n{AT}", day="2025-01-01"))
+    link_shorts(world.cfg, include_labelled=True)
+    assert [p["url"][-3:] for p in written(world)] == ["001"]
+
+
+def test_an_old_short_of_a_listed_shop_is_linked(world, scan):
+    scan(video(1, "架空亭\n東京都架空区見本町1-2-3", title="架空亭", day="2024-01-01"))
+    assert link_shorts(world.cfg)["added"] == 1
+
+
 @pytest.mark.parametrize(
     ("label", "status"),
-    [("架空亭", "linked"), ("麺屋 架空亭 仮町", "linked"), ("軍鶏そば 飛天", "unclear")],
+    [
+        ("架空亭", "linked"),
+        ("麺屋 架空亭 仮町", "linked"),
+        ("軍鶏そば 飛天", "unclear"),
+        ("軍鶏そば 飛天【新店】", "unclear"),
+        ("軍鶏そば 飛天 POP UP", "unclear"),
+    ],
 )
 @pytest.mark.parametrize("twice", [False, True])
 def test_a_text_that_names_another_shop_is_not_about_ours(world, scan, label, status, twice):
@@ -222,7 +309,7 @@ def test_a_text_that_names_another_shop_is_not_about_ours(world, scan, label, st
     scan(video(1, text, title="新店 #架空亭"))
     assert only(world)["status"] == status
     if status == "unclear":
-        assert only(world)["reason"] == f"the description calls the shop {label}"
+        assert only(world)["reason"] == f"the description calls the shop {label.rstrip('】')}"
 
 
 def test_a_damaged_list_of_closed_shops_is_named(world, scan):
