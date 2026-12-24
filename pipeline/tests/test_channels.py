@@ -696,3 +696,30 @@ def test_a_match_with_an_address_that_was_corrected_since_is_not_written(world, 
     assert len(before) == 1
     assert link_shorts(world.cfg, include_new=True, include_labelled=True)["added"] == 0
     assert rebuild(world) == before
+
+
+@pytest.mark.parametrize(("tags", "titles", "category"), [
+    ({"cuisine": "soba"}, ["ラーメン", "ラーメン"], "soba"),
+    ({"amenity": "cafe"}, ["絶品カレー", "絶品カレー"], "cafe"),
+    ({"amenity": "pub"}, ["おいしい店"], "izakaya"),
+    ({"amenity": "pub", "name": "見本食堂 PUB"}, ["おいしい店"], "other"),
+    ({"amenity": "pub", "name": "MIHON SIZZLERS"}, ["おいしい店"], "other"),
+    ({"cuisine": "chinese"}, ["絶品ラーメン", "朝ラーメン"], "other"),
+    ({"name": "見本食堂 中華飯店"}, ["絶品ラーメン", "朝ラーメン"], "other"),
+    ({}, ["焼きそば", "焼そば"], "other"),
+    ({}, ["絶品ラーメン"], "other"),  # it can be a side dish
+    ({}, ["絶品ラーメン", "朝ラーメン"], "ramen"),
+    ({}, ["絶品ラーメン", "朝ラーメン", "絶品カレー"], "ramen"),
+    ({}, ["絶品ラーメン", "朝ラーメン", "絶品カレー", "カレー"], "other"),
+])  # fmt: skip
+def test_what_a_new_shop_serves(world, channel, monkeypatch, tags, titles, category):
+    monkeypatch.setattr("umamap.channels.OWN_SHOP", 99)  # one channel stands for several here
+    name = tags.get("name", "見本食堂")
+    world.osm([fake_poi(1, "架空亭"), fake_poi(2, **{"name": name, "metres_north": 500} | tags)])
+    world.places["9-9-9"] = (35.7000 + 500 / 111_195, 139.7000)
+    text = f"{name}\n東京都架空区見本町9-9-9"
+    videos = [video(n, text, title=t, day="2026-12-20") for n, t in enumerate(titles)]
+    channel(*videos[:-1])
+    channel(*videos)  # the last one is found by a later scan
+    assert {e["status"] for e in saved(world).values()} == {"new"}
+    assert {e["places"][0]["candidate"]["category"] for e in saved(world).values()} == {category}

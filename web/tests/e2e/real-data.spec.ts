@@ -40,20 +40,46 @@ test.describe('published dataset', () => {
     const response = page.waitForResponse('**/data/umamap.json')
     await page.goto('/')
     const { branches } = (await (await response).json()) as Dataset
-    // Opens every place in turn (about 0.15 s each), so the limit grows with the map instead of staying at 30 s.
-    test.setTimeout(30_000 + branches.length * 500)
-    for (const b of branches) {
-      await page.locator(`#places [data-branch="${b.id}"]`).click()
-      const detail = page.getByRole('article')
-      await expect(detail.getByRole('heading', { level: 2 })).toHaveText(b.nameJa)
-      const watch = detail.getByRole('link', { name: /^在 (TikTok|Instagram|YouTube Shorts|Facebook) 觀看$/ })
-      await expect(watch).toHaveCount(new Set(b.mentions.map((m) => m.postId)).size)
-      expect(notReels(await detail.locator('a.btn-main').evaluateAll((all) => all.map((a) => a.getAttribute('href'))))).toEqual([])
-      await expect(detail.locator('a.btn-main')).toHaveCount(await watch.count())
-      await expect(page.locator('iframe')).toHaveCount(0)
-      await expect(detail).not.toContainText(/undefined|null|NaN|Invalid Date/)
-      await page.getByRole('button', { name: '返回清單' }).click()
-    }
+    await expect(page.locator('#places [data-branch]')).toHaveCount(branches.length)
+    test.setTimeout(60_000 + branches.length * 300)
+    // The page itself opens place after place. With a message to the browser for each step, 1,300 places take 12 minutes.
+    const opened = await page.evaluate(async (ids) => {
+      const until = async <T,>(find: () => T | null | undefined | false) => {
+        for (const end = performance.now() + 5000; performance.now() < end; await new Promise((r) => setTimeout(r, 5))) {
+          const found = find()
+          if (found) return found
+        }
+        return null
+      }
+      const button = (root: ParentNode, text: RegExp) =>
+        [...root.querySelectorAll('button')].find((b) => text.test(b.getAttribute('aria-label') ?? b.textContent ?? ''))
+      const out = []
+      for (const { id, name, reels } of ids) {
+        document.querySelector<HTMLElement>(`#places [data-branch="${id}"]`)?.click()
+        const detail = await until(() => [...document.querySelectorAll('article')].find((a) => a.querySelector('h2')?.textContent === name))
+        if (!detail) return [...out, { id, problem: 'did not open' }]
+        const links = () => [...detail.querySelectorAll('a.btn-main')]
+        // Eight at first, the others behind a button.
+        if (reels > 8) button(detail, new RegExp(`^顯示全部 ${reels} 則短影音$`))?.click()
+        await until(() => links().length === reels)
+        out.push({
+          id,
+          hrefs: links().map((a) => a.getAttribute('href')),
+          labels: links().map((a) => a.textContent),
+          iframes: document.querySelectorAll('iframe').length,
+          broken: /undefined|null|NaN|Invalid Date/.exec((detail as HTMLElement).innerText)?.[0],
+        })
+        button(document, /返回清單/)?.click()
+        if (!(await until(() => !document.querySelector('article h2')))) return [...out, { id, problem: 'did not close' }]
+      }
+      return out
+    }, branches.map((b) => ({ id: b.id, name: b.nameJa, reels: new Set(b.mentions.map((m) => m.postId)).size })))
+    expect(opened.filter((o) => 'problem' in o)).toEqual([])
+    expect(opened).toHaveLength(branches.length)
+    const reelsOf = new Map(branches.map((b) => [b.id, new Set(b.mentions.map((m) => m.postId)).size]))
+    expect(opened.filter((o) => o.hrefs?.length !== reelsOf.get(o.id) || o.iframes || o.broken)).toEqual([])
+    expect(notReels(opened.flatMap((o) => o.hrefs ?? []))).toEqual([])
+    expect(opened.flatMap((o) => o.labels ?? []).filter((l) => !/^在 (TikTok|Instagram|YouTube Shorts|Facebook) 觀看/.test(l ?? ''))).toEqual([])
     expect(errors).toEqual([])
   })
 

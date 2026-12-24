@@ -77,6 +77,9 @@ _HOURS_OR_WAY = re.compile(
     re.IGNORECASE,
 )
 _NAME_BEHIND = re.compile(r"\s*\([^()]*[^\W\d]{2}")  # 見本町1-2-3 (架空亭)
+_BAR = re.compile(r"\b(?:hub|pub|bar)\b|パブ|バー(?!ガー|グ|ベキュー)", re.IGNORECASE)
+_IZAKAYA = re.compile(r"[一-龠ぁ-ん]")
+_CHINESE = re.compile(r"飯店|酒家|中華(?!そば|蕎麦)|中国")
 _WARD = re.compile(r"(?<=[都道府県])[^\d\s]{1,8}?[市区]")
 _START = re.compile(
     rf"(?P<pref>東京都|神奈川県|埼玉県|千葉県)\s*|(?:(?<![一-龠])|(?<=住所)|(?<=所在地)|(?<=東京))(?:{_WARDS})区"
@@ -140,6 +143,7 @@ class Place:
     lng: float | None = None
     poi: Poi | None = None
     creators: set[str] = field(default_factory=set)  # who shows it in our seeds
+    ask_titles: bool = False  # nothing but the titles of its Shorts says what it serves
 
     @property
     def label(self) -> str:
@@ -307,10 +311,17 @@ class Finder:
     def _from_poi(self, poi: Poi) -> Place:
         name = poi.tags.get("name:ja") or poi.tags["name"]
         branch = poi.branch or self.names.own_branch([name])[0]
-        candidate = {"nameJa": name, "category": category_of(poi.tags) or "other"}
+        kind = category_of(poi.tags) or _category(name)
+        if kind == "other" and poi.tags.get("amenity") == "cafe":
+            kind = "cafe"
+        elif kind == "other" and poi.tags.get("amenity") == "pub" and _IZAKAYA.search(name) and not _BAR.search(name):
+            kind = "izakaya"  # OpenStreetMap calls it a pub in Japan, but BOMBAY SIZZLERS is none
+        # A Chinese or Italian restaurant is not a ramen shop because two videos show its noodles.
+        ask = kind == "other" and not poi.tags.get("cuisine") and not _CHINESE.search(name)
+        candidate = {"nameJa": name, "category": kind}
         if branch:
             candidate["branchJa"] = branch
-        return Place(poi.ref, poi.names, poi.branch, candidate, False, {}, poi.lat, poi.lng, poi)
+        return Place(poi.ref, poi.names, poi.branch, candidate, False, {}, poi.lat, poi.lng, poi, ask_titles=ask)
 
     def _ours(self, poi: Poi) -> list[Place]:
         """The entries in our seeds that can be this OpenStreetMap place."""
@@ -847,6 +858,7 @@ def _entry(finder: Finder, base: dict, link: str) -> dict:
         "channelUrl": link, "status": status, "reason": reason,
         "places": [
             {"ref": p.ref, "restaurant": p.restaurant, "name": p.label, "known": p.known, "candidate": p.candidate}
+            | ({"askTitles": True} if p.ask_titles else {})
             for p in places
         ],
     }  # fmt: skip
@@ -921,6 +933,21 @@ def _same_labels(matches: dict[str, dict]) -> None:
                 p |= {"name": " ".join(x for x in (name, branch) if x), "restaurant": name_key(name)}
 
 
+def _same_kinds(matches: dict[str, dict]) -> None:
+    """What a new shop serves, if OpenStreetMap does not say it: two titles or more, and twice as many as for the
+    next kind. One title can be about a side dish."""
+    at: dict[str, list[tuple[dict, str]]] = defaultdict(list)
+    for e in matches.values():
+        for p in e["places"] if e["status"] == "new" else []:
+            if p.get("askTitles"):
+                at[p["ref"]].append((p["candidate"], _category(e["title"])))
+    for found in at.values():
+        kinds = Counter(kind for _, kind in found if kind != "other").most_common(2)
+        sure = kinds and kinds[0][1] >= 2 * max([1, *(n for _, n in kinds[1:])])
+        for candidate, _ in found:
+            candidate["category"] = kinds[0][0] if sure else "other"
+
+
 def _one_shop(a: dict, b: dict) -> bool:
     """うどん花丸 1F and とんかつ花丸 2F are two."""
     x, y = name_key(a["nameJa"]), name_key(b["nameJa"])
@@ -937,6 +964,7 @@ def _judge_again(finder: Finder, matches: dict[str, dict]) -> None:
         if e["reason"] != _OWN:
             matches[vid] = _entry(finder, e, e["channelUrl"])
     _same_labels(matches)
+    _same_kinds(matches)
     _own_shops(matches)
 
 
@@ -971,6 +999,7 @@ def scan(
 
     def save() -> None:
         _same_labels(matches)
+        _same_kinds(matches)
         _own_shops(matches)
         _save(_matches_path(cfg), matches)
         _save(_state_path(cfg), state)
