@@ -31,11 +31,16 @@ Added 2026-12-23, first run on real channels on 2026-12-24. The owner does not w
 - No language model is needed: on 2026-12-24 the label rule read 114 of 115 names in the first test.
 - Delete an entry from that seed file to undo it. That Short stays out, because `data/work/channel_state.json` remembers what was written. To keep a shop out, add it to `left_out.json` too, or its next Short brings it back.
 - Before `--new`, repeat `look-up` until few Shorts are `waiting`: a newer one can show that a shop has moved. Run `umamap run` afterwards, and `umamap area ueno` last.
-- Compare the published places before and after `umamap run`: none may disappear.
+- Compare the published places before and after `umamap run`: none may disappear. The first run after a large import takes over an hour, because YouTube is asked once a second whether each new Short still exists.
+- A new shop gets its food category from OpenStreetMap's `cuisine`, its own name, OpenStreetMap's `amenity`, or two video titles or more that agree. Otherwise it stays "other": do not guess.
 - Checked on 2026-12-23 in a copy of the project, with one simulated Short for each of the 961 listed places: 936 linked, none to a wrong shop, and all 812 published places stayed.
 
 ## Progress
-2026-12-23: 812 places on the map, 140 waiting for the owner.
+2026-12-24: 1,349 places in the local data (Tokyo 1,079, Kanagawa 153, Chiba 61, Saitama 56), 141 waiting for the owner. The live site still has the 812 places of 2026-12-23.
+
+The walk through the YouTube channels so far: 870 channels known, 748 read to the end, 3 partly, 99 not opened yet. They wait for the next daily quota. It added 537 places that OpenStreetMap confirms and that a Short of the last 180 days shows. About 4,400 more addresses are named only in descriptions (`labelled`); nothing of them is imported. For 500 shops among them, two channels or more give the same name at the same address and one Short is recent. A random ten of these were searched on the web on 2026-12-24: all ten exist at that address, none is reported closed. The owner decides whether that is proof enough for the map.
+
+Older shops: 962 more are on OpenStreetMap but have no Short of the last 180 days, so each needs the closure search first. 19 were searched on 2026-12-24 and are in `still_open.json`. シモキタ洋麺店 is in neither list: a blog comment of January 2026 expects this location to close within the year. Start with the shops that the most channels show.
 
 What works best:
 - Round-up reels name five or more places with addresses. Good accounts: `tokyooishii` and `kinnikuchiwawa` (Tokyo), `mitsuyocchi` (Noge, Yokohama), `komasi`, `saitamannsai` and `saitamagourmet1` (Saitama), `chiba.2021`, `chiba.drive` and `yuma__gourmet` (Chiba), `machida1gourmet` (Machida), `wolf.0313` and `joker_gourmet`.
