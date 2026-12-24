@@ -8,7 +8,7 @@ import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
 
-from . import adapters, osm
+from . import adapters, channels, osm
 from . import db as database
 from .config import Config
 from .export import ExportRefused, export, read_current
@@ -84,6 +84,7 @@ def run(cfg: Config, http: Http, force: bool = False, only=None) -> dict:
             try:
                 try:
                     purge(cfg)  # YouTube data may be kept for 30 days only, so this comes first
+                    channels.purge(cfg)
                 except FetchError as exc:
                     out["shorts"] = str(exc)
                 out["adapters"] = ingest(db, cfg, http, log, only)

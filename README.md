@@ -29,6 +29,15 @@ This lists the OpenStreetMap food places within 800 m of Ueno Station and attach
 ### Add reels
 Open the reel, read it, and add the link to `data/inputs/manual_links.json` with the restaurant's name and address, the creator, and `checkedAt` (when you opened it). Then run `uv run umamap run`. Links to blogs, photo posts and full-length videos are refused.
 
+### Link YouTube Shorts in bulk
+Needs `YOUTUBE_API_KEY` in `.env`.
+```bash
+uv run --env-file ../.env umamap scan-channels --searches 20
+uv run umamap link-shorts
+uv run --env-file ../.env umamap run
+```
+The first command reads whole channels and compares each description with our places and OpenStreetMap. Check a sample of its matches in `data/work/channel_matches.json` before the second command, which writes the certain matches to `pipeline/seeds/youtube_channels.json`. Details are in [COLLECTION.md](COLLECTION.md).
+
 Optional keys go in `.env`, copied from `.env.example`. Nothing requires one.
 
 ## Documents

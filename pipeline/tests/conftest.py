@@ -100,6 +100,10 @@ class World:
     def http(self) -> Http:
         return Http(0, 2, httpx.MockTransport(self._handle), sleep=lambda s: None, resolver=self.resolver)
 
+    @property
+    def http_once(self) -> Http:
+        return Http(0, 0, httpx.MockTransport(self._handle), sleep=lambda s: None, resolver=self.resolver)
+
 
 @pytest.fixture
 def world(tmp_path):

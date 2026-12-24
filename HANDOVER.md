@@ -12,6 +12,8 @@ For the next coding session. Read ARCHITECTURE.md first, then this file.
 - **Branch names read from free text are paused** after four failed reviews and wait for the owner's decision. A branch with a facility word in front (架空亭 ルミネ 仮町店) is read only partly but trusted as certain, and a branch followed by other text (架空亭 仮町店 2F) is missed. Reel entries state their branch in `branchSlug`, so they are not affected. Do not bring blogs back before this is fixed. `umamap area` uses `NameMatcher.own_branch` from this work, so keep it whatever is decided.
 - **Live** at https://umamap.pages.dev since 2026-12-23, uploaded from this Mac. Last upload: 2026-12-23, deployment `a6527c2f`, with 812 places and 628 reels. Places collected after that are only local. New data goes live only after another deployment; see DEPLOY.md. Nightly schedule not installed.
 
+- **Shorts in bulk (2026-12-23):** `scan-channels` and `link-shorts` are new, see COLLECTION.md. They wait for the owner's YouTube key.
+
 ## Never run live yet
 Blog and RSS fetching, the YouTube Data API, Ollama. All are tested with simulated responses only.
 

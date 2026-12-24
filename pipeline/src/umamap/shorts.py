@@ -26,7 +26,14 @@ MAX_SECONDS = 180  # the longest Short
 KEEP_DAYS = 23  # a weekly run then removes everything within the 30 days that YouTube allows
 _ID = re.compile(r"[\w-]{11}", re.ASCII)
 _DURATION = re.compile(r"PT(?:(\d+)M)?(?:(\d+)S)?")
-_AD = re.compile(r"#(?:pr|ad|sponsored|タイアップ|広告)(?![a-z0-9_])|【pr】|\[pr\]", re.IGNORECASE)
+# Applied to NFKC text. A few harmless hits (自己PR) are better than an ad on the map.
+_AD = re.compile(
+    r"(?<![a-z0-9_])pr(?![a-z0-9_])|#(?:ad|sponsored|タイアップ|広告|宣伝|プロモーション|提供|招待|ご招待)(?![a-z0-9_])"
+    r"|プロモーション[をが](?:含|行)|広告(?:[をが]含|です)|※\s*(?:広告|宣伝|タイアップ|プロモーション|提供)"
+    r"|(?:企業|pr)案件|タイアップ(?:動画|企画|投稿)|[【\[]\s*(?:広告|宣伝|提供|タイアップ|プロモーション)\s*[】\]]"
+    r"|提供\s*:|ご?招待(?:いただ|頂|され)|(?:商品|食事)を?ご?提供(?:いただ|頂|され|を受け)",
+    re.IGNORECASE,
+)
 _ADDRESS = re.compile(r"[市区]\S{1,12}?\d")  # only a hint for choosing, so a few wrong hits do no harm
 
 

@@ -18,6 +18,18 @@ Reels found but not yet added are in `data/work/candidates.jsonl` (not in git). 
 
 **YouTube: opening Shorts pages by Claude is stopped since 2026-12-23.** [YouTube's terms](https://www.youtube.com/t/terms), first read that day, forbid access "using any automated means" without written permission. Its robots.txt allows `/shorts/`, but that exception is for public search engines. The 21 Shorts already listed were opened by Claude before that; the owner decided on 2026-12-23 to keep them. The permitted way to find more is the official YouTube Data API with the owner's free key. A description can be copied from a longer video, so link only shops that the Short itself names or shows. Until there is a key, new reels come only from links the owner has opened. With a key: `uv run --env-file ../.env umamap find-shorts "上野 グルメ"` for each area. It writes new, unpaid Shorts with their descriptions to `data/work/shorts.json` (not in git, 30 days at most). Pick shops from there and go on with step 3.
 
+## Shorts in bulk: `scan-channels` and `link-shorts`
+Added 2026-12-23, tested with simulated YouTube answers only. The owner does not want to match thousands of restaurants by hand.
+
+- `scan-channels` reads all uploads of a channel through the official API: 1 unit for 50 videos. Channels come from `data/inputs/youtube_channels.json`, from the Shorts in the seeds, and from `data/work/shorts.json`. `--searches 20` looks for more channels first, area by area (101 units each). A run that meets the quota cap goes on from there the next time.
+- A Short is linked only if its text gives the exact address of a listed place and its name, or if its title gives the name and the branch or phone number. A listed shop near the address does not count. If the text seems to list several shops or branches, the title must name the one. Paid, wide and longer videos are left out, and so are channels that carry the name of the shop or keep showing one restaurant.
+- Results are in `data/work/channel_matches.json` (not in git, deleted after 23 days): `linked` (in the seeds already), `new` (on OpenStreetMap only), `unclear` (with the reason) and `waiting` (address not looked up yet).
+- **Check a sample of the matches against their descriptions before `link-shorts`.** Real descriptions are less tidy than the simulated ones.
+- `link-shorts` writes only `linked` matches to `pipeline/seeds/youtube_channels.json`. `link-shorts --new` adds the new places too: do the closure search (step 4) for them first.
+- Delete an entry from that seed file to undo it. It stays out, because `data/work/channel_state.json` remembers what was written. Run `umamap run` afterwards, and `umamap area ueno` last.
+- Compare the published places before and after `umamap run`: none may disappear.
+- Checked on 2026-12-23 in a copy of the project, with one simulated Short for each of the 961 listed places: 936 linked, none to a wrong shop, and all 812 published places stayed.
+
 ## Progress
 2026-12-23: 812 places on the map, 140 waiting for the owner.
 

@@ -9,6 +9,7 @@
 - **Sites that refuse us are skipped.** letsgojp.com and bring-you.info returned 403 and are not used.
 - **Conflicting hours are shown as unknown.** When a reel and OpenStreetMap disagree, neither is shown. Sending someone to a closed door is worse than saying "unknown".
 - **Videos are links, not players.** The owner's decision. TikTok's player also refused to play in our tests.
+- **Shorts are linked in bulk, and any doubt leaves one out (2026-12-23).** The owner does not want to match thousands of shops by hand, so `scan-channels` compares descriptions with the listed places. A wrong link is worse than a missing one: a listed shop counts only at its own address, or by name and branch in the title. A sample of the matches is checked before they are used.
 - **Reels are the only source.** The owner's decision: TikTok videos, Instagram Reels, YouTube Shorts and Facebook Reels. Blogs and full-length videos were removed, and eight places that no usable reel names left the map. The old seed files are kept in `data/inputs/retired/`.
 - **A reel can outlive its restaurant.** Before adding a place we search the web for signs that it closed, moved or changed its name. The first check removed four: ごはん処あだち, らーめん三吉 and とらそば have closed, and とんかつ七井戸 now runs under a new name with a different menu. A search can miss a closure, so repeat it from time to time.
 - **Hours from a caption are dropped when a current source contradicts them.** Showing "unknown" is safer than showing old hours.
