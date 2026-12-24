@@ -95,7 +95,7 @@ def test_addresses_in_free_text(text, found):
 
 def test_a_known_shop_is_linked_and_joins_its_place(world, channel):
     out = channel(video(1, KNOWN), video(2, "日常の動画です"))
-    assert out["inFile"] == {"linked": 1, "new": 0, "unclear": 0, "waiting": 0}
+    assert out["inFile"] == {"linked": 1, "new": 0, "labelled": 0, "unclear": 0, "waiting": 0}
     assert out["videosRead"] == 2 and out["withSignal"] == 1
     assert link_shorts(world.cfg)["added"] == 1
     text = (world.cfg.seeds_dir / SEEDS).read_text(encoding="utf-8")
@@ -135,7 +135,7 @@ def test_the_floor_of_our_own_entry_is_kept(world, channel):
 def test_a_new_shop_without_an_address_is_unclear(world, channel):
     world.osm([fake_poi(1, "架空亭"), fake_poi(2, "見本食堂", 500, branch="見本店", phone="+81-3-1234-5678")])
     out = channel(video(1, "見本食堂 見本店"), video(2, "見本食堂 03-1234-5678"))
-    assert out["inFile"] == {"linked": 0, "new": 0, "unclear": 2, "waiting": 0}
+    assert out["inFile"] == {"linked": 0, "new": 0, "labelled": 0, "unclear": 2, "waiting": 0}
 
 
 @pytest.mark.parametrize("description", [
@@ -160,7 +160,7 @@ def test_paid_long_and_wide_videos_are_left_out(world, channel):
 
 def test_a_channel_that_shows_one_shop_all_the_time_is_not_trusted(world, channel):
     assert channel(*(video(n, KNOWN) for n in range(5)))["inFile"] == {
-        "linked": 0, "new": 0, "unclear": 5, "waiting": 0}  # fmt: skip
+        "linked": 0, "new": 0, "labelled": 0, "unclear": 5, "waiting": 0}  # fmt: skip
 
 
 def test_the_next_run_reads_new_videos_and_then_the_older_ones(world, channel):
@@ -190,7 +190,7 @@ def test_an_address_that_cannot_be_looked_up_waits_for_the_next_run(world, chann
     world.routes["msearch.gsi.go.jp"] = lambda r: httpx.Response(500)
     assert channel(video(1, text))["inFile"]["waiting"] == 1
     del world.routes["msearch.gsi.go.jp"]
-    assert channel(video(1, text))["inFile"] == {"linked": 0, "new": 1, "unclear": 0, "waiting": 0}
+    assert channel(video(1, text))["inFile"] == {"linked": 0, "new": 1, "labelled": 0, "unclear": 0, "waiting": 0}
 
 
 def test_without_a_key_nothing_is_asked(world, channel):
@@ -338,7 +338,8 @@ def test_no_published_place_disappears(world, channel):
     assert first.keys() > home.keys() and len(first) == 2
     # A week later: another shop at the same address, and a second Short about the added one.
     out = channel(video(3, "仮食堂\n東京都架空区見本町9-9-9"), video(4, "見本食堂\n東京都架空区見本町9-9-9"))
-    assert out["inFile"]["linked"] == 2 and "another shop is listed" in saved(world)[vid(3)]["reason"]
+    # Video 2 counts as linked now that its shop is listed.
+    assert out["inFile"]["linked"] == 3 and "another shop is listed" in saved(world)[vid(3)]["reason"]
     link_shorts(world.cfg, include_new=True)
     second = rebuild(world)
     assert second.keys() == first.keys() and sum(second.values()) == sum(first.values()) + 1
@@ -535,3 +536,35 @@ def test_a_hashtag_alone_on_its_line_is_no_shop(world, channel):
     world.places["9-9-9"] = (35.7000 + 500 / 111_195, 139.7000)
     channel(video(1, "仮食堂\n#見本食堂\n東京都架空区見本町9-9-9"))
     assert only(world)["status"] == "unclear"
+
+
+@pytest.mark.parametrize("words", ["※広告費をいただいた案件の場合は明記します", "※提供日:2026年12月24日", "#PRIME"])
+def test_words_that_only_look_like_an_ad(world, channel, words):
+    assert channel(video(1, f"{KNOWN}\n{words}"))["inFile"]["linked"] == 1
+
+
+@pytest.mark.parametrize(
+    "more",
+    [
+        "",
+        "。実際の価格と異なることがあります",
+        "。売り切れの場合があります",
+        " ※価格は変わる場合があります",
+        "が、価格は変わる場合があります",
+    ],
+)
+def test_a_paid_video_that_says_so_is_still_an_ad(world, channel, more):
+    out = channel(video(1, f"{KNOWN}\n※広告費をいただいて紹介しています{more}"))
+    assert out["skipped"] == {"paid": 1}
+
+
+def test_a_match_with_an_address_that_was_corrected_since_is_not_written(world, channel):
+    """Written with the old address, it would claim the same OpenStreetMap place, and both would go to review."""
+    channel(video(1, KNOWN))
+    assert only(world)["status"] == "linked"
+    world.places["1-2-9"] = (35.7000 + 100 / 111_195, 139.7000)
+    world.seed(post(1, [candidate(numbers="1-2-9", singleBranch=True)]))
+    before = rebuild(world)
+    assert len(before) == 1
+    assert link_shorts(world.cfg, include_new=True, include_labelled=True)["added"] == 0
+    assert rebuild(world) == before

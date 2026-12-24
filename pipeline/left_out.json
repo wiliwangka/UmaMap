@@ -1,0 +1,11 @@
+[
+  {"name": "らぁ麺 くろ渦", "address": "東京都新宿区新宿3-7-8", "checkedAt": "2026-12-24", "reason": "closed; 元祖焼豚センター うる寅商店 opened there on 2026-11-19", "source": "https://www.ramenings.com/post/%E3%80%90%E6%96%B0%E5%BA%97%E6%83%85%E5%A0%B1%E3%80%91-%E3%80%8E%E5%85%83%E7%A5%96%E7%84%BC%E8%B1%9A%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%81%86%E3%82%8B%E5%AF%85%E5%95%86%E5%BA%97-%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE%E5%BA%97-%E3%80%8F"},
+  {"name": "博多長浜らーめん ぼたん", "address": "東京都豊島区北大塚2-12-3", "checkedAt": "2026-12-24", "reason": "reported to close at the end of May 2026", "source": "https://gotsuka.com/botan-close/"},
+  {"name": "ramen club トトノエ", "address": "東京都葛飾区東金町1-20-14", "checkedAt": "2026-12-24", "reason": "unclear: a blog says that it closed", "source": "https://ramendb.supleks.jp/s/148750.html"},
+  {"name": "100圓ラーメン", "address": "東京都八王子市中町11-8", "checkedAt": "2026-12-24", "reason": "unclear: a blog mentions a report that it closed in April", "source": "https://etutorend.com/2525/"},
+  {"name": "47都道府県の日本酒勢揃い", "address": "東京都渋谷区道玄坂2-15-1", "checkedAt": "2026-12-24", "reason": "the label starts with a slogan, so the name is wrong", "source": "https://www.youtube.com/shorts/2ArePBcQmbE"},
+  {"name": "中古タイヤ市場 相模原店 自販機コーナー", "address": "神奈川県相模原市南区下溝2661-1", "checkedAt": "2026-12-24", "reason": "vending machines at a tyre shop, not a restaurant", "source": "https://www.youtube.com/shorts/WaGw5szF77Y"},
+  {"name": "天吉屋 新宿店", "address": "東京都新宿区西新宿1-26-2", "checkedAt": "2026-12-24", "reason": "closed on 2026-06-30", "source": "https://mrs.living.jp/tokyo/newopen/article/6891861"},
+  {"name": "Atelier Matcha", "address": "東京都中央区日本橋人形町1-5-8", "checkedAt": "2026-12-24", "reason": "moved to Ginza in November 2023", "source": "https://san-tatsu.jp/articles/122943/"},
+  {"name": "横濱丿貫", "address": "神奈川県横浜市西区高島2-14-9", "checkedAt": "2026-12-24", "reason": "unclear: no source newer than five years for this branch", "source": "https://magazine.vacan.com/archives/3813"}
+]

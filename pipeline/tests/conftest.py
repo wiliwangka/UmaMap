@@ -48,8 +48,8 @@ def post(n, candidates, platform="tiktok", **extra):
 def title_for(query: str) -> str:
     """What GSI would answer for 東京都架空区見本町1-2-3."""
     town, numbers = query.split("見本町")
-    chome, block, house = numbers.split("-")
-    return f"{town}見本町{chome}丁目{block}番{house}号"
+    units = zip(numbers.split("-"), ("丁目", "番", "号"), strict=False)
+    return f"{town}見本町" + "".join(n + unit for n, unit in units)
 
 
 class World:

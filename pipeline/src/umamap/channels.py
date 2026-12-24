@@ -25,9 +25,11 @@ from .adapters.youtube_api import reserve_quota
 from .area import KINDS, category_of, is_closed, is_not_for_eating
 from .config import Config, json_files
 from .export import _atomic_write
+from .extract.rules import _category
 from .geo import distance_m
 from .gsi import Gsi
 from .http import FetchError, Http, SourceBlocked
+from .labels import shop_name
 from .models import SourceCollection
 from .normalize import (
     Address,
@@ -48,6 +50,7 @@ from .store import creator_url
 PAGES = 20  # per channel and run: 1,000 videos
 LOOKUPS = 600  # address lookups per run. GSI gets one a second, so this is ten minutes
 OSM_RADIUS_M = 150  # the same as in resolve.py
+LEFT_OUT = "left_out.json"  # in pipeline/: shops that have closed, or may have. Old videos keep showing them
 OWN_SHOP = 3  # a channel that shows one shop this often, and in a third of its matches, probably belongs to it
 MAX_FAILURES = 3  # in a row, then the run stops
 SEEDS = "youtube_channels.json"
@@ -102,6 +105,7 @@ _LIKE_ADDRESS = re.compile(r"[都道府県市区郡町村][^\s\d、。]{1,12}\d+
 _LIST_MARK = re.compile(r"[①-⑳❶-❿]|^\s*\d{1,2}[.)．）、](?!\d)", re.MULTILINE)
 _LIST_TITLE = re.compile(r"(?:[2-9]|\d\d)\s*(?:選|軒|店舗|店を)|ランキング|まとめ")
 _BETWEEN = re.compile(r"[\s/|・,、。!?:;~〜→=…♪★☆●■◆▼▶►#@-]+|[^\w\s]")
+_ELSEWHERE = ("conflict", "block_differs")
 _NOT_A_BRANCH = re.compile(r"[はがをのでもとにへや]|.*(?:の|名|人気|専門|有名|料理|お|新)店$")
 
 
@@ -245,6 +249,8 @@ class Finder:
                     "-".join(x for x in key if x), [name, *c.get("aliases", [])], c.get("branchJa"),
                     {k: c[k] for k in keep if c.get(k) is not None}, True,
                 ))  # fmt: skip
+                more = [name, c.get("nameZh"), *c.get("aliases", [])]
+                place.names += [n for n in more if n and n not in place.names]
                 if address:
                     # With the floor if any entry gives it: without it, two shops of one building go to review.
                     if address.rest or address.key not in place.addresses:
@@ -290,7 +296,7 @@ class Finder:
         return [
             p for p in self._listed_near(poi.lat, poi.lng)
             if self.names.similar(p.names, poi.names, p.branch, poi.branch)
-            and branches_agree(p.branch, poi.branch) is not False
+            and (branches_agree(p.branch, poi.branch) is not False or branches_overlap(p.branch, poi.branch))
         ]  # fmt: skip
 
     def _listed_near(self, lat: float, lng: float) -> list[Place]:
@@ -389,7 +395,7 @@ class Finder:
         return [
             place
             for poi, _ in self.osm.near(lat, lng, OSM_RADIUS_M)
-            if self._usable(poi) and poi.address_verdict(address) not in ("conflict", "block_differs")
+            if self._usable(poi) and poi.address_verdict(address) not in _ELSEWHERE
             for place in [self._from_poi(poi)]
             if name_key(place.names[0]) not in self.names.places  # a bar called 上野
             and any(near.stands(n) or head.stands(n) for n in place.names)
@@ -715,6 +721,68 @@ def decide(reading: Reading) -> tuple[str, list[Place], str]:
     return ("linked" if all(p.known for p in places) else "new"), places, ""
 
 
+# The doubts that a labelled name can settle: the address is clear, only the shop is not known.
+_SOLVABLE = ("no listed place there has a name from the text", "the address was not located to the building")
+_FLOOR = re.compile(r"[^、。()|/※]{0,25}?B?\d{1,2}(?:F|階)")
+
+
+def _labelled(finder: Finder, reading: Reading, base: dict) -> tuple[str, Place] | None:
+    """A shop that neither our list nor our reading of OpenStreetMap has, when the description labels its name.
+
+    "labelled": nothing else confirms it, so it can only go to the review queue. "new": OpenStreetMap has it under a
+    similar name, so the publishing gate can publish it.
+    """
+    if reading.shops != 1 or reading.found or reading.conflicts or len(reading.doubts) != 1:
+        return None
+    description = _own_part(base["description"])
+    block = finder._blocks(base["title"], description)[0]
+    name = shop_name(base["title"], description, block.before)
+    if not name or not reading.doubts[0].endswith(_SOLVABLE):
+        return None
+    key, clear = finder.names.own_branch([name])
+    branch = None
+    if key:
+        start = next((i for i in range(len(name) - 1, 0, -1) if name_key(name[i:]) == key), 0)
+        name, branch = name[:start].strip(), name[start:].strip()
+        # 47都道府県の日本酒 夢酒渋谷店 under a title with #夢酒渋谷店: the last word is the name, not a branch.
+        title = name_key(base["title"].replace("#", " "))
+        if name_key(branch) in title and name_key(name) not in title:
+            return None
+    text = Lines(f"{base['title']}\n{description}")
+    if not clear or not _says_something(name_key(name)) or name_key(name) in finder.names.places or not text.has(name):
+        return None
+    # A second entry for a shop that we list would send both to review, so the listed one would leave the map.
+    if any(
+        finder.names.similar([name], p.names, branch, p.branch) and branches_agree(branch, p.branch) is not False
+        for p in finder.known
+    ):
+        return None
+    where = finder.gsi.locate(block.address)
+    if where.level not in ("building", "block"):
+        return None
+    similar = [  # what resolve.py will match
+        poi for poi, _ in finder.osm.near(where.lat, where.lng, OSM_RADIUS_M)
+        if finder.names.similar([name], poi.names, branch, poi.branch)
+    ]  # fmt: skip
+    # With the floor, or two shops of one building could not be told apart. The rest of the line can be anything.
+    floor = _FLOOR.match(block.address.rest)
+    address = f"{block.address.query} {floor[0].strip() if floor else ''}".strip()
+    if similar:
+        poi = similar[0]
+        if where.level != "building" or len(similar) > 1 or not finder._usable(poi) or finder._ours(poi):
+            return None
+        if branches_agree(branch, poi.branch) is False or poi.address_verdict(block.address) in _ELSEWHERE:
+            return None
+        place = finder._from_poi(poi)
+        return "new", replace(place, candidate=place.candidate | {"address": address})
+    kind = _category(name)
+    candidate = {"nameJa": name, "category": _category(base["title"]) if kind == "other" else kind}
+    if branch:
+        candidate["branchJa"] = branch
+    candidate["address"] = address
+    return "labelled", Place(f"labelled-{block.address.key}", [name], branch, candidate, False)
+
+
 def _part_of(a: Place, b: Place) -> bool:
     x, y = name_key(a.names[0]), name_key(b.names[0])
     return x != y and x in y
@@ -722,9 +790,16 @@ def _part_of(a: Place, b: Place) -> bool:
 
 def _entry(finder: Finder, base: dict, link: str) -> dict:
     """The decision about one Short, with what is needed to check it."""
-    status, places, reason = decide(finder.read(base["title"], base["description"]))
-    if status in ("linked", "new") and any(_named_after(finder, base.get("channelName", ""), p) for p in places):
-        status, reason = "unclear", "the channel has the name of the shop, so it may be its own"
+    reading = finder.read(base["title"], base["description"])
+    status, places, reason = decide(reading)
+    if status == "unclear" and (labelled := _labelled(finder, reading, base)):
+        status, places, reason = labelled[0], [labelled[1]], ""
+    elif status in ("linked", "new") and (other := _other_name(finder, reading, base, places)):
+        status, reason = "unclear", f"the description calls the shop {other}"
+    if status in ("linked", "new", "labelled") and any(
+        _named_after(finder, base.get("channelName", ""), p) for p in places
+    ):
+        status, reason = "unclear", _NAMESAKE
     return {k: v for k, v in base.items() if k not in ("query", "hasAddress")} | {
         "channelUrl": link, "status": status, "reason": reason,
         "places": [
@@ -732,6 +807,20 @@ def _entry(finder: Finder, base: dict, link: str) -> dict:
             for p in places
         ],
     }  # fmt: skip
+
+
+def _other_name(finder: Finder, reading: Reading, base: dict, places: list[Place]) -> str | None:
+    """The labelled name, if it is not the place that we found. A text about the new shop of an old family also names
+    the old one, which can still be on the map next door."""
+    description = _own_part(base["description"])
+    blocks = finder._blocks(base["title"], description)
+    if reading.shops != 1 or len(places) != 1 or not blocks:
+        return None
+    name, own = shop_name(base["title"], description, blocks[0].before), places[0].names
+    if not name or finder.names.similar([name], own):
+        return None
+    key = name_key(name)
+    return None if any(k and (k in key or key in k) for k in map(name_key, own)) else name
 
 
 def _named_after(finder: Finder, channel: str, place: Place) -> bool:
@@ -743,17 +832,68 @@ def _named_after(finder: Finder, channel: str, place: Place) -> bool:
     )  # fmt: skip
 
 
+_OWN = "this channel keeps showing this shop, so it may be its own"
+_NAMESAKE = "the channel has the name of the shop, so it may be its own"
+
+
+def _both(place: dict) -> set[str]:
+    return {place["restaurant"], name_key(place["candidate"]["nameJa"])}
+
+
 def _own_shops(matches: dict[str, dict]) -> None:
     """A channel that keeps showing one restaurant, whichever branch, is probably its own."""
     channels: dict[str, list[dict]] = defaultdict(list)
     for e in matches.values():
         channels[e["channel"]].append(e)
     for entries in channels.values():
-        counts = Counter(r for e in entries for r in {p["restaurant"] for p in e["places"]})
+        # By name too: a shop gets its slug when it is listed, and the older videos do not have it.
+        counts = Counter(r for e in entries for r in {r for p in e["places"] for r in _both(p)})
         own = {r for r, n in counts.items() if n >= OWN_SHOP and n * 3 >= len(entries)}
         for e in entries:
-            if e["status"] in ("linked", "new") and any(p["restaurant"] in own for p in e["places"]):
-                e["status"], e["reason"] = "unclear", "this channel keeps showing this shop, so it may be its own"
+            if e["status"] in ("linked", "new", "labelled") and any(_both(p) & own for p in e["places"]):
+                e["status"], e["reason"] = "unclear", _OWN
+
+
+def _same_labels(matches: dict[str, dict]) -> None:
+    """Videos can spell one shop differently. At one address, 花丸 and うどん花丸 get the more frequent name."""
+    at: dict[str, list[dict]] = defaultdict(list)
+    for e in matches.values():
+        if e["status"] == "labelled":
+            at[e["places"][0]["ref"]].append(e["places"][0])
+    for places in at.values():
+        groups: list[list[dict]] = []
+        for p in places:
+            home = next((g for g in groups if all(_one_shop(p["candidate"], q["candidate"]) for q in g)), None)
+            home.append(p) if home else groups.append([p])
+        for group in groups:
+            shops = [p["candidate"] for p in group]
+            name = Counter(c["nameJa"] for c in shops).most_common(1)[0][0]
+            kinds = Counter(c["category"] for c in shops if c["category"] != "other").most_common(1)
+            branch = next((c["branchJa"] for c in shops if c.get("branchJa")), None)
+            # The longest address is the one with the floor.
+            one = {"nameJa": name, "address": max((c["address"] for c in shops), key=len)}
+            one |= ({"category": kinds[0][0]} if kinds else {}) | ({"branchJa": branch} if branch else {})
+            for p in group:
+                p["candidate"] |= one
+                p |= {"name": " ".join(x for x in (name, branch) if x), "restaurant": name_key(name)}
+
+
+def _one_shop(a: dict, b: dict) -> bool:
+    """うどん花丸 1F and とんかつ花丸 2F are two."""
+    x, y = name_key(a["nameJa"]), name_key(b["nameJa"])
+    floors = {
+        f[-1].replace("地下", "B") for c in (a, b) if (f := re.findall(r"(?:B|地下)?\d{1,2}(?=F|階)", c["address"]))
+    }
+    return (x in y or y in x) and len(floors) < 2 and branches_agree(a.get("branchJa"), b.get("branchJa")) is not False
+
+
+def _judge_again(finder: Finder, matches: dict[str, dict]) -> None:
+    """Our own list has grown since. A channel's own shop stays out, also when its older videos have been dropped."""
+    for vid, e in matches.items():
+        if e["reason"] != _OWN:
+            matches[vid] = _entry(finder, e, e["channelUrl"])
+    _same_labels(matches)
+    _own_shops(matches)
 
 
 def scan(
@@ -771,13 +911,12 @@ def scan(
     skipped: Counter = Counter()
 
     def save() -> None:
+        _same_labels(matches)
         _own_shops(matches)
         _save(_matches_path(cfg), matches)
         _save(_state_path(cfg), state)
 
-    for vid, e in matches.items():
-        if e["status"] == "waiting":
-            matches[vid] = _entry(scanner.finder, e, e["channelUrl"])
+    _judge_again(scanner.finder, matches)
     out["searches"], problem = _search(db, cfg, http, state, searches, save)
     if problem:  # searches have a daily limit of their own, so the channels are still read
         out["status"], out["searchesStopped"] = "partial", problem
@@ -814,7 +953,7 @@ def scan(
     save()
     status = Counter(m["status"] for m in matches.values())
     return out | {
-        "inFile": {k: status[k] for k in ("linked", "new", "unclear", "waiting")}, "skipped": dict(skipped),
+        "inFile": {k: status[k] for k in ("linked", "new", "labelled", "unclear", "waiting")}, "skipped": dict(skipped),
         "unitsUsed": scanner.units, "gsi": gsi.error or "ok", "file": str(_matches_path(cfg)),
     }  # fmt: skip
 
@@ -867,60 +1006,116 @@ class _Limited:
 # ---------------------------------------------------------------- the seed file
 
 
-def link_shorts(cfg: Config, include_new: bool = False) -> dict:
+def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool = False) -> dict:
     """Write the certain matches to pipeline/seeds/youtube_channels.json. `umamap run` then checks them like any other.
 
     Titles and channel names stay out: YouTube allows us to keep them for 30 days only.
     """
     matches, path = purge(cfg), cfg.seeds_dir / SEEDS
-    wanted = {"linked", "new"} if include_new else {"linked"}
+    finder = Finder(cfg, load(cfg.osm_dir), Gsi(cfg.gsi_cache_path, None, cfg.now_iso))
+    _judge_again(finder, matches)  # the list can have grown since the scan
+    _save(_matches_path(cfg), matches)
+    wanted = ["linked"] + (["new"] if include_new else []) + (["labelled"] if include_labelled else [])
     posts = _read(path, lambda b: b["posts"]) if path.exists() else []
     known, state = _known(cfg), _state(cfg)
     # What was written before and is gone now was deleted by a person, so it stays out.
     written = {_link(vid) for vid in state.get("written", [])}
-    added, deleted = [], 0
-    for m in matches.values():
-        if m["status"] not in wanted or m["url"] in known:
-            continue
-        if m["url"] in written:
-            deleted += 1
-            continue
-        added.append({
-            "platform": "youtube", "url": m["url"], "creator": {"url": m["channelUrl"]}, "language": "ja",
-            "publishedAt": m["publishedAt"], "checkedAt": m["foundAt"],
-            "candidates": [p["candidate"] for p in m["places"]],
-        })  # fmt: skip
-    # One bad entry would block the whole file, so each is tried first.
+    left_out = _left_out(cfg)
     shops = _shops_by_address(c for f in json_files(cfg.seeds_dir) for c in _read(f, _candidates))
-    for key, names in _shops_by_address(c for post in added for c in post["candidates"]).items():
-        shops[key] |= names
-    good, refused = [], []
-    for post in added:
-        try:
-            checked = SourceCollection.model_validate({"collection": "x", "posts": [post]}).posts[0]
-            problems = split_names(checked.candidates)[1]
-            # Two shops at one address both go to review, and one that was on the map would disappear from it.
-            problems += [
-                f"another shop has the address {c['address']}"
-                for c in post["candidates"]
-                if not c.get("restaurantSlug") and any(len(shops[k]) > 1 for k in _shops_by_address([c]))
-            ]
-        except ValueError as exc:
-            problems = [str(exc).splitlines()[0]]
-        if problems:
-            refused.append(f"{post['url']}: {problems[0]}")
-        else:
-            good.append(post)
+    # A shop's own video is not used, but it knows best that the shop has moved.
+    unlisted = [
+        m for m in matches.values() if m["status"] in ("new", "labelled") or m["reason"] in (_OWN, _NAMESAKE)
+    ]  # fmt: skip
+    good, refused, deleted = [], [], 0
+    for status in wanted:
+        added = []
+        for m in (m for m in matches.values() if m["status"] == status and m["url"] not in known):
+            if m["url"] in written:
+                deleted += 1
+            elif problem := _is_left_out(m, left_out) or (
+                _has_moved(finder, m, unlisted) if status != "linked" else None
+            ):
+                refused.append(f"{m['url']}: {problem}")
+            else:
+                added.append({
+                    "platform": "youtube", "url": m["url"], "creator": {"url": m["channelUrl"]}, "language": "ja",
+                    "publishedAt": m["publishedAt"], "checkedAt": m["foundAt"],
+                    "candidates": [p["candidate"] for p in m["places"]],
+                })  # fmt: skip
+        # Two unknown shops at one address: neither goes in. But a labelled one does not keep a new one out.
+        for key, names in _shops_by_address(c for post in added for c in post["candidates"]).items():
+            shops[key] |= names
+        for post in added:
+            if problem := _problem(post, shops):
+                refused.append(f"{post['url']}: {problem}")
+            else:
+                good.append(post)
     if good:
         _save(path, {"collection": "youtube-channels", "posts": posts + good})
         ids = {p["url"].rsplit("/", 1)[1] for p in good}
         _save(_state_path(cfg), state | {"written": sorted({*state.get("written", []), *ids})})
-    status = Counter(m["status"] for m in matches.values())
+    status = Counter(m["status"] for m in matches.values() if m["url"] not in known)
     return {
         "status": "ok", "added": len(good), "refused": refused, "inSeedFile": len(posts) + len(good),
-        "newPlacesNotAdded": 0 if include_new else status["new"], "unclear": status["unclear"],
+        "newPlacesNotAdded": sum(status[k] for k in {"new", "labelled"} - {*wanted}), "unclear": status["unclear"],
         "deletedByHand": deleted, "file": str(path),
     }  # fmt: skip
+
+
+def _problem(post: dict, shops: dict) -> str | None:
+    """Why a match is not written. One bad entry would block the whole file, so each is tried first."""
+    try:
+        checked = SourceCollection.model_validate({"collection": "x", "posts": [post]}).posts[0]
+        if problems := split_names(checked.candidates)[1]:
+            return problems[0]
+    except ValueError as exc:
+        return str(exc).splitlines()[0]
+    for c in post["candidates"]:
+        # Two shops at one address both go to review, and one that was on the map would disappear from it.
+        if not c.get("restaurantSlug") and any(len(shops[k]) > 1 for k in _shops_by_address([c])):
+            return f"another shop has the address {c['address']}"
+    return None
+
+
+def _has_moved(finder: Finder, m: dict, unlisted: list[dict]) -> str | None:
+    """Our list or a newer Short gives the shop another address. Two shops of one name look the same, and are left out
+    too. This does not depend on what this run writes, or the old address would go in the next time."""
+
+    def same(c: dict, names: list[str], branch: str | None) -> bool:
+        return (
+            finder.names.similar([c["nameJa"]], names, c.get("branchJa"), branch)
+            and branches_agree(c.get("branchJa"), branch) is not False
+        )
+
+    for c in (p["candidate"] for p in m["places"]):
+        key = parse_address(c["address"]).key
+        for p in finder.known:
+            if p.addresses and key not in p.addresses and same(c, p.names, p.branch):
+                return f"{p.label} is listed with the address {next(iter(p.addresses.values()))}"
+        for other in unlisted:
+            if (other["publishedAt"], other["url"]) <= (m["publishedAt"], m["url"]):
+                continue
+            for o in (p["candidate"] for p in other["places"]):
+                if parse_address(o["address"]).key != key and same(c, [o["nameJa"]], o.get("branchJa")):
+                    return f"a newer Short gives {c['nameJa']} the address {o['address']}"
+    return None
+
+
+def _left_out(cfg: Config) -> list[tuple[str, str, str]]:
+    """(name, address, reason) of the shops in left_out.json."""
+    path = cfg.pipeline_dir / LEFT_OUT
+    if not path.exists():
+        return []
+    return _read(path, lambda body: [(name_key(x["name"]), parse_address(x["address"]).key, x["reason"]) for x in body])
+
+
+def _is_left_out(m: dict, left_out: list[tuple[str, str, str]]) -> str | None:
+    for c in (p["candidate"] for p in m["places"]):
+        name, address = name_key(c["nameJa"]), parse_address(c["address"]) if c.get("address") else None
+        for closed, key, reason in left_out:
+            if address and address.key == key and (name in closed or closed in name):
+                return f"left out: {reason}"
+    return None
 
 
 def _shops_by_address(candidates: Iterable[dict]) -> dict[str, set[tuple[str, str]]]:

@@ -36,7 +36,7 @@ uv run --env-file ../.env umamap scan-channels --searches 20
 uv run umamap link-shorts
 uv run --env-file ../.env umamap run
 ```
-The first command reads whole channels and compares each description with our places and OpenStreetMap. Check a sample of its matches in `data/work/channel_matches.json` before the second command, which writes the certain matches to `pipeline/seeds/youtube_channels.json`. Details are in [COLLECTION.md](COLLECTION.md).
+The first command reads whole channels and compares each description with our places and OpenStreetMap. Check a sample of its matches in `data/work/channel_matches.json` before the second command, which writes the certain matches to `pipeline/seeds/youtube_channels.json`. `--new` and `--labelled` add shops that are not listed yet. Details are in [COLLECTION.md](COLLECTION.md).
 
 Optional keys go in `.env`, copied from `.env.example`. Nothing requires one.
 
