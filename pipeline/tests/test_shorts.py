@@ -84,13 +84,19 @@ def test_key_stays_out_of_urls_and_the_file(world, search):
     assert KEY not in (world.cfg.work_dir / "shorts.json").read_text(encoding="utf-8")
 
 
-def test_quota_cap_stops_before_asking(world, search):
-    world.cfg.env = {"YOUTUBE_API_KEY": KEY, "YOUTUBE_DAILY_QUOTA_CAP": "150"}
+@pytest.mark.parametrize("cap", ["YOUTUBE_DAILY_QUOTA_CAP", "YOUTUBE_DAILY_SEARCH_CAP"])
+def test_quota_cap_stops_before_asking(world, search, cap):
+    """Searches have a daily limit of their own. One that is not made counts for neither."""
+    world.cfg.env = {"YOUTUBE_API_KEY": KEY, cap: "1"}
     search(video(vid(1)))
     asked = len(world.requests)
     with pytest.raises(FetchError, match="quota cap"):
         search(video(vid(2)))
     assert len(world.requests) == asked
+    db = database.connect(world.cfg)
+    used = {r["provider"]: r["units"] for r in db.execute("SELECT * FROM api_quota")}
+    db.close()
+    assert used == {"youtube": 1, "youtube_search": 1}
 
 
 def test_an_answer_without_items_keeps_the_file(world, search):

@@ -21,7 +21,6 @@ from .http import FetchError, Http
 from .reels import reel_key
 
 API = "https://www.googleapis.com/youtube/v3/"
-UNITS = 101  # search.list costs 100 units, videos.list 1
 MAX_SECONDS = 180  # the longest Short
 KEEP_DAYS = 23  # a weekly run then removes everything within the 30 days that YouTube allows
 _ID = re.compile(r"[\w-]{11}", re.ASCII)
@@ -59,10 +58,9 @@ def find_shorts(db: sqlite3.Connection, cfg: Config, http: Http, query: str) -> 
     key = cfg.env.get("YOUTUBE_API_KEY", "").strip()
     if not key:
         raise FetchError("YOUTUBE_API_KEY is not set. See .env.example")
-    with database.transaction(db):
-        reserved = reserve_quota(db, cfg, UNITS)
-    if not reserved:
-        raise FetchError("the daily YouTube quota cap is reached")
+    with database.transaction(db):  # one search, and one unit to read the videos it finds
+        if not (reserve_quota(db, cfg, 1, "youtube_search") and reserve_quota(db, cfg, 1)):
+            raise FetchError("the daily YouTube quota cap is reached")
 
     found = _ask(http, key, "search", {
         "part": "snippet", "fields": "items/id/videoId", "q": query, "type": "video", "videoDuration": "short",

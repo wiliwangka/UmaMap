@@ -64,6 +64,7 @@ _WARDS = (
 )  # fmt: skip
 _CITY = {"横浜": "神奈川県", "川崎": "神奈川県", "相模原": "神奈川県", "さいたま": "埼玉県", "千葉": "千葉県"}
 # Where an address starts. 大阪市北区 is not in Tokyo, so a ward after a city does not count.
+_WARD = re.compile(r"(?<=[都道府県])[^\d\s]{1,8}?[市区]")
 _START = re.compile(
     rf"(?P<pref>東京都|神奈川県|埼玉県|千葉県)\s*|(?:(?<![一-龠])|(?<=住所)|(?<=所在地)|(?<=東京))(?:{_WARDS})区"
     rf"|(?P<city>{'|'.join(_CITY)})市"
@@ -125,6 +126,7 @@ class Place:
     lat: float | None = None
     lng: float | None = None
     poi: Poi | None = None
+    creators: set[str] = field(default_factory=set)  # who shows it in our seeds
 
     @property
     def label(self) -> str:
@@ -237,7 +239,9 @@ class Finder:
         cached = Gsi(cfg.gsi_cache_path, None, cfg.now_iso)
         keep = ("restaurantSlug", "branchSlug", "singleBranch", "nameJa", "nameZh", "branchJa", "category")
         for path in json_files(cfg.seeds_dir):
-            for c in _read(path, _candidates):
+            for c, creator in _read(path, lambda b: [
+                (x, p["creator"].get("url")) for p in b["posts"] for x in p.get("candidates", [])
+            ]):  # fmt: skip
                 name = c.get("nameJa")
                 address = parse_address(c["address"]) if c.get("address") else None
                 # Entries that link-shorts added have no slug, so their name and address tell them apart.
@@ -253,6 +257,8 @@ class Finder:
                 ))  # fmt: skip
                 more = [name, c.get("nameZh"), *c.get("aliases", [])]
                 place.names += [n for n in more if n and n not in place.names]
+                if creator:
+                    place.creators.add(creator_url(creator))
                 if address:
                     # With the floor if any entry gives it: without it, two shops of one building go to review.
                     if address.rest or address.key not in place.addresses:
@@ -914,8 +920,9 @@ def _in_file(matches: dict[str, dict]) -> dict[str, int]:
 
 
 def scan(
-    db: sqlite3.Connection, cfg: Config, http: Http, gsi_http: Http, pages: int = PAGES, searches: int = 0
-) -> dict:
+    db: sqlite3.Connection, cfg: Config, http: Http, gsi_http: Http, pages: int = PAGES, searches: int = 0,
+    names: int = 0,
+) -> dict:  # fmt: skip
     """Give a `http` without retries: every attempt may count against the quota."""
     matches = purge(cfg)
     if not cfg.env.get("YOUTUBE_API_KEY", "").strip():
@@ -924,7 +931,7 @@ def scan(
     known |= {_link(vid) for vid in state.get("written", [])}  # also those that a person has deleted since
     gsi = Gsi(cfg.gsi_cache_path, _Limited(gsi_http, LOOKUPS), cfg.now_iso)
     scanner = Scanner(db, cfg, http, Finder(cfg, load(cfg.osm_dir), gsi))
-    out: dict = {"status": "ok", "searches": 0, "channels": 0, "videosRead": 0, "withSignal": 0}
+    out: dict = {"status": "ok", "searches": 0, "names": 0, "channels": 0, "videosRead": 0, "withSignal": 0}
     skipped: Counter = Counter()
 
     def save() -> None:
@@ -935,6 +942,8 @@ def scan(
 
     _judge_again(scanner.finder, matches)
     out["searches"], problem = _search(db, cfg, http, state, searches, save)
+    if not problem:
+        out["names"], problem = _search_names(db, cfg, http, state, _by_fame(scanner.finder, matches), names, save)
     if problem:  # searches have a daily limit of their own, so the channels are still read
         out["status"], out["searchesStopped"] = "partial", problem
     try:
@@ -1004,6 +1013,40 @@ def _search(db: sqlite3.Connection, cfg: Config, http: Http, state: dict, count:
         state["search"] = {"next": (at + 1) % len(queries)}
         save()
     return count, None
+
+
+def _by_fame(finder: Finder, matches: dict[str, dict]) -> list[tuple[str, str]]:
+    """(ref, search text) of the listed shops. Those that the most channels show come first: they lead to the most
+    channels that we do not know yet."""
+    creators = {p.ref: set(p.creators) for p in finder.known}
+    for m in matches.values():
+        for p in m["places"] if m["status"] == "linked" else []:
+            creators[p["ref"]].add(f"https://www.youtube.com/channel/{m['channel']}")
+    out = []
+    for place in sorted(finder.known, key=lambda p: (-len(creators[p.ref]), p.ref)):
+        town = next((m[0] for a in place.addresses.values() if (m := _WARD.search(a))), "")
+        # In a YouTube search | means "or", and -word leaves the word out: POTERI BAKERY -TOKYO-
+        text = re.sub(r"\||(?<!\S)-+", " ", f"{place.names[0]} {place.branch or town}")
+        out.append((place.ref, " ".join(text.split())))
+    return out
+
+
+def _search_names(
+    db: sqlite3.Connection, cfg: Config, http: Http, state: dict, shops: list[tuple[str, str]], count: int, save
+) -> tuple[int, str | None]:
+    """Searches for listed shops: whoever shows one of them probably shows others that we do not have.
+
+    Shops that were never searched for come first, then the one that waited longest.
+    """
+    searched, count = state.setdefault("names", {}), max(count, 0)
+    for done, (ref, text) in enumerate(sorted(shops, key=lambda s: searched.get(s[0], ""))[:count]):
+        try:
+            find_shorts(db, cfg, http, text)
+        except (FetchError, SourceBlocked) as exc:
+            return done, str(exc)
+        searched[ref] = cfg.now_iso()
+        save()
+    return min(count, len(shops)), None
 
 
 class _Limited:

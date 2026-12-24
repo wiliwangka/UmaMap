@@ -18,7 +18,11 @@ from .blog import extract_with_fallback
 
 URL = "https://www.googleapis.com/youtube/v3/playlistItems"
 UNITS = 1  # cost of one playlistItems.list call
-DEFAULT_CAP = 5000  # the free quota is 10,000 units a day
+# The free quota for one day. Searches have one of their own: https://developers.google.com/youtube/data/getting-started
+CAPS = {
+    "youtube": ("YOUTUBE_DAILY_QUOTA_CAP", 5000),  # of 10,000 units, for everything but searches
+    "youtube_search": ("YOUTUBE_DAILY_SEARCH_CAP", 90),  # of 100 searches
+}
 
 
 class _Channel(Model):
@@ -31,17 +35,17 @@ class _Channels(Model):
     channels: list[_Channel]
 
 
-def reserve_quota(db: sqlite3.Connection, cfg: Config, units: int) -> bool:
+def reserve_quota(db: sqlite3.Connection, cfg: Config, units: int, provider: str = "youtube") -> bool:
     """Count units before the call. Quota days follow Pacific time."""
     day = cfg.now().astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
-    cap = cfg.int_env("YOUTUBE_DAILY_QUOTA_CAP", DEFAULT_CAP)
-    row = db.execute("SELECT units FROM api_quota WHERE provider = 'youtube' AND day = ?", (day,)).fetchone()
+    cap = cfg.int_env(*CAPS[provider])
+    row = db.execute("SELECT units FROM api_quota WHERE provider = ? AND day = ?", (provider, day)).fetchone()
     if (row["units"] if row else 0) + units > cap:
         return False
     db.execute(
-        """INSERT INTO api_quota VALUES ('youtube', ?, ?)
+        """INSERT INTO api_quota VALUES (?, ?, ?)
            ON CONFLICT(provider, day) DO UPDATE SET units = units + excluded.units""",
-        (day, units),
+        (provider, day, units),
     )
     return True
 

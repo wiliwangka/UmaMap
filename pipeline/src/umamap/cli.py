@@ -37,6 +37,7 @@ def _parser() -> argparse.ArgumentParser:
     channels = sub.add_parser("scan-channels", help="read whole YouTube channels and match their Shorts (needs a key)")
     channels.add_argument("--pages", type=int, default=PAGES, help="pages of 50 videos per channel (%(default)s)")
     channels.add_argument("--searches", type=int, default=0, help="also search for new channels, this many times")
+    channels.add_argument("--names", type=int, default=0, help="also search for the names of this many listed shops")
     waiting = sub.add_parser("look-up", help="look up the addresses that found Shorts wait for (one a second, no key)")
     waiting.add_argument("--lookups", type=int, default=LOOKUPS, help="at most this many (%(default)s)")
     link = sub.add_parser("link-shorts", help="write the certain matches of scan-channels to the seeds")
@@ -83,7 +84,7 @@ def _step(cfg: Config, args: argparse.Namespace) -> object:
                 case "find-shorts":
                     return find_shorts(db, cfg, http, args.query)
                 case "scan-channels":
-                    return scan(db, cfg, http, Http(), args.pages, args.searches)
+                    return scan(db, cfg, http, Http(), args.pages, args.searches, args.names)
                 case "report":
                     return str(write_report(db, cfg))
                 case "backup":

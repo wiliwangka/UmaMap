@@ -32,7 +32,7 @@ Open the reel, read it, and add the link to `data/inputs/manual_links.json` with
 ### Link YouTube Shorts in bulk
 Needs `YOUTUBE_API_KEY` in `.env`.
 ```bash
-uv run --env-file ../.env umamap scan-channels --searches 20
+uv run --env-file ../.env umamap scan-channels --searches 20 --names 60
 uv run umamap look-up --lookups 3000
 uv run umamap link-shorts
 uv run --env-file ../.env umamap run

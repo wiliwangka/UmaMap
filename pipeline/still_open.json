@@ -78,5 +78,9 @@
   {"name": "Dandelion Chocolate", "address": "東京都台東区蔵前4-14-6", "checkedAt": "2026-12-23", "source": "https://retty.me/area/PRE13/ARE17/SUB1702/100001261325/"},
   {"name": "やさい家めい", "address": "東京都渋谷区神宮前4-12-10", "checkedAt": "2026-12-23", "source": "https://retty.me/area/PRE13/ARE23/SUB2302/100000739081/"},
   {"name": "カリーナ", "address": "東京都杉並区井草5-19-6", "checkedAt": "2026-12-23", "source": "https://retty.me/area/PRE13/ARE12/SUB1208/100000118768/"},
-  {"name": "炭焼うな富士", "address": "東京都中央区八重洲2-2-1", "checkedAt": "2026-12-23", "source": "https://map.yahoo.co.jp/v3/place/k8rKQaV6FcE"}
+  {"name": "炭焼うな富士", "address": "東京都中央区八重洲2-2-1", "checkedAt": "2026-12-23", "source": "https://map.yahoo.co.jp/v3/place/k8rKQaV6FcE"},
+  {"name": "La Terrazza SABATINI", "address": "東京都中央区八重洲2-2-1", "checkedAt": "2026-12-23", "source": "https://map.yahoo.co.jp/v3/place/unHnvqV6FcE"},
+  {"name": "肉屋横丁", "address": "東京都渋谷区宇田川町32-7", "checkedAt": "2026-12-23", "source": "https://map.yahoo.co.jp/v3/place/0PnKJK6ZY_k"},
+  {"name": "鉄板ステーキ＆ハンバーグ ＢＡＮＡＮＡ ＳＴＥＡＫ", "address": "東京都渋谷区桜丘町1-4", "checkedAt": "2026-12-23", "source": "https://map.yahoo.co.jp/v3/place/zC8uWkb7G3E"},
+  {"name": "MOTHER'S OF KAMAKURA", "address": "神奈川県鎌倉市小町2-2-17", "checkedAt": "2026-12-23", "source": "https://kamakura.boooon.site/restaurant/mothersofkamakura/"}
 ]

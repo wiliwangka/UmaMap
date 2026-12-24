@@ -17,5 +17,10 @@
   {"name": "くら寿司", "address": "東京都目黒区上目黒1-20-2", "checkedAt": "2026-12-23", "reason": "its own site lists no shop at this address", "source": "https://www.kurasushi.co.jp/mutenkura/kanto/"},
   {"name": "豊島屋菓寮", "address": "神奈川県鎌倉市小町2-9-20", "checkedAt": "2026-12-23", "reason": "closed for repairs until late December 2026; look again in January 2027", "source": "https://www.hato.co.jp/shop/hatokoji"},
   {"name": "沼津港海将", "address": "東京都台東区上野6-8-4", "checkedAt": "2026-12-23", "reason": "has been called 沼津港サンパチ酒場 since 2026-02-25; the seafood bowl buffet has ended", "source": "https://retty.me/area/PRE13/ARE9/SUB901/100000839110/"},
-  {"name": "電光石火", "address": "東京都渋谷区宇田川町32-7", "checkedAt": "2026-12-23", "reason": "closed until further notice, according to a listing of 2026-09-15", "source": "https://hitosara.com/0004045406/"}
+  {"name": "電光石火", "address": "東京都渋谷区宇田川町32-7", "checkedAt": "2026-12-23", "reason": "closed until further notice, according to a listing of 2026-09-15", "source": "https://hitosara.com/0004045406/"},
+  {"name": "GOTTA", "address": "東京都品川区東五反田1-11-15", "checkedAt": "2026-12-23", "reason": "closed on 2026-11-20, according to a guest; the operator's page has a closing notice of 2026-10-29", "source": "https://shop.create-restaurants.co.jp/gotta/"},
+  {"name": "CANOVIANO CAFE", "address": "東京都目黒区下目黒1-8-1", "checkedAt": "2026-12-23", "reason": "closed since 2025-10-01 with the hotel, no date for reopening", "source": "https://restaurant.ikyu.com/122442"},
+  {"name": "ヨプの王豚塩焼×マイマイチキン", "address": "東京都新宿区百人町2-1-4", "checkedAt": "2026-12-23", "reason": "the shop's own site gives 百人町2-3-20 for this branch", "source": "http://yopu.co.jp/access/"},
+  {"name": "ヨプの王豚塩焼×マイマイチキン", "address": "東京都新宿区百人町2-2-7", "checkedAt": "2026-12-23", "reason": "the shop's own site gives 百人町2-3-20 for this branch", "source": "http://yopu.co.jp/access/"},
+  {"name": "ヨプの王豚塩焼×マイマイチキン", "address": "東京都新宿区百人町2-2-1", "checkedAt": "2026-12-23", "reason": "the shop's own site gives 百人町2-3-20 for this branch", "source": "http://yopu.co.jp/access/"}
 ]

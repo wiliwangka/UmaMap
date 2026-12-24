@@ -37,7 +37,7 @@ def channel(world):
     # As after an earlier run: the address of the known shop is in the cache.
     run(world.cfg, world.http, only=[SeedsAdapter()])
 
-    def ask(*videos, size=50, pages=20, status=200, reason=None, name="C", searches=0, fail=()):
+    def ask(*videos, size=50, pages=20, status=200, reason=None, name="C", searches=0, names=0, fail=()):
         """`status` and `reason` are what YouTube answers, to the calls named in `fail` or to all."""
 
         def answer(request):
@@ -65,7 +65,7 @@ def channel(world):
         world.requests.clear()
         db = database.connect(world.cfg)
         try:
-            return scan(db, world.cfg, world.http_once, world.http, pages, searches)
+            return scan(db, world.cfg, world.http_once, world.http, pages, searches, names)
         finally:
             db.close()
 
@@ -431,6 +431,38 @@ def test_a_channel_that_failed_is_read_again(world, channel, fail):
     out = channel(video(1, KNOWN), status=500, fail=(fail,))
     assert out["channels"] == 0 and any("not readable" in k for k in out["skipped"])
     assert channel(video(1, KNOWN))["inFile"]["linked"] == 1
+
+
+def searched(world):
+    return [r.url.params["q"] for r in asked(world, "search")]
+
+
+def test_the_names_of_listed_shops_are_searched_in_turn(world, channel):
+    """The shop that the most channels show comes first, each shop once, and a later run goes on from there."""
+    world.seed(
+        post(1, [candidate(singleBranch=True)]),
+        post(2, [candidate(nameJa="仮食堂", restaurantSlug="kari", branchJa="別町店", branchSlug="betsu",
+                           address="東京都架空区見本町2-2-2")]),
+        post(3, [candidate(nameJa="BAKERY -MIHON-|仮", restaurantSlug="a-bakery", singleBranch=True,
+                           address="東京都架空区見本町7-7-7")]),
+        post(4, [candidate(nameJa="仮食堂", restaurantSlug="kari", branchJa="別町店", branchSlug="betsu",
+                           address="東京都架空区見本町2-2-2")], creator={"url": "https://www.tiktok.com/@a"}),
+        post(5, [candidate(nameJa="仮食堂", restaurantSlug="kari", branchJa="別町店", branchSlug="betsu",
+                           address="東京都架空区見本町2-2-2")], creator={"url": "https://www.tiktok.com/@b"}),
+    )  # fmt: skip
+    channel(video(1, KNOWN))
+    assert channel(names=-1)["names"] == 0 and searched(world) == []
+    assert channel(names=2)["names"] == 2
+    assert searched(world) == ["仮食堂 別町店", "架空亭 架空区"]
+    assert channel(names=2)["names"] == 2
+    assert searched(world) == ["BAKERY MIHON- 仮 架空区", "仮食堂 別町店"]
+
+
+def test_a_refused_name_is_searched_again(world, channel):
+    world.seed(post(1, [candidate(singleBranch=True)]))
+    out = channel(video(1, KNOWN), names=1, status=403, fail=("search",))
+    assert out["names"] == 0 and out["searchesStopped"] and out["inFile"]["linked"] == 1
+    assert channel(names=5)["names"] == 1 and searched(world) == ["架空亭 架空区"]
 
 
 def test_searches_that_are_refused_do_not_stop_the_channels(world, channel):
