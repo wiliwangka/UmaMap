@@ -101,5 +101,22 @@
   {"name": "和利道", "address": "東京都目黒区青葉台3-7-10", "checkedAt": "2026-12-24", "source": "https://end-reason.unij.co.jp/warito/"},
   {"name": "築地 本種", "address": "東京都中央区築地6-25-4", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/dLhEcMIr1G6"},
   {"name": "カフェアリや", "address": "東京都新宿区新宿3-1-17", "checkedAt": "2026-12-24", "source": "https://www.tripadvisor.com/Restaurant_Review-g14133707-d1689087-Reviews-Cafe_Aaliya-Shinjuku_3_Chome_Shinjuku_Tokyo_Tokyo_Prefecture_Kanto.html"},
-  {"name": "珈琲 王城", "address": "東京都台東区上野6-8-15", "checkedAt": "2026-12-24", "source": "https://coffee-labo.co.jp/coffee-oujou/"}
+  {"name": "珈琲 王城", "address": "東京都台東区上野6-8-15", "checkedAt": "2026-12-24", "source": "https://coffee-labo.co.jp/coffee-oujou/"},
+  {"name": "つじ半", "address": "東京都中央区日本橋3-1-15", "checkedAt": "2026-12-24", "source": "https://www.tsujihan-jp.com/"},
+  {"name": "菱田屋", "address": "東京都目黒区駒場1-27-12", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/OqWtlLxWJko"},
+  {"name": "クラウンエース", "address": "東京都台東区上野6-12-11", "checkedAt": "2026-12-24", "source": "http://loveretro.jp/2025/03/crown-ace-curry-ueno/"},
+  {"name": "広栄屋", "address": "東京都世田谷区北沢3-21-1", "checkedAt": "2026-12-24", "source": "https://www.shimokitazawa.info/news/2026/01/hiroeya-tamatoji/"},
+  {"name": "紫金飯店", "address": "東京都渋谷区神宮前2-35-9", "checkedAt": "2026-12-24", "source": "https://shikin-shouji.com/"},
+  {"name": "ル・モンド", "address": "東京都新宿区西新宿1-16-11", "checkedAt": "2026-12-24", "source": "https://www.yelp.com/biz/%E3%83%AB-%E3%83%A2%E3%83%B3%E3%83%89-%E6%96%B0%E5%AE%BF%E5%8C%BA-2"},
+  {"name": "お多幸本店", "address": "東京都中央区日本橋2-2-3", "checkedAt": "2026-12-24", "source": "https://otonano-shumatsu.com/articles/553334"},
+  {"name": "つけそば丸長", "address": "東京都新宿区下落合3-19-4", "checkedAt": "2026-12-24", "source": "https://hibinoramen.blog.jp/archives/31065279.html"},
+  {"name": "ふくもり", "address": "東京都世田谷区野沢4-9-18", "checkedAt": "2026-12-24", "source": "https://ameblo.jp/tatsuya-zero-one/entry-12935820095.html"},
+  {"name": "ナギチャンラーメン", "address": "東京都新宿区歌舞伎町1-9-6", "checkedAt": "2026-12-24", "source": "https://next-ramen.blog.jp/archives/nagichan202611.html"},
+  {"name": "あんぷく", "address": "東京都豊島区西池袋1-37-8", "checkedAt": "2026-12-24", "source": "https://retty.me/area/PRE13/ARE662/SUB66201/100000009371/reports/"},
+  {"name": "麺や　七菜", "address": "東京都中央区八丁堀2-13-2", "checkedAt": "2026-12-24", "source": "http://menya731.com/index.php/storeinfo/"},
+  {"name": "双子鮨", "address": "東京都足立区千住龍田町16-7", "checkedAt": "2026-12-24", "source": "https://ameblo.jp/special-hop/entry-12922036852.html"},
+  {"name": "えびそば一幻", "address": "東京都新宿区西新宿7-8-2", "checkedAt": "2026-12-24", "source": "https://japanramenguide.com/ja/shop/tokyo/ebisoba-ichigen-shinjuku"},
+  {"name": "path", "address": "東京都渋谷区富ヶ谷1-44-2", "checkedAt": "2026-12-24", "source": "https://www.instagram.com/path_restaurant_/"},
+  {"name": "銀座ブラジル", "address": "東京都台東区浅草1-28-2", "checkedAt": "2026-12-24", "source": "https://www.yelp.com/biz/%E9%8A%80%E5%BA%A7%E3%83%96%E3%83%A9%E3%82%B8%E3%83%AB-%E6%B5%85%E8%8D%89%E6%94%AF%E5%BA%97-%E5%8F%B0%E6%9D%B1%E5%8C%BA"},
+  {"name": "タンタン", "address": "東京都八王子市子安町1-30-6", "checkedAt": "2026-12-24", "source": "https://x.com/ramen_tantan"}
 ]

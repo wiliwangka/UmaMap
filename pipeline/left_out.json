@@ -22,5 +22,6 @@
   {"name": "CANOVIANO CAFE", "address": "東京都目黒区下目黒1-8-1", "checkedAt": "2026-12-23", "reason": "closed since 2025-10-01 with the hotel, no date for reopening", "source": "https://restaurant.ikyu.com/122442"},
   {"name": "ヨプの王豚塩焼×マイマイチキン", "address": "東京都新宿区百人町2-1-4", "checkedAt": "2026-12-23", "reason": "the shop's own site gives 百人町2-3-20 for this branch", "source": "http://yopu.co.jp/access/"},
   {"name": "ヨプの王豚塩焼×マイマイチキン", "address": "東京都新宿区百人町2-2-7", "checkedAt": "2026-12-23", "reason": "the shop's own site gives 百人町2-3-20 for this branch", "source": "http://yopu.co.jp/access/"},
-  {"name": "ヨプの王豚塩焼×マイマイチキン", "address": "東京都新宿区百人町2-2-1", "checkedAt": "2026-12-23", "reason": "the shop's own site gives 百人町2-3-20 for this branch", "source": "http://yopu.co.jp/access/"}
+  {"name": "ヨプの王豚塩焼×マイマイチキン", "address": "東京都新宿区百人町2-2-1", "checkedAt": "2026-12-23", "reason": "the shop's own site gives 百人町2-3-20 for this branch", "source": "http://yopu.co.jp/access/"},
+  {"name": "たいこ茶屋", "address": "東京都中央区日本橋馬喰町2-3-2", "checkedAt": "2026-12-24", "reason": "closed at present, by its own site; no date for opening again", "source": "https://www.taikochaya.jp/"}
 ]
