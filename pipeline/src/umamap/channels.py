@@ -32,6 +32,7 @@ from .http import FetchError, Http, SourceBlocked
 from .labels import is_doubtful, shop_name
 from .models import SourceCollection
 from .normalize import (
+    _SHOP_WORDS,
     Address,
     NameMatcher,
     _is_dish,
@@ -64,6 +65,15 @@ _WARDS = (
 )  # fmt: skip
 _CITY = {"横浜": "神奈川県", "川崎": "神奈川県", "相模原": "神奈川県", "さいたま": "埼玉県", "千葉": "千葉県"}
 # Where an address starts. 大阪市北区 is not in Tokyo, so a ward after a city does not count.
+_NO_WORDS = re.compile(
+    r"〒?\s*\d{3}-\d{4}|住所|所在地|アクセス|場所|address|店舗情報|地図|google\s*maps?|マップ|\bmap\b", re.IGNORECASE
+)
+_HOURS_OR_WAY = re.compile(
+    r"\d:\d\d|\d{2,4}-\d{2,4}-\d{4}|^[\W_]*(?:営業|定休|電話|予約|最寄|tel\b)"
+    r"|^[\W_]*[^\s\W]{1,8}駅(?:から|より)?\s*(?:徒歩)?\s*(?:約?\d+分)?[\W_]*$",
+    re.IGNORECASE,
+)
+_NAME_BEHIND = re.compile(r"\s*\([^()]*[^\W\d]{2}")  # 見本町1-2-3 (架空亭)
 _WARD = re.compile(r"(?<=[都道府県])[^\d\s]{1,8}?[市区]")
 _START = re.compile(
     rf"(?P<pref>東京都|神奈川県|埼玉県|千葉県)\s*|(?:(?<![一-龠])|(?<=住所)|(?<=所在地)|(?<=東京))(?:{_WARDS})区"
@@ -332,7 +342,11 @@ class Finder:
         description = _own_part(description)
         head, whole = Lines(title), Lines(f"{title}\n{description}")
         blocks = self._blocks(title, description)
-        before = {b.address.key: Lines(b.before) for b in blocks}
+        # An address can stand twice in a text, the second time behind "Google Map:".
+        texts: dict[str, list[str]] = defaultdict(list)
+        for b in blocks:
+            texts[b.address.key].append(b.before)
+        before = {key: Lines("\n".join(parts)) for key, parts in texts.items()}
         everything = Lines("\n".join([title, *(x for b in blocks for x in (b.before, b.after))])) if blocks else head
         for block in blocks:
             alone = len(before) == 1
@@ -353,8 +367,12 @@ class Finder:
                     out.conflicts.append(f"the text also names {place.label}, which is not at an address it gives")
                 else:
                     self._add(out, place, how, head)
+        named = {b.address.key for b in blocks if not self._only_a_branch(b)}
         for found in out.found.values():
-            found.named_at = sum(any(lines.has(n) for n in found.place.names) for lines in before.values())
+            # An address without a name of its own can be another branch: 架空亭, then 【仮町店】 and 【別町店】.
+            found.named_at = len(before.keys() - named) + sum(
+                key in named and any(lines.has(n) for n in found.place.names) for key, lines in before.items()
+            )
         out.shops = max(len(before), len(out.found), 2 if _names_several(title, description) else 0)
         return out
 
@@ -409,6 +427,20 @@ class Finder:
             and any(near.stands(n) or head.stands(n) for n in place.names)
             and not self._ours(poi)
         ]
+
+    def _only_a_branch(self, block: Block) -> bool:
+        """Whether nothing but a branch stands in front of an address: 【仮町店】, 2. 上野, or nothing at all."""
+        if _NAME_BEHIND.match(block.address.rest):
+            return False
+        lines = [_NO_WORDS.sub("", x) for x in nfkc(block.before).splitlines() if not _HOURS_OR_WAY.search(x)]
+        words = [[w for w in map(name_key, _BETWEEN.split(_MARKS.sub(" ", x))) if w and not w.isdigit()] for x in lines]
+        last = next((w for w in reversed(words) if w), [])
+        if len(last) > 1:
+            return False
+        # 四つ角飯店 is a name, 仮町店 is not.
+        return not last or last[0] in self.names.places or (
+            last[0].endswith("店") and len(last[0]) <= 10 and not last[0].endswith(_SHOP_WORDS)
+        )  # fmt: skip
 
     def _phones(self, text: str) -> list[Poi]:
         found = [self._by_phone.get(_digits(m) or "", []) for m in _PHONE.findall(nfkc(text))]

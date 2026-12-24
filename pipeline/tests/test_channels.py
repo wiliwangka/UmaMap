@@ -592,6 +592,27 @@ def test_a_branch_that_nobody_knows_makes_the_known_one_unclear(world, channel):
     assert only(world)["status"] == "unclear" and "several branches" in only(world)["reason"]
 
 
+@pytest.mark.parametrize(("text", "status"), [
+    ("架空亭\n【仮町店】\n〒100-0001\n{A}\n【別町店】\n〒100-0002\n{B}", "unclear"),
+    ("架空亭\n■別町店 {B}\n■仮町店 {A}", "unclear"),
+    ("架空亭\n住所：{A}\n住所：{B}", "unclear"),  # nothing says whose address the second one is
+    ("架空亭\n1. 仮町支店\n{A}\n2. 別町支店\n{B}", "unclear"),
+    ("架空亭\n【仮町店】\n営業時間 11:00〜22:00\n{A}\n【別町店】\n見本駅から徒歩3分\n{B}", "unclear"),
+    ("①架空亭 仮町店\n{A}\n②架空亭 別町店\n{B}\n地図：{A}", "unclear"),
+    ("①架空亭\n{A}\n②四つ角飯店\n{B}", "linked"),
+    ("{A}（架空亭）\n{B}（見本食堂）", "linked"),
+    ("①架空亭\n住所：{A}\n②見本食堂\n住所：{B}\nGoogle Map：{B}", "linked"),
+    ("①架空亭\n住所：{A}\n②見本食堂\n住所：{B}", "linked"),
+    ("①見本食堂 別町店\n住所：{B}\n②架空亭\n住所：{A}", "linked"),
+    ("①見本食堂\n住所：{B}\n{A}", "linked"),  # the title names it
+])  # fmt: skip
+def test_branches_listed_under_one_name_are_told_apart(world, channel, text, status):
+    """Only one of the branches is in our list, and the title does not say which one the video shows."""
+    text = text.format(A="東京都架空区見本町1-2-3", B="東京都架空区見本町7-7-7")
+    channel(video(1, text, title="売れすぎるラーメン #架空亭"))
+    assert only(world)["status"] == status
+
+
 def test_a_second_shop_far_behind_on_the_same_line_is_noticed(world, channel):
     for n, hours in enumerate((20, 73, 78, 85, 200)):
         text = f"架空亭 東京都架空区見本町1-2-3 {'あ' * hours} 見本亭 武蔵野市吉祥寺本町1-2-3"
