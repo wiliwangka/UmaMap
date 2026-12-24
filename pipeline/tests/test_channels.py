@@ -8,7 +8,7 @@ from conftest import candidate, fake_poi, post
 
 from umamap import db as database
 from umamap.adapters.files import SeedsAdapter
-from umamap.channels import SEEDS, addresses, link_shorts, look_up, scan
+from umamap.channels import SEEDS, Scanner, addresses, link_shorts, look_up, scan
 from umamap.http import FetchError
 from umamap.run import run
 
@@ -456,6 +456,27 @@ def test_the_names_of_listed_shops_are_searched_in_turn(world, channel):
     assert searched(world) == ["仮食堂 別町店", "架空亭 架空区"]
     assert channel(names=2)["names"] == 2
     assert searched(world) == ["BAKERY MIHON- 仮 架空区", "仮食堂 別町店"]
+
+
+def test_a_scan_that_is_killed_keeps_what_was_read_before(world, channel, monkeypatch):
+    """Both files, or the channel would count as read without its Shorts."""
+    second = "UC" + "z" * 22
+    listed = json.dumps({"channels": [{"id": CHANNEL}, {"id": second}]})
+    (world.cfg.inputs_dir / "youtube_channels.json").write_text(listed)
+    read = Scanner.videos
+
+    def videos(self, name, *rest):
+        if name == second:
+            raise KeyboardInterrupt
+        return read(self, name, *rest)
+
+    monkeypatch.setattr(Scanner, "videos", videos)
+    monkeypatch.setattr("umamap.channels.SAVE_SECONDS", -1)
+    with pytest.raises(KeyboardInterrupt):
+        channel(video(1, KNOWN), searches=1)
+    state = json.loads((world.cfg.work_dir / "channel_state.json").read_text(encoding="utf-8"))
+    assert "since" in state[CHANNEL] and second not in state and state["search"] == {"next": 1}
+    assert set(saved(world)) == {vid(1)}
 
 
 def test_a_refused_name_is_searched_again(world, channel):

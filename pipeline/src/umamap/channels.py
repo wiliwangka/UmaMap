@@ -12,6 +12,7 @@ from __future__ import annotations
 import json
 import re
 import sqlite3
+import time
 from collections import Counter, defaultdict
 from collections.abc import Iterable
 from dataclasses import dataclass, field, replace
@@ -54,6 +55,7 @@ OSM_RADIUS_M = 150  # the same as in resolve.py
 LEFT_OUT = "left_out.json"  # in pipeline/: shops that have closed, or may have. Old videos keep showing them
 STILL_OPEN = "still_open.json"  # in pipeline/: shops for which a search found no closure, with the day of the search
 RECENT_DAYS = 180  # a new shop needs a Short or such a search that is not older
+SAVE_SECONDS = 60  # a scan that is killed reads the channels of the last minute again
 OWN_SHOP = 3  # a channel that shows one shop this often, and in a third of its matches, probably belongs to it
 MAX_FAILURES = 3  # in a row, then the run stops
 SEEDS = "youtube_channels.json"
@@ -972,16 +974,25 @@ def scan(
         _save(_matches_path(cfg), matches)
         _save(_state_path(cfg), state)
 
+    def save_state() -> None:
+        _save(_state_path(cfg), state)
+
+    saved = time.monotonic()
     _judge_again(scanner.finder, matches)
-    out["searches"], problem = _search(db, cfg, http, state, searches, save)
+    out["searches"], problem = _search(db, cfg, http, state, searches, save_state)
     if not problem:
-        out["names"], problem = _search_names(db, cfg, http, state, _by_fame(scanner.finder, matches), names, save)
+        out["names"], problem = _search_names(
+            db, cfg, http, state, _by_fame(scanner.finder, matches), names, save_state
+        )
     if problem:  # searches have a daily limit of their own, so the channels are still read
         out["status"], out["searchesStopped"] = "partial", problem
     try:
         links = scanner.handles(_channel_links(cfg), skipped)
         # Channels that were never tried come first, then the one that waited longest.
         for channel in sorted(links, key=lambda c: state.get(c, {}).get("tried", "")):
+            if time.monotonic() - saved > SAVE_SECONDS:  # the file grows to 100 MB and more
+                save()
+                saved = time.monotonic()
             before = state.get(channel, {})
             state[channel] = before | {"tried": cfg.now_iso()}
             try:
@@ -1003,7 +1014,6 @@ def scan(
             out["videosRead"] += len(videos)
             out["withSignal"] += len(hits)
             state[channel] = after | {"tried": cfg.now_iso()}
-            save()
     except _QuotaReached:
         out["status"], out["stopped"] = "partial", "the daily quota cap is reached. The next run goes on from here"
     except SourceBlocked as exc:
