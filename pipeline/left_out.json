@@ -93,5 +93,8 @@
   {"name": "めんくい（ラーメン）", "address": "東京都練馬区高松5-14-9", "checkedAt": "2026-12-25", "reason": "closed for now since September 2026, no date for the reopening", "source": "https://www.narimasu.tokyo/?p=53557"},
   {"name": "キッチンキムラ", "address": "東京都練馬区南大泉5-34-1", "checkedAt": "2026-12-25", "reason": "moved to 南大泉5-38-3 in March 2026", "source": "https://kitchen-kimura.amebaownd.com/posts/58463289/"},
   {"name": "金のだししゃぶ", "address": "東京都新宿区歌舞伎町1-12-3", "checkedAt": "2026-12-25", "reason": "closed at the end of April 2026 for a renewal, the new shop is not confirmed", "source": "https://www.hotpepper.jp/strJ003942608/"},
-  {"name": "わかさ鮨", "address": "東京都三鷹市下連雀7-6-24", "checkedAt": "2026-12-25", "reason": "closed in May 2026", "source": "https://mu-navi.com/wakasazushi-close/"}
+  {"name": "わかさ鮨", "address": "東京都三鷹市下連雀7-6-24", "checkedAt": "2026-12-25", "reason": "closed in May 2026", "source": "https://mu-navi.com/wakasazushi-close/"},
+  {"name": "寿司富", "address": "東京都中央区日本橋小伝馬町16-17", "checkedAt": "2026-12-25", "reason": "closed on 2026-04-30", "source": "https://sushitomi.sakura.ne.jp/"},
+  {"name": "岩本町スタンドそば", "address": "東京都千代田区岩本町3-10-8", "checkedAt": "2026-12-25", "reason": "closed in February 2024, another shop since September 2026", "source": "https://akiba-pc.watch.impress.co.jp/docs/news/news/1572792.html"},
+  {"name": "肉の日向屋", "address": "埼玉県所沢市東町15-5", "checkedAt": "2026-12-25", "reason": "closed on 2025-08-17", "source": "https://tokorozawa.goguynet.jp/2025/08/31/nikunohinataya/"}
 ]
