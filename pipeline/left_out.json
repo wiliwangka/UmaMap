@@ -120,5 +120,8 @@
   {"name": "すし居酒屋 アルプス", "address": "東京都新宿区歌舞伎町2-35-2", "checkedAt": "2026-12-25", "reason": "closed on 2025-03-29", "source": "https://shinjukunews.com/54419"},
   {"name": "我武者羅", "address": "東京都大田区西蒲田8-23-8", "checkedAt": "2026-12-25", "reason": "closed on 2025-04-20", "source": "https://otaku.goguynet.jp/2025/04/07/gamushara_kamata/"},
   {"name": "キッチンさくらい", "address": "東京都台東区上野3-27-3", "checkedAt": "2026-12-25", "reason": "closed on 2026-01-20", "source": "https://mrs.living.jp/tokyo/newopen/article/6572379"},
-  {"name": "かつ吉", "address": "東京都渋谷区渋谷3-9-10", "checkedAt": "2026-12-25", "reason": "closed on 2025-06-14 for the redevelopment, to open again about 2030", "source": "https://www.shibukei.com/headline/19026/"}
+  {"name": "かつ吉", "address": "東京都渋谷区渋谷3-9-10", "checkedAt": "2026-12-25", "reason": "closed on 2025-06-14 for the redevelopment, to open again about 2030", "source": "https://www.shibukei.com/headline/19026/"},
+  {"name": "とりそば若松", "address": "東京都台東区台東4-25-10", "checkedAt": "2026-12-25", "reason": "closed at the end of April 2025", "source": "https://taito.goguynet.jp/2025/04/21/torisobawakamatsu/"},
+  {"name": "Curry 草枕", "address": "東京都新宿区新宿2-4-9", "checkedAt": "2026-12-25", "reason": "closed on 2024-04-28", "source": "https://currykusa.com/archives/4574"},
+  {"name": "旭川塩らーめんすがわら 人形町店", "address": "東京都中央区日本橋人形町3-3-2", "checkedAt": "2026-12-25", "reason": "moved to 人形町3-3-10 in November 2024", "source": "https://ramendb.supleks.jp/s/143865.html"}
 ]

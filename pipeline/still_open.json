@@ -932,5 +932,8 @@
   {"name": "CAMERA", "address": "東京都台東区蔵前4-21-8", "checkedAt": "2026-12-25", "source": "https://retty.me/area/PRE13/ARE17/SUB1702/100001219405/"},
   {"name": "肉のヤマキ商店", "address": "東京都墨田区横網1-3-9", "checkedAt": "2026-12-25", "source": "https://stores.toridoll.com/111136"},
   {"name": "とんぼや", "address": "東京都中央区築地4-9-1", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/or2N9lLQVG2"},
-  {"name": "漢ラーメン 室", "address": "東京都墨田区江東橋3-8-7", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/hai8NVuwNpk/review"}
+  {"name": "漢ラーメン 室", "address": "東京都墨田区江東橋3-8-7", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/hai8NVuwNpk/review"},
+  {"name": "万人力", "address": "東京都台東区入谷1-24-2", "checkedAt": "2026-12-25", "source": "https://x.com/banninriki"},
+  {"name": "下総屋食堂", "address": "東京都墨田区横網1-12-33", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/gau5iM0xoRI"},
+  {"name": "寿司政", "address": "東京都千代田区九段南1-4-4", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/dmJSWPt3DHQ"}
 ]
