@@ -64,5 +64,7 @@
   {"name": "味の三恵", "address": "東京都千代田区外神田6-10-11", "checkedAt": "2026-12-25", "reason": "closed in April 2026", "source": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2106496.html"},
   {"name": "ミカド珈琲店", "address": "東京都中央区日本橋室町1-6-7", "checkedAt": "2026-12-25", "reason": "moved to 日本橋室町1-12-15 in October 2025 for a redevelopment", "source": "https://mikado-coffee.com/shop/honten/"},
   {"name": "シェリュイ", "address": "東京都渋谷区猿楽町20-15", "checkedAt": "2026-12-25", "reason": "closed for rebuilding since August 2026, to open again in September 2027", "source": "https://chez-lui.tokyo/"},
-  {"name": "タイコウロウ", "address": "東京都中央区八重洲1-5-15", "checkedAt": "2026-12-25", "reason": "moved to 八重洲1-6-1 in September 2026", "source": "https://www.taikourou.com/tokyo/"}
+  {"name": "タイコウロウ", "address": "東京都中央区八重洲1-5-15", "checkedAt": "2026-12-25", "reason": "moved to 八重洲1-6-1 in September 2026", "source": "https://www.taikourou.com/tokyo/"},
+  {"name": "えびす飯店", "address": "東京都渋谷区恵比寿1-7-12", "checkedAt": "2026-12-25", "reason": "closed in July 2026", "source": "https://x.com/ebisushinbun/status/2078318488167628880"},
+  {"name": "とんかつ赤城", "address": "神奈川県相模原市中央区千代田4-1-10", "checkedAt": "2026-12-25", "reason": "closed on 2026-09-27", "source": "https://machisaga.jp/akagi-close/"}
 ]
