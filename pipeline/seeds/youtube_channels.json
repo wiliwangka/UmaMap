@@ -130764,24 +130764,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/1F4l5foA5j0",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCEGjHMbfG6jlfoDxTjew05Q"
-   },
-   "language": "ja",
-   "publishedAt": "2026-05-18",
-   "checkedAt": "2026-12-24T04:07:55Z",
-   "candidates": [
-    {
-     "nameJa": "URBAN EARTH BBQ",
-     "category": "other",
-     "address": "東京都新宿区新宿3-37-1",
-     "branchJa": "新宿flags店"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/C9g3i7VaN7s",
    "creator": {
     "url": "https://www.youtube.com/channel/UCEGjHMbfG6jlfoDxTjew05Q"
@@ -139812,24 +139794,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/LRJ8uMskUtg",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCpq2JKmQLJY7X8u1JRgRyqA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-05-15",
-   "checkedAt": "2026-12-24T07:28:35Z",
-   "candidates": [
-    {
-     "nameJa": "URBAN EARTH BBQ",
-     "category": "other",
-     "address": "東京都新宿区新宿3-37-1",
-     "branchJa": "新宿flags店"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/Y4vF1BpBJNI",
    "creator": {
     "url": "https://www.youtube.com/channel/UCpq2JKmQLJY7X8u1JRgRyqA"
@@ -143640,24 +143604,6 @@
      "nameJa": "TSUBASA COFFEE",
      "category": "cafe",
      "address": "東京都新宿区新宿1-15-12 千寿ビル 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/JP0JxFPDG9A",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC4JctuYQ3-6iUFV9uIXd-rw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-09-09",
-   "checkedAt": "2026-12-24T11:40:04Z",
-   "candidates": [
-    {
-     "nameJa": "URBAN EARTH BBQ",
-     "category": "other",
-     "address": "東京都新宿区新宿3-37-1",
-     "branchJa": "新宿flags店"
     }
    ]
   },
