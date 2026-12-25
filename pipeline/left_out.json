@@ -178,5 +178,7 @@
   {"name": "ミローズスパイス", "address": "埼玉県さいたま市南区四谷1-4-1", "checkedAt": "2026-12-25", "reason": "closed on 2023-02-28; another shop has the place", "source": "https://saitama-omiya-urawa.blog.jp/1081052648"},
   {"name": "wine＠EBISU", "address": "東京都渋谷区恵比寿南1-4-12", "checkedAt": "2026-12-25", "reason": "closed since 2026-03-01 and now called AI WINE SHOP Sommia", "source": "https://ebisu.shop.wine-at.jp/"},
   {"name": "カシバル", "address": "千葉県柏市末広町4-5", "checkedAt": "2026-12-25", "reason": "moved to 旭町1-1-19 in October 2025", "source": "https://kashiwa-tsushin.com/22731.html"},
-  {"name": "ぴよこキッチン", "address": "埼玉県朝霞市幸町1-1-29", "checkedAt": "2026-12-25", "reason": "a notice at the shop said that it closes on 28 February (2023) and moves to Kurashiki", "source": "https://www.lemon8-app.com/@saitama.food_tenten/7230001890505867781?region=jp"}
+  {"name": "ぴよこキッチン", "address": "埼玉県朝霞市幸町1-1-29", "checkedAt": "2026-12-25", "reason": "a notice at the shop said that it closes on 28 February (2023) and moves to Kurashiki", "source": "https://www.lemon8-app.com/@saitama.food_tenten/7230001890505867781?region=jp"},
+  {"name": "麺処 いとこ", "address": "埼玉県坂戸市緑町13-8", "checkedAt": "2026-12-25", "reason": "moved to 緑町1-8 on 2023-10-01", "source": "https://sakado-tsurugashima.goguynet.jp/2023/10/01/itoko-iten/"},
+  {"name": "ラーメンパワースポット", "address": "神奈川県厚木市林1-26-1", "checkedAt": "2026-12-25", "reason": "closed on 2025-03-29", "source": "https://atsugi-lab.com/close-powerspot2929-202503/"}
 ]

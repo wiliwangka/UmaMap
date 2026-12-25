@@ -188469,6 +188469,159 @@
      "address": "埼玉県新座市東北1-12-1"
     }
    ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/XjeWA-dbuCw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCqaEyKX0RTRkDkrxNloDJ8Q"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-11",
+   "checkedAt": "2026-12-24T08:22:53Z",
+   "candidates": [
+    {
+     "nameJa": "マーファカフェ",
+     "category": "cafe",
+     "address": "神奈川県横浜市西区南幸1-3-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/WOeZxCrqHig",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCWHXKpNL4ignxb1RNNNVUXQ"
+   },
+   "language": "ja",
+   "publishedAt": "2021-09-30",
+   "checkedAt": "2026-12-24T04:30:38Z",
+   "candidates": [
+    {
+     "nameJa": "たまや",
+     "category": "other",
+     "address": "東京都武蔵野市吉祥寺本町1-34-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/hQMa_BH38zs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChgwVXJ3PkuxAZPQpmIi5yA"
+   },
+   "language": "ja",
+   "publishedAt": "2022-04-29",
+   "checkedAt": "2026-12-24T08:45:10Z",
+   "candidates": [
+    {
+     "nameJa": "韓感",
+     "category": "other",
+     "address": "東京都新宿区西新宿7-19-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/DECQWc6JqrE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChgwVXJ3PkuxAZPQpmIi5yA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-08-14",
+   "checkedAt": "2026-12-24T08:45:16Z",
+   "candidates": [
+    {
+     "nameJa": "パトワール",
+     "category": "other",
+     "address": "東京都武蔵野市吉祥寺本町1-9-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/BRZNq0JUdgw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChgwVXJ3PkuxAZPQpmIi5yA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-08-12",
+   "checkedAt": "2026-12-24T08:45:16Z",
+   "candidates": [
+    {
+     "nameJa": "白銀屋",
+     "category": "other",
+     "address": "東京都新宿区西新宿7-19-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/xNqQJDvUE3U",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCxF3FMkATZ3f6CEPBFgVobQ"
+   },
+   "language": "ja",
+   "publishedAt": "2022-01-06",
+   "checkedAt": "2026-12-24T08:47:26Z",
+   "candidates": [
+    {
+     "nameJa": "sasaya",
+     "category": "other",
+     "address": "東京都大田区蒲田5-16-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/AdxrNot3cGs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCxF3FMkATZ3f6CEPBFgVobQ"
+   },
+   "language": "ja",
+   "publishedAt": "2021-08-05",
+   "checkedAt": "2026-12-24T08:47:30Z",
+   "candidates": [
+    {
+     "nameJa": "竹三郎",
+     "category": "ramen",
+     "address": "東京都台東区花川戸1-15-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Q1yDQCbHglU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-09-13",
+   "checkedAt": "2026-12-24T11:37:54Z",
+   "candidates": [
+    {
+     "nameJa": "はなの舞",
+     "category": "izakaya",
+     "address": "東京都足立区六町1-17-29"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/NsOgTkPCAQU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB1yreF9_V1k3I1jxt5KhnA"
+   },
+   "language": "ja",
+   "publishedAt": "2023-08-05",
+   "checkedAt": "2026-12-25T08:51:11Z",
+   "candidates": [
+    {
+     "nameJa": "不二家レストラン",
+     "category": "other",
+     "address": "埼玉県川口市中青木5-4-16"
+    }
+   ]
   }
  ]
 }
