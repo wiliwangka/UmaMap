@@ -77,5 +77,6 @@
   {"name": "Teddy's Bigger Burgers", "address": "東京都渋谷区神宮前6-28-5", "checkedAt": "2026-12-25", "reason": "closes in January 2027", "source": "https://prtimes.jp/main/html/rd/p/000001795.000006302.html"},
   {"name": "喜多方屋 本店", "address": "東京都板橋区板橋3-27-3", "checkedAt": "2026-12-25", "reason": "closed for now since March 2026, no date for the reopening", "source": "https://www.narimasu.tokyo/?p=42516"},
   {"name": "香味徳", "address": "東京都中央区銀座1-13-6", "checkedAt": "2026-12-25", "reason": "closed on 2025-05-20", "source": "https://map.yahoo.co.jp/v3/place/ZVyD_J8ZyCA"},
-  {"name": "博多長浜らーめん田中商店", "address": "東京都足立区一ツ家2-14-6", "checkedAt": "2026-12-25", "reason": "moved to 花畑1-16-11 in August 2025", "source": "https://yashion.jp/news/24618"}
+  {"name": "博多長浜らーめん田中商店", "address": "東京都足立区一ツ家2-14-6", "checkedAt": "2026-12-25", "reason": "moved to 花畑1-16-11 in August 2025", "source": "https://yashion.jp/news/24618"},
+  {"name": "竹ちゃんタンメン", "address": "東京都台東区松が谷4-25-7", "checkedAt": "2026-12-25", "reason": "closed on 2023-11-15", "source": "https://ameblo.jp/ramania/entry-12828334234.html"}
 ]
