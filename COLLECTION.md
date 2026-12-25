@@ -39,7 +39,7 @@ Added 2026-12-23, first run on real channels on 2026-12-24. The owner does not w
 - Checked on 2026-12-23 in a copy of the project, with one simulated Short for each of the 961 listed places: 936 linked, none to a wrong shop, and all 812 published places stayed.
 
 ## Progress
-2026-12-24: 1,968 places in the local data (Tokyo 1,636, Kanagawa 188, Chiba 76, Saitama 68), 146 waiting for the owner. 325 of them come from the list that the owner approved that day. The live site has the same data since that evening.
+2026-12-24: 1,971 places in the local data (Tokyo 1,638, Kanagawa 189, Chiba 76, Saitama 68), 146 waiting for the owner. 325 of them come from the list that the owner approved that day. The live site has 1,968 places and 9,014 reels since that evening.
 
 The walk through the YouTube channels so far: 870 channels known, 748 read to the end, 3 partly, 99 not opened yet. They wait for the next daily quota. It added 692 places that OpenStreetMap confirms, each with a Short of the last 180 days or a closure search. All addresses found so far have been looked up. About 4,400 more addresses are named only in descriptions (`labelled`); nothing of them is imported. For 500 shops among them, two channels or more give the same name at the same address and one Short is recent. A random ten of these were searched on the web on 2026-12-24: all ten exist at that address, none is reported closed. The owner decides whether that is proof enough for the map.
 
