@@ -91399,7 +91399,7 @@
    "candidates": [
     {
      "nameJa": "串カツ田中",
-     "category": "other",
+     "category": "izakaya",
      "address": "東京都台東区上野3-9-8"
     }
    ]
@@ -99185,7 +99185,7 @@
    "candidates": [
     {
      "nameJa": "神戸屋",
-     "category": "other",
+     "category": "bakery",
      "address": "東京都世田谷区船橋4-43-7"
     }
    ]
@@ -128587,7 +128587,7 @@
    "candidates": [
     {
      "nameJa": "豚基地",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都千代田区六番町4-11"
     }
    ]
@@ -130630,7 +130630,7 @@
    "candidates": [
     {
      "nameJa": "柴崎亭",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都渋谷区道玄坂1-7-1 グローリアビル1F",
      "branchJa": "渋谷店"
     }
@@ -134293,7 +134293,7 @@
    "candidates": [
     {
      "nameJa": "柴崎亭",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都渋谷区道玄坂1-7-1 グローリアビル1F",
      "branchJa": "渋谷店"
     }
@@ -140998,7 +140998,7 @@
    "candidates": [
     {
      "nameJa": "柴崎亭",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都渋谷区道玄坂1-7-1 グローリアビル1F",
      "branchJa": "渋谷店"
     }
@@ -141548,7 +141548,7 @@
    "candidates": [
     {
      "nameJa": "豚基地",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都千代田区六番町4-11"
     }
    ]
@@ -157982,7 +157982,7 @@
     {
      "nameJa": "柴崎亭",
      "branchJa": "渋谷店",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都渋谷区道玄坂1-7-1 グローリアビル1F"
     }
    ]
@@ -159792,7 +159792,7 @@
     {
      "nameJa": "柴崎亭",
      "branchJa": "渋谷店",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都渋谷区道玄坂1-7-1 グローリアビル1F"
     }
    ]
@@ -170174,7 +170174,7 @@
    "candidates": [
     {
      "nameJa": "豚基地",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都千代田区六番町4-11"
     }
    ]
@@ -175381,7 +175381,7 @@
    "candidates": [
     {
      "nameJa": "丸亀製麺",
-     "category": "other",
+     "category": "udon",
      "branchJa": "新宿御苑前店",
      "address": "東京都新宿区新宿1-4-13"
     }
@@ -177983,7 +177983,7 @@
    "candidates": [
     {
      "nameJa": "ロイヤルホスト",
-     "category": "other",
+     "category": "western",
      "branchJa": "秋葉原店",
      "address": "東京都千代田区外神田4-5-4"
     }
@@ -180112,7 +180112,7 @@
    "candidates": [
     {
      "nameJa": "春木屋",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都武蔵野市吉祥寺本町2-14-1"
     }
    ]
@@ -180856,7 +180856,7 @@
    "candidates": [
     {
      "nameJa": "三田製麺所",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都新宿区西新宿1-13-3"
     }
    ]
@@ -181473,7 +181473,7 @@
    "candidates": [
     {
      "nameJa": "日高屋",
-     "category": "other",
+     "category": "chinese",
      "branchJa": "鴨居南口店",
      "address": "神奈川県横浜市緑区鴨居1-9-2"
     }
@@ -181491,7 +181491,7 @@
    "candidates": [
     {
      "nameJa": "日高屋",
-     "category": "other",
+     "category": "chinese",
      "branchJa": "鴨居南口店",
      "address": "神奈川県横浜市緑区鴨居1-9-2"
     }
@@ -181509,7 +181509,7 @@
    "candidates": [
     {
      "nameJa": "日高屋",
-     "category": "other",
+     "category": "chinese",
      "branchJa": "鴨居南口店",
      "address": "神奈川県横浜市緑区鴨居1-9-2"
     }
@@ -182724,7 +182724,7 @@
    "candidates": [
     {
      "nameJa": "三田製麺所",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都新宿区西新宿1-13-3"
     }
    ]
@@ -186426,7 +186426,7 @@
    "candidates": [
     {
      "nameJa": "大勝軒",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都新宿区新宿3-34-3"
     }
    ]
@@ -187147,7 +187147,7 @@
    "candidates": [
     {
      "nameJa": "町田商店",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都町田市森野1-34-13",
      "branchJa": "本店"
     }
@@ -187165,7 +187165,7 @@
    "candidates": [
     {
      "nameJa": "町田商店",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都町田市森野1-34-13",
      "branchJa": "本店"
     }
@@ -187183,7 +187183,7 @@
    "candidates": [
     {
      "nameJa": "町田商店",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都町田市森野1-34-13",
      "branchJa": "本店"
     }
@@ -187201,7 +187201,7 @@
    "candidates": [
     {
      "nameJa": "町田商店",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都町田市森野1-34-13",
      "branchJa": "本店"
     }
@@ -187219,7 +187219,7 @@
    "candidates": [
     {
      "nameJa": "町田商店",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都町田市森野1-34-13",
      "branchJa": "本店"
     }
@@ -187237,7 +187237,7 @@
    "candidates": [
     {
      "nameJa": "町田商店",
-     "category": "other",
+     "category": "ramen",
      "address": "東京都町田市森野1-34-13",
      "branchJa": "本店"
     }
@@ -188618,8 +188618,2253 @@
    "candidates": [
     {
      "nameJa": "不二家レストラン",
-     "category": "other",
+     "category": "western",
      "address": "埼玉県川口市中青木5-4-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/oSP316ICP-8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzVd26WeFI_EVwzU4uGfMrA"
+   },
+   "language": "ja",
+   "publishedAt": "2025-05-07",
+   "checkedAt": "2026-12-24T04:08:55Z",
+   "candidates": [
+    {
+     "nameJa": "ミスタードーナツ",
+     "category": "dessert",
+     "address": "東京都中野区中野5-68-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Lku-QSAcQZk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCNWn2kIZzlO_ztN7_qzExfQ"
+   },
+   "language": "ja",
+   "publishedAt": "2025-04-15",
+   "checkedAt": "2026-12-24T04:10:31Z",
+   "candidates": [
+    {
+     "nameJa": "とり鉄",
+     "category": "yakitori",
+     "address": "東京都豊島区西池袋1-19-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Bk7w-QjXGjM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC9WhSwiwa4e0bEx22ntKEGg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-11-17",
+   "checkedAt": "2026-12-24T04:25:43Z",
+   "candidates": [
+    {
+     "nameJa": "一蘭",
+     "category": "ramen",
+     "branchJa": "池袋店",
+     "address": "東京都豊島区東池袋1-39-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/OJbxcOpMWMA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC9WhSwiwa4e0bEx22ntKEGg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-05-18",
+   "checkedAt": "2026-12-24T04:25:47Z",
+   "candidates": [
+    {
+     "nameJa": "福しん",
+     "category": "ramen",
+     "address": "東京都板橋区成増2-18-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/xOBuARb5BwE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC3E7i362Wm8Mx6PYA1JXs-Q"
+   },
+   "language": "ja",
+   "publishedAt": "2025-07-03",
+   "checkedAt": "2026-12-24T04:28:57Z",
+   "candidates": [
+    {
+     "nameJa": "福しん",
+     "category": "ramen",
+     "address": "東京都足立区千住旭町41-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/22UEr09qHrc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCjMhtEuMqZGj0tpIVt49vrg"
+   },
+   "language": "ja",
+   "publishedAt": "2023-10-17",
+   "checkedAt": "2026-12-24T04:32:36Z",
+   "candidates": [
+    {
+     "nameJa": "梅の花",
+     "category": "other",
+     "address": "東京都台東区上野1-20-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5kkjTBoHC4s",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCgvMmU6h_eMJKR0GaXZ2EOA"
+   },
+   "language": "ja",
+   "publishedAt": "2025-06-06",
+   "checkedAt": "2026-12-24T04:38:53Z",
+   "candidates": [
+    {
+     "nameJa": "ココス",
+     "category": "western",
+     "address": "東京都江東区有明3-7-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/88Oy7-nIGv4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCgvMmU6h_eMJKR0GaXZ2EOA"
+   },
+   "language": "ja",
+   "publishedAt": "2024-12-20",
+   "checkedAt": "2026-12-24T04:38:55Z",
+   "candidates": [
+    {
+     "nameJa": "スシロー",
+     "category": "sushi",
+     "address": "東京都渋谷区宇田川町23-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/p34K1l5BLDM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCK0vvwEgVcrp1TDz6bohONQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-27",
+   "checkedAt": "2026-12-24T07:41:13Z",
+   "candidates": [
+    {
+     "nameJa": "来来亭",
+     "category": "ramen",
+     "address": "神奈川県平塚市四之宮2-10-29"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/4aU3BWLDjQE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCK0vvwEgVcrp1TDz6bohONQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-13",
+   "checkedAt": "2026-12-24T07:41:13Z",
+   "candidates": [
+    {
+     "nameJa": "一風堂",
+     "category": "ramen",
+     "address": "神奈川県鎌倉市腰越3-5-29"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/4VZUgox4nEM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCFrW48F4mXdvIeuPnSavWZw"
+   },
+   "language": "ja",
+   "publishedAt": "2024-08-24",
+   "checkedAt": "2026-12-24T07:49:13Z",
+   "candidates": [
+    {
+     "nameJa": "ゆで太郎",
+     "category": "soba",
+     "address": "東京都渋谷区渋谷2-19-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Yr0BnxcNjTs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-08-15",
+   "checkedAt": "2026-12-24T07:59:34Z",
+   "candidates": [
+    {
+     "nameJa": "すき家",
+     "category": "other",
+     "branchJa": "新高円寺東店",
+     "address": "東京都杉並区梅里1-7-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/dRwB9CSXUoU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-05-05",
+   "checkedAt": "2026-12-24T07:59:34Z",
+   "candidates": [
+    {
+     "nameJa": "吉野家",
+     "category": "other",
+     "address": "東京都葛飾区高砂5-29-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/mX9YvDjt30U",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-12-22",
+   "checkedAt": "2026-12-24T07:59:35Z",
+   "candidates": [
+    {
+     "nameJa": "ケンタッキーフライドチキン",
+     "category": "other",
+     "branchJa": "荻窪店",
+     "address": "東京都杉並区上荻1-8-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/55gou17FUAE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-10-06",
+   "checkedAt": "2026-12-24T07:59:38Z",
+   "candidates": [
+    {
+     "nameJa": "吉野家",
+     "category": "other",
+     "address": "東京都葛飾区高砂5-29-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/TNoCnBNmmUo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCcUNhahb5EDDaHT3A-hoEHg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-20",
+   "checkedAt": "2026-12-24T08:09:45Z",
+   "candidates": [
+    {
+     "nameJa": "サンマルクカフェ",
+     "category": "cafe",
+     "branchJa": "恵比寿東口店",
+     "address": "東京都渋谷区恵比寿1-8-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/8gQTuxWh2k8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCcUNhahb5EDDaHT3A-hoEHg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-06-20",
+   "checkedAt": "2026-12-24T08:09:50Z",
+   "candidates": [
+    {
+     "nameJa": "CoCo壱番屋",
+     "category": "curry",
+     "branchJa": "渋谷並木橋店",
+     "address": "東京都渋谷区渋谷3-15-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bCaA9L_8bNk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCcUNhahb5EDDaHT3A-hoEHg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-14",
+   "checkedAt": "2026-12-24T08:09:59Z",
+   "candidates": [
+    {
+     "nameJa": "バーガーキング",
+     "category": "western",
+     "branchJa": "渋谷センター街店",
+     "address": "東京都渋谷区宇田川町25-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/R3KvPifZN9Y",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCfoagraa4pkGKo7rDvZOGvA"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-24",
+   "checkedAt": "2026-12-24T08:21:51Z",
+   "candidates": [
+    {
+     "nameJa": "ロイヤルホスト",
+     "category": "western",
+     "branchJa": "若林店",
+     "address": "東京都世田谷区若林5-32-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/GcITYJ2oMX8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC-km1012mEUQQLGxggmrazw"
+   },
+   "language": "ja",
+   "publishedAt": "2024-03-12",
+   "checkedAt": "2026-12-24T08:26:59Z",
+   "candidates": [
+    {
+     "nameJa": "幸楽苑",
+     "category": "ramen",
+     "address": "神奈川県大和市林間1-17-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/O2jsNV8vDNs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC-km1012mEUQQLGxggmrazw"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-12",
+   "checkedAt": "2026-12-24T08:27:00Z",
+   "candidates": [
+    {
+     "nameJa": "プレミアムカルビ",
+     "category": "yakiniku",
+     "address": "神奈川県相模原市中央区共和4-7-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/KGohIvbPa10",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC-km1012mEUQQLGxggmrazw"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-12",
+   "checkedAt": "2026-12-24T08:27:00Z",
+   "candidates": [
+    {
+     "nameJa": "フォルクス",
+     "category": "western",
+     "address": "神奈川県相模原市中央区中央2-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/lXAJ_mhkh1Q",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0_J_HiKEc4SG8E8_feekLA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-06-10",
+   "checkedAt": "2026-12-24T08:46:00Z",
+   "candidates": [
+    {
+     "nameJa": "スシロー",
+     "category": "sushi",
+     "address": "東京都渋谷区宇田川町23-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Qw6s1Zn_hMI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCEktUfH4wfScxDYqqZBz2Aw"
+   },
+   "language": "ja",
+   "publishedAt": "2021-05-31",
+   "checkedAt": "2026-12-24T09:01:07Z",
+   "candidates": [
+    {
+     "nameJa": "ゆで太郎",
+     "category": "soba",
+     "address": "東京都豊島区東池袋2-20-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/hSs2TEvsIyQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2022-02-12",
+   "checkedAt": "2026-12-24T10:05:38Z",
+   "candidates": [
+    {
+     "nameJa": "ブロンコビリー",
+     "category": "western",
+     "branchJa": "北綾瀬店",
+     "address": "東京都足立区谷中2-5-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/3foZF-nfWks",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2025-01-11",
+   "checkedAt": "2026-12-24T11:37:50Z",
+   "candidates": [
+    {
+     "nameJa": "デニーズ",
+     "category": "western",
+     "branchJa": "横浜日野店",
+     "address": "神奈川県横浜市港南区日野中央1-3-40"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/glswLbUDj1E",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2024-03-23",
+   "checkedAt": "2026-12-24T11:37:51Z",
+   "candidates": [
+    {
+     "nameJa": "吉野家",
+     "category": "other",
+     "branchJa": "行徳相之川店",
+     "address": "千葉県市川市相之川2-6-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/EM4xdPuAAqQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-07-26",
+   "checkedAt": "2026-12-24T11:37:55Z",
+   "candidates": [
+    {
+     "nameJa": "丸亀製麺",
+     "category": "udon",
+     "address": "東京都墨田区横網1-3-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/NW-anfmId0k",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2022-12-28",
+   "checkedAt": "2026-12-24T11:37:58Z",
+   "candidates": [
+    {
+     "nameJa": "牛角",
+     "category": "yakiniku",
+     "branchJa": "港北ニュータウンセンター南店",
+     "address": "神奈川県横浜市都筑区茅ケ崎南5-1-48"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/agdNbdM9so8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2022-11-21",
+   "checkedAt": "2026-12-24T11:37:59Z",
+   "candidates": [
+    {
+     "nameJa": "カフェ・ベローチェ",
+     "category": "cafe",
+     "branchJa": "小伝馬町店",
+     "address": "東京都中央区日本橋小伝馬町15-18"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/UIfha0EfQ-M",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2022-09-26",
+   "checkedAt": "2026-12-24T11:38:01Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉の和民",
+     "category": "yakiniku",
+     "branchJa": "横浜店",
+     "address": "神奈川県横浜市西区北幸1-1-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/d1KZCmql1Mk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2022-09-11",
+   "checkedAt": "2026-12-24T11:38:01Z",
+   "candidates": [
+    {
+     "nameJa": "サイゼリヤ",
+     "category": "italian",
+     "branchJa": "両国駅前",
+     "address": "東京都墨田区両国2-21-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/iW8LuwDpuj0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2022-09-06",
+   "checkedAt": "2026-12-24T11:38:01Z",
+   "candidates": [
+    {
+     "nameJa": "丸亀製麺",
+     "category": "udon",
+     "address": "東京都墨田区横網1-3-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/8tlXOQlTYIw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2022-08-12",
+   "checkedAt": "2026-12-24T11:38:02Z",
+   "candidates": [
+    {
+     "nameJa": "バーミヤン",
+     "category": "chinese",
+     "address": "神奈川県横浜市磯子区磯子1-2-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/DuTyXtK6kDI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCf-MV_m2N5G9LqJgOSGK6Xw"
+   },
+   "language": "ja",
+   "publishedAt": "2023-07-22",
+   "checkedAt": "2026-12-24T11:49:58Z",
+   "candidates": [
+    {
+     "nameJa": "ドトールコーヒーショップ",
+     "category": "cafe",
+     "branchJa": "日吉店",
+     "address": "神奈川県横浜市港北区日吉本町1-21-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/JRq-xD4bTyg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSaCEh9cIHjzMm2Z2J8hUcQ"
+   },
+   "language": "ja",
+   "publishedAt": "2024-10-29",
+   "checkedAt": "2026-12-24T11:50:28Z",
+   "candidates": [
+    {
+     "nameJa": "スターバックス",
+     "category": "cafe",
+     "branchJa": "代官山 蔦屋書店",
+     "address": "東京都渋谷区猿楽町17-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/_5bVn5-ZEh0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_d_W9EOl_Rhzy3mZWZTHig"
+   },
+   "language": "ja",
+   "publishedAt": "2025-06-15",
+   "checkedAt": "2026-12-24T11:54:31Z",
+   "candidates": [
+    {
+     "nameJa": "はま寿司",
+     "category": "sushi",
+     "address": "東京都足立区鹿浜2-2-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/yotF2Rwe_Uk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCk1M40dczCn5kVR5_a6apcA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-08",
+   "checkedAt": "2026-12-24T11:57:39Z",
+   "candidates": [
+    {
+     "nameJa": "段々屋",
+     "category": "other",
+     "address": "東京都新宿区西新宿1-14-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/VkZBzCx0g6M",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCdnPpqGVIhViGv6mM3U9nxg"
+   },
+   "language": "ja",
+   "publishedAt": "2023-08-08",
+   "checkedAt": "2026-12-24T12:23:35Z",
+   "candidates": [
+    {
+     "nameJa": "餃子の王将",
+     "category": "gyoza",
+     "branchJa": "赤羽駅南口店",
+     "address": "東京都北区赤羽1-1-26"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/0JpsBqSCt8s",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbVPG2dnuh149hxW8HE2VAg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-05-07",
+   "checkedAt": "2026-12-24T12:34:06Z",
+   "candidates": [
+    {
+     "nameJa": "サイゼリヤ",
+     "category": "italian",
+     "branchJa": "西落合店",
+     "address": "東京都新宿区西落合3-15-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/9WyjXz6MFLM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbP4FIt4-KAW_-2-K9q-h0A"
+   },
+   "language": "ja",
+   "publishedAt": "2024-08-31",
+   "checkedAt": "2026-12-25T06:27:51Z",
+   "candidates": [
+    {
+     "nameJa": "吉野家",
+     "category": "other",
+     "address": "東京都武蔵野市吉祥寺本町1-8-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/C29-YQbRnsw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbP4FIt4-KAW_-2-K9q-h0A"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-21",
+   "checkedAt": "2026-12-25T06:27:53Z",
+   "candidates": [
+    {
+     "nameJa": "ミスタードーナツ",
+     "category": "dessert",
+     "address": "東京都武蔵野市吉祥寺本町1-11-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5IS1K4up0SA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbP4FIt4-KAW_-2-K9q-h0A"
+   },
+   "language": "ja",
+   "publishedAt": "2024-03-23",
+   "checkedAt": "2026-12-25T06:27:54Z",
+   "candidates": [
+    {
+     "nameJa": "くら寿司",
+     "category": "sushi",
+     "address": "東京都武蔵野市吉祥寺本町1-24-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/wpwcXAYIOKk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbP4FIt4-KAW_-2-K9q-h0A"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-24",
+   "checkedAt": "2026-12-25T06:27:55Z",
+   "candidates": [
+    {
+     "nameJa": "サイゼリヤ",
+     "category": "italian",
+     "address": "東京都武蔵野市吉祥寺本町1-8-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/yTm8QoiT7yA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbP4FIt4-KAW_-2-K9q-h0A"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-07",
+   "checkedAt": "2026-12-25T06:27:55Z",
+   "candidates": [
+    {
+     "nameJa": "壱角家",
+     "category": "ramen",
+     "address": "東京都武蔵野市吉祥寺本町1-1-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/NfMNvLTrFQo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCUnBdtW2Mwavhcwde1SHRnA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-07-13",
+   "checkedAt": "2026-12-25T08:09:57Z",
+   "candidates": [
+    {
+     "nameJa": "ゆで太郎",
+     "category": "soba",
+     "address": "神奈川県厚木市岡田4-27-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/opxalC7pTRc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCUnBdtW2Mwavhcwde1SHRnA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-06-18",
+   "checkedAt": "2026-12-25T08:09:57Z",
+   "candidates": [
+    {
+     "nameJa": "ガスト",
+     "category": "western",
+     "address": "神奈川県鎌倉市大船1-10-18"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/4O0DDv2g-aU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCUnBdtW2Mwavhcwde1SHRnA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-06-14",
+   "checkedAt": "2026-12-25T08:09:57Z",
+   "candidates": [
+    {
+     "nameJa": "壱角家 駒込店",
+     "category": "ramen",
+     "branchJa": "駒込店",
+     "address": "東京都豊島区駒込1-28-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/1LuPDFXKlg4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCUnBdtW2Mwavhcwde1SHRnA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-06-02",
+   "checkedAt": "2026-12-25T08:09:58Z",
+   "candidates": [
+    {
+     "nameJa": "松のや　相模原店",
+     "category": "tonkatsu",
+     "branchJa": "相模原店",
+     "address": "神奈川県相模原市中央区相模原2-2-19"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/YKdH8t3ceLM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCePpca9CxMdIpf_aFFs9cAQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-06-19",
+   "checkedAt": "2026-12-25T08:54:46Z",
+   "candidates": [
+    {
+     "nameJa": "ゆで太郎",
+     "category": "soba",
+     "address": "東京都渋谷区渋谷2-19-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/b3zgsJHbAkQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCO5zgpok4Rp46G-TUN6uX1w"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-06",
+   "checkedAt": "2026-12-25T09:09:19Z",
+   "candidates": [
+    {
+     "nameJa": "サイゼリヤ",
+     "category": "italian",
+     "branchJa": "船橋駅南口",
+     "address": "千葉県船橋市本町4-41-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/oIGt3UEQbQs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCO5zgpok4Rp46G-TUN6uX1w"
+   },
+   "language": "ja",
+   "publishedAt": "2025-08-25",
+   "checkedAt": "2026-12-25T09:09:21Z",
+   "candidates": [
+    {
+     "nameJa": "ジョナサン",
+     "category": "western",
+     "address": "千葉県習志野市谷津2-2-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/9voPo_wFOvc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCO5zgpok4Rp46G-TUN6uX1w"
+   },
+   "language": "ja",
+   "publishedAt": "2025-06-22",
+   "checkedAt": "2026-12-25T09:09:22Z",
+   "candidates": [
+    {
+     "nameJa": "ジョナサン",
+     "category": "western",
+     "address": "千葉県習志野市谷津2-2-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Ebah_tR9SEk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB1yreF9_V1k3I1jxt5KhnA"
+   },
+   "language": "ja",
+   "publishedAt": "2022-08-13",
+   "checkedAt": "2026-12-25T10:17:41Z",
+   "candidates": [
+    {
+     "nameJa": "ステーキのどん",
+     "category": "western",
+     "address": "埼玉県富士見市羽沢2-17-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/KHk8s8Hk5OY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB1yreF9_V1k3I1jxt5KhnA"
+   },
+   "language": "ja",
+   "publishedAt": "2022-01-21",
+   "checkedAt": "2026-12-25T10:17:44Z",
+   "candidates": [
+    {
+     "nameJa": "くるまやラーメン",
+     "category": "ramen",
+     "address": "埼玉県新座市野火止6-4-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/kYltf2tbQeM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB1yreF9_V1k3I1jxt5KhnA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-11-21",
+   "checkedAt": "2026-12-25T10:17:45Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉万里 武蔵浦和店",
+     "category": "yakiniku",
+     "branchJa": "武蔵浦和店",
+     "address": "埼玉県さいたま市南区別所7-7-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/mrWQZgwUZ_Q",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB1yreF9_V1k3I1jxt5KhnA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-06-21",
+   "checkedAt": "2026-12-25T10:17:46Z",
+   "candidates": [
+    {
+     "nameJa": "磯丸水産",
+     "category": "izakaya",
+     "address": "埼玉県所沢市日吉町9-23"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/E_IoKFufn8s",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB1yreF9_V1k3I1jxt5KhnA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-02-25",
+   "checkedAt": "2026-12-25T10:17:49Z",
+   "candidates": [
+    {
+     "nameJa": "リンガーハット",
+     "category": "ramen",
+     "branchJa": "大宮バイパス浦和店",
+     "address": "埼玉県さいたま市南区曲本1-15-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/tlWUNG-7gyo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC9WhSwiwa4e0bEx22ntKEGg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-04-07",
+   "checkedAt": "2026-12-24T04:25:40Z",
+   "candidates": [
+    {
+     "nameJa": "福しん",
+     "category": "ramen",
+     "address": "東京都板橋区成増2-18-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Lu5agDGsQIg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCBa1IrOQtHIZuoqBLyGw2_g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-07",
+   "checkedAt": "2026-12-24T11:37:15Z",
+   "candidates": [
+    {
+     "nameJa": "餃子の王将",
+     "branchJa": "赤羽駅南口店",
+     "category": "gyoza",
+     "address": "東京都北区赤羽1-1-26"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/1nomHvP6W-s",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbP4FIt4-KAW_-2-K9q-h0A"
+   },
+   "language": "ja",
+   "publishedAt": "2024-03-23",
+   "checkedAt": "2026-12-25T06:27:54Z",
+   "candidates": [
+    {
+     "nameJa": "くら寿司",
+     "category": "sushi",
+     "address": "東京都武蔵野市吉祥寺本町1-24-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/svvCHkgImRo",
+   "creator": {
+    "url": "https://www.youtube.com/@kanagawagourmet"
+   },
+   "language": "ja",
+   "publishedAt": "2023-05-14",
+   "checkedAt": "2026-12-24T04:07:19Z",
+   "candidates": [
+    {
+     "nameJa": "六角橋焼小籠包",
+     "category": "chinese",
+     "address": "神奈川県横浜市神奈川区六角橋1-9-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/o3gyKG2Wans",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCcWwOZpaafVlqx8NhMFf1EQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-06-09",
+   "checkedAt": "2026-12-24T06:17:55Z",
+   "candidates": [
+    {
+     "nameJa": "机上の空論",
+     "category": "other",
+     "address": "東京都北区東十条3-11-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Nhmhidjabf8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCBdp7wOxWq_dH2qKddKwrlg"
+   },
+   "language": "ja",
+   "publishedAt": "2022-05-25",
+   "checkedAt": "2026-12-24T07:35:17Z",
+   "candidates": [
+    {
+     "nameJa": "浪花家",
+     "category": "other",
+     "address": "東京都文京区関口1-5-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/agXeiq6qN9k",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCK0vvwEgVcrp1TDz6bohONQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-02-12",
+   "checkedAt": "2026-12-24T07:41:14Z",
+   "candidates": [
+    {
+     "nameJa": "机上の空論",
+     "category": "other",
+     "address": "東京都北区東十条3-11-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/w8cFCiHlzjs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbLXZJkX0G8xPuwNcDa7uFg"
+   },
+   "language": "ja",
+   "publishedAt": "2022-11-30",
+   "checkedAt": "2026-12-24T08:46:42Z",
+   "candidates": [
+    {
+     "nameJa": "蔵ノ助",
+     "category": "izakaya",
+     "address": "東京都千代田区有楽町1-3-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/FJWsVGdJEpY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCxF3FMkATZ3f6CEPBFgVobQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-05-08",
+   "checkedAt": "2026-12-24T08:47:16Z",
+   "candidates": [
+    {
+     "nameJa": "福寿司",
+     "category": "sushi",
+     "address": "東京都足立区足立4-18-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/H_QvPni8MCo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC9j6mnp4Z-Ima1Ro4LGq3xA"
+   },
+   "language": "ja",
+   "publishedAt": "2023-05-07",
+   "checkedAt": "2026-12-24T12:01:09Z",
+   "candidates": [
+    {
+     "nameJa": "喜多方ラーメン",
+     "category": "ramen",
+     "address": "東京都葛飾区亀有5-28-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/g4nm4-4zMD8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCi8piU8k9US9fhXsLFlfrBQ"
+   },
+   "language": "ja",
+   "publishedAt": "2022-11-02",
+   "checkedAt": "2026-12-25T09:11:35Z",
+   "candidates": [
+    {
+     "nameJa": "ETHICA",
+     "category": "other",
+     "address": "東京都中央区銀座1-3-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/CTti7DgZ4EE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCeu9T1Y94kZcCeA57hpxs-Q"
+   },
+   "language": "ja",
+   "publishedAt": "2022-09-13",
+   "checkedAt": "2026-12-25T10:16:11Z",
+   "candidates": [
+    {
+     "nameJa": "アキバなら異世界メイドがお給仕したって問題ないよねっ！",
+     "category": "izakaya",
+     "address": "東京都千代田区外神田1-14-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Q2BfiXqDr6E",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCNWn2kIZzlO_ztN7_qzExfQ"
+   },
+   "language": "ja",
+   "publishedAt": "2024-10-13",
+   "checkedAt": "2026-12-24T04:10:34Z",
+   "candidates": [
+    {
+     "nameJa": "一蘭",
+     "category": "ramen",
+     "address": "東京都渋谷区宇田川町13-7",
+     "branchJa": "渋谷スペイン坂店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/RWZ4qI6Pnrg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbLXZJkX0G8xPuwNcDa7uFg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-09-19",
+   "checkedAt": "2026-12-24T04:13:30Z",
+   "candidates": [
+    {
+     "nameJa": "尾張屋",
+     "category": "soba",
+     "branchJa": "本店",
+     "address": "東京都台東区浅草1-7-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/cvQ9GclzeZ4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC97s0olSo1hl5j3BOp6U_Tw"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-05",
+   "checkedAt": "2026-12-24T04:17:47Z",
+   "candidates": [
+    {
+     "nameJa": "文殊",
+     "category": "soba",
+     "address": "東京都台東区浅草1-1-12",
+     "branchJa": "浅草店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/XTSXyG51xFE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC97s0olSo1hl5j3BOp6U_Tw"
+   },
+   "language": "ja",
+   "publishedAt": "2025-05-07",
+   "checkedAt": "2026-12-24T04:17:50Z",
+   "candidates": [
+    {
+     "nameJa": "文殊",
+     "category": "soba",
+     "address": "東京都台東区浅草1-1-12",
+     "branchJa": "浅草店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/8SCh7aoCb_s",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC97s0olSo1hl5j3BOp6U_Tw"
+   },
+   "language": "ja",
+   "publishedAt": "2023-11-27",
+   "checkedAt": "2026-12-24T04:17:57Z",
+   "candidates": [
+    {
+     "nameJa": "てんぐ大ホール",
+     "category": "izakaya",
+     "address": "東京都台東区上野7-2-4",
+     "branchJa": "上野駅前店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/qnS_nZAdUdA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC9WhSwiwa4e0bEx22ntKEGg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-13",
+   "checkedAt": "2026-12-24T04:25:33Z",
+   "candidates": [
+    {
+     "nameJa": "丸八",
+     "category": "ramen",
+     "address": "埼玉県さいたま市南区南浦和2-40-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/31avZ1IYJWw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC9WhSwiwa4e0bEx22ntKEGg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-12-15",
+   "checkedAt": "2026-12-24T04:25:43Z",
+   "candidates": [
+    {
+     "nameJa": "文殊",
+     "category": "soba",
+     "address": "東京都板橋区成増2-13-1",
+     "branchJa": "成増店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/3cfF6-p-REk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCWVJM79WWAckYkJ3UVgr6LA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-03",
+   "checkedAt": "2026-12-24T04:27:15Z",
+   "candidates": [
+    {
+     "nameJa": "ignis",
+     "category": "cafe",
+     "address": "東京都文京区千駄木3-44-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/S9lR4vcHTwA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCLbNgMr6IfsSEZWMrzaFGnw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-02",
+   "checkedAt": "2026-12-24T04:28:26Z",
+   "candidates": [
+    {
+     "nameJa": "つるとんたん",
+     "category": "other",
+     "address": "東京都新宿区歌舞伎町2-26-3",
+     "branchJa": "新宿店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/PqGzUdSjfVU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC-BVD5Vf6esu_wC1MdRgU7A"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-07",
+   "checkedAt": "2026-12-24T04:32:54Z",
+   "candidates": [
+    {
+     "nameJa": "みつぼ",
+     "category": "izakaya",
+     "address": "東京都新宿区高田馬場4-4-34",
+     "branchJa": "高田馬場店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/A4EKKV2w_tc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCaK3azOhdjIbeeX3jPTeTTg"
+   },
+   "language": "ja",
+   "publishedAt": "2023-09-30",
+   "checkedAt": "2026-12-24T04:34:25Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン大至",
+     "category": "ramen",
+     "address": "東京都文京区湯島2-1-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/fRtBgCBep3o",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCaK3azOhdjIbeeX3jPTeTTg"
+   },
+   "language": "ja",
+   "publishedAt": "2023-01-30",
+   "checkedAt": "2026-12-24T04:34:27Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン大至",
+     "category": "ramen",
+     "address": "東京都文京区湯島2-1-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/JVWHxmo8z1s",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCcWwOZpaafVlqx8NhMFf1EQ"
+   },
+   "language": "ja",
+   "publishedAt": "2025-04-08",
+   "checkedAt": "2026-12-24T06:17:43Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメンショップ",
+     "category": "ramen",
+     "address": "神奈川県横浜市都筑区荏田南5-1-5",
+     "branchJa": "荏田店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/zhFdWnVU_jI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6nMFXFsmIV8tQD1D5CEbAw"
+   },
+   "language": "ja",
+   "publishedAt": "2022-02-08",
+   "checkedAt": "2026-12-24T06:25:32Z",
+   "candidates": [
+    {
+     "nameJa": "天下一品",
+     "category": "ramen",
+     "branchJa": "中野店",
+     "address": "東京都中野区新井1-9-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/NTnh4bFY0ys",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCsPbvbiED0BjrYNKczDS1iA"
+   },
+   "language": "ja",
+   "publishedAt": "2025-09-13",
+   "checkedAt": "2026-12-24T06:27:52Z",
+   "candidates": [
+    {
+     "nameJa": "花家",
+     "category": "other",
+     "address": "東京都荒川区西日暮里3-2-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/L46hzcPVG2Y",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbF866dBGci09avVAZrUVXw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-14",
+   "checkedAt": "2026-12-24T06:29:42Z",
+   "candidates": [
+    {
+     "nameJa": "辛麺華火",
+     "category": "ramen",
+     "address": "東京都新宿区歌舞伎町1-2-17",
+     "branchJa": "新宿本店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/znJRj6tCxcI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCl9oUV1lBVL0CfNnUIbsdAw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-02",
+   "checkedAt": "2026-12-24T07:21:44Z",
+   "candidates": [
+    {
+     "nameJa": "文殊",
+     "category": "soba",
+     "address": "東京都台東区浅草1-1-12",
+     "branchJa": "浅草店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bP9sYD5HA74",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCFeS6IpPJV80sM5Mk5egR9w"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-05",
+   "checkedAt": "2026-12-24T07:31:42Z",
+   "candidates": [
+    {
+     "nameJa": "辛麺華火",
+     "category": "ramen",
+     "address": "東京都新宿区歌舞伎町1-2-17",
+     "branchJa": "新宿本店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/eJtgDhtheFo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCcARwz_x5rwREQNz8EpHIvQ"
+   },
+   "language": "ja",
+   "publishedAt": "2024-03-28",
+   "checkedAt": "2026-12-24T07:32:09Z",
+   "candidates": [
+    {
+     "nameJa": "ここのつ",
+     "category": "other",
+     "address": "東京都足立区千住東2-3-7",
+     "branchJa": "2号店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/1WAnHW5zAPE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCNBP3BIWgULpv4Bwl61Bx9g"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-08",
+   "checkedAt": "2026-12-24T07:33:34Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン大至",
+     "category": "ramen",
+     "address": "東京都文京区湯島2-1-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Ci9D1wf_nko",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCgLfsapCFPYQPhN7irbuc0w"
+   },
+   "language": "ja",
+   "publishedAt": "2025-08-25",
+   "checkedAt": "2026-12-24T07:53:08Z",
+   "candidates": [
+    {
+     "nameJa": "尾張屋",
+     "category": "soba",
+     "branchJa": "本店",
+     "address": "東京都台東区浅草1-7-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/hIOAkjXCO_c",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-28",
+   "checkedAt": "2026-12-24T07:59:33Z",
+   "candidates": [
+    {
+     "nameJa": "楊國福",
+     "category": "chinese",
+     "address": "東京都千代田区鍛冶町2-7-2",
+     "branchJa": "神田店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/aPqkcKG4jxo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-25",
+   "checkedAt": "2026-12-24T07:59:33Z",
+   "candidates": [
+    {
+     "nameJa": "楊國福",
+     "category": "chinese",
+     "address": "東京都千代田区鍛冶町2-7-2",
+     "branchJa": "神田店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/eLYrRwi6yhM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-11-04",
+   "checkedAt": "2026-12-24T07:59:37Z",
+   "candidates": [
+    {
+     "nameJa": "てんや",
+     "category": "tempura",
+     "address": "東京都杉並区上荻1-15-2",
+     "branchJa": "荻窪店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/gzP8c9I2DwE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCBQ5MVrQT665Df6ynWnMkYA"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-20",
+   "checkedAt": "2026-12-24T08:14:10Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメンショップ",
+     "category": "ramen",
+     "address": "神奈川県横浜市都筑区荏田南5-1-5",
+     "branchJa": "荏田店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/tQLHfnfef_E",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC-km1012mEUQQLGxggmrazw"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-05",
+   "checkedAt": "2026-12-24T08:27:01Z",
+   "candidates": [
+    {
+     "nameJa": "天下一品",
+     "category": "ramen",
+     "branchJa": "中野店",
+     "address": "東京都中野区新井1-9-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/_w5g8zKrKVE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCQscP4pD8ArXL0hKsfWH9wg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-01-09",
+   "checkedAt": "2026-12-24T08:30:06Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン豚山",
+     "category": "ramen",
+     "address": "埼玉県さいたま市中央区新中里4-9-3",
+     "branchJa": "与野本町店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/htmSPshEilw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCQscP4pD8ArXL0hKsfWH9wg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-09-16",
+   "checkedAt": "2026-12-24T08:30:08Z",
+   "candidates": [
+    {
+     "nameJa": "ジャンクガレッジ",
+     "category": "chinese",
+     "address": "埼玉県さいたま市浦和区常盤9-20-10",
+     "branchJa": "北浦和店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/syuuC0SkZYc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0_J_HiKEc4SG8E8_feekLA"
+   },
+   "language": "ja",
+   "publishedAt": "2022-02-24",
+   "checkedAt": "2026-12-24T08:45:57Z",
+   "candidates": [
+    {
+     "nameJa": "森の図書室",
+     "category": "cafe",
+     "address": "東京都渋谷区宇田川町23-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/2YXTY9HnzSk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-08-11",
+   "checkedAt": "2026-12-24T09:27:42Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン豚山",
+     "category": "ramen",
+     "address": "東京都台東区上野3-17-7",
+     "branchJa": "上野店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/u8C9stl2xxw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-29",
+   "checkedAt": "2026-12-24T09:27:42Z",
+   "candidates": [
+    {
+     "nameJa": "ジャンクガレッジ",
+     "category": "chinese",
+     "address": "埼玉県さいたま市浦和区常盤9-20-10",
+     "branchJa": "北浦和店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/iKH8OVgUas0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCnWDPMpNp92rsy3HWw0-BPg"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-18",
+   "checkedAt": "2026-12-24T09:27:43Z",
+   "candidates": [
+    {
+     "nameJa": "てんや",
+     "category": "tempura",
+     "address": "東京都台東区上野5-27-1",
+     "branchJa": "御徒町店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/sMPFBVHFDBc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-19",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/FdskRicutX4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-19",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/X_JFKvvaDKM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-19",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Occmvm7vM9U",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-18",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Dzh1e7Ra6Qk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-18",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/XmX83lFG7ak",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-18",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/o3-75GPIX8I",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-18",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/r513OwLvIWs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-18",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/3tK_YyB8IuU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-18",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/fAiT9wiGGXk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCOsWiU9VfqizuAA2Kw8T_KA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-18",
+   "checkedAt": "2026-12-24T11:41:50Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "東京都世田谷区北沢2-7-5",
+     "branchJa": "下北沢店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/IWKV8i2E2p0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCf-MV_m2N5G9LqJgOSGK6Xw"
+   },
+   "language": "ja",
+   "publishedAt": "2023-11-20",
+   "checkedAt": "2026-12-24T11:49:48Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン大至",
+     "category": "ramen",
+     "address": "東京都文京区湯島2-1-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/idu3ldc8vbM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCf-MV_m2N5G9LqJgOSGK6Xw"
+   },
+   "language": "ja",
+   "publishedAt": "2022-10-20",
+   "checkedAt": "2026-12-24T11:50:16Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン大至",
+     "category": "ramen",
+     "address": "東京都文京区湯島2-1-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/NzQOdiExLkY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_d_W9EOl_Rhzy3mZWZTHig"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-12",
+   "checkedAt": "2026-12-24T11:54:28Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン豚山",
+     "category": "ramen",
+     "address": "東京都足立区千住旭町40-28",
+     "branchJa": "北千住東口店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/OqQSrcRF0Vw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_d_W9EOl_Rhzy3mZWZTHig"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-08",
+   "checkedAt": "2026-12-24T11:54:28Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン豚山",
+     "category": "ramen",
+     "address": "東京都足立区千住旭町40-28",
+     "branchJa": "北千住東口店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/cJ8ILUtuD28",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_d_W9EOl_Rhzy3mZWZTHig"
+   },
+   "language": "ja",
+   "publishedAt": "2025-03-10",
+   "checkedAt": "2026-12-24T11:54:31Z",
+   "candidates": [
+    {
+     "nameJa": "ここのつ",
+     "category": "other",
+     "address": "東京都足立区千住東2-3-7",
+     "branchJa": "2号店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/n0Lg6w2VhcA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCk1M40dczCn5kVR5_a6apcA"
+   },
+   "language": "ja",
+   "publishedAt": "2025-05-10",
+   "checkedAt": "2026-12-24T11:57:41Z",
+   "candidates": [
+    {
+     "nameJa": "つるとんたん",
+     "category": "other",
+     "address": "東京都新宿区歌舞伎町2-26-3",
+     "branchJa": "新宿店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5Ch_8FKfYcw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCKp5tdlnNetDhMeNjxWwu5g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-31",
+   "checkedAt": "2026-12-24T12:05:09Z",
+   "candidates": [
+    {
+     "nameJa": "森の図書室",
+     "category": "cafe",
+     "address": "東京都渋谷区宇田川町23-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Xeem0erI_JM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCxJPUj0uC2p-79SGz3x4iDQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-10",
+   "checkedAt": "2026-12-25T06:49:39Z",
+   "candidates": [
+    {
+     "nameJa": "安兵衛 鮨",
+     "category": "sushi",
+     "address": "東京都新宿区西早稲田2-15-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Vb96XuoHWmw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCto5XPKvNYZOf3uRAFoP38g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-27",
+   "checkedAt": "2026-12-25T08:18:52Z",
+   "candidates": [
+    {
+     "nameJa": "丸源ラーメン",
+     "category": "ramen",
+     "branchJa": "練馬光が丘店",
+     "address": "東京都練馬区田柄5-1-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/3sqlj6-DdO4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCuuIGfInx0ie-dZpbmjfKlA"
+   },
+   "language": "ja",
+   "publishedAt": "2025-08-30",
+   "checkedAt": "2026-12-25T08:45:04Z",
+   "candidates": [
+    {
+     "nameJa": "ピノキオラーメン",
+     "category": "ramen",
+     "address": "千葉県君津市北子安2-16-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/qpxYnUCncx0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCttuLbJIIIU2kodELzVwKyg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-11",
+   "checkedAt": "2026-12-25T08:47:14Z",
+   "candidates": [
+    {
+     "nameJa": "とんかつ神楽坂さくら",
+     "category": "tonkatsu",
+     "address": "神奈川県相模原市南区相模大野1-25-3",
+     "branchJa": "相模大野店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/53h58qIv0Pk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCWJpq8VeLN2fcM_z_s58L_Q"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-04",
+   "checkedAt": "2026-12-25T09:03:27Z",
+   "candidates": [
+    {
+     "nameJa": "Bonheur(ボヌール)",
+     "category": "cafe",
+     "address": "埼玉県新座市東北2-27-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/IQdEgOpwVsk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCO5zgpok4Rp46G-TUN6uX1w"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-19",
+   "checkedAt": "2026-12-25T09:09:19Z",
+   "candidates": [
+    {
+     "nameJa": "かぶら屋",
+     "category": "izakaya",
+     "address": "千葉県船橋市宮本8-42-1",
+     "branchJa": "船橋競馬場店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/g0Xl0dLYVfg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCO5zgpok4Rp46G-TUN6uX1w"
+   },
+   "language": "ja",
+   "publishedAt": "2025-08-31",
+   "checkedAt": "2026-12-25T09:09:21Z",
+   "candidates": [
+    {
+     "nameJa": "やよい軒",
+     "category": "other",
+     "address": "千葉県船橋市本町3-2-1",
+     "branchJa": "船橋店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/v_sRBs9x9-Q",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB1yreF9_V1k3I1jxt5KhnA"
+   },
+   "language": "ja",
+   "publishedAt": "2022-05-22",
+   "checkedAt": "2026-12-25T10:17:43Z",
+   "candidates": [
+    {
+     "nameJa": "串カツ田中",
+     "category": "izakaya",
+     "address": "埼玉県新座市東北2-37-17",
+     "branchJa": "志木店"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/wVyrZxfZjlM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCw0zL6vZOb21HNchk1OsvcA"
+   },
+   "language": "ja",
+   "publishedAt": "2025-03-07",
+   "checkedAt": "2026-12-24T08:54:12Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメンショップ",
+     "branchJa": "荏田店",
+     "category": "ramen",
+     "address": "神奈川県横浜市都筑区荏田南5-1-5"
     }
    ]
   }

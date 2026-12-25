@@ -180,5 +180,14 @@
   {"name": "カシバル", "address": "千葉県柏市末広町4-5", "checkedAt": "2026-12-25", "reason": "moved to 旭町1-1-19 in October 2025", "source": "https://kashiwa-tsushin.com/22731.html"},
   {"name": "ぴよこキッチン", "address": "埼玉県朝霞市幸町1-1-29", "checkedAt": "2026-12-25", "reason": "a notice at the shop said that it closes on 28 February (2023) and moves to Kurashiki", "source": "https://www.lemon8-app.com/@saitama.food_tenten/7230001890505867781?region=jp"},
   {"name": "麺処 いとこ", "address": "埼玉県坂戸市緑町13-8", "checkedAt": "2026-12-25", "reason": "moved to 緑町1-8 on 2023-10-01", "source": "https://sakado-tsurugashima.goguynet.jp/2023/10/01/itoko-iten/"},
-  {"name": "ラーメンパワースポット", "address": "神奈川県厚木市林1-26-1", "checkedAt": "2026-12-25", "reason": "closed on 2025-03-29", "source": "https://atsugi-lab.com/close-powerspot2929-202503/"}
+  {"name": "ラーメンパワースポット", "address": "神奈川県厚木市林1-26-1", "checkedAt": "2026-12-25", "reason": "closed on 2025-03-29", "source": "https://atsugi-lab.com/close-powerspot2929-202503/"},
+  {"name": "ガスト", "address": "千葉県船橋市宮本7-1-5", "checkedAt": "2026-12-25", "reason": "closed on 2026-06-17", "source": "https://funabashi.goguynet.jp/2026/06/19/gust/"},
+  {"name": "Godiva", "address": "東京都中央区日本橋1-3-13", "checkedAt": "2026-12-25", "reason": "closed, says a blog of 2026", "source": "https://eat.hangover.work/en/nihonbashi-godiva-hot-chocolixir/"},
+  {"name": "天下一品", "address": "東京都渋谷区恵比寿南1-1-11", "checkedAt": "2026-12-25", "reason": "closed on 2024-06-30", "source": "https://www.shibukei.com/headline/18417/"},
+  {"name": "磯丸水産", "address": "神奈川県横浜市港北区綱島西1-9-17", "checkedAt": "2026-12-25", "reason": "closed on 2025-05-31", "source": "https://tsunashimania.com/toriheichan-tsunashima-open/"},
+  {"name": "はま寿司", "address": "神奈川県横浜市中区本牧原12-1", "checkedAt": "2026-12-25", "reason": "moved to 本牧原17-2 in December 2025", "source": "https://www.japan-odekake-navi.com/openclose-yokohama-hamazushi-20251204/"},
+  {"name": "築地銀だこ", "address": "東京都豊島区西池袋1-22-4", "checkedAt": "2026-12-25", "reason": "closed in autumn 2021", "source": "https://dekamori-tabehoudai.com/ikebukuro-gindakotabehoudai/"},
+  {"name": "小松屋", "address": "東京都中野区中野2-28-8", "checkedAt": "2026-12-25", "reason": "closed on 2022-08-31", "source": "https://nakanoku2shin.com/archives/17625513.html"},
+  {"name": "くいしんぼうがぶ", "address": "東京都目黒区目黒本町3-7-9", "checkedAt": "2026-12-25", "reason": "moved to the shopping street west of Musashi-Koyama station in autumn 2022", "source": "https://creators.yahoo.co.jp/chikuwa/0100322137"},
+  {"name": "悟空", "address": "東京都渋谷区道玄坂2-29-13", "checkedAt": "2026-12-25", "reason": "closed on 2025-12-20", "source": "https://r.gnavi.co.jp/p469900/"}
 ]
