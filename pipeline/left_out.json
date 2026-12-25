@@ -38,5 +38,8 @@
   {"name": "らーめん影武者", "address": "東京都千代田区外神田3-4-16", "checkedAt": "2026-12-24", "reason": "unclear: Yahoo Maps shows it as closed, an article of March 2026 as open", "source": "https://map.yahoo.co.jp/v3/place/vsbA1uUF9vQ"},
   {"name": "SOBOONG", "address": "東京都新宿区大久保2-32-23", "checkedAt": "2026-12-24", "reason": "moved to 百人町2-1-4 next to Shin-Okubo Station around early 2025", "source": "https://ameblo.jp/hanatare-korea/entry-12883937254.html"},
   {"name": "ペガサス", "address": "東京都文京区白山5-1-3", "checkedAt": "2026-12-24", "reason": "closed at the end of 2025, the building is to be replaced", "source": "https://map.yahoo.co.jp/v3/place/D5IQxnuujMM/review"},
-  {"name": "俺の空", "address": "東京都新宿区高田馬場4-2-31", "checkedAt": "2026-12-24", "reason": "closed on 2026-09-20", "source": "https://x.com/baba_keizai/status/2095063948211167544"}
+  {"name": "俺の空", "address": "東京都新宿区高田馬場4-2-31", "checkedAt": "2026-12-24", "reason": "closed on 2026-09-20", "source": "https://x.com/baba_keizai/status/2095063948211167544"},
+  {"name": "麺屋 こうじ", "address": "千葉県柏市旭町1-4-15", "checkedAt": "2026-12-24", "reason": "closed on 2026-09-30; 丸萬中華 took its place", "source": "https://kashiwa-tsushin.com/27118.html"},
+  {"name": "浅草 熟成味噌らーめん のりあき 美々", "address": "東京都台東区駒形1-9-9", "checkedAt": "2026-12-24", "reason": "closed on 2026-07-15", "source": "https://ameblo.jp/garemayu/entry-12884484895.html"},
+  {"name": "道とん堀", "address": "東京都台東区上野5-20-3", "checkedAt": "2026-12-24", "reason": "closed in November 2026; ゑびすばし took its place on 2026-12-01", "source": "https://chiba-style.com/new-open/29424/"}
 ]
