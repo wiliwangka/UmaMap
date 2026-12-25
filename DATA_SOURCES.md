@@ -47,7 +47,7 @@ The public Overpass servers were overloaded during setup (502/504). For heavier 
 ## Dataset
 `pipeline/seeds/reels.json`: 713 reels (692 TikTok, 21 YouTube Shorts). 628 of them are in the published data: 621 in Japanese, 5 in English and 2 in Traditional Chinese. The others name places that wait in the review queue.
 
-`pipeline/seeds/youtube_channels.json`: 8,882 YouTube Shorts (2026-12-24), found by `scan-channels` through the official API and written by `link-shorts`. 8,326 of them are in the local data. With both files, the local data has 1,906 places and 8,954 reels.
+`pipeline/seeds/youtube_channels.json`: 8,933 YouTube Shorts (2026-12-24), found by `scan-channels` through the official API and written by `link-shorts`. 8,377 of them are in the local data. With both files, the local data has 1,947 places and 9,005 reels.
 
 The first dataset came from two blogs and individual videos; it is retired.
 
