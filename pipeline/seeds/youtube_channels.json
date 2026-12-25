@@ -4642,26 +4642,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/B7ijds-WJpc",
-   "creator": {
-    "url": "https://www.youtube.com/@Foodtripjapan"
-   },
-   "language": "ja",
-   "publishedAt": "2023-05-29",
-   "checkedAt": "2026-12-24T04:06:40Z",
-   "candidates": [
-    {
-     "restaurantSlug": "byuljan-shinokubo",
-     "singleBranch": true,
-     "nameJa": "ビョルジャン",
-     "nameZh": "Byuljan（韓國料理）",
-     "category": "other",
-     "address": "東京都新宿区大久保2-32-3 リスボンビル 2F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/3WjL0wo5NxE",
    "creator": {
     "url": "https://www.youtube.com/@Foodtripjapan"
@@ -87295,7 +87275,7 @@
     {
      "nameJa": "梅田食堂",
      "category": "other",
-     "address": "東京都文京区湯島3-42-2"
+     "address": "東京都文京区湯島3-45-8"
     }
    ]
   },
@@ -96088,7 +96068,7 @@
     {
      "nameJa": "せきね",
      "category": "yakitori",
-     "address": "東京都北区中里1-4-4"
+     "address": "東京都豊島区駒込1-29-2"
     }
    ]
   },
@@ -99417,23 +99397,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/Ms6jTGVDl34",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC1uOoeTiO38c-3wDrt6hxSQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-02",
-   "checkedAt": "2026-12-24T07:37:16Z",
-   "candidates": [
-    {
-     "nameJa": "佃 瀧三郎",
-     "category": "other",
-     "address": "東京都台東区浅草2-14-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/ZNhRmWFhGsU",
    "creator": {
     "url": "https://www.youtube.com/channel/UC1uOoeTiO38c-3wDrt6hxSQ"
@@ -101827,23 +101790,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/R7WyE778Su8",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCgOw2uxgMpUr4hZLI0vMa-w"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-22",
-   "checkedAt": "2026-12-24T08:08:14Z",
-   "candidates": [
-    {
-     "nameJa": "hello!",
-     "category": "cafe",
-     "address": "東京都渋谷区宇田川町15-15"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/pvCTOzwJXkA",
    "creator": {
     "url": "https://www.youtube.com/channel/UCcUNhahb5EDDaHT3A-hoEHg"
@@ -102616,23 +102562,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/RGSjbeBb46U",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCfoagraa4pkGKo7rDvZOGvA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-06-30",
-   "checkedAt": "2026-12-24T08:21:34Z",
-   "candidates": [
-    {
-     "nameJa": "パープル",
-     "category": "other",
-     "address": "埼玉県新座市東北2-32-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/htAzj4NxAgg",
    "creator": {
     "url": "https://www.youtube.com/channel/UCfoagraa4pkGKo7rDvZOGvA"
@@ -103329,23 +103258,6 @@
      "nameJa": "大船海鮮食堂 魚福",
      "category": "other",
      "address": "神奈川県鎌倉市大船1-10-15"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/r6M749WMCUk",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC-km1012mEUQQLGxggmrazw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-21",
-   "checkedAt": "2026-12-24T08:26:39Z",
-   "candidates": [
-    {
-     "nameJa": "神の手",
-     "category": "ramen",
-     "address": "東京都杉並区梅里1-18-12"
     }
    ]
   },
@@ -111807,23 +111719,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/bCopeprW2d8",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCehy6LNWAXD3Fn3TNadBfmg"
-   },
-   "language": "ja",
-   "publishedAt": "2023-10-07",
-   "checkedAt": "2026-12-24T06:32:56Z",
-   "candidates": [
-    {
-     "nameJa": "神の手",
-     "category": "ramen",
-     "address": "東京都杉並区梅里1-18-12"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/Sq3JtujUYKg",
    "creator": {
     "url": "https://www.youtube.com/channel/UCGuKu8xJgBbOrM8xwKM_1zg"
@@ -112540,23 +112435,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/-eYU1s2Rm0s",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC-km1012mEUQQLGxggmrazw"
-   },
-   "language": "ja",
-   "publishedAt": "2023-06-06",
-   "checkedAt": "2026-12-24T08:27:05Z",
-   "candidates": [
-    {
-     "nameJa": "神の手",
-     "category": "ramen",
-     "address": "東京都杉並区梅里1-18-12"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/_IXemHIFxEo",
    "creator": {
     "url": "https://www.youtube.com/channel/UC-km1012mEUQQLGxggmrazw"
@@ -112705,23 +112583,6 @@
      "nameJa": "みさわ",
      "category": "other",
      "address": "東京都渋谷区神泉町9-6"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/i6LH7WRR80c",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCxF3FMkATZ3f6CEPBFgVobQ"
-   },
-   "language": "ja",
-   "publishedAt": "2021-11-20",
-   "checkedAt": "2026-12-24T08:47:26Z",
-   "candidates": [
-    {
-     "nameJa": "神の手",
-     "category": "ramen",
-     "address": "東京都杉並区梅里1-18-12"
     }
    ]
   },
@@ -120854,7 +120715,7 @@
    "candidates": [
     {
      "nameJa": "大勝軒",
-     "category": "chinese",
+     "category": "ramen",
      "address": "東京都台東区浅草橋2-28-10"
     }
    ]
@@ -121130,7 +120991,7 @@
    "candidates": [
     {
      "nameJa": "大勝軒",
-     "category": "chinese",
+     "category": "ramen",
      "address": "東京都台東区浅草橋2-28-10"
     }
    ]
@@ -121477,7 +121338,7 @@
    "candidates": [
     {
      "nameJa": "大勝軒",
-     "category": "chinese",
+     "category": "ramen",
      "address": "東京都台東区浅草橋2-28-10"
     }
    ]
@@ -124149,24 +124010,6 @@
      "nameJa": "ちんや",
      "category": "other",
      "address": "東京都台東区花川戸2-16-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/6Syyy1YMj4c",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCbP1zE0GuAvBTKGBTOoPOIg"
-   },
-   "language": "ja",
-   "publishedAt": "2024-11-24",
-   "checkedAt": "2026-12-24T07:39:15Z",
-   "candidates": [
-    {
-     "nameJa": "ラーメン二郎",
-     "category": "ramen",
-     "branchJa": "亀戸店",
-     "address": "東京都江東区亀戸4-35-17"
     }
    ]
   },
@@ -182169,40 +182012,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/DmnNxYCy8bU",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCxL4BXKYBIg3smmpJN9btJA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-22",
-   "checkedAt": "2026-12-25T09:17:56Z",
-   "candidates": [
-    {
-     "nameJa": "食堂 七彩",
-     "category": "ramen",
-     "address": "東京都中野区鷺宮3-1-12"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/FVpgJYrxXd8",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCxL4BXKYBIg3smmpJN9btJA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-22",
-   "checkedAt": "2026-12-25T09:17:56Z",
-   "candidates": [
-    {
-     "nameJa": "食堂 七彩",
-     "category": "ramen",
-     "address": "東京都中野区鷺宮3-1-12"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/cZyfmC9JPqQ",
    "creator": {
     "url": "https://www.youtube.com/channel/UCh7Ir7wkuCTlfYOmyYaqyPw"
@@ -189991,7 +189800,7 @@
    "candidates": [
     {
      "nameJa": "つるとんたん",
-     "category": "other",
+     "category": "udon",
      "address": "東京都新宿区歌舞伎町2-26-3",
      "branchJa": "新宿店"
     }
@@ -190329,7 +190138,7 @@
    "candidates": [
     {
      "nameJa": "ジャンクガレッジ",
-     "category": "chinese",
+     "category": "ramen",
      "address": "埼玉県さいたま市浦和区常盤9-20-10",
      "branchJa": "北浦和店"
     }
@@ -190382,7 +190191,7 @@
    "candidates": [
     {
      "nameJa": "ジャンクガレッジ",
-     "category": "chinese",
+     "category": "ramen",
      "address": "埼玉県さいたま市浦和区常盤9-20-10",
      "branchJa": "北浦和店"
     }
@@ -190686,7 +190495,7 @@
    "candidates": [
     {
      "nameJa": "つるとんたん",
-     "category": "other",
+     "category": "udon",
      "address": "東京都新宿区歌舞伎町2-26-3",
      "branchJa": "新宿店"
     }
