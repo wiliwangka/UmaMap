@@ -30,6 +30,7 @@ Four places are named in a reel that gives no address. Their addresses were conf
 - Discovering Instagram, TikTok or Xiaohongshu posts by place without authorization.
 - letsgojp.com and bring-you.info: returned 403 to our client.
 - Google and Tabelog ratings: not collected.
+- Google Maps place data: not used. The [Google Maps Platform terms](https://cloud.google.com/maps-platform/terms) (3.2.3, read on 2026-12-25) forbid copying business names and addresses, use with a non-Google map, and listings or directory services, also through the paid Places API. The owner may look places up by hand.
 - Tabelog listings: its [terms](https://tabelog.com/help/rules/) (articles 8 and 9, read directly) prohibit copying or storing them without consent, and its site shows a bot check. We never contact it. A few places link to their Tabelog page because OpenStreetMap lists it as their website.
 - Instagram, Facebook and TikTok search: needs a login, so nothing is collected from it. The site only offers visitors a search link.
 
