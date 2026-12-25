@@ -61,6 +61,7 @@ TWO_SHOPS_M = 500  # nearer than this, two addresses can be one shop that is wri
 NOT_FOOD = 200  # of so many videos of a channel, one in a hundred must point to a shop. If not, it is not read further
 SAVE_SECONDS = 60  # a scan that is killed reads the channels of the last minute again
 OWN_SHOP = 3  # a channel that shows one shop this often, and in a third of its matches, probably belongs to it
+OWN_SHOP_MANY = 10  # or this often, and in two thirds of the matches that name a shop
 MAX_FAILURES = 3  # in a row, then the run stops
 SEEDS = "youtube_channels.json"
 QUERY_WORDS = ("グルメ", "ラーメン", "ランチ", "居酒屋", "カフェ")
@@ -883,16 +884,21 @@ def _other_name(finder: Finder, reading: Reading, base: dict, places: list[Place
     return None if any(k and (k in key or key in k) for k in map(name_key, own)) else name
 
 
+_CHANNEL_WORDS = re.compile(r"公式|オフィシャル|チャンネル|ちゃんねる|\bofficial\b|\bchannel\b", re.IGNORECASE)
+
+
 def _named_after(finder: Finder, channel: str, place: Place) -> bool:
-    title = name_key(channel)
+    full, short_title = name_key(channel), name_key(_CHANNEL_WORDS.sub(" ", nfkc(channel)))
     names = {k for n in place.names for k in (name_key(n), finder.names.core(n, place.branch))}
     # The owner of 架空亭新宿 is called 架空亭.
     short = {k.removesuffix(p) for k in names for p in finder.names.places if k.endswith(p)}
     names |= {k for k in short if len(k) >= 3 and not _is_dish(k)}
     names = {k for k in names if len(k) >= 2 and k not in _GENERIC}
-    return any(k in title for k in names) or (
-        len(title) >= 3 and title not in _GENERIC and any(title in k for k in names)
-    )  # fmt: skip
+    if any(k in full or k in short_title for k in names):
+        return True
+    # うどんチャンネル and 下北沢チャンネル do not belong to うどん花丸 下北沢.
+    titles = {full} if _is_dish(short_title) or short_title in finder.names.places else {full, short_title}
+    return any(len(t) >= 3 and t not in _GENERIC and any(t in k for k in names) for t in titles)
 
 
 _OWN = "this channel keeps showing this shop, so it may be its own"
@@ -913,7 +919,11 @@ def _own_shops(matches: dict[str, dict]) -> None:
     for entries in channels.values():
         # By name too: a shop gets its slug when it is listed, and the older videos do not have it.
         counts = Counter(r for e in entries for r in {r for p in e["places"] for r in _both(p)})
-        own = {r for r, n in counts.items() if n >= OWN_SHOP and n * 3 >= len(entries)}
+        named = sum(bool(e["places"]) for e in entries)
+        own = {
+            r for r, n in counts.items()
+            if (n >= OWN_SHOP and n * 3 >= len(entries)) or (n >= OWN_SHOP_MANY and n * 3 >= named * 2)
+        }  # fmt: skip
         for e in entries:
             if e["status"] in ("linked", "new", "labelled") and any(_both(p) & own for p in e["places"]):
                 e["status"], e["reason"] = "unclear", _OWN
@@ -1333,6 +1343,30 @@ def _shops_in(m: dict) -> list[tuple[str | None, str, str]]:
     ) for c in found]  # fmt: skip
 
 
+_MONTH = r"(20\d\d)年\s*(1[0-2]|0?[1-9])月"
+_VISITED = (  # 2023年7月当時 / 2023年7月に新橋本店で撮影 / 訪問日：2025.10.24 / a title that ends with 2024年02月
+    re.compile(
+        _MONTH + r"(?:(?!オープン|開店|開業|創業|移転|リニューアル|時点|現在|open)[^。！!\n〜~年]){0,12}?"
+        r"(?:当時|撮影|訪問|来店)",
+        re.IGNORECASE,
+    ),
+    re.compile(r"(?:撮影|訪問|来店)[^\d\n]{0,4}(20\d\d)\s*[年./-]\s*(1[0-2]|0?[1-9])(?!\d)"),
+)
+_TITLE_MONTH = re.compile(_MONTH + r"\s*$")
+_AS_OF = re.compile(_MONTH + r"\s*(?:\d{1,2}日)?\s*(?:時点|現在(?!の(?:場所|地|店)))")
+
+
+def _shown_on(m: dict) -> str:
+    """The day that a Short shows: its date, or the start of the month in which it says that it was filmed. Some
+    channels put old videos online again, and a shop can have closed in between. 「2026年6月時点で127店」 says less than
+    a visit, so it counts only alone."""
+    title, text = nfkc(m["title"]), nfkc(m["description"])
+    said = [day for pattern in _VISITED for day in pattern.findall(f"{title}\n{text}")] + _TITLE_MONTH.findall(title)
+    said = said or _AS_OF.findall(f"{title}\n{text}")
+    filmed = max((f"{year}-{int(month):02}-01" for year, month in said), default="9999")
+    return min(m["publishedAt"][:10], filmed)
+
+
 def _last_seen(cfg: Config, matches: dict) -> dict[tuple, str]:
     """Shop -> the day of its newest Short, or of the search in still_open.json that found no closure."""
     searched = _searched(cfg)
@@ -1340,7 +1374,7 @@ def _last_seen(cfg: Config, matches: dict) -> dict[tuple, str]:
     for m in matches.values():
         if m["status"] in ("new", "labelled"):
             for at, name, branch in _shops_in(m):
-                days = m["publishedAt"][:10], searched.get((at, name), ""), searched.get((at, name + branch), "")
+                days = _shown_on(m), searched.get((at, name), ""), searched.get((at, name + branch), "")
                 out[at, name, branch] = max(out.get((at, name, branch), ""), *days)
     return out
 

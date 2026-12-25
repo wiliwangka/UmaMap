@@ -513,6 +513,35 @@ def test_the_owner_of_a_shop_with_a_station_in_its_name(world, channel, shop, ow
     assert only(world)["status"] == status
 
 
+@pytest.mark.parametrize(("shop", "name", "status"), [
+    ("架空亭 銀次", "架空亭チャンネル", "unclear"),
+    ("架空亭 銀次", "【公式】架空亭 Official Channel", "unclear"),
+    ("架空亭 銀次", "公式チャンネル", "linked"),  # nothing is left of this one
+    ("架空亭 銀次", "食べ歩きチャンネル", "linked"),
+    ("うどん銀次", "うどんチャンネル", "linked"),  # a dish, not a shop
+    ("見本銀次", "見本チャンネル", "linked"),  # a station
+    ("BUTTERMILK CHANNEL", "BUTTERMILK CHANNEL JAPAN", "unclear"),
+])  # fmt: skip
+def test_the_word_channel_does_not_hide_the_owner(world, channel, shop, name, status):
+    world.seed(post(1, [candidate(shop, singleBranch=True)]))
+    channel(video(1, f"{shop}\n東京都架空区見本町1-2-3"), name=name)
+    assert only(world)["status"] == status
+
+
+@pytest.mark.parametrize(("shown", "elsewhere", "status"), [(10, 5, "unclear"), (9, 4, "linked"), (10, 6, "linked")])
+def test_a_shop_in_most_of_the_videos_that_name_one(world, channel, shown, elsewhere, status):
+    """Two thirds. Most videos of its owner have an address, too, but name no shop that we know."""
+    other = "東京都架空区見本町9-9-9"
+    world.places |= {"9-9-9": (35.7045, 139.7000), "5-5-5": (35.7081, 139.7000)}
+    world.seed(
+        post(1, [candidate(singleBranch=True)]),
+        post(2, [candidate("見本食堂", restaurantSlug="fixture-mihon", address=other)]),
+    )
+    texts = [KNOWN] * shown + [f"見本食堂\n{other}"] * elsewhere + ["工場\n東京都架空区見本町5-5-5"] * 40
+    channel(*(video(n, text) for n, text in enumerate(texts, 1)))
+    assert saved(world)[vid(1)]["status"] == status
+
+
 def test_a_channel_that_we_know_to_belong_to_a_shop(world, channel):
     """Its name does not say so: hirkiya."""
     known = video(1, "架空亭\n東京都架空区見本町1-2-3")

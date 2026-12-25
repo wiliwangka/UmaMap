@@ -251,6 +251,31 @@ def test_a_shop_from_openstreetmap_needs_a_recent_short_too(world, scan, day, ad
     assert link_shorts(world.cfg, include_new=True)["added"] == added
 
 
+@pytest.mark.parametrize(("title", "text", "added"), [
+    ("見本食堂", "※掲載情報は、2023年7月当時のものです。", 0),
+    ("見本食堂", "※映像は2024年4月に撮影したものです。", 0),
+    ("見本食堂 2024年02月", "", 0),
+    ("見本食堂", "２０２４年１２月３日訪問", 0),
+    ("見本食堂", "2024年4月に撮影、2026年11月に訪問", 1),  # the last visit counts
+    ("見本食堂", "2023年7月に新橋本店で撮影", 0),
+    ("見本食堂", "2023年4月・10月の撮影時点の情報です", 0),
+    ("見本食堂", "訪問日：2025.10.24", 0),
+    ("見本食堂", "2026年10月時点で4万人が保存\n映像は2023年9月に撮影", 0),  # the visit counts, not the number
+    ("見本食堂", "2026年10月時点で営業中、撮影は2023年9月", 0),
+    ("見本食堂", "2023年7月時点の情報です", 0),
+    ("見本食堂 2023年7月時点の価格", "", 0),
+    ("見本食堂", "2024年4月オープンの店を訪問", 1),
+    ("見本食堂", "2015年2月〜毎日撮影", 1),
+    ("見本食堂", "2024年4月オープン", 1),
+    ("見本食堂", "2024年4月現在の場所に移転", 1),
+    ("見本食堂", "2024年13月撮影", 1),
+])  # fmt: skip
+def test_an_old_visit_that_went_online_again_is_old(world, scan, title, text, added):
+    scan(video(1, f"🏠：見本食堂\n{AT}\n{text}", title=title, day="2026-12-01"))
+    out = link_shorts(world.cfg, include_labelled=True)
+    assert (out["added"], out["shopsNotSeenLately"]) == (added, 1 - added)
+
+
 @pytest.mark.parametrize("bad", ["2026/12/20", "x", None, 20261220])
 def test_a_search_without_a_proper_day_is_reported(world, scan, bad):
     scan(video(1, f"🏠：見本食堂\n{AT}", day="2025-01-01"))

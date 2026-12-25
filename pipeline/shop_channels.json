@@ -1,5 +1,11 @@
 [
   {"channel": "UCGzbhqR0zaTi5OTEygbVZWA", "checkedAt": "2026-12-24", "reason": "belongs to the restaurant ヒロキヤ"},
   {"channel": "UC4v-D1vHsHaVj30R9S2HyIw", "checkedAt": "2026-12-24", "reason": "shows only the shops of ヒロキヤ and its sister shop, so it belongs to them"},
-  {"channel": "UChVbX36CsJDaqhvG5hRS4Ug", "checkedAt": "2026-12-24", "reason": "the channel of a shopping arcade, which advertises its tenants"}
+  {"channel": "UChVbX36CsJDaqhvG5hRS4Ug", "checkedAt": "2026-12-24", "reason": "the channel of a shopping arcade, which advertises its tenants"},
+  {"channel": "UCavcENy3XFfIyJAyuKIRvEg", "checkedAt": "2026-12-25", "reason": "belongs to the restaurants 麺屋武蔵"},
+  {"channel": "UC80ckGy6tCQ51meYeoC73xA", "checkedAt": "2026-12-25", "reason": "belongs to the noodle maker that runs the restaurant 麺彩房"},
+  {"channel": "UCksirI6d4-5M6LC4DRWWHgA", "checkedAt": "2026-12-25", "reason": "belongs to a restaurant company and shows its own shops"},
+  {"channel": "UCf7ZhAtzNZfgyX5bmnR3eWQ", "checkedAt": "2026-12-25", "reason": "advertises the ramen that it sells by mail"},
+  {"channel": "UCqHG_LwvA_5t04O3Hn565Bg", "checkedAt": "2026-12-25", "reason": "belongs to a food importer, which advertises its products with restaurants"},
+  {"channel": "UCoHYEjUkBaLdc-ogQVZcMGw", "checkedAt": "2026-12-25", "reason": "belongs to a supplier of restaurants, which shows its own shops and customers"}
 ]
