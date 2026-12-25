@@ -167001,6 +167001,125 @@
      "address": "東京都品川区西五反田7-13-5"
     }
    ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/4awnzV3mDD4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCQNPGOj47f9O-VKQnMgfiYQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-03",
+   "checkedAt": "2026-12-24T04:26:35Z",
+   "candidates": [
+    {
+     "nameJa": "BONTA ITALIA",
+     "category": "other",
+     "address": "東京都渋谷区猿楽町12-35"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/IyWjnQFR5_A",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB8Sv1rILoS9nkRxXKoYRjw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-02",
+   "checkedAt": "2026-12-24T04:29:53Z",
+   "candidates": [
+    {
+     "nameJa": "トラットリア メッツァニィノ",
+     "category": "other",
+     "address": "東京都中央区銀座5-5-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/BO4vP4PHwfQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCAVK0gmglxSzUjzXRyH7-yQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-03",
+   "checkedAt": "2026-12-24T04:33:25Z",
+   "candidates": [
+    {
+     "nameJa": "BONTA ITALIA",
+     "category": "other",
+     "address": "東京都渋谷区猿楽町12-35"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/uNdBZ3T-g8A",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC8MLgXrhfPQnedesdL6kofA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-09",
+   "checkedAt": "2026-12-24T07:57:10Z",
+   "candidates": [
+    {
+     "nameJa": "らん月",
+     "category": "other",
+     "address": "東京都中央区銀座3-3-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/QdWgHdurDX4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC8MLgXrhfPQnedesdL6kofA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-12",
+   "checkedAt": "2026-12-24T07:57:10Z",
+   "candidates": [
+    {
+     "nameJa": "トラットリア メッツァニィノ",
+     "category": "other",
+     "address": "東京都中央区銀座5-5-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/wAe9-FADSe4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCQscP4pD8ArXL0hKsfWH9wg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-20",
+   "checkedAt": "2026-12-24T08:29:57Z",
+   "candidates": [
+    {
+     "nameJa": "楽風",
+     "category": "cafe",
+     "address": "埼玉県さいたま市浦和区岸町4-25-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/nve3xc8kXE4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UClK6tvce0f-xlwQ73s_pM3g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-21",
+   "checkedAt": "2026-12-24T12:27:59Z",
+   "candidates": [
+    {
+     "nameJa": "いさりび",
+     "category": "other",
+     "address": "千葉県船橋市本町7-5-4 ワールドビル 1F"
+    }
+   ]
   }
  ]
 }
