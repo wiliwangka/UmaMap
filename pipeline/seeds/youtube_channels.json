@@ -42614,26 +42614,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/wwYJc0jfHm0",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCT8l68ezyCE52-QiWJJsDZQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-13",
-   "checkedAt": "2026-12-24T06:20:43Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/OG30HzyeM2U",
    "creator": {
     "url": "https://www.youtube.com/channel/UCA1Aytg9Rvn_krFQGv9XDRA"
@@ -45027,308 +45007,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/T8SLsz61uZo",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCCOaKym_MxX_Ux3U37QVVzw"
-   },
-   "language": "ja",
-   "publishedAt": "2025-11-22",
-   "checkedAt": "2026-12-24T06:22:12Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/ui8JENS77cs",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA5aHvNEuSK_UgwJdZV7OCg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-10-08",
-   "checkedAt": "2026-12-24T06:22:18Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/_5kOrfUAX_w",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA5aHvNEuSK_UgwJdZV7OCg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-09-07",
-   "checkedAt": "2026-12-24T06:22:18Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/S_Vmzd9Zhnc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA5aHvNEuSK_UgwJdZV7OCg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-24",
-   "checkedAt": "2026-12-24T06:22:18Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/GvkxEELSq8A",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-24",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/48jOSYuDECw",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-21",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "benizuru-asakusa",
-     "singleBranch": true,
-     "nameJa": "紅鶴",
-     "nameZh": "紅鶴",
-     "category": "cafe",
-     "address": "東京都台東区西浅草2-1-11"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/bLw-MehmqTY",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-19",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/HCJ_y5bH7VY",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-18",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "yatai-ramen-shunyacchan",
-     "singleBranch": true,
-     "nameJa": "屋台ラーメン しゅんやっちゃん",
-     "nameZh": "屋台拉麵 Shunyacchan",
-     "category": "ramen",
-     "address": "東京都八王子市初沢町1277-8"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/T1D4G9wR7P8",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-16",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "hannari-inari",
-     "branchSlug": "kamakura-honten",
-     "nameJa": "鎌倉 はんなりいなり",
-     "nameZh": "鎌倉 Hannari Inari",
-     "branchJa": "鎌倉小町通り本店",
-     "category": "street_food",
-     "address": "神奈川県鎌倉市小町2-8-6"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/qH-37hcZ32c",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-12",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "hannari-inari",
-     "branchSlug": "kamakura-honten",
-     "nameJa": "鎌倉 はんなりいなり",
-     "nameZh": "鎌倉 Hannari Inari",
-     "branchJa": "鎌倉小町通り本店",
-     "category": "street_food",
-     "address": "神奈川県鎌倉市小町2-8-6"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/7Ym-SvoflIc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-08",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "benizuru-asakusa",
-     "singleBranch": true,
-     "nameJa": "紅鶴",
-     "nameZh": "紅鶴",
-     "category": "cafe",
-     "address": "東京都台東区西浅草2-1-11"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/ons7KDrTU70",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-07-02",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "kotobuki-seian",
-     "singleBranch": true,
-     "nameJa": "寿清庵",
-     "nameZh": "壽清庵",
-     "category": "matcha",
-     "address": "東京都台東区浅草2-7-21"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/ACWXKCaVehI",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-06-27",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/gV6eQigNHU0",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-06-27",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "tonton-matsudo",
-     "singleBranch": true,
-     "nameJa": "中華料理 東東",
-     "nameZh": "中華料理 東東",
-     "category": "chinese",
-     "address": "千葉県松戸市紙敷1-14-4"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/Y_YJ1k9XbKc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCKkrCM6e2sAxUiWw1lkXFKQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-06-27",
-   "checkedAt": "2026-12-24T06:22:38Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/wFPp45nsedY",
    "creator": {
     "url": "https://www.youtube.com/channel/UC6N83rzkqcZvO-zdPh_ektQ"
@@ -45605,26 +45283,6 @@
      "nameZh": "銀座 Matsumoto",
      "category": "hamburg_steak",
      "address": "東京都中央区銀座7-7-19 ニューセンタービル 2F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/qnZDwDzlpDs",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCAEjaz14nbCHXv-VrNkB7dg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-10",
-   "checkedAt": "2026-12-24T06:23:00Z",
-   "candidates": [
-    {
-     "restaurantSlug": "kagurazaka-cococino",
-     "singleBranch": true,
-     "nameJa": "神楽坂ココチーノ",
-     "nameZh": "神樂坂 Cococino",
-     "category": "other",
-     "address": "東京都新宿区神楽坂3-1-15 シャトー寿寿 1F"
     }
    ]
   },
@@ -49480,249 +49138,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/HHmZvK0BOgA",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-02-20",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "age3",
-     "branchSlug": "ginza",
-     "nameJa": "Age.3",
-     "nameZh": "Age.3 炸三明治",
-     "branchJa": "GINZA",
-     "category": "dessert",
-     "address": "東京都中央区銀座1-24-11 杉浦ビル1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/zK4OLcmZCn0",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-02-20",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "edo-yakiniku",
-     "singleBranch": true,
-     "nameJa": "江戸焼肉",
-     "nameZh": "江戶燒肉",
-     "category": "yakiniku",
-     "address": "東京都中央区銀座6-6-5 HULIC &New GINZA NAMIKI6 4F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/f8tsusylqHQ",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-02-19",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/xNLFJR1UqTA",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-01-31",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "age3",
-     "branchSlug": "ginza",
-     "nameJa": "Age.3",
-     "nameZh": "Age.3 炸三明治",
-     "branchJa": "GINZA",
-     "category": "dessert",
-     "address": "東京都中央区銀座1-24-11 杉浦ビル1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/M_ll1TWupSs",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-01-16",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "omu-no-hosomichi",
-     "singleBranch": true,
-     "nameJa": "オムの細道",
-     "nameZh": "Omu no Hosomichi 蛋包飯",
-     "category": "other",
-     "address": "東京都墨田区立花3-2-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/OBg77Qub8-c",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-01-10",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "tsukiji-yamacho",
-     "singleBranch": true,
-     "nameJa": "築地 山長",
-     "nameZh": "築地 山長",
-     "category": "street_food",
-     "address": "東京都中央区築地4-10-10"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/vn3mYU99R1A",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-01-09",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "cafe-accueil",
-     "branchSlug": "ebisu",
-     "nameJa": "カフェ アクイーユ",
-     "nameZh": "Cafe Accueil",
-     "branchJa": "恵比寿",
-     "category": "cafe",
-     "address": "東京都渋谷区恵比寿西2-10-10 エレガンテヴィータ 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/ryFIm1FzM38",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-01-08",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "wagyu-sanshimai",
-     "singleBranch": true,
-     "nameJa": "和牛 三姉妹",
-     "nameZh": "和牛 三姊妹",
-     "category": "wagyu",
-     "address": "東京都台東区上野6-5-7 JUNビル 2F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/15hlu_f47VE",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2023-12-26",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "omu-no-hosomichi",
-     "singleBranch": true,
-     "nameJa": "オムの細道",
-     "nameZh": "Omu no Hosomichi 蛋包飯",
-     "category": "other",
-     "address": "東京都墨田区立花3-2-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/BUcpjoYgk2k",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2023-12-23",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "restaurantSlug": "omu-no-hosomichi",
-     "singleBranch": true,
-     "nameJa": "オムの細道",
-     "nameZh": "Omu no Hosomichi 蛋包飯",
-     "category": "other",
-     "address": "東京都墨田区立花3-2-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/GKQDqdn-mZA",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2023-12-12",
-   "checkedAt": "2026-12-24T06:33:08Z",
-   "candidates": [
-    {
-     "restaurantSlug": "akimp-oshiage",
-     "singleBranch": true,
-     "nameJa": "akim'p",
-     "nameZh": "akim'p",
-     "category": "dessert",
-     "address": "東京都墨田区業平4-8-7 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/i8x2Aquh_GY",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2023-11-25",
-   "checkedAt": "2026-12-24T06:33:08Z",
-   "candidates": [
-    {
-     "restaurantSlug": "park-store-ikejiri",
-     "singleBranch": true,
-     "nameJa": "PARK STORE",
-     "nameZh": "PARK STORE",
-     "category": "dessert",
-     "address": "東京都世田谷区池尻1-7-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/daM5eT-6Uyw",
    "creator": {
     "url": "https://www.youtube.com/channel/UCBGnvcM6Q4UExn_eGQjYA5Q"
@@ -49980,87 +49395,6 @@
      "nameJa": "アメリカンダイナーアンドラ",
      "category": "western",
      "address": "東京都台東区東上野5-13-7"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/kZ9qMs69wjk",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA_P0IHGqHgA1GAMwOYucNQ"
-   },
-   "language": "ja",
-   "publishedAt": "2024-07-27",
-   "checkedAt": "2026-12-24T06:33:33Z",
-   "candidates": [
-    {
-     "restaurantSlug": "shichibei-takadanobaba",
-     "branchSlug": "takadanobaba",
-     "nameJa": "とんかつ七兵衛",
-     "nameZh": "炸豬排 七兵衛",
-     "branchJa": "高田馬場店",
-     "category": "tonkatsu",
-     "address": "東京都新宿区高田馬場3-4-13 日鉄ビル 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/OAD7D55lKzM",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA_P0IHGqHgA1GAMwOYucNQ"
-   },
-   "language": "ja",
-   "publishedAt": "2024-07-06",
-   "checkedAt": "2026-12-24T06:33:33Z",
-   "candidates": [
-    {
-     "restaurantSlug": "chaya-kado",
-     "singleBranch": true,
-     "nameJa": "茶屋かど",
-     "nameZh": "茶屋 Kado",
-     "category": "other",
-     "address": "神奈川県鎌倉市山ノ内1518"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/qO_V5Pb4paM",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA_P0IHGqHgA1GAMwOYucNQ"
-   },
-   "language": "ja",
-   "publishedAt": "2024-06-08",
-   "checkedAt": "2026-12-24T06:33:33Z",
-   "candidates": [
-    {
-     "restaurantSlug": "yatai-ramen-shunyacchan",
-     "singleBranch": true,
-     "nameJa": "屋台ラーメン しゅんやっちゃん",
-     "nameZh": "屋台拉麵 Shunyacchan",
-     "category": "ramen",
-     "address": "東京都八王子市初沢町1277-8"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/s5pmWxp_55A",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA_P0IHGqHgA1GAMwOYucNQ"
-   },
-   "language": "ja",
-   "publishedAt": "2024-06-04",
-   "checkedAt": "2026-12-24T06:33:33Z",
-   "candidates": [
-    {
-     "restaurantSlug": "omu-no-hosomichi",
-     "singleBranch": true,
-     "nameJa": "オムの細道",
-     "nameZh": "Omu no Hosomichi 蛋包飯",
-     "category": "other",
-     "address": "東京都墨田区立花3-2-1"
     }
    ]
   },
@@ -59359,44 +58693,6 @@
      "nameJa": "アメリカンダイナーアンドラ",
      "category": "western",
      "address": "東京都台東区東上野5-13-7"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/MGeejqCr9D8",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC04O_rCSlVpzNOKM7gd9qIw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-06-04",
-   "checkedAt": "2026-12-24T07:43:22Z",
-   "candidates": [
-    {
-     "restaurantSlug": "american-diner-andra",
-     "nameJa": "アメリカンダイナーアンドラ",
-     "category": "western",
-     "address": "東京都台東区東上野5-13-7"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/SZRAXkbnqDg",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC04O_rCSlVpzNOKM7gd9qIw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-06-03",
-   "checkedAt": "2026-12-24T07:43:22Z",
-   "candidates": [
-    {
-     "restaurantSlug": "kagurazaka-cococino",
-     "singleBranch": true,
-     "nameJa": "神楽坂ココチーノ",
-     "nameZh": "神樂坂 Cococino",
-     "category": "other",
-     "address": "東京都新宿区神楽坂3-1-15 シャトー寿寿 1F"
     }
    ]
   },
@@ -73705,127 +73001,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/0DQ8C5GIGfc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-14",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "restaurantSlug": "yatai-ramen-shunyacchan",
-     "singleBranch": true,
-     "nameJa": "屋台ラーメン しゅんやっちゃん",
-     "nameZh": "屋台拉麵 Shunyacchan",
-     "category": "ramen",
-     "address": "東京都八王子市初沢町1277-8"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/MBXMjCSuuE4",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-14",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "restaurantSlug": "wakaba-tsukiji",
-     "singleBranch": true,
-     "nameJa": "若葉",
-     "nameZh": "若葉",
-     "category": "ramen",
-     "address": "東京都中央区築地4-9-11"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/ApOkheY3n4Y",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-14",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "restaurantSlug": "tonton-matsudo",
-     "singleBranch": true,
-     "nameJa": "中華料理 東東",
-     "nameZh": "中華料理 東東",
-     "category": "chinese",
-     "address": "千葉県松戸市紙敷1-14-4"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/Ek8FG-ebCog",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-13",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "restaurantSlug": "meat-yazawa",
-     "branchSlug": "gotanda",
-     "nameJa": "ミート矢澤",
-     "nameZh": "Meat 矢澤",
-     "branchJa": "五反田本店",
-     "category": "hamburg_steak",
-     "address": "東京都品川区西五反田2-15-13 ニューハイツ西五反田 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/xlG7scG-WlM",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-13",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "restaurantSlug": "wakaba-tsukiji",
-     "singleBranch": true,
-     "nameJa": "若葉",
-     "nameZh": "若葉",
-     "category": "ramen",
-     "address": "東京都中央区築地4-9-11"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/erh_XRLVnhY",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-12",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "restaurantSlug": "tonton-matsudo",
-     "singleBranch": true,
-     "nameJa": "中華料理 東東",
-     "nameZh": "中華料理 東東",
-     "category": "chinese",
-     "address": "千葉県松戸市紙敷1-14-4"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/4m4TbBqfixk",
    "creator": {
     "url": "https://www.youtube.com/channel/UCktM10npkJdCurHI-Y95JrA"
@@ -76938,26 +76113,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/fQrGhKgkq8w",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC5A8LLLxM_rUCKGDFLGvhqA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-01-11",
-   "checkedAt": "2026-12-24T11:51:45Z",
-   "candidates": [
-    {
-     "restaurantSlug": "tamagawaya-saketen",
-     "singleBranch": true,
-     "nameJa": "玉川屋酒店",
-     "nameZh": "玉川屋酒店（炒飯）",
-     "category": "other",
-     "address": "東京都大田区西蒲田7-34-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/VTp-3dLdsh4",
    "creator": {
     "url": "https://www.youtube.com/channel/UCbh14axyILFBRg_ADCg5Erw"
@@ -78975,88 +78130,6 @@
      "branchJa": "池袋サンシャインシティ店",
      "category": "dessert",
      "address": "東京都豊島区東池袋1-28-10 サンシャインシティ アルパ B1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/qWOgaUv5MtI",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-07",
-   "checkedAt": "2026-12-24T11:59:32Z",
-   "candidates": [
-    {
-     "restaurantSlug": "ginza-sand",
-     "singleBranch": true,
-     "nameJa": "銀座サンド",
-     "nameZh": "銀座三明治",
-     "category": "other",
-     "address": "東京都中央区銀座7-6-4 フィーラ銀座ビル 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/kUHvBW57Lh0",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-06",
-   "checkedAt": "2026-12-24T11:59:32Z",
-   "candidates": [
-    {
-     "restaurantSlug": "choraku",
-     "branchSlug": "dogenzaka",
-     "nameJa": "兆楽",
-     "nameZh": "兆樂（中華料理）",
-     "branchJa": "道玄坂店",
-     "category": "chinese",
-     "address": "東京都渋谷区道玄坂2-6-2 藤山恒産第一ビル 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/3auaeyw-3w8",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-27",
-   "checkedAt": "2026-12-24T11:59:33Z",
-   "candidates": [
-    {
-     "restaurantSlug": "shokudo-wata",
-     "singleBranch": true,
-     "nameJa": "食堂わた",
-     "nameZh": "食堂 Wata（和食）",
-     "category": "other",
-     "address": "東京都新宿区新宿1-19-11 クサマビル1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/lEqnIZw-gSI",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-10-16",
-   "checkedAt": "2026-12-24T11:59:35Z",
-   "candidates": [
-    {
-     "restaurantSlug": "shoei-zushi-nakano",
-     "branchSlug": "nakano",
-     "nameJa": "松栄寿司",
-     "nameZh": "松榮壽司",
-     "branchJa": "中野店",
-     "category": "sushi",
-     "address": "東京都中野区中野5-52-15 中野ブロードウェイ2F"
     }
    ]
   },
@@ -95639,23 +94712,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/sAqulwlTvwc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA5aHvNEuSK_UgwJdZV7OCg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-28",
-   "checkedAt": "2026-12-24T06:22:18Z",
-   "candidates": [
-    {
-     "nameJa": "Delizioso 0141",
-     "category": "other",
-     "address": "東京都台東区上野3-7-5"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/fBbQu8Wg5xE",
    "creator": {
     "url": "https://www.youtube.com/channel/UCEWYjoumfKLO6uK66qd2SXg"
@@ -95754,40 +94810,6 @@
      "nameJa": "アメリカン",
      "category": "cafe",
      "address": "東京都中央区銀座4-11-7"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/VzYzLM5gEaQ",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCAEjaz14nbCHXv-VrNkB7dg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-12",
-   "checkedAt": "2026-12-24T06:23:00Z",
-   "candidates": [
-    {
-     "nameJa": "IPPUKU&MATCHA",
-     "category": "cafe",
-     "address": "東京都中央区日本橋室町2-1-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/VLhJ9iCnH3g",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCAEjaz14nbCHXv-VrNkB7dg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-12",
-   "checkedAt": "2026-12-24T06:23:00Z",
-   "candidates": [
-    {
-     "nameJa": "麻辣大学",
-     "category": "chinese",
-     "address": "東京都台東区上野2-14-31"
     }
    ]
   },
@@ -96982,41 +96004,6 @@
      "category": "other",
      "branchJa": "原宿店",
      "address": "東京都渋谷区神宮前4-30-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/RUiY_2ax4Qs",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-08-09",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "nameJa": "麻辣大学",
-     "category": "chinese",
-     "address": "東京都台東区上野2-14-31"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/WJoBvivNIGc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2023-12-10",
-   "checkedAt": "2026-12-24T06:33:08Z",
-   "candidates": [
-    {
-     "nameJa": "Cois Espresso Club",
-     "category": "cafe",
-     "branchJa": "本店 - 新宿御苑",
-     "address": "東京都新宿区新宿1-5-9"
     }
    ]
   },
@@ -100837,23 +99824,6 @@
      "nameJa": "milkygreek",
      "category": "cafe",
      "address": "東京都渋谷区恵比寿西1-10-6"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/92ha0sRrbhE",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC04O_rCSlVpzNOKM7gd9qIw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-06-04",
-   "checkedAt": "2026-12-24T07:43:22Z",
-   "candidates": [
-    {
-     "nameJa": "Spontini",
-     "category": "italian",
-     "address": "東京都渋谷区神宮前1-10-37"
     }
    ]
   },
@@ -106459,23 +105429,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/beELibK3VG8",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-14",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "nameJa": "中華そば専門店八王子らーめんよしだ",
-     "category": "ramen",
-     "address": "東京都八王子市東町1-3"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/D_Js2r4LCP0",
    "creator": {
     "url": "https://www.youtube.com/channel/UCa-dfOc7nA5jDGlBdjkz9Uw"
@@ -108406,108 +107359,6 @@
      "category": "cafe",
      "branchJa": "新宿本店",
      "address": "東京都新宿区新宿3-2-4"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/aSSZSwLCqQE",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-22",
-   "checkedAt": "2026-12-24T11:59:32Z",
-   "candidates": [
-    {
-     "nameJa": "グリル グランド",
-     "category": "western",
-     "address": "東京都台東区浅草3-24-6"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/Yq8cgfxeDxE",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-21",
-   "checkedAt": "2026-12-24T11:59:32Z",
-   "candidates": [
-    {
-     "nameJa": "Gigio",
-     "category": "other",
-     "address": "東京都世田谷区若林4-24-19"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/nG9YiL02lFM",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-02",
-   "checkedAt": "2026-12-24T11:59:33Z",
-   "candidates": [
-    {
-     "nameJa": "玉ひで",
-     "category": "other",
-     "address": "東京都中央区日本橋人形町1-17-10"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/wwIWdCfHJaA",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-01",
-   "checkedAt": "2026-12-24T11:59:33Z",
-   "candidates": [
-    {
-     "nameJa": "カフェウィーン",
-     "category": "cafe",
-     "address": "東京都中央区日本橋室町1-4-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/GtI1lClGr30",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-10-22",
-   "checkedAt": "2026-12-24T11:59:35Z",
-   "candidates": [
-    {
-     "nameJa": "ルサロンドニナス",
-     "category": "cafe",
-     "address": "東京都新宿区西新宿1-5-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/NhOpVKh4V6Y",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-10-18",
-   "checkedAt": "2026-12-24T11:59:35Z",
-   "candidates": [
-    {
-     "nameJa": "パーフェクトビアスタンド",
-     "category": "other",
-     "address": "東京都豊島区西池袋3-28-13"
     }
    ]
   },
@@ -116938,23 +115789,6 @@
      "aliases": [
       "麺や　七菜"
      ]
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/kIILc9BEZ9U",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-02-25",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "nameJa": "BURGER & MILKSHAKE CRANE",
-     "category": "western",
-     "address": "東京都千代田区外神田6-16-3"
     }
    ]
   },
@@ -129666,7 +128500,7 @@
    "checkedAt": "2026-12-24T04:04:49Z",
    "candidates": [
     {
-     "nameJa": "ROKU BO TOKYO",
+     "nameJa": "ROKUBO TOKYO",
      "category": "ramen",
      "address": "東京都新宿区高田馬場1-4-18"
     }
@@ -131693,7 +130527,8 @@
     {
      "nameJa": "焼肉乃 富士吉",
      "category": "yakiniku",
-     "address": "東京都台東区東上野2-15-7"
+     "address": "東京都台東区東上野2-18-1 群山ビル 4F",
+     "branchJa": "別館"
     }
    ]
   },
@@ -134094,23 +132929,6 @@
      "nameJa": "魚熊鮮魚店と立ち飲みぼてふり",
      "category": "izakaya",
      "address": "東京都千代田区神田神保町1-20-7 シャルール神保町1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/4uVcRXhldA8",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCAf2MN_7xVFyxyc7N9jpM7w"
-   },
-   "language": "ja",
-   "publishedAt": "2025-02-15",
-   "checkedAt": "2026-12-24T04:20:10Z",
-   "candidates": [
-    {
-     "nameJa": "焼肉乃 富士吉",
-     "category": "yakiniku",
-     "address": "東京都台東区東上野2-15-7"
     }
    ]
   },
@@ -138939,41 +137757,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/WVrCJRagRyA",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA_P0IHGqHgA1GAMwOYucNQ"
-   },
-   "language": "ja",
-   "publishedAt": "2024-10-24",
-   "checkedAt": "2026-12-24T06:33:33Z",
-   "candidates": [
-    {
-     "nameJa": "長田本庄軒",
-     "category": "soba",
-     "address": "東京都江戸川区西葛西6-14-2",
-     "branchJa": "メトロセンター西葛西店"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/Fyh8_WJlPvM",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA_P0IHGqHgA1GAMwOYucNQ"
-   },
-   "language": "ja",
-   "publishedAt": "2024-07-15",
-   "checkedAt": "2026-12-24T06:33:33Z",
-   "candidates": [
-    {
-     "nameJa": "茂八寿司",
-     "category": "sushi",
-     "address": "千葉県館山市船形1052-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/afcjkFFNVkM",
    "creator": {
     "url": "https://www.youtube.com/channel/UCKSlceHZMyRCHJmNI2LwtgA"
@@ -139144,23 +137927,6 @@
      "nameJa": "RISTRETTO & CROISSANT LABORATORIO",
      "category": "other",
      "address": "東京都目黒区自由が丘2-15-4 JIYUGAOKA de aone2階"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/aYBlsBhr_2A",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCit1w5GDSptVgNPqmuXv7hA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-10",
-   "checkedAt": "2026-12-24T07:19:49Z",
-   "candidates": [
-    {
-     "nameJa": "焼肉乃 富士吉",
-     "category": "yakiniku",
-     "address": "東京都台東区東上野2-15-7"
     }
    ]
   },
@@ -140771,7 +139537,7 @@
    "checkedAt": "2026-12-24T07:50:52Z",
    "candidates": [
     {
-     "nameJa": "ROKU BO TOKYO",
+     "nameJa": "ROKUBO TOKYO",
      "category": "ramen",
      "address": "東京都新宿区高田馬場1-4-18"
     }
@@ -142887,93 +141653,6 @@
      "nameJa": "天丼 はなぶさ",
      "category": "tempura",
      "address": "東京都墨田区江東橋4-21-6"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/RnnKW8oigvc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-14",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "nameJa": "横濱家系ラーメン十八代目野中家",
-     "category": "ramen",
-     "address": "東京都千代田区鍛冶町2-8-10 神田大野ビル1階",
-     "branchJa": "神田店"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/bXNpD5dK32U",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-13",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "nameJa": "昭島大勝軒",
-     "category": "ramen",
-     "address": "東京都立川市曙町2-4-9 YTMエテルナ1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/TfWIsad_hKY",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-12",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "nameJa": "ラーメンhanabi",
-     "category": "ramen",
-     "address": "東京都八王子市石川町2955-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/cvB-HxFd38M",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-12",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "nameJa": "ばり嗎",
-     "category": "ramen",
-     "address": "東京都八王子市平岡町21-1",
-     "branchJa": "八王子平岡町店"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/rhzfDPCcdug",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCc3UkPUTfiU3iunniSus0sA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-12",
-   "checkedAt": "2026-12-24T11:36:34Z",
-   "candidates": [
-    {
-     "nameJa": "鴨中華そば 楓",
-     "category": "ramen",
-     "address": "東京都八王子市明神町3-24-12 フィシオ京王八王子1F"
     }
    ]
   },
@@ -153895,23 +152574,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/txs4hM5FHHc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCT8l68ezyCE52-QiWJJsDZQ"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-24",
-   "checkedAt": "2026-12-24T06:20:43Z",
-   "candidates": [
-    {
-     "nameJa": "夜鳴きそば きくちゃんラーメン",
-     "category": "ramen",
-     "address": "東京都江東区門前仲町1-13"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/9DSb9NZrHu0",
    "creator": {
     "url": "https://www.youtube.com/channel/UCT8l68ezyCE52-QiWJJsDZQ"
@@ -154585,57 +153247,6 @@
      "branchJa": "表参道店",
      "category": "cafe",
      "address": "東京都渋谷区神宮前4-13-20"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/-nOIcmzL208",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA5aHvNEuSK_UgwJdZV7OCg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-10-05",
-   "checkedAt": "2026-12-24T06:22:18Z",
-   "candidates": [
-    {
-     "nameJa": "THREE",
-     "category": "matcha",
-     "address": "東京都世田谷区三軒茶屋2-10-14 GREST三軒茶屋 2階"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/dIsiF-liGzg",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA5aHvNEuSK_UgwJdZV7OCg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-09-28",
-   "checkedAt": "2026-12-24T06:22:18Z",
-   "candidates": [
-    {
-     "nameJa": "Frites Bruges",
-     "category": "western",
-     "address": "東京都台東区浅草1-14-1"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/icunr2GVbu0",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCA5aHvNEuSK_UgwJdZV7OCg"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-29",
-   "checkedAt": "2026-12-24T06:22:18Z",
-   "candidates": [
-    {
-     "nameJa": "MYSTAR BASE",
-     "category": "other",
-     "address": "神奈川県川崎市中原区小杉町1-543-3"
     }
    ]
   },
@@ -155746,40 +154357,6 @@
      "nameJa": "おこん",
      "category": "other",
      "address": "東京都渋谷区西原2-48-2"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/fa_MzJs5aFA",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-04-29",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "nameJa": "MYSTAR BASE",
-     "category": "other",
-     "address": "神奈川県川崎市中原区小杉町1-543-3"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/kHx_A4gP9dg",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC7LANPMe8GWj1CgYj6HReEA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-03-02",
-   "checkedAt": "2026-12-24T06:33:07Z",
-   "candidates": [
-    {
-     "nameJa": "safn°",
-     "category": "matcha",
-     "address": "東京都墨田区本所2-16-5"
     }
    ]
   },
@@ -159257,23 +157834,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/I-U2GjKBk7o",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCnTvVQ8tfnCeM8aKcA4aDLQ"
-   },
-   "language": "ja",
-   "publishedAt": "2025-10-27",
-   "checkedAt": "2026-12-24T08:24:30Z",
-   "candidates": [
-    {
-     "nameJa": "焼肉乃 富士吉",
-     "category": "yakiniku",
-     "address": "東京都台東区東上野2-15-7"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/XJGzKXmtUc4",
    "creator": {
     "url": "https://www.youtube.com/channel/UC-km1012mEUQQLGxggmrazw"
@@ -160926,162 +159486,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/MIM3tNAF_rM",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-20",
-   "checkedAt": "2026-12-24T11:59:32Z",
-   "candidates": [
-    {
-     "nameJa": "レバニラ中華 満腹",
-     "branchJa": "渋谷店",
-     "category": "chinese",
-     "address": "東京都渋谷区渋谷1-9-4"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/Zpfy7Tju7JA",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-10",
-   "checkedAt": "2026-12-24T11:59:32Z",
-   "candidates": [
-    {
-     "nameJa": "二階堂",
-     "category": "ramen",
-     "address": "東京都千代田区九段北1-9-14"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/g5a4AWSr6RU",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-03",
-   "checkedAt": "2026-12-24T11:59:33Z",
-   "candidates": [
-    {
-     "nameJa": "Smith & Wollensky GINZA",
-     "category": "western",
-     "address": "東京都中央区銀座5-8-15 12F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/-4HYHYwZDNY",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-12-01",
-   "checkedAt": "2026-12-24T11:59:33Z",
-   "candidates": [
-    {
-     "nameJa": "嵐山茶寮",
-     "category": "cafe",
-     "address": "東京都中央区銀座5-14-5"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/pb-neygvkjY",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-28",
-   "checkedAt": "2026-12-24T11:59:33Z",
-   "candidates": [
-    {
-     "nameJa": "鮨 はし本",
-     "category": "sushi",
-     "address": "東京都世田谷区新町2-6-18"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/JNfl3bmTZZA",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-25",
-   "checkedAt": "2026-12-24T11:59:33Z",
-   "candidates": [
-    {
-     "nameJa": "笠川水産",
-     "category": "sushi",
-     "address": "東京都中央区築地4-9-10"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/bGhWT-R1XXk",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-16",
-   "checkedAt": "2026-12-24T11:59:35Z",
-   "candidates": [
-    {
-     "nameJa": "セアブラノ神",
-     "branchJa": "渋谷センター街店",
-     "category": "ramen",
-     "address": "東京都渋谷区宇田川町30-3 アトラス渋谷ビル 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/OxhltAz_um0",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-15",
-   "checkedAt": "2026-12-24T11:59:35Z",
-   "candidates": [
-    {
-     "nameJa": "薪火料理とクラフトピッツァ Deca",
-     "category": "italian",
-     "address": "東京都渋谷区恵比寿南1-4-8"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/VCJyQDY1bPk",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCBLGc8gYgKfvLYa2fnI5RBw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-11-12",
-   "checkedAt": "2026-12-24T11:59:35Z",
-   "candidates": [
-    {
-     "nameJa": "文山包",
-     "branchJa": "池袋店",
-     "category": "chinese",
-     "address": "東京都豊島区東池袋1-35-8 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/N6Ah5jI6XAs",
    "creator": {
     "url": "https://www.youtube.com/channel/UCGnwkAsaVpZJzjuBYfANAiA"
@@ -161824,7 +160228,7 @@
    "checkedAt": "2026-12-24T12:24:08Z",
    "candidates": [
     {
-     "nameJa": "ROKU BO TOKYO",
+     "nameJa": "ROKUBO TOKYO",
      "category": "ramen",
      "address": "東京都新宿区高田馬場1-4-18"
     }
@@ -168660,23 +167064,6 @@
   },
   {
    "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/GaskwhKsDVc",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UC5Wjonc0Q_IhnfS4A_r8Akw"
-   },
-   "language": "ja",
-   "publishedAt": "2024-11-21",
-   "checkedAt": "2026-12-25T08:20:11Z",
-   "candidates": [
-    {
-     "nameJa": "麻辣大学",
-     "category": "chinese",
-     "address": "東京都台東区上野2-14-31"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
    "url": "https://www.youtube.com/shorts/g4d-WZVOzgk",
    "creator": {
     "url": "https://www.youtube.com/channel/UCdd9TDtfuQA_zuuWO_w0CTA"
@@ -169411,23 +167798,6 @@
      "nameJa": "横濱ラーメン あさが家",
      "category": "ramen",
      "address": "東京都杉並区阿佐谷北1-26-5"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/jpSLfQDzbhg",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCsRYFySE7WOeCXGiQ7GjzvA"
-   },
-   "language": "ja",
-   "publishedAt": "2024-12-11",
-   "checkedAt": "2026-12-25T08:36:46Z",
-   "candidates": [
-    {
-     "nameJa": "茂八寿司",
-     "category": "sushi",
-     "address": "千葉県館山市船形1052-1"
     }
    ]
   },
@@ -171789,58 +170159,6 @@
      "branchJa": "池袋店",
      "category": "cafe",
      "address": "東京都豊島区東池袋1-26-1 スコレサイト池袋 1階"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/WhfQPrsle2U",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCrh7_XHrSdjT9HuPHty7_Yw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-16",
-   "checkedAt": "2026-12-25T08:54:11Z",
-   "candidates": [
-    {
-     "nameJa": "麻辣大学",
-     "category": "chinese",
-     "address": "東京都台東区上野2-14-31"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/gq7DrT_CZ_Q",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCrh7_XHrSdjT9HuPHty7_Yw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-15",
-   "checkedAt": "2026-12-25T08:54:11Z",
-   "candidates": [
-    {
-     "restaurantSlug": "american-diner-andra",
-     "nameJa": "アメリカンダイナーアンドラ",
-     "category": "western",
-     "address": "東京都台東区東上野5-13-7"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/j3eSyHl3VeE",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCrh7_XHrSdjT9HuPHty7_Yw"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-15",
-   "checkedAt": "2026-12-25T08:54:11Z",
-   "candidates": [
-    {
-     "nameJa": "Ramen 翡翠",
-     "category": "ramen",
-     "address": "東京都港区赤坂3-14-2 ドルミ赤坂 2F"
     }
    ]
   },
@@ -174696,24 +173014,6 @@
      "branchJa": "椎名町",
      "category": "soba",
      "address": "東京都豊島区長崎1-2-2 アクティスビル 1F"
-    }
-   ]
-  },
-  {
-   "platform": "youtube",
-   "url": "https://www.youtube.com/shorts/fnHlVYuwA1A",
-   "creator": {
-    "url": "https://www.youtube.com/channel/UCrAjkWfTdOfTxlhVCOSzSHA"
-   },
-   "language": "ja",
-   "publishedAt": "2026-08-24",
-   "checkedAt": "2026-12-25T09:20:53Z",
-   "candidates": [
-    {
-     "nameJa": "Matcha stand IPPUKU -wabisabi-",
-     "branchJa": "築地店",
-     "category": "matcha",
-     "address": "東京都中央区築地4-9-7 住吉市場内 1階"
     }
    ]
   },
@@ -189980,6 +188280,193 @@
      "nameJa": "船橋屋",
      "category": "other",
      "address": "東京都新宿区新宿3-28-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/s4T0tZJPobY",
+   "creator": {
+    "url": "https://www.youtube.com/@Foodtripjapan"
+   },
+   "language": "ja",
+   "publishedAt": "2023-07-13",
+   "checkedAt": "2026-12-24T04:06:40Z",
+   "candidates": [
+    {
+     "nameJa": "蒸気集団",
+     "category": "izakaya",
+     "address": "神奈川県横浜市西区南幸2-5-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/l3N5Hy3piFE",
+   "creator": {
+    "url": "https://www.youtube.com/@kanagawagourmet"
+   },
+   "language": "ja",
+   "publishedAt": "2022-09-15",
+   "checkedAt": "2026-12-24T04:07:23Z",
+   "candidates": [
+    {
+     "nameJa": "ダイニングバー・ファットマム",
+     "category": "other",
+     "address": "神奈川県横浜市港北区綱島西2-13-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/LspmP5vAnU4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCqBgRWu4dCC_yAA11x0qPrw"
+   },
+   "language": "ja",
+   "publishedAt": "2025-09-04",
+   "checkedAt": "2026-12-24T04:35:08Z",
+   "candidates": [
+    {
+     "nameJa": "ひまわり精",
+     "category": "other",
+     "address": "東京都中央区日本橋人形町2-10-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bbd8dVJaB5M",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCcARwz_x5rwREQNz8EpHIvQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-09-05",
+   "checkedAt": "2026-12-24T07:32:10Z",
+   "candidates": [
+    {
+     "nameJa": "甲田",
+     "category": "other",
+     "address": "東京都渋谷区元代々木町49-23"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Z53nG1lIV8g",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCdEaqp9owxQ0W0OESpVWxZw"
+   },
+   "language": "ja",
+   "publishedAt": "2022-09-12",
+   "checkedAt": "2026-12-24T08:19:58Z",
+   "candidates": [
+    {
+     "nameJa": "キッチン ポテト",
+     "category": "other",
+     "address": "千葉県千葉市花見川区花園1-10-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/SxDzgYo6JGg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCqaEyKX0RTRkDkrxNloDJ8Q"
+   },
+   "language": "ja",
+   "publishedAt": "2022-10-25",
+   "checkedAt": "2026-12-24T08:22:53Z",
+   "candidates": [
+    {
+     "nameJa": "マーファカフェ",
+     "category": "cafe",
+     "address": "神奈川県横浜市西区南幸1-3-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/uuSfeazO_Go",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChgwVXJ3PkuxAZPQpmIi5yA"
+   },
+   "language": "ja",
+   "publishedAt": "2021-12-13",
+   "checkedAt": "2026-12-24T08:45:13Z",
+   "candidates": [
+    {
+     "nameJa": "四川厨房 随苑",
+     "category": "chinese",
+     "address": "東京都千代田区内神田2-10-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/aLh_w3WMCVU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCxF3FMkATZ3f6CEPBFgVobQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-04-03",
+   "checkedAt": "2026-12-24T08:47:17Z",
+   "candidates": [
+    {
+     "nameJa": "虎連坊",
+     "category": "izakaya",
+     "address": "東京都千代田区外神田1-18-18"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bvcnwhXhONw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2023-03-31",
+   "checkedAt": "2026-12-24T11:37:57Z",
+   "candidates": [
+    {
+     "nameJa": "そば処　味奈登庵",
+     "category": "soba",
+     "address": "神奈川県横浜市港南区港南台2-8-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/MTDGeB7X7dw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCaZ2lLOF5n9V5HOpgY2Wr2Q"
+   },
+   "language": "ja",
+   "publishedAt": "2020-09-04",
+   "checkedAt": "2026-12-25T06:35:41Z",
+   "candidates": [
+    {
+     "nameJa": "Saten",
+     "category": "cafe",
+     "address": "東京都杉並区松庵3-25-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/nmYjWLlVH60",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCB1yreF9_V1k3I1jxt5KhnA"
+   },
+   "language": "ja",
+   "publishedAt": "2023-05-03",
+   "checkedAt": "2026-12-25T08:51:12Z",
+   "candidates": [
+    {
+     "nameJa": "トリーゴ",
+     "category": "ramen",
+     "address": "埼玉県新座市東北1-12-1"
     }
    ]
   }
