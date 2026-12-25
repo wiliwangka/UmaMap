@@ -214,7 +214,7 @@
      "restaurantSlug": "american-diner-andra",
      "nameJa": "アメリカンダイナーアンドラ",
      "nameEn": "American Diner Andra",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "チーズバーガー",
@@ -247,7 +247,7 @@
      "restaurantSlug": "le-quattro-stagioni",
      "nameJa": "レ クアトロ スタジオーニ",
      "nameEn": "Le Quattro Stagioni",
-     "category": "other",
+     "category": "italian",
      "secondaryCategories": [
       "cafe"
      ],
@@ -1899,7 +1899,7 @@
      "nameJa": "新珍味",
      "nameZh": "新珍味",
      "nameEn": "Shinchinmi",
-     "category": "other",
+     "category": "chinese",
      "secondaryCategories": [
       "gyoza"
      ],
@@ -2099,7 +2099,7 @@
      "nameZh": "九寨溝",
      "nameEn": "Kyusaiko",
      "branchJa": "銀座店",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "中華食べ放題",
@@ -2128,7 +2128,7 @@
      "nameZh": "香港粥 五千",
      "nameEn": "Hong Kong Congee Gosen",
      "branchJa": "銀座",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "海鮮粥",
@@ -2391,7 +2391,7 @@
      "nameJa": "トラットリア ヴィヴァーチェ",
      "nameZh": "Trattoria Vivace（義大利菜）",
      "nameEn": "Trattoria Vivace",
-     "category": "other",
+     "category": "italian",
      "dishes": [],
      "branchSlug": "ebisu",
      "branchJa": "恵比寿",
@@ -2538,7 +2538,7 @@
      "nameJa": "中華料理 ミッキー飯店",
      "nameZh": "Mickey 飯店（中華料理）",
      "nameEn": "Mickey Hanten",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "ミッキーライス",
@@ -2718,7 +2718,7 @@
      "nameJa": "PIZZERIA BRUNA",
      "nameZh": "Pizzeria Bruna（披薩）",
      "nameEn": "Pizzeria Bruna",
-     "category": "other",
+     "category": "italian",
      "dishes": [
       {
        "nameJa": "マルゲリータ",
@@ -3055,7 +3055,7 @@
      "nameJa": "中華菜館 明華",
      "nameZh": "中華菜館 明華",
      "nameEn": "Meika",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "玉子チャーハン",
@@ -3255,7 +3255,7 @@
      "nameJa": "香港大飯店",
      "nameZh": "香港大飯店",
      "nameEn": "Hong Kong Daihanten",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "中華街大鶏排",
@@ -3314,7 +3314,7 @@
      "nameJa": "菜苑",
      "nameZh": "菜苑（中華料理）",
      "nameEn": "Saien",
-     "category": "other",
+     "category": "ramen",
      "dishes": [],
      "address": "東京都江東区亀戸3-1-8"
     }
@@ -3335,7 +3335,7 @@
      "nameJa": "菜苑",
      "nameZh": "菜苑（中華料理）",
      "nameEn": "Saien",
-     "category": "other",
+     "category": "ramen",
      "dishes": [],
      "address": "東京都江東区亀戸3-1-8 飯沼ビル"
     }
@@ -3378,7 +3378,7 @@
      "nameJa": "大輦",
      "nameZh": "大輦（中華料理）",
      "nameEn": "Dairen",
-     "category": "other",
+     "category": "chinese",
      "dishes": [],
      "address": "千葉県船橋市本町4-20-17",
      "singleBranch": true
@@ -4118,7 +4118,7 @@
      "nameJa": "三幸苑",
      "nameZh": "三幸苑（中華料理）",
      "nameEn": "Sankoen",
-     "category": "other",
+     "category": "ramen",
      "dishes": [
       {
        "nameJa": "ちゃーめん",
@@ -4310,7 +4310,7 @@
      "nameJa": "66(ダブルシックス)",
      "nameZh": "66 Double Six 漢堡",
      "nameEn": "66 Double Six",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "佐世保スタイルのバーガー",
@@ -4400,7 +4400,7 @@
      "nameJa": "大輦",
      "nameZh": "大輦（中華料理）",
      "nameEn": "Dairen",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "背脂チャーハン",
@@ -4416,7 +4416,7 @@
      "nameJa": "小籠包 真",
      "nameZh": "小籠包 真",
      "nameEn": "Shoronpo Shin",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "小籠包",
@@ -4827,7 +4827,7 @@
      "nameJa": "大進亭",
      "nameZh": "大進亭（中華料理）",
      "nameEn": "Daishintei",
-     "category": "other",
+     "category": "ramen",
      "dishes": [
       {
        "nameJa": "麻婆麺",
@@ -4951,7 +4951,7 @@
      "nameJa": "兆楽",
      "nameZh": "兆樂（中華料理）",
      "nameEn": "Choraku",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "朝定食",
@@ -5405,7 +5405,7 @@
      "nameJa": "フーフー飯店",
      "nameZh": "Fufu 飯店",
      "nameEn": "Fufu Hanten",
-     "category": "other",
+     "category": "chinese",
      "dishes": [],
      "branchSlug": "kameari",
      "branchJa": "亀有",
@@ -6149,7 +6149,7 @@
      "nameJa": "上海麻辣湯",
      "nameZh": "上海麻辣燙",
      "nameEn": "Shanghai Malatang",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻辣湯",
@@ -6169,7 +6169,7 @@
      "nameJa": "七宝麻辣湯",
      "nameZh": "七寶麻辣湯",
      "nameEn": "Chipao Malatang",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻辣湯",
@@ -6186,7 +6186,7 @@
      "nameJa": "東京麻辣湯",
      "nameZh": "東京麻辣燙",
      "nameEn": "Tokyo Malatang",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻辣湯",
@@ -6865,7 +6865,7 @@
      "nameJa": "グリル佐久良",
      "nameZh": "Grill 佐久良",
      "nameEn": "Grill Sakura",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "ビーフシチュー",
@@ -7033,7 +7033,7 @@
      "nameJa": "梅と星",
      "nameZh": "梅與星",
      "nameEn": "Ume to Hoshi",
-     "category": "other",
+     "category": "cafe",
      "dishes": [
       {
        "nameJa": "おともみくじ定食",
@@ -7096,7 +7096,7 @@
      "nameJa": "周黒鴨大夫人",
      "nameZh": "周黑鴨大夫人",
      "nameEn": "Zhou Hei Ya Dafuren",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻辣燙",
@@ -7406,7 +7406,7 @@
      "nameJa": "ビストロアリゴ",
      "nameZh": "Bistro Aligot",
      "nameEn": "Bistro Aligot",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "アリゴコース",
@@ -7475,7 +7475,7 @@
      "nameJa": "アヴィラン",
      "nameZh": "Avilan 小酒館",
      "nameEn": "Bistro Avilan",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "サザエのブルゴーニュ風",
@@ -8328,7 +8328,7 @@
      "nameJa": "屋上屋台中華 りんりん",
      "nameZh": "屋頂攤販中華 Rinrin",
      "nameEn": "Rooftop Yatai Chinese Rinrin",
-     "category": "other",
+     "category": "chinese",
      "dishes": [],
      "address": "東京都港区新橋2-9-12 第二蟹江ビル 3F",
      "singleBranch": true
@@ -8711,7 +8711,7 @@
      "nameJa": "龍朋",
      "nameZh": "龍朋",
      "nameEn": "Ryuho",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "チャーハン",
@@ -8727,7 +8727,7 @@
      "nameJa": "兆徳",
      "nameZh": "兆德",
      "nameEn": "Chotoku",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "チャーハン",
@@ -8746,7 +8746,7 @@
      "nameJa": "まるよし",
      "nameZh": "Maruyoshi 中華",
      "nameEn": "Maruyoshi",
-     "category": "other",
+     "category": "ramen",
      "dishes": [
       {
        "nameJa": "チャーハン",
@@ -8765,7 +8765,7 @@
      "nameJa": "中華徳大",
      "nameZh": "中華德大",
      "nameEn": "Chuka Tokudai",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "チャーハン",
@@ -8784,7 +8784,7 @@
      "nameJa": "新三陽",
      "nameZh": "新三陽",
      "nameEn": "Shinsanyo",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "チャーハン",
@@ -8832,7 +8832,7 @@
      "nameJa": "ヨシカミ",
      "nameZh": "洋食 Yoshikami",
      "nameEn": "Yoshikami",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "ハヤシライス",
@@ -9491,7 +9491,7 @@
      "nameJa": "幸せの炒飯",
      "nameZh": "幸福的炒飯",
      "nameEn": "Shiawase no Chahan",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "炒飯",
@@ -9507,7 +9507,7 @@
      "nameJa": "ステーキやるじゃん",
      "nameZh": "牛排 Yarujan",
      "nameEn": "Steak Yarujan",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "ステーキ",
@@ -9590,7 +9590,7 @@
      "nameJa": "市場食堂 中華 美山",
      "nameZh": "市場食堂 中華 美山",
      "nameEn": "Ichiba Shokudo Chuka Miyama",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "肉ソバ",
@@ -11185,7 +11185,7 @@
      "nameJa": "老酒舗",
      "nameZh": "老酒舖",
      "nameEn": "Laojiupu",
-     "category": "other",
+     "category": "chinese",
      "dishes": [],
      "address": "東京都台東区上野5-10-12",
      "singleBranch": true
@@ -11548,7 +11548,7 @@
      "nameJa": "四つ角飯店",
      "nameZh": "四角飯店",
      "nameEn": "Yotsukado Hanten",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "角煮定食",
@@ -11646,7 +11646,7 @@
      "nameJa": "まるしん",
      "nameZh": "中華 Marushin",
      "nameEn": "Marushin",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "エビチャーハン",
@@ -12646,7 +12646,7 @@
      "nameJa": "PIZZERIA&DINING PICO",
      "nameZh": "PIZZERIA&DINING PICO",
      "nameEn": "PIZZERIA & DINING PICO",
-     "category": "other",
+     "category": "italian",
      "dishes": [
       {
        "nameJa": "マルゲリータ",
@@ -12867,7 +12867,7 @@
      "nameJa": "美心酒家",
      "nameZh": "美心酒家",
      "nameEn": "Bishin Shuka",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻婆豆腐花",
@@ -13493,7 +13493,7 @@
      "nameJa": "海南飯店",
      "nameZh": "海南飯店",
      "nameEn": "Kainan Hanten",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "ごま団子",
@@ -15410,7 +15410,7 @@
      "nameJa": "聖林館",
      "nameZh": "聖林館",
      "nameEn": "Seirinkan",
-     "category": "other",
+     "category": "italian",
      "dishes": [
       {
        "nameJa": "ピッツァ",
@@ -16819,7 +16819,7 @@
      "nameJa": "bistro tetete",
      "nameZh": "bistro tetete",
      "nameEn": "Bistro Tetete",
-     "category": "other",
+     "category": "western",
      "dishes": [],
      "address": "東京都大田区山王1-42-11 ザ・プレシャス大森山王1F",
      "price": {
@@ -17472,7 +17472,7 @@
      "nameJa": "The God Diner",
      "nameZh": "The God Diner",
      "nameEn": "The God Diner",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "プルドポークバーガー",
@@ -17730,7 +17730,7 @@
      "nameJa": "八龍",
      "nameZh": "中華料理 八龍",
      "nameEn": "Hachiryu",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "ジャンボ餃子",
@@ -17938,7 +17938,7 @@
      "nameJa": "カフェレストランST",
      "nameZh": "Cafe Restaurant ST",
      "nameEn": "Cafe Restaurant ST",
-     "category": "other",
+     "category": "cafe",
      "dishes": [
       {
        "nameJa": "フルーツパフェ",
@@ -17978,7 +17978,7 @@
      "nameJa": "中華料理 東東",
      "nameZh": "中華料理 東東",
      "nameEn": "Tonton",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "肉そば",
@@ -18873,7 +18873,7 @@
      "nameJa": "洋食処 たぁとばん",
      "nameZh": "洋食處 Tastevin",
      "nameEn": "Tastevin",
-     "category": "other",
+     "category": "western",
      "dishes": [],
      "aliases": [
       "たぁとぱん",
@@ -18888,7 +18888,7 @@
      "nameJa": "洋食シーザー",
      "nameZh": "洋食 Caesar",
      "nameEn": "Yoshoku Caesar",
-     "category": "other",
+     "category": "western",
      "dishes": [],
      "aliases": [
       "洋食 シーザー"
@@ -18914,7 +18914,7 @@
      "nameJa": "香港大飯店",
      "nameZh": "香港大飯店",
      "nameEn": "Hong Kong Daihanten",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "小籠包",
@@ -19351,7 +19351,7 @@
      "nameJa": "七宝麻辣湯",
      "nameZh": "七寶麻辣湯",
      "nameEn": "Chipao Malatang",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻辣湯",
@@ -19368,7 +19368,7 @@
      "nameJa": "明麗麻辣湯",
      "nameZh": "明麗麻辣燙",
      "nameEn": "Minli Malatang",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻辣湯",
@@ -19390,7 +19390,7 @@
      "nameJa": "楊國福マーラータン",
      "nameZh": "楊國福麻辣燙",
      "nameEn": "Yang Guo Fu Malatang",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻辣湯",
@@ -19423,7 +19423,7 @@
      "nameJa": "楊國福マーラータン",
      "nameZh": "楊國福麻辣燙",
      "nameEn": "Yang Guo Fu Malatang",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻辣湯",
@@ -19633,7 +19633,7 @@
      "nameJa": "シャンフェ東京",
      "nameZh": "Chanfe Tokyo",
      "nameEn": "Chanfe Tokyo",
-     "category": "other",
+     "category": "italian",
      "dishes": [],
      "aliases": [
       "Chanfe Tokyo",
@@ -19888,7 +19888,7 @@
      "nameJa": "中華珍満",
      "nameZh": "中華珍滿",
      "nameEn": "Chuka Chinman",
-     "category": "other",
+     "category": "ramen",
      "dishes": [
       {
        "nameJa": "焼飯",
@@ -20710,7 +20710,7 @@
      "nameJa": "フーフー飯店",
      "nameZh": "Fufu 飯店",
      "nameEn": "Fufu Hanten",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "淡麗中華そば",
@@ -21940,7 +21940,7 @@
      "nameJa": "Papasta",
      "nameZh": "Papasta（義大利料理）",
      "nameEn": "Papasta",
-     "category": "other",
+     "category": "italian",
      "dishes": [
       {
        "nameJa": "おまかせコース",
@@ -22177,7 +22177,7 @@
      "nameJa": "il Pizzaiolo",
      "nameZh": "il Pizzaiolo（披薩）",
      "nameEn": "Il Pizzaiolo",
-     "category": "other",
+     "category": "italian",
      "dishes": [
       {
        "nameJa": "ピッツァランチ",
@@ -22824,7 +22824,7 @@
      "nameJa": "座・麻婆唐府",
      "nameZh": "座・麻婆唐府",
      "nameEn": "Za Mabo Dofu",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "麻婆豆腐定食",
@@ -23128,7 +23128,7 @@
      "nameJa": "CANTERA",
      "nameZh": "CANTERA（披薩）",
      "nameEn": "Cantera",
-     "category": "other",
+     "category": "italian",
      "dishes": [
       {
        "nameJa": "ピッツァ",
@@ -23571,7 +23571,7 @@
      "nameJa": "スペイン料理 びいどろ",
      "nameZh": "西班牙料理 Vidrio",
      "nameEn": "Vidrio",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "VIDRIO Lunch Set",
@@ -24493,7 +24493,7 @@
      "nameJa": "カフェレストランST",
      "nameZh": "Cafe Restaurant ST",
      "nameEn": "Cafe Restaurant ST",
-     "category": "other",
+     "category": "cafe",
      "dishes": [
       {
        "nameJa": "ランチステーキ",
@@ -25058,7 +25058,7 @@
      "nameJa": "赤羽スペインバル Circo",
      "nameZh": "赤羽西班牙酒吧 Circo",
      "nameEn": "Akabane Spanish Bar Circo",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "漁師風パエリア",
@@ -25351,7 +25351,7 @@
      "nameJa": "パリのワイン食堂",
      "nameZh": "巴黎葡萄酒食堂",
      "nameEn": "Paris no Wine Shokudo",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "プリフィックスランチ",
@@ -26660,7 +26660,7 @@
      "nameJa": "BurgerPOLICE",
      "nameZh": "BurgerPOLICE（漢堡）",
      "nameEn": "Burger POLICE",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "塩バーガー",
@@ -27053,7 +27053,7 @@
      "nameJa": "アヴィラン",
      "nameZh": "Avilan 小酒館",
      "nameEn": "Bistro Avilan",
-     "category": "other",
+     "category": "western",
      "dishes": [],
      "aliases": [
       "ビストロ アヴィラン"
@@ -27066,7 +27066,7 @@
      "nameJa": "繁邦",
      "nameZh": "繁邦（法式餐廳與麵包）",
      "nameEn": "Shigekuni",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "繁邦トースト",
@@ -27489,7 +27489,7 @@
      "nameJa": "キッチンABC",
      "nameZh": "Kitchen ABC（洋食）",
      "nameEn": "Kitchen ABC",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "チキン南蛮タルタル定食",
@@ -27774,7 +27774,7 @@
      "nameJa": "アントニオ",
      "nameZh": "ANTONIO'S（義式餐廳）",
      "nameEn": "Antonio's",
-     "category": "other",
+     "category": "italian",
      "dishes": [
       {
        "nameJa": "平日ランチコース",
@@ -27992,7 +27992,7 @@
      "nameJa": "CHACOあめみや",
      "nameZh": "CHACO Amemiya（炭火牛排）",
      "nameEn": "Chaco Amemiya",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "ヒレブロック",
@@ -28265,7 +28265,7 @@
      "nameJa": "真中華",
      "nameZh": "真中華（中式便當）",
      "nameEn": "Shin Chuka",
-     "category": "other",
+     "category": "chinese",
      "dishes": [],
      "branchSlug": "dogenzaka",
      "branchJa": "道玄坂店",
@@ -28387,7 +28387,7 @@
      "nameJa": "ミトヤ",
      "nameZh": "Mitoya 定食屋",
      "nameEn": "Mitoya",
-     "category": "other",
+     "category": "yakiniku",
      "dishes": [],
      "aliases": [
       "ランチハウス ミトヤ",
@@ -28810,7 +28810,7 @@
      "nameJa": "足立屋萬福",
      "nameZh": "足立屋萬福（町中華）",
      "nameEn": "Adachiya Manpuku",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "黒チャーハン",
@@ -28856,7 +28856,7 @@
      "nameJa": "中華料理 建龍",
      "nameZh": "中華料理 建龍",
      "nameEn": "Kenryu",
-     "category": "other",
+     "category": "chinese",
      "dishes": [
       {
        "nameJa": "肉そば",
@@ -29191,7 +29191,7 @@
      "nameJa": "トヨダチーズステーキ",
      "nameZh": "Toyoda 起司牛排三明治",
      "nameEn": "Toyoda Cheesesteak",
-     "category": "other",
+     "category": "western",
      "dishes": [
       {
        "nameJa": "プルドポークサンドイッチ",

@@ -142,3 +142,28 @@ def test_rejection_is_remembered(page):
     page.decide({"action": "reject"})
     out = run(page.world.cfg, page.world.http, only=SEEDS)
     assert out["resolve"]["rejected"] == 1 and out["resolve"]["queued"] == 0
+
+
+@pytest.mark.parametrize(("since", "approved", "shown", "source"), [
+    ("2026-12-25", "other", "chinese", "post:"),  # a group approval: nobody chose "other"
+    ("2026-12-25", "sushi", "sushi", "human:"),
+    ("2026-12-22", "other", "other", "human:"),  # chosen on the review page
+])  # fmt: skip
+def test_the_category_of_an_approved_place(world, monkeypatch, since, approved, shown, source):
+    monkeypatch.setattr("umamap.resolve.CATEGORY_CHOSEN_SINCE", since)  # it is 2026-12-22 here
+    world.osm([])
+    world.seed(post(1, [candidate(category="chinese")]))
+    run(world.cfg, world.http, only=SEEDS)
+    page = Page(world)
+    try:
+        assert page.decide(FIELDS | {"category": approved})[0].status < 400
+    finally:
+        page.server.shutdown()
+        page.server.server_close()
+    run(world.cfg, world.http, only=SEEDS)
+    (branch,) = json.loads(world.cfg.dataset_path.read_text(encoding="utf-8"))["branches"]
+    assert branch["category"] == shown
+    db = database.connect(world.cfg)
+    rows = db.execute("SELECT * FROM provenance WHERE field = 'category'").fetchall()
+    db.close()
+    assert [r["source"].startswith(source) for r in rows] == [True]

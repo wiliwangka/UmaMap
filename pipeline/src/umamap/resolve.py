@@ -37,6 +37,8 @@ SAME_PLACE_M = 80
 BLOCK_DIFFERS_M = 50  # an OSM place tagged with another block counts as a conflict beyond this
 AREA_RADIUS_M = 1300
 STATION_RADIUS_M = 2000
+# Before this time, places were approved in groups, and nobody chose the "other" that they came with.
+CATEGORY_CHOSEN_SINCE = "2026-12-24T23:00:00Z"
 
 REASONS = {
     "no_address": "The source gives no address",
@@ -768,13 +770,12 @@ class Resolver:
         if human:
             who = f"human:{human['reviewer']}"
             lat, lng = float(human["lat"]), float(human["lng"])
-            address, name_ja, category = human["address"], human["nameJa"], human["category"]
-            branch_ja = human.get("branchJa") or None
-            prov = [p for p in prov if p[0] not in ("address", "location", "name_ja", "category", "branch_ja")]
-            for f, v in (("address", address), ("location", [lat, lng]), ("name_ja", name_ja),
-                         ("category", category), ("branch_ja", branch_ja)):  # fmt: skip
-                if v:
-                    prov.append((f, v, who, human["decidedAt"]))
+            address, name_ja, branch_ja = human["address"], human["nameJa"], human.get("branchJa") or None
+            chosen = {"address": address, "location": [lat, lng], "name_ja": name_ja, "branch_ja": branch_ja}
+            if human["category"] != "other" or human["decidedAt"] >= CATEGORY_CHOSEN_SINCE:
+                category = chosen["category"] = human["category"]
+            prov = [p for p in prov if p[0] not in chosen]
+            prov += [(f, v, who, human["decidedAt"]) for f, v in chosen.items() if v]
             verification, verified_at = "human_reviewed", human["decidedAt"]
             if not trusted:
                 match = None  # the reviewer did not confirm this OSM place, so do not link to it

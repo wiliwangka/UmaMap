@@ -42,10 +42,15 @@ CUISINES: dict[str, Category] = {
         "udon": "udon うどん", "soba": "soba そば 蕎麦", "tempura": "tempura 天ぷら てんぷら 天麩羅",
         "unagi": "unagi うなぎ 鰻", "yakitori": "yakitori 焼き鳥 焼鳥", "izakaya": "izakaya 居酒屋",
         "kaisendon": "kaisendon 海鮮丼", "gyoza": "gyoza 餃子", "matcha": "matcha 抹茶",
+        "chinese": "chinese sichuan cantonese shanghai dim_sum 中華 中華料理 中国料理 四川料理 広東料理",
+        "italian": "italian pizza pasta イタリア料理 イタリアン ピザ パスタ",
+        "western": "western french burger steak steak_house american german spanish european 洋食 フランス料理 "
+                   "フレンチ ハンバーガー ステーキ",
         "dessert": "dessert cake donut ice_cream crepe", "cafe": "cafe coffee_shop", "bakery": "bakery",
     }.items()
     for value in values.split()
 }  # fmt: skip
+_WIDE = frozenset({"chinese", "italian", "western"})  # a more exact kind beside them says more
 # Mappers often write a closure in free text instead of using the tags for it.
 _FREE_TEXT = ("name", "name:ja", "description", "description:ja", "description:en", "wheelchair:description",
               "note", "note:ja", "fixme")  # fmt: skip
@@ -212,7 +217,11 @@ def category_of(tags: dict) -> Category | None:
         if v.strip()
     ]
     found = {CUISINES[v] for v in values if v in CUISINES}
-    if len(found) != 1 or (found == {"cafe"} and len(values) > 1):  # an Italian restaurant that serves coffee
+    if found - _WIDE - {"cafe"}:
+        found -= _WIDE  # ramen;chinese is a ramen shop
+    elif found & _WIDE and tags.get("amenity") != "cafe":
+        found.discard("cafe")  # an Italian restaurant that serves coffee. A cafe that serves pasta stays a cafe
+    if len(found) != 1 or (found == {"cafe"} and len(values) > 1):
         return None
     return found.pop()
 

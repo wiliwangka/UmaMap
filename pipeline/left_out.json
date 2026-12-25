@@ -47,5 +47,9 @@
   {"name": "丸太ごうし", "address": "東京都台東区浅草2-32-11", "checkedAt": "2026-12-24", "reason": "moved to 浅草1丁目 on 2026-10-15", "source": "https://asakusa.keizai.biz/headline/1125"},
   {"name": "カフェ　シェ・アンドレ　ドゥ・サクレクール", "address": "東京都中央区日本橋人形町1-8-5", "checkedAt": "2026-12-24", "reason": "closed on 2026-06-20", "source": "http://park7.wakwak.com/~chezandrescoeur/"},
   {"name": "太陽のトマト麺", "address": "東京都江東区豊洲4-2-3", "checkedAt": "2026-12-24", "reason": "closed; two local guides list it as closed in 2026", "source": "https://toyosuspace.com/tomato/"},
-  {"name": "翁そば", "address": "東京都台東区浅草2-5-3", "checkedAt": "2026-12-24", "reason": "closed at present: the building is being renovated since January 2026, and no news of a reopening was found", "source": "https://asakusakanko.com/okinasoba/"}
+  {"name": "翁そば", "address": "東京都台東区浅草2-5-3", "checkedAt": "2026-12-24", "reason": "closed at present: the building is being renovated since January 2026, and no news of a reopening was found", "source": "https://asakusakanko.com/okinasoba/"},
+  {"name": "コニシ", "address": "東京都渋谷区広尾1-9-20", "checkedAt": "2026-12-24", "reason": "closed on 2026-08-29", "source": "https://shibuya.goguynet.jp/2026/09/05/konishi/"},
+  {"name": "果実園 リーベル", "address": "東京都豊島区東池袋1-19-1", "checkedAt": "2026-12-24", "reason": "closed on 2026-08-23", "source": "https://kajitsuen.jp/information/post-1/"},
+  {"name": "シンちゃんラーメン", "address": "東京都新宿区新宿4-2-7", "checkedAt": "2026-12-24", "reason": "closed on 2026-08-31, the building is to be replaced", "source": "https://ramenmogi.com/shinchan-ramen/"},
+  {"name": "馳走麺 狸穴", "address": "東京都豊島区東池袋1-32-2", "checkedAt": "2026-12-24", "reason": "closed on 2026-08-20", "source": "https://ikebukuro-times.com/archives/mamiana-close.html"}
 ]

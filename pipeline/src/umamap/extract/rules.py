@@ -24,7 +24,14 @@ _KIND = [
     ("yakiniku", "燒肉|焼肉"), ("sushi", "壽司|寿司|鮨|すし"), ("unagi", "鰻|うなぎ"), ("udon", "烏龍麵|烏冬|うどん"),
     ("soba", "蕎麥|蕎麦|(?<!焼き)(?<!焼)(?<!やき)そば"), ("yakitori", "燒鳥|焼鳥|串燒"), ("tempura", "天婦羅|天ぷら"),
     ("curry", "咖哩|カレー"), ("gyoza", "餃子"), ("matcha", "抹茶"), ("bakery", "麵包|ベーカリー|パン屋"),
-    ("cafe", "咖啡|喫茶|珈琲|カフェ|cafe"), ("hamburg_steak", "ハンバーグ"), ("izakaya", "居酒屋|酒場"),
+    ("cafe", "咖啡|喫茶|珈琲|カフェ|cafe"), ("hamburg_steak", "ハンバーグ|hamburg steak"),
+    ("izakaya", "居酒屋|酒場"),
+    ("chinese", "中華(?!街)|中国料理|中國料理|中国菜|四川|広東料理|上海料理|北京料理|飯店|"
+                "麻婆|麻辣|マーラー|火鍋|小籠包|刀削麺"),
+    ("italian", "イタリア|トラットリア|リストランテ|ピッツ|ピザ|パスタ|スパゲ|"
+                "pizz|pasta|trattoria|ristorante|osteria"),
+    ("western", "洋食|フレンチ(?!トースト|フライ)|フランス料理|スペイン|ビストロ|ブラッスリー|"
+                "バーガー|ステーキ|ビフテキ|bistro|brasserie|burger|steak"),
 ]  # fmt: skip
 
 

@@ -4,7 +4,8 @@ export type Lang = (typeof LANGS)[number]
 
 export const CATEGORIES = [
   'ramen', 'sushi', 'yakiniku', 'wagyu', 'tonkatsu', 'gyukatsu', 'hamburg_steak', 'curry', 'udon', 'soba', 'tempura', 'unagi',
-  'yakitori', 'izakaya', 'kaisendon', 'gyoza', 'matcha', 'dessert', 'cafe', 'bakery', 'street_food', 'other',
+  'yakitori', 'izakaya', 'kaisendon', 'gyoza', 'chinese', 'italian', 'western', 'matcha', 'dessert', 'cafe', 'bakery',
+  'street_food', 'other',
 ] as const
 export type Category = (typeof CATEGORIES)[number]
 

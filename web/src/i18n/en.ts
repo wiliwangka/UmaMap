@@ -104,7 +104,7 @@ export const en: Messages = {
 
   cat_ramen: 'Ramen', cat_sushi: 'Sushi', cat_yakiniku: 'Yakiniku', cat_wagyu: 'Wagyu', cat_tonkatsu: 'Tonkatsu', cat_gyukatsu: 'Gyukatsu', cat_hamburg_steak: 'Hamburg steak', cat_curry: 'Curry',
   cat_udon: 'Udon', cat_soba: 'Soba', cat_tempura: 'Tempura', cat_unagi: 'Unagi (eel)', cat_yakitori: 'Yakitori', cat_izakaya: 'Izakaya', cat_kaisendon: 'Seafood bowl',
-  cat_gyoza: 'Gyoza', cat_matcha: 'Matcha', cat_dessert: 'Dessert', cat_cafe: 'Cafe', cat_bakery: 'Bakery', cat_street_food: 'Street food', cat_other: 'Other',
+  cat_gyoza: 'Gyoza', cat_chinese: 'Chinese', cat_italian: 'Italian', cat_western: 'Western', cat_matcha: 'Matcha', cat_dessert: 'Dessert', cat_cafe: 'Cafe', cat_bakery: 'Bakery', cat_street_food: 'Street food', cat_other: 'Other',
 
   plat_youtube: 'YouTube', plat_instagram: 'Instagram', plat_tiktok: 'TikTok', plat_facebook: 'Facebook',
   plat_shorts: 'YouTube Shorts',

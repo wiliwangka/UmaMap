@@ -12,8 +12,8 @@ from .hours import is_valid_rule
 
 Category = Literal[
     "ramen", "sushi", "yakiniku", "wagyu", "tonkatsu", "gyukatsu", "hamburg_steak", "curry", "udon", "soba", "tempura",
-    "unagi", "yakitori", "izakaya", "kaisendon", "gyoza", "matcha", "dessert", "cafe", "bakery",
-    "street_food", "other",
+    "unagi", "yakitori", "izakaya", "kaisendon", "gyoza", "chinese", "italian", "western", "matcha", "dessert", "cafe",
+    "bakery", "street_food", "other",
 ]  # fmt: skip
 Platform = Literal["youtube", "instagram", "tiktok", "xiaohongshu", "facebook", "threads", "blog", "official", "user"]
 Audience = Literal["taiwan", "hongkong", "japan", "international"]

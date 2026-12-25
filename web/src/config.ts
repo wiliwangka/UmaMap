@@ -38,10 +38,10 @@ export const LINE_COLORS: Record<Line, string> = {
   plain: '#726C62',
 }
 export const CATEGORY_LINE: Record<Category, Line> = {
-  ramen: 'noodle', udon: 'noodle', soba: 'noodle',
+  ramen: 'noodle', udon: 'noodle', soba: 'noodle', italian: 'noodle',
   sushi: 'sea', kaisendon: 'sea', unagi: 'sea',
-  yakiniku: 'meat', wagyu: 'meat', gyukatsu: 'meat', hamburg_steak: 'meat',
-  tonkatsu: 'fry', tempura: 'fry', curry: 'fry',
+  yakiniku: 'meat', wagyu: 'meat', gyukatsu: 'meat', hamburg_steak: 'meat', western: 'meat',
+  tonkatsu: 'fry', tempura: 'fry', curry: 'fry', chinese: 'fry',
   yakitori: 'bar', izakaya: 'bar', gyoza: 'bar', street_food: 'bar',
   matcha: 'sweet', dessert: 'sweet', cafe: 'sweet', bakery: 'sweet',
   other: 'plain',

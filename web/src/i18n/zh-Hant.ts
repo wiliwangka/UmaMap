@@ -105,7 +105,7 @@ export const zhHant = {
 
   cat_ramen: '拉麵', cat_sushi: '壽司', cat_yakiniku: '燒肉', cat_wagyu: '和牛', cat_tonkatsu: '炸豬排', cat_gyukatsu: '炸牛排', cat_hamburg_steak: '漢堡排', cat_curry: '咖哩',
   cat_udon: '烏龍麵', cat_soba: '蕎麥麵', cat_tempura: '天婦羅', cat_unagi: '鰻魚飯', cat_yakitori: '串燒', cat_izakaya: '居酒屋', cat_kaisendon: '海鮮丼',
-  cat_gyoza: '煎餃', cat_matcha: '抹茶', cat_dessert: '甜點', cat_cafe: '咖啡廳', cat_bakery: '麵包店', cat_street_food: '小吃', cat_other: '其他',
+  cat_gyoza: '煎餃', cat_chinese: '中華料理', cat_italian: '義大利料理', cat_western: '西餐', cat_matcha: '抹茶', cat_dessert: '甜點', cat_cafe: '咖啡廳', cat_bakery: '麵包店', cat_street_food: '小吃', cat_other: '其他',
 
   plat_youtube: 'YouTube', plat_instagram: 'Instagram', plat_tiktok: 'TikTok', plat_facebook: 'Facebook',
   plat_shorts: 'YouTube Shorts',

@@ -252,12 +252,19 @@ def test_way_ids_and_empty_area(world):
         ({"cuisine": "barbecue", "cuisine__ja": "焼肉"}, "yakiniku"),
         ({"cuisine": "donut"}, "dessert"),
         ({"cuisine": "coffee_shop"}, "cafe"),
+        ({"cuisine": "chinese"}, "chinese"),
+        ({"cuisine": "italian;pizza"}, "italian"),
+        ({"cuisine": "burger;american"}, "western"),
+        ({"cuisine": "chinese;ramen"}, "ramen"),  # the more exact kind
+        ({"cuisine": "italian;coffee_shop"}, "italian"),
+        ({"amenity": "cafe", "cuisine": "coffee_shop;pasta"}, None),  # listed as a cafe
         # Not clear.
-        ({"cuisine": "italian;coffee_shop"}, None),
+        ({"cuisine": "chinese;italian"}, None),
+        ({"cuisine": "japanese;coffee_shop"}, None),
+        ({"cuisine": "ramen;coffee_shop"}, None),
         ({"cuisine": "barbecue"}, None),
         ({"cuisine": "noodle"}, None),
         ({"cuisine": "chicken"}, None),
-        ({"cuisine": "italian"}, None),
         ({"cuisine": "soba;udon"}, None),
         ({"cuisine": "ramen", "cuisine__ja": "焼きそば"}, "ramen"),
         ({"amenity": "cafe"}, None),

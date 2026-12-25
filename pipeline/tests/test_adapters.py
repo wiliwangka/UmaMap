@@ -498,6 +498,11 @@ def test_b_station_names_only_from_traditional_tags(tags, expected):
     assert osm.group_stations([node])[0].name_zh == expected
 
 
-def test_a_gyukatsu_category():
-    text = "牛かつ見本\n地址:東京都架空区見本町1-2-3"
-    assert RuleExtractor().extract(text)[0].category == "gyukatsu"
+@pytest.mark.parametrize(("name", "category"), [
+    ("牛かつ見本", "gyukatsu"), ("中華料理見本", "chinese"),
+    ("トラットリア見本", "italian"), ("ビストロ見本", "western"),
+    ("中華そば見本", "ramen"), ("洋食ハンバーグ見本", "hamburg_steak"),  # the more exact kind
+    ("Hamburg Steak MIHON", "hamburg_steak"), ("見本フレンチトースト", "other"), ("横浜中華街見本", "other"),
+])  # fmt: skip
+def test_the_category_in_a_name(name, category):
+    assert RuleExtractor().extract(f"{name}\n地址:東京都架空区見本町1-2-3")[0].category == category

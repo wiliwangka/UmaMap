@@ -57,7 +57,7 @@ platforms, creators, posts, restaurants, branches, mentions (post x branch, time
 
 ```ts
 type Lang = "zh-Hant" | "en" | "ja";
-type Category = "ramen"|"sushi"|"yakiniku"|"wagyu"|"tonkatsu"|"gyukatsu"|"hamburg_steak"|"curry"|"udon"|"soba"|"tempura"|"unagi"|"yakitori"|"izakaya"|"kaisendon"|"gyoza"|"matcha"|"dessert"|"cafe"|"bakery"|"street_food"|"other";
+type Category = "ramen"|"sushi"|"yakiniku"|"wagyu"|"tonkatsu"|"gyukatsu"|"hamburg_steak"|"curry"|"udon"|"soba"|"tempura"|"unagi"|"yakitori"|"izakaya"|"kaisendon"|"gyoza"|"chinese"|"italian"|"western"|"matcha"|"dessert"|"cafe"|"bakery"|"street_food"|"other";
 type Platform = "youtube"|"instagram"|"tiktok"|"xiaohongshu"|"facebook"|"threads"|"blog"|"official"|"user";
 
 interface Dataset {

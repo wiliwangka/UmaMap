@@ -103,7 +103,7 @@ export const ja: Messages = {
 
   cat_ramen: 'ラーメン', cat_sushi: '寿司', cat_yakiniku: '焼肉', cat_wagyu: '和牛', cat_tonkatsu: 'とんかつ', cat_gyukatsu: '牛かつ', cat_hamburg_steak: 'ハンバーグ', cat_curry: 'カレー',
   cat_udon: 'うどん', cat_soba: 'そば', cat_tempura: '天ぷら', cat_unagi: 'うなぎ', cat_yakitori: '焼き鳥', cat_izakaya: '居酒屋', cat_kaisendon: '海鮮丼',
-  cat_gyoza: '餃子', cat_matcha: '抹茶', cat_dessert: 'スイーツ', cat_cafe: 'カフェ', cat_bakery: 'パン', cat_street_food: '屋台・軽食', cat_other: 'その他',
+  cat_gyoza: '餃子', cat_chinese: '中華', cat_italian: 'イタリアン', cat_western: '洋食', cat_matcha: '抹茶', cat_dessert: 'スイーツ', cat_cafe: 'カフェ', cat_bakery: 'パン', cat_street_food: '屋台・軽食', cat_other: 'その他',
 
   plat_youtube: 'YouTube', plat_instagram: 'Instagram', plat_tiktok: 'TikTok', plat_facebook: 'Facebook',
   plat_shorts: 'YouTube Shorts',
