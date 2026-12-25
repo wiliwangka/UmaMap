@@ -53,5 +53,7 @@
   {"name": "シンちゃんラーメン", "address": "東京都新宿区新宿4-2-7", "checkedAt": "2026-12-24", "reason": "closed on 2026-08-31, the building is to be replaced", "source": "https://ramenmogi.com/shinchan-ramen/"},
   {"name": "馳走麺 狸穴", "address": "東京都豊島区東池袋1-32-2", "checkedAt": "2026-12-24", "reason": "closed on 2026-08-20", "source": "https://ikebukuro-times.com/archives/mamiana-close.html"},
   {"name": "ラ・ヴィア・ラ・カンパーニュ", "address": "東京都目黒区上目黒2-24-12", "checkedAt": "2026-12-24", "reason": "closed at the end of July 2026, moves to Nagano", "source": "https://ameblo.jp/faites-meilleur/entry-12973788245.html"},
-  {"name": "URBAN EARTH BBQ", "address": "東京都新宿区新宿3-37-1", "checkedAt": "2026-12-24", "reason": "closed for the season since 2026-11-15; look again in April 2027", "source": "https://bbq.urban-earth.jp/flags/"}
+  {"name": "URBAN EARTH BBQ", "address": "東京都新宿区新宿3-37-1", "checkedAt": "2026-12-24", "reason": "closed for the season since 2026-11-15; look again in April 2027", "source": "https://bbq.urban-earth.jp/flags/"},
+  {"name": "俺のステーキ", "address": "東京都武蔵野市吉祥寺南町1-1-10", "checkedAt": "2026-12-25", "reason": "closes on 2026-12-31 (its own page)", "source": "https://www.oreno.co.jp/restaurant/steak_kichijoji"},
+  {"name": "とんかつ七井戸", "address": "東京都渋谷区神宮前3-42-11", "checkedAt": "2026-12-25", "reason": "moved to Yotsuya-sanchome in November 2026; the old place goes on as 神宮前 とんかつなないど", "source": "https://tabilist.net/265056/"}
 ]
