@@ -60,5 +60,9 @@
   {"name": "もうやんカレー", "address": "東京都新宿区西新宿6-25-14", "checkedAt": "2026-12-25", "reason": "closed in 2026 (its own account); 西新宿ダイニング at 西新宿8-19-2 goes on", "source": "https://x.com/moyancurry/status/2104701265188172092"},
   {"name": "一風堂", "address": "神奈川県横浜市西区岡野1-12-10", "checkedAt": "2026-12-25", "reason": "closed; the shop in Porta goes on", "source": "https://hamasearch.com/2023/10/15/%E6%A8%AA%E6%B5%9C%E9%A7%85%E3%81%8B%E3%82%89%E4%B8%80%E9%A2%A8%E5%A0%82%E3%81%AE%E8%A1%8C%E3%81%8D%E6%96%B9%EF%BC%81%E8%A5%BF%E5%8F%A3%E5%BA%97%E3%81%AF%E9%96%89%E5%BA%97%E3%81%97%E3%83%9D%E3%83%AB/"},
   {"name": "らーめん大", "address": "東京都杉並区高円寺南4-7-1", "checkedAt": "2026-12-25", "reason": "closed in 2018; another name since", "source": "https://ramendb.supleks.jp/s/17741.html"},
-  {"name": "麺屋 さくら井", "address": "東京都武蔵野市西久保2-15-27", "checkedAt": "2026-12-25", "reason": "moved to 西久保2-21-3 in October 2025", "source": "https://kichijoji-gourmet.com/menya-sakurai/"}
+  {"name": "麺屋 さくら井", "address": "東京都武蔵野市西久保2-15-27", "checkedAt": "2026-12-25", "reason": "moved to 西久保2-21-3 in October 2025", "source": "https://kichijoji-gourmet.com/menya-sakurai/"},
+  {"name": "味の三恵", "address": "東京都千代田区外神田6-10-11", "checkedAt": "2026-12-25", "reason": "closed in April 2026", "source": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2106496.html"},
+  {"name": "ミカド珈琲店", "address": "東京都中央区日本橋室町1-6-7", "checkedAt": "2026-12-25", "reason": "moved to 日本橋室町1-12-15 in October 2025 for a redevelopment", "source": "https://mikado-coffee.com/shop/honten/"},
+  {"name": "シェリュイ", "address": "東京都渋谷区猿楽町20-15", "checkedAt": "2026-12-25", "reason": "closed for rebuilding since August 2026, to open again in September 2027", "source": "https://chez-lui.tokyo/"},
+  {"name": "タイコウロウ", "address": "東京都中央区八重洲1-5-15", "checkedAt": "2026-12-25", "reason": "moved to 八重洲1-6-1 in September 2026", "source": "https://www.taikourou.com/tokyo/"}
 ]
