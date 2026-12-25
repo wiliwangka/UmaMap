@@ -82,5 +82,8 @@
   {"name": "チュウノジョウ", "address": "東京都千代田区大手町2-5-13", "checkedAt": "2026-12-25", "reason": "closed on 2026-02-13 for the redevelopment", "source": "https://jp.openrice.com/en/tokyo-kanto/r-chuunojouimanouchi-marunouchi-otemachi-japanese-cuisine-dumplings-r878977"},
   {"name": "珈琲　松井商店", "address": "東京都三鷹市下連雀2-16-10", "checkedAt": "2026-12-25", "reason": "moved to the building next door in March 2025", "source": "https://kichijoji-gourmet.com/matsui-shoten-move/"},
   {"name": "五稜郭", "address": "東京都杉並区天沼3-28-7", "checkedAt": "2026-12-25", "reason": "closed on 2026-04-05", "source": "https://www.kichijoji-go.net/ogikubo/goryokaku.html"},
-  {"name": "the sacca cafe", "address": "東京都狛江市駒井町1-8-2", "checkedAt": "2026-12-25", "reason": "listed as closed", "source": "https://map.yahoo.co.jp/v3/place/gO39ngJyqno/review"}
+  {"name": "the sacca cafe", "address": "東京都狛江市駒井町1-8-2", "checkedAt": "2026-12-25", "reason": "listed as closed", "source": "https://map.yahoo.co.jp/v3/place/gO39ngJyqno/review"},
+  {"name": "十日えびす", "address": "神奈川県厚木市中町3-1-7", "checkedAt": "2026-12-25", "reason": "closed for now since January 2026, no date for the reopening", "source": "https://hitosara.com/0006060286/"},
+  {"name": "大衆酒場 かね夛", "address": "東京都墨田区江東橋2-16-8", "checkedAt": "2026-12-25", "reason": "closed in December 2024", "source": "https://sumida.goguynet.jp/2025/04/03/kaneda-close/"},
+  {"name": "マボカリ", "address": "東京都新宿区西新宿1-19-4", "checkedAt": "2026-12-25", "reason": "closed on 2025-12-26", "source": "https://shinjukunews.com/57734"}
 ]
