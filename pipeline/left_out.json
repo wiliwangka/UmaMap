@@ -68,5 +68,10 @@
   {"name": "えびす飯店", "address": "東京都渋谷区恵比寿1-7-12", "checkedAt": "2026-12-25", "reason": "closed in July 2026", "source": "https://x.com/ebisushinbun/status/2078318488167628880"},
   {"name": "とんかつ赤城", "address": "神奈川県相模原市中央区千代田4-1-10", "checkedAt": "2026-12-25", "reason": "closed on 2026-09-27", "source": "https://machisaga.jp/akagi-close/"},
   {"name": "須田町食堂", "address": "東京都千代田区外神田4-14-1", "checkedAt": "2026-12-25", "reason": "closed on 2026-01-23 with the whole restaurant floor of the building", "source": "https://udx.jp/en/akibaichi_rn/"},
-  {"name": "天下一品", "address": "東京都武蔵野市吉祥寺南町1-3-3", "checkedAt": "2026-12-25", "reason": "closed on 2025-06-30", "source": "https://kichifan.com/2025/05/15/tenka-ippinn/"}
+  {"name": "天下一品", "address": "東京都武蔵野市吉祥寺南町1-3-3", "checkedAt": "2026-12-25", "reason": "closed on 2025-06-30", "source": "https://kichifan.com/2025/05/15/tenka-ippinn/"},
+  {"name": "The Mint Ginza", "address": "東京都中央区銀座5-2-1", "checkedAt": "2026-12-25", "reason": "closed on 2026-07-20, like almost every shop in the building", "source": "https://www.navitime.co.jp/poi?spot=01328-122870"},
+  {"name": "Cafe Maruni", "address": "東京都豊島区東池袋3-10-1", "checkedAt": "2026-12-25", "reason": "closed on 2026-04-28", "source": "https://mrs.living.jp/tokyo/newopen/article/6741272"},
+  {"name": "さかえや食堂", "address": "神奈川県横浜市磯子区中原2-3-23", "checkedAt": "2026-12-25", "reason": "Yahoo Maps shows it as closed", "source": "https://map.yahoo.co.jp/v3/place/aUgrQ-0pRNM"},
+  {"name": "南ばん亭", "address": "東京都中野区本町3-32-23", "checkedAt": "2026-12-25", "reason": "closed in 2020", "source": "https://nakano.goguynet.jp/2020/12/14/nannbanntei/"},
+  {"name": "桂花飯店", "address": "東京都杉並区西荻南3-10-10", "checkedAt": "2026-12-25", "reason": "closed for now: it had to leave the building and looks for a new place (its own page)", "source": "http://keika.p-kit.com/"}
 ]
