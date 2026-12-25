@@ -88,5 +88,10 @@
   {"name": "マボカリ", "address": "東京都新宿区西新宿1-19-4", "checkedAt": "2026-12-25", "reason": "closed on 2025-12-26", "source": "https://shinjukunews.com/57734"},
   {"name": "譚仔三哥", "address": "東京都武蔵野市吉祥寺本町1-8-9", "checkedAt": "2026-12-25", "reason": "became another shop (譚仔麻辣湯) in April 2026", "source": "https://kichifan.com/2026/04/17/tjmaratan/"},
   {"name": "治郎丸", "address": "東京都渋谷区道玄坂2-6-7", "checkedAt": "2026-12-25", "reason": "closed in July 2025", "source": "https://jiromaru-yakiniku.com/archives/2183.html"},
-  {"name": "いんでぃら", "address": "東京都渋谷区道玄坂2-29-8", "checkedAt": "2026-12-25", "reason": "reported to close in the summer of 2026, not confirmed", "source": "https://x.com/akatukiyami13/status/2084567650386972951"}
+  {"name": "いんでぃら", "address": "東京都渋谷区道玄坂2-29-8", "checkedAt": "2026-12-25", "reason": "reported to close in the summer of 2026, not confirmed", "source": "https://x.com/akatukiyami13/status/2084567650386972951"},
+  {"name": "立ち飲みしろ", "address": "東京都墨田区菊川3-7-11", "checkedAt": "2026-12-25", "reason": "reported closed by January 2025", "source": "https://1000bero.net/restaurant-1362/"},
+  {"name": "めんくい（ラーメン）", "address": "東京都練馬区高松5-14-9", "checkedAt": "2026-12-25", "reason": "closed for now since September 2026, no date for the reopening", "source": "https://www.narimasu.tokyo/?p=53557"},
+  {"name": "キッチンキムラ", "address": "東京都練馬区南大泉5-34-1", "checkedAt": "2026-12-25", "reason": "moved to 南大泉5-38-3 in March 2026", "source": "https://kitchen-kimura.amebaownd.com/posts/58463289/"},
+  {"name": "金のだししゃぶ", "address": "東京都新宿区歌舞伎町1-12-3", "checkedAt": "2026-12-25", "reason": "closed at the end of April 2026 for a renewal, the new shop is not confirmed", "source": "https://www.hotpepper.jp/strJ003942608/"},
+  {"name": "わかさ鮨", "address": "東京都三鷹市下連雀7-6-24", "checkedAt": "2026-12-25", "reason": "closed in May 2026", "source": "https://mu-navi.com/wakasazushi-close/"}
 ]
