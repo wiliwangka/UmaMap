@@ -485,5 +485,20 @@
   {"name": "日本橋 すし処 二ノ宮", "address": "東京都港区麻布十番1-10-10 ジュールA 2F", "checkedAt": "2026-12-25", "source": "https://sushi-ninomiya.studio.site/ninomiya-azabu"},
   {"name": "渋谷 鮨 神南", "address": "東京都渋谷区神南1-20-5 Vort渋谷 Briller 9F", "checkedAt": "2026-12-25", "source": "https://retty.me/area/PRE13/ARE8/SUB802/100001778957/reports/"},
   {"name": "八三六", "address": "東京都台東区谷中3-13-2", "checkedAt": "2026-12-25", "source": "https://irohameguri.jp/food/hachisanroku/"},
-  {"name": "そば処 常盤軒", "address": "東京都港区高輪3-26-26", "checkedAt": "2026-12-25", "source": "https://noodle.photo/2026/05/28/%E5%B8%B8%E7%9B%A4%E8%BB%92-22%E5%8F%B7%E5%BA%97%EF%BC%88%E5%93%81%E5%B7%9D%EF%BC%89-2/"}
+  {"name": "そば処 常盤軒", "address": "東京都港区高輪3-26-26", "checkedAt": "2026-12-25", "source": "https://noodle.photo/2026/05/28/%E5%B8%B8%E7%9B%A4%E8%BB%92-22%E5%8F%B7%E5%BA%97%EF%BC%88%E5%93%81%E5%B7%9D%EF%BC%89-2/"},
+  {"name": "牛たん日和", "address": "東京都台東区浅草橋1-19-2 槇田ビル 1F", "checkedAt": "2026-12-25", "source": "https://gyutanbiyori.com/shops/asakusabashi"},
+  {"name": "鳥勢", "address": "東京都江戸川区南小岩7-23-19", "checkedAt": "2026-12-25", "source": "https://nonbec.com/2026/09/20/torisei_koiwa/"},
+  {"name": "らぁめん 信", "address": "東京都町田市森野3-18-17 WING森野 1F", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/WgW7ytGNaJo"},
+  {"name": "お塩浩太郎", "address": "東京都文京区西片2-19-23", "checkedAt": "2026-12-25", "source": "https://osio-toudaimae.github.io/official/"},
+  {"name": "ビーフキッチンスタンド", "address": "東京都新宿区歌舞伎町1-20-2 アパホテル新宿歌舞伎町タワー 1F", "checkedAt": "2026-12-25", "source": "https://www.hotpepper.jp/strJ001269750/"},
+  {"name": "一軒家イタリアン ELSA(エルザ)", "address": "東京都新宿区新宿3-10-5", "checkedAt": "2026-12-25", "source": "https://elsa.gorp.jp/"},
+  {"name": "あぶら~亭", "address": "東京都杉並区下高井戸1-22-9", "checkedAt": "2026-12-25", "source": "https://retty.me/area/PRE13/ARE22/SUB2207/100000016055/"},
+  {"name": "中華食堂あだち", "address": "東京都足立区綾瀬5-14-18 パルテノン綾瀬 1F", "checkedAt": "2026-12-25", "source": "https://san-tatsu.jp/spots/550805/"},
+  {"name": "進化論", "address": "東京都豊島区南大塚3-46-5 中島ビル第3ビル 1F", "checkedAt": "2026-12-25", "source": "https://news.yahoo.co.jp/expert/articles/d33c1a4e006a6b070ff436233fde065947862d6b"},
+  {"name": "煮干しNoodles Nibo Nibo Cino", "address": "東京都品川区旗の台2-13-14", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/zhW_x4BcUl2/review"},
+  {"name": "らーめん亭 ひなり竜王", "address": "東京都大田区大森中2-14-17", "checkedAt": "2026-12-25", "source": "https://www.waka-group.com/hinari-ryuou"},
+  {"name": "カボチャ", "address": "東京都世田谷区若林1-7-1", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/KF_g1xiZFyY?from_srv=loco_web"},
+  {"name": "TOKYO焼肉ごぉ", "address": "東京都墨田区江東橋2-6-6 まるビル錦糸町II 1F", "checkedAt": "2026-12-25", "source": "https://yakiniku-go.com/store/kinshicho/"},
+  {"name": "星空サンシャインTOKYO", "address": "東京都豊島区東池袋1-21-13 aune池袋 10F", "checkedAt": "2026-12-25", "source": "https://www.hotpepper.jp/strJ003649476/"},
+  {"name": "たつ屋", "address": "東京都新宿区新宿3-35-2", "checkedAt": "2026-12-25", "source": "https://map.yahoo.co.jp/v3/place/GfNoZmlHZEY"}
 ]
