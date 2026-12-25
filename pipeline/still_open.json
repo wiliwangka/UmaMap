@@ -343,5 +343,16 @@
   {"name": "栄寿し総本店", "address": "東京都世田谷区祖師谷6-33-15", "checkedAt": "2026-12-24", "source": "https://sakaezushi.jp/"},
   {"name": "たけいし", "address": "東京都練馬区北町2-36-3", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/wnCBO3VKOUs/review"},
   {"name": "中華料理宝楽", "address": "千葉県船橋市本町3-6-6", "checkedAt": "2026-12-24", "source": "https://retty.me/area/PRE12/ARE456/SUB4304/100000314094/"},
-  {"name": "カフェ・ド・ランブル", "address": "東京都中央区銀座8-10-15", "checkedAt": "2026-12-24", "source": "https://cafedelambre.com/"}
+  {"name": "カフェ・ド・ランブル", "address": "東京都中央区銀座8-10-15", "checkedAt": "2026-12-24", "source": "https://cafedelambre.com/"},
+  {"name": "ラーメン 八王子 田田", "address": "東京都八王子市三崎町4-10", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/SduWeDT4qos"},
+  {"name": "カフェ　ド　パルク", "address": "東京都荒川区西日暮里5-34-2", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/2GhlyYPuyzU"},
+  {"name": "そばうさ", "address": "東京都千代田区平河町1-8-8", "checkedAt": "2026-12-24", "source": "https://sobadb.supleks.jp/s/132049.html"},
+  {"name": "Kitchen 263", "address": "東京都渋谷区渋谷2-11-1", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/mPUu8HdeyL2/review"},
+  {"name": "Sonoko Cafe", "address": "東京都中央区銀座5-9-1", "checkedAt": "2026-12-24", "source": "https://www.sonoko.co.jp/user_data/information.php"},
+  {"name": "つるとんたん", "address": "東京都新宿区歌舞伎町2-26-3", "checkedAt": "2026-12-24", "source": "https://www.tsurutontan.co.jp/news/"},
+  {"name": "ignis", "address": "東京都文京区千駄木3-44-11", "checkedAt": "2026-12-24", "source": "https://igniscoffee.jp/en"},
+  {"name": "米久本店 (Yonekyu)", "address": "東京都台東区浅草2-17-10", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/ZKpKPUg26qw/review"},
+  {"name": "森の図書室", "address": "東京都渋谷区宇田川町23-3", "checkedAt": "2026-12-24", "source": "https://morinotosyoshitsu.com/"},
+  {"name": "かに道楽 新宿本店", "address": "東京都新宿区新宿3-14-20", "checkedAt": "2026-12-24", "source": "https://douraku.co.jp/kanto/shinjyuku_h/"},
+  {"name": "くくりひめ珈琲", "address": "東京都台東区浅草1-18-8", "checkedAt": "2026-12-24", "source": "https://www.kukurihimecoffee.jp/"}
 ]
