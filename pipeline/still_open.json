@@ -440,5 +440,16 @@
   {"name": "カフェ モーツアルト", "address": "東京都目黒区自由が丘1-8-2 サウスゲートビル2F", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/AHx4OqIcaYU"},
   {"name": "デモデクイーンダイナー 渋谷", "address": "東京都渋谷区宇田川町37-35 3F", "checkedAt": "2026-12-24", "source": "https://kiwa-group.co.jp/demode_queen_diner_shibuya/"},
   {"name": "中華料理 宝亭", "address": "東京都江戸川区西葛西7-21-18", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/t4NliFaBFxs/review"},
-  {"name": "フランセ", "address": "東京都港区南青山5-6-3 メーゾンブランシュII 2F", "checkedAt": "2026-12-24", "source": "https://prtimes.jp/main/html/rd/p/000001480.000016051.html"}
+  {"name": "フランセ", "address": "東京都港区南青山5-6-3 メーゾンブランシュII 2F", "checkedAt": "2026-12-24", "source": "https://prtimes.jp/main/html/rd/p/000001480.000016051.html"},
+  {"name": "ビーフキッチンスタンド", "address": "東京都台東区上野6-7-21 アパホテル上野駅南 1F", "checkedAt": "2026-12-24", "source": "https://beef-kitchen-stand-apahotel-ueno.com/"},
+  {"name": "ビーフ キッチン スタンド", "address": "東京都新宿区西新宿3-2-8 佐鳴ビル 1F", "checkedAt": "2026-12-24", "source": "https://beef-kitchen-stand-nishi-shinjuku.com/"},
+  {"name": "すし道 冨座", "address": "東京都渋谷区恵比寿南2-2-4 山燃2ビル 3F", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/LTtOL7zQuHU/review"},
+  {"name": "中華そば いたばし製麺", "address": "東京都板橋区板橋1-50-7", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/HGm0EXk2i2I"},
+  {"name": "マロリーポークステーキ", "address": "東京都新宿区西新宿8-17-3 住友不動産新宿グランドタワー B1F", "checkedAt": "2026-12-24", "source": "https://www.hotpepper.jp/strJ004492083/"},
+  {"name": "大衆酒場食堂 ななつぼし", "address": "東京都練馬区北町2-17-15", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v2/place/LKQeVTJDySQ"},
+  {"name": "男のオムライス EGG BOMB", "address": "東京都港区新橋2-15-8 新橋W.Bビル 2F", "checkedAt": "2026-12-24", "source": "https://www.dd-holdings.jp/shops/eggbomb/shinbashi"},
+  {"name": "家系ラーメン 王道乃印", "address": "東京都港区新橋1-16-8", "checkedAt": "2026-12-24", "source": "https://map.yahoo.co.jp/v3/place/bqFFvin4OH2"},
+  {"name": "ル・ブラン", "address": "東京都新宿区新宿3-30-11", "checkedAt": "2026-12-24", "source": "https://www.navitime.co.jp/poi?spot=01125-g594401"},
+  {"name": "うなぎ ひらやま", "address": "東京都国分寺市泉町2-9-1 西国分寺ライフタワー 1F", "checkedAt": "2026-12-24", "source": "https://np7lb.hp.peraichi.com/"},
+  {"name": "ヒャ/とろり。", "address": "東京都豊島区西池袋3-19-11", "checkedAt": "2026-12-24", "source": "https://erica-travel-goulmet.com/hya-torori-ikebukuro/"}
 ]
