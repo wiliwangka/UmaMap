@@ -73,5 +73,6 @@
   {"name": "Cafe Maruni", "address": "東京都豊島区東池袋3-10-1", "checkedAt": "2026-12-25", "reason": "closed on 2026-04-28", "source": "https://mrs.living.jp/tokyo/newopen/article/6741272"},
   {"name": "さかえや食堂", "address": "神奈川県横浜市磯子区中原2-3-23", "checkedAt": "2026-12-25", "reason": "Yahoo Maps shows it as closed", "source": "https://map.yahoo.co.jp/v3/place/aUgrQ-0pRNM"},
   {"name": "南ばん亭", "address": "東京都中野区本町3-32-23", "checkedAt": "2026-12-25", "reason": "closed in 2020", "source": "https://nakano.goguynet.jp/2020/12/14/nannbanntei/"},
-  {"name": "桂花飯店", "address": "東京都杉並区西荻南3-10-10", "checkedAt": "2026-12-25", "reason": "closed for now: it had to leave the building and looks for a new place (its own page)", "source": "http://keika.p-kit.com/"}
+  {"name": "桂花飯店", "address": "東京都杉並区西荻南3-10-10", "checkedAt": "2026-12-25", "reason": "closed for now: it had to leave the building and looks for a new place (its own page)", "source": "http://keika.p-kit.com/"},
+  {"name": "Teddy's Bigger Burgers", "address": "東京都渋谷区神宮前6-28-5", "checkedAt": "2026-12-25", "reason": "closes in January 2027", "source": "https://prtimes.jp/main/html/rd/p/000001795.000006302.html"}
 ]
