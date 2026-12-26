@@ -105,8 +105,8 @@ def test_cross_site_decisions_are_refused(page, attack):
 
 @pytest.mark.parametrize(
     "bad",
-    [{"lat": "nan"}, {"lat": "0"}, {"lng": "x"}, {"nameJa": " "}, {"category": "pizza"}, {"checked": ""},
-     {"attachTo": "x"}, {"action": "delete"}],
+    [{"lat": "nan"}, {"lat": "0"}, {"lat": str(LAT - 1)}, {"lng": "x"}, {"nameJa": " "}, {"category": "pizza"},
+     {"checked": ""}, {"attachTo": "x"}, {"action": "delete"}],
 )  # fmt: skip
 def test_invalid_corrections_are_refused(page, bad):
     response, _ = page.decide(FIELDS | bad)

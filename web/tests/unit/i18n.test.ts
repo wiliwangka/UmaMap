@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { daysSince, dishName, format, formatDistance, languageName, MESSAGES, placeName, type Key } from '../../src/i18n'
+import { daysSince, dishName, format, formatDistance, languageName, MESSAGES, placeName, shortLanguage, type Key } from '../../src/i18n'
 import { parsePrefs, pickLang } from '../../src/store/prefs'
 
 const names = (s: string) => [...new Set([...s.matchAll(/\{(\w+)/g)].map((m) => m[1]))].sort()
@@ -60,6 +60,7 @@ describe('formatting', () => {
   })
   it('names the language of a reel, or nothing when the code means nothing', () => {
     expect([languageName('ja', 'en'), languageName('zh-Hant', 'en'), languageName('ko', 'ja'), languageName('en', 'zh-Hant')]).toEqual(['Japanese', 'Traditional Chinese', '韓国語', '英文'])
+    expect([shortLanguage('zh', 'en'), shortLanguage('en', 'zh-Hant'), shortLanguage('ja', 'ja'), shortLanguage('th', 'en')]).toEqual(['ZH', '英文', '日本語', 'TH'])
     expect([languageName('not a code', 'en'), languageName('qqq', 'en')]).toEqual([null, null])
   })
 })

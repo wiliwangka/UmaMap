@@ -1,9 +1,9 @@
 import type { Messages } from './zh-Hant'
 
 export const ja: Messages = {
-  docTitle: 'UmaMap 東京・近郊グルメマップ', docDescription: '日本のおいしい店を、下調べなしで。クリエイターがショート動画で紹介した東京と近郊のお店を、地図にまとめました。',
+  docTitle: 'UmaMap 日本グルメマップ', docDescription: '日本のおいしい店を、下調べなしで。クリエイターがショート動画で紹介したお店を、地図にまとめました。いまは東京と近郊が中心で、全国に広げています。',
   tagline: '日本のおいしい店を、下調べなしで。',
-  mapLabel: '東京と近郊の飲食店マップ。リストにも同じお店があり、キーボードで操作できます。',
+  mapLabel: '日本の飲食店マップ。リストにも同じお店があり、キーボードで操作できます。',
   skipToList: '店舗リストへ移動',
   close: '閉じる', back: 'リストに戻る', cancel: 'キャンセル', clear: 'クリア', clearAll: 'すべて解除', retry: '再試行', undo: '元に戻す', delete: '削除',
   unknown: '不明',
@@ -15,7 +15,7 @@ export const ja: Messages = {
 
   searchPlaceholder: '店名・料理・駅で検索', searchLabel: '店名、料理、エリア、駅で検索', searchResults: '検索結果',
   searchRestaurants: '店舗', searchDishes: '料理', searchPlaces: 'エリア・駅', searchDishCount: '{n}件のお店で紹介',
-  searchNone: '「{q}」は見つかりません', searchCoverage: 'UmaMapの対象は、東京と横浜などの近郊です。お店は順次追加しています。ほかの地域は対象外です。', searchClear: '検索をクリア',
+  searchNone: '「{q}」は見つかりません', searchCoverage: 'UmaMapのお店は、いまは東京と横浜などの近郊が中心です。全国のお店を順次追加しています。', searchClear: '検索をクリア',
   stationSuffix: '{name}駅', searchHere: 'このエリアを検索', filterHere: '地図の範囲内',
 
   filters: '絞り込み', filtersActive: '絞り込み、{n}件適用中', showResults: '{n}件を表示', categories: '料理の種類',
@@ -31,7 +31,7 @@ export const ja: Messages = {
   modesNotEnough: '確認済みのデータがまだ足りません。',
 
   locate: '現在地を表示', locating: '現在地を取得中', locateDenied: '位置情報が許可されていません。ブラウザの設定で許可するか、駅を検索してください。',
-  locateUnavailable: '現在地を取得できません。駅やエリアを検索してください。', locateOutside: '現在地が東京と近郊の範囲外のため、地図は東京を表示しています。駅を検索すると、そこからの距離がわかります。',
+  locateUnavailable: '現在地を取得できません。駅やエリアを検索してください。', locateOutside: '現在地の近くには、まだ掲載しているお店がありません。駅やエリアを検索すると、ほかの場所を見られます。',
   heatmap: 'おすすめのヒートマップ', mapControls: '地図の操作', zoomIn: '拡大', zoomOut: '縮小',
   mapNoWebgl: 'このブラウザでは地図を表示できません', mapNoWebglHint: 'リスト、検索、保存は利用できます。',
   mapTilesFailed: '背景地図を読み込めませんでした。お店の位置は表示できます。', mapLoading: '地図を読み込み中',
@@ -54,6 +54,7 @@ export const ja: Messages = {
   sources: 'このお店を紹介しているショート動画', watchOn: '{p}で見る',
   publishedOn: '{d}投稿',
   allReels: '{n}本すべて表示', moreReels: '+{n}本のショート動画、「{name}」を開く', reelLanguage: '{l}',
+  langJa: '日本語', langEn: '英語', langZh: '中国語', langKo: '韓国語', reelLanguages: 'ショート動画の言語', reelLanguagesHint: 'その言語のショート動画が1本以上あるお店を表示します。',
   dishes: 'おすすめ料理', info: '店舗情報', price: '価格', priceFrom: '¥{a}から', priceRange: '¥{a}–{b}', approx: '約{v}', priceNote: '価格の条件（中国語）：', pricePost: '価格がわかるショート動画',
   hours: '営業時間', hoursUnparsed: '営業時間（元データ）', hoursSourceOsm: '情報源：OpenStreetMap', hoursSourcePost: '情報源：紹介しているショート動画', hoursSourceOfficial: '情報源：公式サイト', checkedOn: '{d}確認', today: '今日', dayClosed: '休み',
   hoursNote: '{source}、{date}',
@@ -93,7 +94,7 @@ export const ja: Messages = {
   areaJump: 'その他の{n}件を見る', areaRecommended: 'クリエイターのおすすめ', areaOthers: '{name}周辺のその他のお店', countBoth: 'おすすめ{n}件、その他{m}件',
   areaOthersNote: 'OpenStreetMap（{d}）のデータで、当サイトで確認した情報ではありません。ショート動画の表示があるお店を除き、クリエイターによる紹介は見つかっていません。', areaOrder: '{name}からの直線距離順です。',
   areaMore: 'さらに{n}件表示（残り{rest}件）', areaNoResults: '条件に合うその他のお店はありません。',
-  unknownCategory: 'ほかに{n}件は料理の種類が不明なため、表示していません。', areaUnjudged: '予算、視聴者層、探し方での絞り込みには、クリエイターの情報が必要です。情報がない{n}件は表示していません。',
+  unknownCategory: 'ほかに{n}件は料理の種類が不明なため、表示していません。', areaUnjudged: '予算、視聴者層、ショート動画の言語、探し方での絞り込みには、クリエイターの情報が必要です。情報がない{n}件は表示していません。',
   placeUnverified: 'OpenStreetMapに登録されているお店で、当サイトで確認した情報ではありません。現在のデータに、クリエイターによる紹介はありません。',
   placeOnlyVideos: 'OpenStreetMapに登録されているお店で、当サイトで確認した情報ではありません。下のショート動画のほかに、クリエイターによる紹介はありません。',
   placeDistance: '{name}から直線{d}', osmDate: '地図データ {d}', placeVideos: 'このお店のショート動画', placeVideosNote: 'ショート動画で紹介されたというだけで、当サイトが店舗情報を確認したわけではありません。', placeVideoCount: 'ショート動画{n}本',

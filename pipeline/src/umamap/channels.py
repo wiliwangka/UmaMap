@@ -30,7 +30,9 @@ from .extract.rules import _category
 from .geo import distance_m
 from .gsi import Gsi
 from .http import FetchError, Http, SourceBlocked
+from .japan import CITIES, PREFECTURES
 from .labels import is_doubtful, shop_name
+from .language import language_of
 from .models import SourceCollection
 from .normalize import (
     _SHOP_WORDS,
@@ -70,7 +72,6 @@ _WARDS = (
     "千代田|中央|港|新宿|文京|台東|墨田|江東|品川|目黒|大田|世田谷|"
     "渋谷|中野|杉並|豊島|北|荒川|板橋|練馬|足立|葛飾|江戸川"
 )  # fmt: skip
-_CITY = {"横浜": "神奈川県", "川崎": "神奈川県", "相模原": "神奈川県", "さいたま": "埼玉県", "千葉": "千葉県"}
 # Where an address starts. 大阪市北区 is not in Tokyo, so a ward after a city does not count.
 _NO_WORDS = re.compile(
     r"〒?\s*\d{3}-\d{4}|住所|所在地|アクセス|場所|address|店舗情報|地図|google\s*maps?|マップ|\bmap\b", re.IGNORECASE
@@ -86,8 +87,8 @@ _IZAKAYA = re.compile(r"[一-龠ぁ-ん]")
 _CHINESE = re.compile(r"飯店|酒家|中華(?!そば|蕎麦)|中国")
 _WARD = re.compile(r"(?<=[都道府県])[^\d\s]{1,8}?[市区]")
 _START = re.compile(
-    rf"(?P<pref>東京都|神奈川県|埼玉県|千葉県)\s*|(?:(?<![一-龠])|(?<=住所)|(?<=所在地)|(?<=東京))(?:{_WARDS})区"
-    rf"|(?P<city>{'|'.join(_CITY)})市"
+    rf"(?P<pref>{'|'.join(PREFECTURES)})\s*|(?:(?<![一-龠])|(?<=住所)|(?<=所在地)|(?<=東京))(?:{_WARDS})区"
+    rf"|(?<![東北])(?P<city>{'|'.join(CITIES)})市"  # 東大阪市 and 北広島市 are other cities
 )
 # 台東区の名店3選 and 港区で5軒 are not addresses.
 _TOWN = re.compile(r"[一-龠々ァ-ヶー][一-龠々ァ-ヶーぁ-ん]{0,9}")
@@ -123,7 +124,7 @@ _FORMER = re.compile(r"(?:旧|(?<!地)元|以前は|かつて|かつての|前�
 _OTHER_VIDEOS = re.compile(
     r"(?:前回|過去|他|別|関連|おすすめ|オススメ|人気|最新)の?(?:動画|ショート|投稿|リール|shorts)", re.IGNORECASE
 )
-# Signs that a text is about several shops, also when their addresses cannot be read (武蔵野市, 大阪市, 山下町145).
+# Signs that a text is about several shops, also when their addresses cannot be read (武蔵野市, 東大阪市, 山下町145).
 _LIKE_ADDRESS = re.compile(r"[都道府県市区郡町村][^\s\d、。]{1,12}\d+(?:丁目|番|-\d)|[市区郡][^\s\d、。]{1,8}[町村]\d")
 _LIST_MARK = re.compile(r"[①-⑳❶-❿]|^\s*\d{1,2}[.)．）、](?!\d)", re.MULTILINE)
 _LIST_TITLE = re.compile(r"(?:[2-9]|\d\d)\s*(?:選|軒|店舗|店を)|ランキング|まとめ")
@@ -551,7 +552,7 @@ def addresses(text: str) -> list[Block]:
                 starts.append(m)
         for i, m in enumerate(starts):
             end = min(starts[i + 1].start() if i + 1 < len(starts) else len(line), m.start() + 80)
-            prefix = "" if m["pref"] else _CITY[m["city"]] if m["city"] else "東京都"
+            prefix = "" if m["pref"] else CITIES[m["city"]] if m["city"] else "東京都"
             address = parse_address(prefix + line[m.start() : end].strip())
             if address and _TOWN.fullmatch(address.town):
                 spots.append((offset + m.start(), offset + end, address))
@@ -1197,7 +1198,8 @@ def link_shorts(cfg: Config, include_new: bool = False, include_labelled: bool =
                 not_seen |= old
             else:
                 added.append({
-                    "platform": "youtube", "url": m["url"], "creator": {"url": m["channelUrl"]}, "language": "ja",
+                    "platform": "youtube", "url": m["url"], "creator": {"url": m["channelUrl"]},
+                    "language": language_of(m["title"], m["description"], m.get("spoken")),
                     "publishedAt": m["publishedAt"], "checkedAt": m["foundAt"],
                     "candidates": [p["candidate"] for p in m["places"]],
                 })  # fmt: skip

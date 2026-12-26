@@ -48,8 +48,10 @@ def purge(cfg: Config) -> dict[str, dict]:
     return kept
 
 
-def find_shorts(db: sqlite3.Connection, cfg: Config, http: Http, query: str) -> dict:
+def find_shorts(db: sqlite3.Connection, cfg: Config, http: Http, query: str, language: str = "ja") -> dict:
     """One search: 50 videos at most. Returns counts; the Shorts themselves are written to the file.
+
+    `language` is what YouTube should prefer, such as en or zh-Hant. It is a wish, not a filter.
 
     Give a client without retries: every attempt may count against the quota.
     """
@@ -64,7 +66,7 @@ def find_shorts(db: sqlite3.Connection, cfg: Config, http: Http, query: str) -> 
 
     found = _ask(http, key, "search", {
         "part": "snippet", "fields": "items/id/videoId", "q": query, "type": "video", "videoDuration": "short",
-        "regionCode": "JP", "relevanceLanguage": "ja", "maxResults": 50,
+        "regionCode": "JP", "relevanceLanguage": language, "maxResults": 50,
     })  # fmt: skip
     ids = [i for i in ((item.get("id") or {}).get("videoId") or "" for item in found) if _ID.fullmatch(i)]
     fresh = [i for i in ids if _link(i) not in known]
@@ -104,6 +106,7 @@ def _judge(video: dict, query: str, cfg: Config) -> tuple[str, dict]:
     return "", {
         "url": _link(video["id"]), "query": query, "foundAt": cfg.now_iso(), "seconds": seconds,
         "publishedAt": s["publishedAt"][:10], "title": s["title"], "description": s.get("description", ""),
+        "spoken": s.get("defaultAudioLanguage"),
         "channelUrl": f"https://www.youtube.com/channel/{s['channelId']}", "hasAddress": bool(_ADDRESS.search(text)),
     }  # fmt: skip
 

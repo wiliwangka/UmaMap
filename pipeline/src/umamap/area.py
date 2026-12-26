@@ -439,7 +439,7 @@ def run_area(cfg: Config, http: Http, area_id: str, force: bool = False) -> dict
     """
     spec = next((a for a in json.loads(AREAS_PATH.read_text(encoding="utf-8")) if a["id"] == area_id), None)
     osm = load(cfg.osm_dir)
-    station = spec and next((s for s in osm.stations if s.name_ja == spec["station"]), None)
+    station = spec and osm.station_named(spec["station"])
     if not station:
         raise ExportRefused(f"unknown area: {area_id}")
     videos = _read_videos(cfg, area_id)

@@ -1,5 +1,6 @@
 import json
 from datetime import UTC, datetime
+from urllib.parse import parse_qs
 
 import httpx
 import pytest
@@ -287,22 +288,64 @@ def test_refresh_osm_replaces_only_complete_answers(world, monkeypatch):
     with pytest.raises(FetchError, match="incomplete"):
         osm.refresh(world.cfg.osm_dir, world.http)
     assert len(asked) == 3 and (world.cfg.osm_dir / "food.json").read_bytes() == new
-    # So does one empty tile, although the total is high enough.
-    asked.clear()
-    world.routes["overpass-api.de"] = lambda r: (
-        asked.append(r) or httpx.Response(200, json=body | ({"elements": []} if len(asked) == 3 else {}))
-    )
+    # The next run goes on with the tiles that were complete, and then clears them away.
+    first, asked[:] = len(osm.tiles()) + 1, []
+    world.routes["overpass-api.de"] = lambda r: asked.append(r) or httpx.Response(200, json=body)
+    osm.refresh(world.cfg.osm_dir, world.http)
+    assert len(asked) == first - 2 and not (world.cfg.osm_dir / "parts").exists()
+    # The total shows when something is missing. Nothing of that is kept for the next run.
+    world.routes["overpass-api.de"] = lambda r: httpx.Response(200, json=body | {"elements": body["elements"][:1]})
+    with pytest.raises(FetchError, match="only 1 elements"):
+        osm.refresh(world.cfg.osm_dir, world.http)
+    assert not (world.cfg.osm_dir / "parts").exists()
+
+
+def test_a_tile_without_food_must_be_all_sea(world, monkeypatch):
+    monkeypatch.setattr(osm, "MIN_ELEMENTS", {"food.json": 1, "stations.json": 1})
+    monkeypatch.setattr(osm, "TILE_PAUSE_S", 0)
+    stamp = {"osm3s": {"timestamp_osm_base": "2026-12-21T00:00:00Z"}}
+    empty = []
+
+    def answer(request):
+        query = parse_qs(request.content.decode())["data"][0]
+        if "railway" in query:
+            return httpx.Response(
+                200, json=stamp | {"elements": [{"type": "node", "id": 9, "lat": 43.07, "lon": 141.35}]}
+            )
+        found = [] if any(box in query for box in empty) else [{"type": "node", "id": 1}]
+        return httpx.Response(200, json=stamp | {"elements": found})
+
+    world.routes["overpass-api.de"] = answer
+    sapporo = next(b for b in osm.tiles() if osm._has_station(b, [{"lat": 43.07, "lon": 141.35}]))
+    empty[:] = [b for b in osm.tiles() if b != sapporo][:3]
+    assert osm.refresh(world.cfg.osm_dir, world.http) == {"food.json": 1, "stations.json": 1}
+    empty[:] = [sapporo]
     with pytest.raises(FetchError, match="incomplete"):
         osm.refresh(world.cfg.osm_dir, world.http)
-    assert len(asked) == 3 and (world.cfg.osm_dir / "food.json").read_bytes() == new
+    empty.clear()  # the next run asks for this one again
+    assert osm.refresh(world.cfg.osm_dir, world.http) == {"food.json": 1, "stations.json": 1}
 
 
-def test_osm_tiles_cover_the_region_without_gaps():
-    boxes = [tuple(map(float, t.split(","))) for t in osm.tiles(3)]
-    south, west, north, east = osm.BBOX
-    assert len(boxes) == 9
-    assert (boxes[0][:2], boxes[-1][2:]) == ((south, west), (north, east))
-    assert sum((n - s) * (e - w) for s, w, n, e in boxes) == pytest.approx((north - south) * (east - west))
+def test_an_area_is_at_the_station_near_tokyo(world):
+    """There is a 神田 in Nagasaki, and its number in OpenStreetMap is lower."""
+    station = lambda i, lat, lon: {"type": "node", "id": i, "lat": lat, "lon": lon, "tags": {"name": "神田"}}  # noqa: E731
+    found = osm.Osm([], osm.group_stations([station(1, 33.26, 129.67), station(2, 35.692, 139.771)]), "2026-12-21")
+    assert found.station_named("神田").id == "st-2" and found.station_named("見本") is None
+
+
+def test_osm_tiles_cover_japan_and_nothing_else():
+    boxes = [tuple(map(float, t.split(","))) for t in osm.tiles()]
+    asked = lambda lat, lng: any(s <= lat <= n and w <= lng <= e for s, w, n, e in boxes)  # noqa: E731
+    towns = ((35.01, 132.22), (37.04, 137.86), (45.12, 142.36), (35.68, 139.77),
+             (34.70, 135.50), (43.07, 141.35), (26.21, 127.68), (33.59, 130.42), (45.42, 141.67),
+             (43.33, 145.58), (24.34, 124.16), (34.20, 129.29), (38.02, 138.37), (35.37, 139.22))  # fmt: skip
+    assert all(asked(*p) and osm.in_japan(*p) for p in towns)
+    busan, taipei, kunashir = (35.18, 129.08), (25.03, 121.56), (44.03, 145.85)
+    assert not any(asked(*p) or osm.in_japan(*p) for p in (busan, taipei, kunashir))
+    # The boxes are the rows, without gaps: a dense one is only cut into four.
+    area = lambda s, w, n, e: (n - s) * (e - w)  # noqa: E731
+    assert sum(area(*b) for b in boxes) == pytest.approx(sum(area(s, w, n, e) for s, n, w, e in osm.ROWS))
+    assert max(area(*b) for b in boxes) <= 1.0001
 
 
 # ---------------------------------------------------------------- finding 9

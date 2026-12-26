@@ -89,7 +89,7 @@ test('searches stations, dishes and explains which area is covered', async ({ pa
   await open(page)
   const box = page.getByRole('combobox', { name: /搜尋/ })
   await box.fill('大阪')
-  await expect(page.getByText('UmaMap 收錄東京與橫濱等近郊城市', { exact: false })).toBeVisible()
+  await expect(page.getByText('UmaMap 目前以東京與橫濱等近郊城市為主', { exact: false })).toBeVisible()
   await box.fill('澀谷')
   await box.press('ArrowDown')
   await box.press('ArrowDown')
@@ -288,12 +288,12 @@ test.describe('location', () => {
     await page.getByRole('button', { name: '顯示我的位置' }).click()
     await expect(page.getByText('目前無法取得位置', { exact: false })).toBeVisible()
   })
-  test('stays on Tokyo when the visitor is elsewhere', async ({ page, context }) => {
+  test('says so when no place is near the visitor', async ({ page, context }) => {
     await context.grantPermissions(['geolocation'])
     await context.setGeolocation({ latitude: 49.28, longitude: -123.12 })
     await open(page)
     await page.getByRole('button', { name: '顯示我的位置' }).click()
-    await expect(page.getByText('你目前不在東京', { exact: false })).toBeVisible()
+    await expect(page.getByText('你附近還沒有收錄的餐廳', { exact: false })).toBeVisible()
   })
   test('explains a denied permission', async ({ page }) => {
     await open(page)

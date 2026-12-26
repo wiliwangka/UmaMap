@@ -34,6 +34,7 @@ def _parser() -> argparse.ArgumentParser:
     area.add_argument("--force", action="store_true", help="replace the file even if videos or branch ids are lost")
     shorts = sub.add_parser("find-shorts", help="search YouTube Shorts through the official API (needs a key)")
     shorts.add_argument("query", help='such as "上野 グルメ"')
+    shorts.add_argument("--language", default="ja", help="what YouTube should prefer: ja, en, zh-Hant or zh-Hans")
     channels = sub.add_parser("scan-channels", help="read whole YouTube channels and match their Shorts (needs a key)")
     channels.add_argument("--pages", type=int, default=PAGES, help="pages of 50 videos per channel (%(default)s)")
     channels.add_argument("--searches", type=int, default=0, help="also search for new channels, this many times")
@@ -82,7 +83,7 @@ def _step(cfg: Config, args: argparse.Namespace) -> object:
                 case "export":
                     return export(db, cfg, args.force)
                 case "find-shorts":
-                    return find_shorts(db, cfg, http, args.query)
+                    return find_shorts(db, cfg, http, args.query, args.language)
                 case "scan-channels":
                     return scan(db, cfg, http, Http(), args.pages, args.searches, args.names)
                 case "report":

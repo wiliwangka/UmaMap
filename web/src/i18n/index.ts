@@ -92,6 +92,13 @@ export const formatYen = (n: number) => n.toLocaleString('en-US')
 
 export const joinList = (items: string[], lang: Lang) => items.join(lang === 'en' ? ', ' : '、')
 
+const SHORT: Partial<Record<string, Key>> = { ja: 'langJa', en: 'langEn', zh: 'langZh', ko: 'langKo' }
+/** The few letters on a reel's label, for a language without its script, such as `zh`. */
+export function shortLanguage(code: string, lang: Lang): string {
+  const key = SHORT[code]
+  return key ? MESSAGES[lang][key] : code.toUpperCase()
+}
+
 /** Name of a language such as `ja` or `ko`. Null when the code means nothing. */
 export function languageName(code: string, lang: Lang): string | null {
   try {

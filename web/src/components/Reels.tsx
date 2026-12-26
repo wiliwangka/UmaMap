@@ -1,7 +1,8 @@
-import { useRef, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { flushSync } from 'react-dom'
 import type { Reel } from '../data'
-import { formatDate, languageName, placeName, reelPlatform, type Key } from '../i18n'
+import { formatDate, languageName, placeName, reelPlatform, shortLanguage, type Key } from '../i18n'
+import { readable, reelGroup } from '../lib/reelLang'
 import { videoSearchUrl } from '../lib/url'
 import { useApp } from '../store/app'
 import { useT } from '../store/prefs'
@@ -10,24 +11,31 @@ import { Block, Out } from './Block'
 import { Icon } from './Icon'
 
 const NONE: Reel[] = []
-const useReels = (branch: Branch) => useApp((s) => s.ix?.recommenders.get(branch.id)?.reels) ?? NONE
-
-/** How many reels a list entry links to: as many as fit on one line of a 360 px phone. "YouTube Shorts" is long and leaves less room. */
-function listed(reels: Reel[]): number {
-  const long = reels.slice(0, 3).filter((r) => r.post.platform === 'youtube').length
-  return long > 1 || (long === 1 && reels.length > 3) ? 2 : 3
+/** In the order in which the reader can use them. */
+function useReels(branch: Branch): Reel[] {
+  const { lang } = useT()
+  const reels = useApp((s) => s.ix?.recommenders.get(branch.id)?.reels) ?? NONE
+  const asked = useApp((s) => s.filters.languages)
+  return useMemo(() => readable(reels, asked, lang), [reels, asked, lang])
 }
+
+const LABEL = 'shrink-0 rounded-[3px] border border-line px-1 text-ink'
+
+/** Links in a list entry. A third would leave no room for the creator's name on a 360 px phone. */
+const LISTED = 2
 
 /** Goes beside the entry's button, never inside it: each link opens the reel, not the place. */
 export function ReelLinks({ branch }: { branch: Branch }) {
   const { t, lang } = useT()
   const reels = useReels(branch)
-  const shown = reels.slice(0, listed(reels))
+  const shown = reels.slice(0, LISTED)
   const more = reels.length - shown.length
   return (
     <ul aria-label={t('sources')} className="flex flex-wrap gap-x-2 pr-4 pb-1.5 pl-[47px] desk:pr-5 desk:pl-[51px]">
       {shown.map(({ post, creator }) => {
         const p = reelPlatform(post.platform, t)
+        const group = reelGroup(post.language)
+        const spoken = post.language && languageName(post.language, lang)
         const by = creator.name || t('creatorUnnamed', { p: t(`plat_${post.platform}`) })
         return (
           <li key={post.id} className="max-w-[180px] flex-auto">
@@ -36,8 +44,15 @@ export function ReelLinks({ branch }: { branch: Branch }) {
               <Icon name={post.platform} size={18} />
               <span className="min-w-0 flex-1">
                 <span className="block font-['Helvetica_Neue',system-ui,sans-serif] text-[11px] font-bold whitespace-nowrap">{p}</span>{' '}
-                {/* The platform name alone sets the width, and the creator uses what there is. */}
-                <span className="block w-0 min-w-full truncate text-ink2 underline decoration-line underline-offset-2 group-hover/reel:decoration-accent">{by}</span>
+                {/* The platform name alone sets the width, and the label and the creator use what there is. */}
+                <span className="flex w-0 min-w-full items-center gap-1">
+                  {group && spoken && (
+                    <span data-testid="reel-language" className={`${LABEL} text-[10px] leading-[1.35] font-bold`}>
+                      <span aria-hidden="true">{shortLanguage(group, lang)}</span><span className="sr-only">{t('reelLanguage', { l: spoken })}</span>
+                    </span>
+                  )}{' '}
+                  <span className="min-w-0 truncate text-ink2 underline decoration-line underline-offset-2 group-hover/reel:decoration-accent">{by}</span>
+                </span>
               </span>
             </Out>
           </li>
@@ -64,9 +79,9 @@ function ReelItem({ platform, url, title, by, byUrl, language = null, publishedA
       <span className="mt-0.5 flex size-9 shrink-0 items-center justify-center rounded-md bg-ink text-paper"><Icon name={platform} size={20} /></span>
       <div className="min-w-0 flex-1">
         <p className="font-bold break-words">{byUrl ? <Out href={byUrl} className="link -my-[11px] inline-block max-w-full min-w-11 py-[11px]">{name}</Out> : name}</p>
-        <p className="flex flex-wrap gap-x-2.5 text-[13px] text-ink2">
+        <p className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 text-[13px] text-ink2">
           <span data-testid="platform" className="font-semibold text-ink">{p}</span>
-          {spoken && <span>{t('reelLanguage', { l: spoken })}</span>}
+          {spoken && <span data-testid="reel-language" className={`${LABEL} text-[12px] font-semibold`}>{t('reelLanguage', { l: spoken })}</span>}
           {publishedAt && <span>{t('publishedOn', { d: formatDate(publishedAt, lang) })}</span>}
         </p>
         {/* An empty lang says that the language is not known. */}

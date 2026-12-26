@@ -1,9 +1,9 @@
 import type { Messages } from './zh-Hant'
 
 export const en: Messages = {
-  docTitle: 'UmaMap: Greater Tokyo food map', docDescription: "Discover Japan's best food without the homework. Restaurants in and around Tokyo that creators recommend in reels, already on the map.",
+  docTitle: 'UmaMap: Japan food map', docDescription: "Discover Japan's best food without the homework. Restaurants that creators recommend in reels, already on the map. Most are in and around Tokyo, and the rest of Japan is being added.",
   tagline: "Discover Japan's best food without the homework.",
-  mapLabel: 'Map of restaurants in and around Tokyo. The list has the same places and works with a keyboard.',
+  mapLabel: 'Map of restaurants in Japan. The list has the same places and works with a keyboard.',
   skipToList: 'Skip to restaurant list',
   close: 'Close', back: 'Back to list', cancel: 'Cancel', clear: 'Clear', clearAll: 'Clear all', retry: 'Try again', undo: 'Undo', delete: 'Delete',
   unknown: 'Unknown',
@@ -15,7 +15,7 @@ export const en: Messages = {
 
   searchPlaceholder: 'Place, dish or station', searchLabel: 'Search restaurants, dishes, areas or stations', searchResults: 'Search results',
   searchRestaurants: 'Restaurants', searchDishes: 'Dishes', searchPlaces: 'Areas and stations', searchDishCount: 'at {n} {n|place|places}',
-  searchNone: 'No match for “{q}”', searchCoverage: 'UmaMap covers Tokyo and nearby cities such as Yokohama, with more restaurants being added. Other regions are not covered.', searchClear: 'Clear search',
+  searchNone: 'No match for “{q}”', searchCoverage: 'Most places on UmaMap are in Tokyo and nearby cities such as Yokohama. Restaurants in the rest of Japan are being added.', searchClear: 'Clear search',
   stationSuffix: '{name} Station', searchHere: 'Search this area', filterHere: 'In this map area',
 
   filters: 'Filters', filtersActive: 'Filters, {n} active', showResults: 'Show {n} {n|place|places}', categories: 'Type of food',
@@ -32,7 +32,7 @@ export const en: Messages = {
   modesNotEnough: 'Not enough verified data yet.',
 
   locate: 'Show my location', locating: 'Finding your location', locateDenied: 'Location access is off. Turn it on in browser settings, or search for a station.',
-  locateUnavailable: 'Your location is not available. Search for a station or area instead.', locateOutside: 'You are outside the Tokyo area, so the map stays on Tokyo. Search for a station to see distances.',
+  locateUnavailable: 'Your location is not available. Search for a station or area instead.', locateOutside: 'There are no places near you on the map yet. Search for a station or area to look elsewhere.',
   heatmap: 'Recommendation heatmap', mapControls: 'Map controls', zoomIn: 'Zoom in', zoomOut: 'Zoom out',
   mapNoWebgl: 'This browser cannot show the map', mapNoWebglHint: 'The list, search and saved places still work.',
   mapTilesFailed: 'The background map did not load. Restaurant locations are still shown.', mapLoading: 'Loading map',
@@ -55,6 +55,7 @@ export const en: Messages = {
   sources: 'Reels recommending this place', watchOn: 'Watch on {p}',
   publishedOn: 'Posted {d}',
   allReels: 'Show all {n} reels', moreReels: '+{n} more {n|reel|reels}, open {name}', reelLanguage: 'In {l}',
+  langJa: 'JA', langEn: 'EN', langZh: 'ZH', langKo: 'KO', reelLanguages: 'Language of the reels', reelLanguagesHint: 'Shows places with at least one reel in that language.',
   dishes: 'Recommended dishes', info: 'Details', price: 'Price', priceFrom: 'From ¥{a}', priceRange: '¥{a}–{b}', approx: 'about {v}', priceNote: 'Condition (in Chinese): ', pricePost: 'Reel that mentions the price',
   hours: 'Opening hours', hoursUnparsed: 'Opening hours (raw data)', hoursSourceOsm: 'Source: OpenStreetMap', hoursSourcePost: 'Source: recommending reel', hoursSourceOfficial: 'Source: official site', checkedOn: 'checked {d}', today: 'Today', dayClosed: 'Closed',
   hoursNote: '{source}, {date}',
@@ -94,7 +95,7 @@ export const en: Messages = {
   areaJump: 'See {n} other {n|place|places}', areaRecommended: 'Recommended by creators', areaOthers: 'Other places near {name}', countBoth: '{n} recommended, {m} other',
   areaOthersNote: 'From OpenStreetMap ({d}), not checked by us. Apart from places marked with reels, no creator in our data recommends these.', areaOrder: 'Sorted by straight-line distance from {name}.',
   areaMore: 'Show {n} more ({rest} left)', areaNoResults: 'No other places match.',
-  unknownCategory: '{n} more {n|is|are} not listed because the type of food is unknown.', areaUnjudged: 'Filters for budget, audience and ways to explore need information from creators. {n} {n|place has|places have} none and {n|is|are} not listed.',
+  unknownCategory: '{n} more {n|is|are} not listed because the type of food is unknown.', areaUnjudged: 'Filters for budget, audience, reel language and ways to explore need information from creators. {n} {n|place has|places have} none and {n|is|are} not listed.',
   placeUnverified: 'This place comes from OpenStreetMap and we have not checked it. No creator in our data recommends it.',
   placeOnlyVideos: 'This place comes from OpenStreetMap and we have not checked it. Apart from the reels listed below, no creator in our data recommends it.',
   placeDistance: '{d} from {name} in a straight line', osmDate: 'map data from {d}', placeVideos: 'Reels about this place', placeVideosNote: 'A reel only means someone featured the place. It does not mean we checked its details.', placeVideoCount: '{n} {n|reel|reels}',

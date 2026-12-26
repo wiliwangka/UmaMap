@@ -9,6 +9,7 @@ from datetime import timedelta
 from pathlib import Path
 
 from .config import Config
+from .geo import distance_m
 from .models import Dataset
 from .normalize import nfkc
 from .oembed import EXPIRE_AFTER_DAYS
@@ -24,6 +25,7 @@ ATTRIBUTIONS = [
     {"name": "© OpenMapTiles", "url": "https://openmaptiles.org/", "license": "CC BY 4.0 (schema)"},
 ]  # fmt: skip
 FIXTURE_PREFIX = "fixture-"
+STATION_RADIUS_M = 30_000  # the app calls a visitor "near" up to this distance too (COVERED_M)
 BLANK_CREATOR = "YouTube"  # shown when a channel name had to be removed (rule 6)
 
 # Dataset field -> provenance field. Every non-null value must have a row.
@@ -43,6 +45,13 @@ class ExportRefused(Exception):
 
 def _bool(value) -> bool | None:
     return None if value is None else bool(value)
+
+
+def _is_near(lat: float, lng: float, spots: set[tuple[float, float]]) -> bool:
+    """Japan has 9,000 stations. A phone only needs those around the places on the map."""
+    return any(
+        abs(y - lat) < 0.3 and abs(x - lng) < 0.4 and distance_m(lat, lng, y, x) <= STATION_RADIUS_M for y, x in spots
+    )
 
 
 def _creators_to_publish(db: sqlite3.Connection) -> dict[str, str]:
@@ -146,6 +155,8 @@ def build(db: sqlite3.Connection, cfg: Config) -> dict:
         for p in db.execute("SELECT * FROM posts ORDER BY id") if p["id"] in used_posts
     ]  # fmt: skip
     used_creators = {p["creatorId"] for p in posts}
+    used_stations = {b["nearestStation"]["stationId"] for b in branches if b["nearestStation"]}
+    spots = {(round(b["lat"], 2), round(b["lng"], 2)) for b in branches}
     return {
         "schemaVersion": 1,
         "generatedAt": cfg.now_iso(),
@@ -160,6 +171,7 @@ def build(db: sqlite3.Connection, cfg: Config) -> dict:
             {"id": s["id"], "nameJa": s["name_ja"], "nameEn": s["name_en"], "nameZh": s["name_zh"],
              "lat": s["lat"], "lng": s["lng"]}
             for s in db.execute("SELECT * FROM stations ORDER BY id")
+            if s["id"] in used_stations or _is_near(s["lat"], s["lng"], spots)
         ],
         "creators": [
             {"id": c["id"], "name": current(c, c["name"]) or BLANK_CREATOR, "platform": c["platform"], "url": c["url"],

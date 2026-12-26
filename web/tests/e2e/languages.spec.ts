@@ -66,7 +66,7 @@ test('the header always shows the language and offers all three by their own nam
     await expect(languageSelect(page)).toBeInViewport()
     // Nothing lies over it.
     await languageSelect(page).click({ trial: true })
-    await expect(page.locator('[aria-hidden]', { hasText: OWN_NAMES[lang] })).toBeInViewport()
+    await expect(page.locator('[lang][aria-hidden]', { hasText: OWN_NAMES[lang] })).toBeInViewport()
   }
   await expect(languageSelect(page)).toHaveCount(1)
   expect(await languageSelect(page).getByRole('option').allTextContents()).toEqual(['繁體中文', 'English', '日本語'])
@@ -74,7 +74,7 @@ test('the header always shows the language and offers all three by their own nam
   await languageSelect(page).selectOption('日本語')
   await shown('ja')
   await expect(page.getByRole('tab', { selected: true })).toHaveText('おすすめ')
-  await expect(page).toHaveTitle('UmaMap 東京・近郊グルメマップ')
+  await expect(page).toHaveTitle('UmaMap 日本グルメマップ')
   await languageSelect(page).selectOption('English')
   await shown('en')
 

@@ -56,6 +56,16 @@ def test_fixture_ids_are_refused(world):
     assert not world.cfg.dataset_path.exists()
 
 
+def test_only_stations_near_a_place_are_exported(world):
+    world.seed(post(1, [candidate()]))
+    path = world.cfg.osm_dir / "stations.json"
+    body = json.loads(path.read_text())
+    far = {"type": "node", "id": 78, "lat": LAT - 1, "lon": LNG, "tags": {"name": "遠方", "railway": "station"}}
+    path.write_text(json.dumps(body | {"elements": [*body["elements"], far]}))
+    run(world.cfg, world.http, only=SEEDS)
+    assert [s["nameJa"] for s in dataset(world)["stations"]] == ["見本"]
+
+
 def test_shrinking_dataset_is_refused_without_force(world):
     for n in range(1, 4):
         world.places[f"{n}-1-1"] = (LAT + n * 300 * M, LNG)

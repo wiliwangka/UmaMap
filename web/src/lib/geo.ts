@@ -1,4 +1,4 @@
-import { REGION_BOUNDS } from '../config'
+import { COVERED_M, OPENING_M, TOKYO_CENTER } from '../config'
 import type { LatLng } from '../types'
 
 /** Straight-line (great-circle) distance in metres. Never a walking distance. */
@@ -14,7 +14,14 @@ export interface Bounds { south: number; north: number; west: number; east: numb
 
 export const inBounds = (p: LatLng, b: Bounds) => p.lat >= b.south && p.lat <= b.north && p.lng >= b.west && p.lng <= b.east
 
-export const inRegion = (p: LatLng) => inBounds(p, REGION_BOUNDS)
+/** What the map shows at first: Tokyo. A few places in other parts of Japan would leave the middle of the map empty. */
+export function openingPlaces<T extends LatLng>(places: readonly T[]): readonly T[] {
+  const around = places.filter((p) => distanceM(p, { lat: TOKYO_CENTER[1], lng: TOKYO_CENTER[0] }) <= OPENING_M)
+  return around.length > 0 ? around : places
+}
+
+/** Grows by itself with the data: no list of cities to keep up to date. */
+export const isCovered = (p: LatLng, places: readonly LatLng[]) => places.some((b) => distanceM(p, b) <= COVERED_M)
 
 /**
  * Where to draw each pin. Places at one address (a station, a mall) have the same position and would hide each other,

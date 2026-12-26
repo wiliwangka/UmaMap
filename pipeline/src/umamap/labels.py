@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 
+from .japan import PREFECTURES
 from .normalize import nfkc
 
 _NAMED = re.compile(
@@ -16,7 +17,8 @@ _ABOVE = re.compile(r"^(?:[📍🏠🏡🍴]\ufe0f?\s*(?P<pin>[^:]+)|【(?P<fram
 # Directly above the address in some channels: ▶︎🏠 架空亭 | 【店舗情報】 架空亭 | 東京 架空亭, then 「丼」¥900
 _HOME = re.compile(r"^[\W_]*[🏠🏡]\ufe0f?\s+(?P<name>.+)$|^【(?:店舗|お店の?)情報】\s*(?P<info>.+)$")
 _INFO = re.compile(r"^[\W_]*(?:店舗|お店の?)情報[\W_]*$")
-_PREFECTURE = re.compile(r"^(?:東京|神奈川|埼玉|千葉)\s+(?P<name>.+)$")
+_SHORT = "|".join(p if p == "北海道" else p[:-1] for p in PREFECTURES)
+_PREFECTURE = re.compile(rf"^(?:{_SHORT})\s+(?P<name>.+)$")
 _ADDRESS_MARK = re.compile(r"^[\W_]*(?:住所|所在地|アクセス|場所|address)?[\W_]*$", re.IGNORECASE)
 _BRANCH_IN_BRACKETS = re.compile(r"\s*\((?![^()]*(?:名|人気|専門|料理|新|の)店\))([^()]{2,12}店)\)\s*$")
 _BEHIND = re.compile(r"\s*\([^)]*\)\s*$|(?:\s+|(?<=店))(?:さん|様)\s*$")  # (オオモリケン), (6/10NewOpen), さん

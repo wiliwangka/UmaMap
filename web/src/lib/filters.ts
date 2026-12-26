@@ -15,6 +15,8 @@ export interface Filters {
   categories: Category[]
   openNow: boolean
   audiences: Audience[]
+  /** Of the reels, without the script: zh stands for every kind of Chinese. */
+  languages: string[]
   budget: number | null
   radius: number | null
   bounds: Bounds | null
@@ -23,7 +25,7 @@ export interface Filters {
 }
 
 export const EMPTY_FILTERS: Filters = {
-  text: '', categories: [], openNow: false, audiences: [], budget: null, radius: null, bounds: null, modes: [], sort: 'recommended',
+  text: '', categories: [], openNow: false, audiences: [], languages: [], budget: null, radius: null, bounds: null, modes: [], sort: 'recommended',
 }
 
 export interface Result { branch: Branch; distance: number | null }
@@ -87,6 +89,7 @@ export function applyFilters(
   for (const b of ix.data.branches) {
     if (f.categories.length > 0 && !f.categories.some((c) => c === b.category || b.secondaryCategories.includes(c))) continue
     const by = ix.recommenders.get(b.id)
+    if (f.languages.length > 0 && !f.languages.some((l) => by?.languages.has(l))) continue
     const otherAudience = f.audiences.length > 0 && !f.audiences.some((a) => by?.audiences.has(a))
     // One recommender with no known audience is enough to leave the question open.
     const noAudience = otherAudience && (by?.creators.some((c) => c.audience === null) ?? false)
@@ -125,14 +128,14 @@ export interface AreaOutcome {
   /** Left out only because the fact is unknown, as in `Outcome`. */
   unknownHours: number
   unknownCategory: number
-  /** Left out because budget, audience and discovery mode need facts that only recommendations carry. */
+  /** Left out because budget, audience, reel language and discovery mode need facts that only recommendations carry. */
   unjudged: number
 }
 
 /** The same filters for places nobody recommended. Order is distance only: there is nothing to rank them by. */
 export function filterPlaces(places: Iterable<AreaPlace>, f: Filters, centre: LatLng | null, open: ReadonlyMap<string, OpenState> | null): AreaOutcome {
   const out: AreaOutcome = { results: [], unknownHours: 0, unknownCategory: 0, unjudged: 0 }
-  const needsCreators = f.budget !== null || f.audiences.length > 0 || f.modes.length > 0
+  const needsCreators = f.budget !== null || f.audiences.length > 0 || f.languages.length > 0 || f.modes.length > 0
   for (const p of places) {
     const category = placeCategory(p)
     const noCategory = f.categories.length > 0 && category === null
@@ -156,6 +159,6 @@ export function filterPlaces(places: Iterable<AreaPlace>, f: Filters, centre: La
 }
 
 export function activeFilterCount(f: Filters): number {
-  return f.categories.length + f.audiences.length + f.modes.length
+  return f.categories.length + f.audiences.length + f.languages.length + f.modes.length
     + Number(f.openNow) + Number(f.budget !== null) + Number(f.radius !== null) + Number(f.bounds !== null) + Number(f.text !== '')
 }

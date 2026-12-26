@@ -5,7 +5,7 @@ import { indexArea, loadArea, type AreaIndex } from '../data/area'
 import { loadDataset } from '../data/load'
 import type { Key, Params } from '../i18n'
 import { EMPTY_FILTERS, type Filters } from '../lib/filters'
-import { inRegion, type Bounds } from '../lib/geo'
+import { isCovered, type Bounds } from '../lib/geo'
 import type { Category, LatLng } from '../types'
 
 export type Snap = 'peek' | 'half' | 'full'
@@ -231,7 +231,8 @@ export const useApp = create<AppState>((set, get) => {
     navigator.geolocation.getCurrentPosition(
       ({ coords }) => {
         const user = { lat: coords.latitude, lng: coords.longitude }
-        if (inRegion(user)) {
+        const places = get().ix?.data.branches
+        if (!places || isCovered(user, places)) {
           set({ user, geo: 'ok' })
           get().goTo({ kind: 'user' }, user, 14.5)
         } else {

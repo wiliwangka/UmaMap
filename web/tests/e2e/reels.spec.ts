@@ -1,22 +1,28 @@
 import AxeBuilder from '@axe-core/playwright'
 import type { Page } from '@playwright/test'
-import { LANGS } from '../../src/types'
+import { LANGS, type Lang } from '../../src/types'
 import { areaFixture, fixture, reelsFixture } from '../fixtures/dataset'
 import { OTHER_LINKS } from '../fixtures/links'
 import { entry, expect, isPhone, mapReady, open, test, useLang } from './helpers'
 
-/** The reels of the first place, in the order in which they appear. */
-const REELS = [
+/** The reels of the first place, in the order in which they appear to readers of English. No reel is in English. */
+const REELS: { id: string; platform: string; by: string; href: string; language?: Lang }[] = [
   { id: 'tt', platform: 'TikTok', by: 'Fixture Creator T', href: 'https://www.tiktok.com/@fixture/video/1234567890123456789' },
   { id: 'reel', platform: 'Instagram', by: 'Fixture Creator I', href: 'https://www.instagram.com/reel/AAAAAAAAAAA/' },
   { id: 'fb', platform: 'Facebook', by: 'Fixture Creator F', href: 'https://www.facebook.com/reel/1234567890123456' },
   { id: 'short', platform: 'YouTube Shorts', by: 'Fixture Creator Y', href: 'https://www.youtube.com/shorts/CCCCCCCCCCC' },
-  { id: '0', platform: 'YouTube Shorts', by: 'Fixture Creator A', href: 'https://www.youtube.com/shorts/AAAAAAAAAAA' },
-  { id: '1', platform: 'Instagram', by: 'Fixture Creator B', href: 'https://www.instagram.com/reel/BBBBBBBBBBB/' },
+  { id: '0', platform: 'YouTube Shorts', by: 'Fixture Creator A', href: 'https://www.youtube.com/shorts/AAAAAAAAAAA', language: 'zh-Hant' },
+  { id: '1', platform: 'Instagram', by: 'Fixture Creator B', href: 'https://www.instagram.com/reel/BBBBBBBBBBB/', language: 'ja' },
   { id: 'tt-2', platform: 'TikTok', by: 'Fixture Creator T', href: 'https://www.tiktok.com/@fixture/video/1234567890123456780' },
 ]
+/** The one in the reader's own language comes first. */
+const inOrder = (lang: Lang) => [...REELS.filter((r) => r.language === lang), ...REELS.filter((r) => r.language !== lang)]
+/** What the label shows, and what a screen reader says instead. */
+const LABEL = { 'zh-Hant': ['中文', '繁體中文內容'], en: [], ja: ['日本語', '日本語'] }
 const WATCH = { 'zh-Hant': (p: string) => `在 ${p} 觀看`, en: (p: string) => `Watch on ${p}`, ja: (p: string) => `${p}で見る` }
-const MORE = { 'zh-Hant': '+4 則短影音，打開「試験食堂 0号」', en: '+4 more reels, open Fixture Diner 0', ja: '+4本のショート動画、「試験食堂 0号」を開く' }
+/** Of the seven. */
+const SHOWN = 2
+const MORE = { 'zh-Hant': '+5 則短影音，打開「試験食堂 0号」', en: '+5 more reels, open Fixture Diner 0', ja: '+5本のショート動画、「試験食堂 0号」を開く' }
 
 const TITLE = { 'zh-Hant': '推薦這家店的短影音', en: 'Reels recommending this place', ja: 'このお店を紹介しているショート動画' }
 
@@ -25,20 +31,21 @@ const reelList = (page: Page) => page.getByRole('article').locator('section')
 
 test.describe('reels in the list', () => {
   for (const lang of LANGS) {
-    test(`three links and a count of the rest, in ${lang}`, async ({ page }) => {
+    test(`a line of links and a count of the rest, in ${lang}`, async ({ page }) => {
       await useLang(page, lang)
       await open(page, '/', reelsFixture)
       const links = entry(page, 0).getByRole('list', { name: TITLE[lang] }).getByRole('link')
-      await expect(links).toHaveCount(3)
-      for (const [i, { platform, by, href }] of REELS.slice(0, 3).entries()) {
-        await expect(links.nth(i)).toHaveText(`${platform} ${by}`)
-        await expect(links.nth(i)).toHaveAccessibleName(`${platform} ${by}`)
+      await expect(links).toHaveCount(SHOWN)
+      for (const [i, { platform, by, href, language }] of inOrder(lang).slice(0, SHOWN).entries()) {
+        const [label = '', spoken = ''] = language === lang ? LABEL[lang] : []
+        await expect(links.nth(i)).toHaveText(`${platform} ${label}${spoken} ${by}`)
+        await expect(links.nth(i)).toHaveAccessibleName([platform, spoken, by].filter(Boolean).join(' '))
         await expect(links.nth(i)).toHaveAttribute('href', href)
         await expect(links.nth(i)).toHaveAttribute('target', '_blank')
         await expect(links.nth(i)).toHaveAttribute('rel', 'noopener noreferrer')
       }
       const more = entry(page, 0).getByRole('button', { name: MORE[lang] })
-      await expect(more).toHaveText('+4')
+      await expect(more).toHaveText(`+${REELS.length - SHOWN}`)
       await more.click()
       await expect(page).toHaveURL(/\?r=fixture-branch-0$/)
       await expect(reelList(page)).toHaveCount(REELS.length)
@@ -62,7 +69,7 @@ test.describe('reels in the list', () => {
     await page.waitForTimeout(200)
     await expect(page.getByRole('article')).toHaveCount(0)
     await expect(page).toHaveURL(/\/$/)
-    await expect(entry(page, 0).getByRole('link')).toHaveCount(3)
+    await expect(entry(page, 0).getByRole('link')).toHaveCount(2)
   })
 
   test('the keyboard goes from the place to saving, its reels, the rest, and then the next place', async ({ page, browserName }) => {
@@ -71,7 +78,7 @@ test.describe('reels in the list', () => {
     const next = browserName === 'webkit' ? 'Alt+Tab' : 'Tab'
     const row = entry(page, 0)
     await row.locator('[data-branch]').focus()
-    const order = [row.getByRole('button', { name: '收藏「試験食堂 0号」' }), ...[0, 1, 2].map((i) => row.getByRole('link').nth(i)), row.getByRole('button', { name: /^\+4/ }), entry(page, 1).locator('[data-branch]')]
+    const order = [row.getByRole('button', { name: '收藏「試験食堂 0号」' }), ...[0, 1].map((i) => row.getByRole('link').nth(i)), row.getByRole('button', { name: /^\+5/ }), entry(page, 1).locator('[data-branch]')]
     for (const stop of order) {
       await page.keyboard.press(next)
       await expect(stop).toBeFocused()
@@ -90,7 +97,7 @@ test.describe('reels in the list', () => {
     for (const width of isPhone(page) ? [360, 390, 430] : [1440]) {
       await page.setViewportSize({ width, height: 844 })
       await open(page, '/', data)
-      for (const [n, shown, rest] of [[0, 2, '+2'], [1, 2, '+2'], [2, 2, '+3'], [3, 1, null], [4, 3, null], [5, 3, '+1']] as const) {
+      for (const [n, shown, rest] of [[0, 2, '+2'], [1, 2, '+2'], [2, 2, '+3'], [3, 1, null], [4, 2, '+1'], [5, 2, '+2']] as const) {
         const row = entry(page, n)
         await expect(row.getByRole('link')).toHaveCount(shown)
         const targets = rest ? [...await row.getByRole('link').all(), row.getByRole('button', { name: /^\+/ })] : await row.getByRole('link').all()
@@ -111,6 +118,8 @@ test.describe('reels in the list', () => {
           return [x.getBoundingClientRect().right, x.childElementCount > 0 || x.classList.contains('truncate') ? 0 : text.getBoundingClientRect().right]
         })))
         expect(right, `${width} ${n}: inside the margin`).toBeLessThanOrEqual((isPhone(page) ? width - 16 : 379) + 0.5)
+        // The label leaves room for the name of the creator.
+        for (const link of await row.getByRole('link').all()) expect((await link.locator('.truncate').boundingBox())?.width, `${width} ${n}: name`).toBeGreaterThanOrEqual(30)
         // All that the reels add to an entry. Its own height is a guess until it has been on screen.
         expect((await row.getByRole('list').boundingBox())?.height).toBeLessThanOrEqual(52)
       }
@@ -131,7 +140,7 @@ test.describe('reels of an opened place', () => {
       await mapReady(page)
       const items = reelList(page)
       await expect(items).toHaveCount(REELS.length)
-      for (const [i, { platform, by, href }] of REELS.entries()) {
+      for (const [i, { platform, by, href }] of inOrder(lang).entries()) {
         const button = items.nth(i).locator('a.btn')
         await expect(items.nth(i).getByTestId('platform')).toHaveText(platform)
         await expect(items.nth(i)).toContainText(by)
@@ -152,12 +161,27 @@ test.describe('reels of an opened place', () => {
   test('show title, language and date only when they are known', async ({ page }) => {
     await open(page, '/?r=fixture-branch-0', reelsFixture)
     const items = reelList(page)
-    await expect(items.nth(0)).toHaveText('Fixture Creator TTikTok在 TikTok 觀看')
-    await expect(items.nth(4)).toHaveText('Fixture Creator AYouTube Shorts繁體中文內容2026年11月1日 發布Fixture reel在 YouTube Shorts 觀看')
-    await expect(items.nth(4).getByText('Fixture reel')).toHaveAttribute('lang', 'zh-Hant')
+    await expect(items.nth(1)).toHaveText('Fixture Creator TTikTok在 TikTok 觀看')
+    await expect(items.nth(0)).toHaveText('Fixture Creator AYouTube Shorts繁體中文內容2026年11月1日 發布Fixture reel在 YouTube Shorts 觀看')
+    await expect(items.nth(0).getByText('Fixture reel')).toHaveAttribute('lang', 'zh-Hant')
     await expect(items.nth(5)).toHaveText('Fixture Creator BInstagram日文內容在 Instagram 觀看')
     const { violations } = await new AxeBuilder({ page }).include('article').analyze()
     expect(violations).toEqual([])
+  })
+
+  test('can be filtered by language, and those come first', async ({ page }) => {
+    // The first place has reels in both languages, the second only in Chinese, the third only in Japanese.
+    const only = (id: string) => [{ postId: `fixture-post-${id}`, timestampSeconds: null }]
+    await open(page, '/', { ...reelsFixture, branches: reelsFixture.branches.map((b, i) => (i === 0 ? b : { ...b, mentions: only(i % 2 ? '0' : '1') })) })
+    await page.getByRole('button', { name: /^篩選/ }).first().click()
+    const choice = page.getByRole('dialog').getByRole('button', { name: '日文', exact: true })
+    await expect(page.getByRole('dialog').getByRole('button', { name: '中文', exact: true })).toBeVisible()
+    await choice.click()
+    await expect(choice).toHaveAttribute('aria-pressed', 'true')
+    await page.getByRole('dialog').getByRole('button', { name: /^顯示/ }).click()
+    await expect(entry(page, 0).getByTestId('reel-language').first()).toContainText('日文')
+    await expect(entry(page, 1)).toHaveCount(0)
+    await expect(entry(page, 2)).toHaveCount(1)
   })
 
   test('open in a new tab and leave the place where it was', async ({ page, context }) => {
@@ -187,11 +211,11 @@ test.describe('reels of an opened place', () => {
     await expect(page.locator('#places [data-branch]')).toHaveCount(2)
     await expect(entry(page, 1)).toHaveCount(0)
     await expect(page.getByText(`有 ${OTHER_LINKS.length + 1} 筆資料格式錯誤，已略過。`)).toBeVisible()
-    await expect(entry(page, 0).getByRole('link')).toHaveCount(3)
-    await expect(entry(page, 0).getByRole('button', { name: /^\+4/ })).toBeVisible()
+    await expect(entry(page, 0).getByRole('link')).toHaveCount(2)
+    await expect(entry(page, 0).getByRole('button', { name: /^\+5/ })).toBeVisible()
     await entry(page, 0).locator('[data-branch]').click()
     await expect(reelList(page).locator('a.btn')).toHaveCount(REELS.length)
-    expect(await reelList(page).locator('a.btn').evaluateAll((all) => all.map((a) => a.getAttribute('href')))).toEqual(REELS.map((r) => r.href))
+    expect(await reelList(page).locator('a.btn').evaluateAll((all) => all.map((a) => a.getAttribute('href')))).toEqual(inOrder('zh-Hant').map((r) => r.href))
     await expect(page.getByRole('article').getByText('提到價格的短影音')).toHaveCount(0)
     await page.goto('/?area=ueno&p=fixture-osm-1')
     await expect(page.getByRole('article').locator('a.btn-main')).toHaveCount(2)
@@ -220,7 +244,7 @@ test.describe('reels of an opened place', () => {
     const creators = reelsFixture.creators.map((c) => ({ ...c, ...(c.id === 'fixture-creator-tiktok' && { name: 'T', url: 'https://www.tiktok.com/@fixture' }) }))
     await page.route('**/data/areas/ueno.json', (r) => r.fulfill({ json: areaFixture(4) }))
     await open(page, '/?r=fixture-branch-0', { ...reelsFixture, creators })
-    await expect(reelList(page).first().getByRole('link', { name: 'T', exact: true })).toHaveAttribute('href', 'https://www.tiktok.com/@fixture')
+    await expect(reelList(page).nth(1).getByRole('link', { name: 'T', exact: true })).toHaveAttribute('href', 'https://www.tiktok.com/@fixture')
     const small = () => page.getByRole('article').locator('a, button').evaluateAll((all) => all.flatMap((el) => {
       const { width, height } = el.getBoundingClientRect()
       return width < 44 || height < 44 ? [`${el.textContent}: ${width} x ${height}`] : []
@@ -247,8 +271,8 @@ test.describe('reels of an opened place', () => {
       posts: reelsFixture.posts.map((p) => ({ ...p, url: bad[p.id] ?? p.url })),
     })
     await expect(reelList(page)).toHaveCount(REELS.length - 3)
-    await expect(reelList(page).first()).toContainText('Fixture Creator T')
-    await expect(reelList(page).first().getByRole('link')).toHaveCount(1)
+    await expect(reelList(page).nth(1)).toContainText('Fixture Creator T')
+    await expect(reelList(page).nth(1).getByRole('link')).toHaveCount(1)
     const schemes = await page.locator('article a').evaluateAll((all) => all.map((a) => (a as HTMLAnchorElement).protocol))
     expect(schemes.filter((s) => s !== 'https:' && s !== 'http:')).toEqual([])
   })

@@ -1,4 +1,5 @@
 import { pinSpots } from '../lib/geo'
+import { reelGroup } from '../lib/reelLang'
 import type { Area, Audience, Branch, Creator, Dataset, LatLng, Post, ReelPlatform, Station } from '../types'
 
 export interface Reel { post: Post; creator: Creator }
@@ -14,7 +15,7 @@ export interface Indexed {
   posts: Map<string, Post>
   creators: Map<string, Creator>
   /** Distinct facts about who recommended a branch. */
-  recommenders: Map<string, { creators: Creator[]; audiences: Set<Audience>; platforms: Set<ReelPlatform>; reels: Reel[]; newest: string | null }>
+  recommenders: Map<string, { creators: Creator[]; audiences: Set<Audience>; platforms: Set<ReelPlatform>; languages: Set<string>; reels: Reel[]; newest: string | null }>
 }
 
 const byId = <T extends { id: string }>(items: T[]) => new Map(items.map((i) => [i.id, i]))
@@ -52,6 +53,7 @@ export function indexDataset(data: Dataset): Indexed {
       creators: list,
       audiences: new Set(list.flatMap((c) => c.audience ?? [])),
       platforms,
+      languages: new Set([...reels.values()].flatMap(({ post }) => reelGroup(post.language) ?? [])),
       reels: mixed([...reels.values()]),
       newest,
     })

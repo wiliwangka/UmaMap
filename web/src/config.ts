@@ -16,8 +16,10 @@ export const MAP_STYLES = {
 } as const
 
 export const TOKYO_CENTER: [number, number] = [139.7454, 35.6762]
-/** Tokyo, Yokohama, Saitama and Chiba: decides whether a location is inside our coverage. Same limits as the pipeline's review page. */
-export const REGION_BOUNDS = { south: 35.24, north: 35.96, west: 138.9, east: 140.16 }
+/** The map opens on the places this near to the centre of Tokyo, where most of them are. */
+export const OPENING_M = 60_000
+/** Whoever is further than this from every place on the map is told that nothing is near yet. */
+export const COVERED_M = 30_000
 
 export const RADII_M = [500, 1000, 3000, 5000] as const
 export const BUDGETS_JPY = [1000, 2000, 3000, 5000, 10000] as const

@@ -42,7 +42,7 @@ CATEGORY_CHOSEN_SINCE = "2026-12-24T23:00:00Z"
 
 REASONS = {
     "no_address": "The source gives no address",
-    "address_unreadable": "The address is not a readable address in Tokyo, Kanagawa, Saitama or Chiba",
+    "address_unreadable": "The address could not be read: it needs a prefecture and a number",
     "gsi_unavailable": "GSI geocoding was not reachable; will retry",
     "gsi_no_result": "GSI does not know the address",
     "gsi_mismatch": "GSI returned a different place",
@@ -594,7 +594,7 @@ class Resolver:
             )
         self.areas = []
         for a in json.loads((Path(__file__).parent / "areas.json").read_text(encoding="utf-8")):
-            station = next((s for s in self.osm.stations if s.name_ja == a["station"]), None)
+            station = self.osm.station_named(a["station"])
             if not station:
                 continue
             self.areas.append((a["id"], station.lat, station.lng))

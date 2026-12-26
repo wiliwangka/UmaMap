@@ -5,7 +5,7 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import { useEffect, useRef, useState } from 'react'
 import { goToAreaList } from '../components/Area'
 import { MAP_STYLES, TOKYO_CENTER } from '../config'
-import { circleRing } from '../lib/geo'
+import { circleRing, openingPlaces } from '../lib/geo'
 import { useT } from '../store/prefs'
 import { originPoint, useApp } from '../store/app'
 import type { Branch } from '../types'
@@ -62,7 +62,7 @@ export default function MapView({ branches, area, dark, onFailed, onTiles }: Map
         style: blankStyle(false),
         center: TOKYO_CENTER,
         zoom: 10.6,
-        minZoom: 7,
+        minZoom: 4, // all of Japan
         maxZoom: 19,
         attributionControl: false,
         dragRotate: false,
@@ -231,8 +231,9 @@ export default function MapView({ branches, area, dark, onFailed, onTiles }: Map
     } else if (to.kind === 'spot') {
       map.easeTo({ center: to.at, zoom: Math.max(map.getZoom(), to.minZoom), offset, duration: 700 })
     } else if (ix.data.branches.length > 0) {
-      const lats = ix.data.branches.map((b) => b.lat)
-      const lngs = ix.data.branches.map((b) => b.lng)
+      const shown = openingPlaces(ix.data.branches)
+      const lats = shown.map((b) => b.lat)
+      const lngs = shown.map((b) => b.lng)
       const box: LngLatBoundsLike = [[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]]
       map.fitBounds(box, { padding, maxZoom: 14, duration: 0 })
     }

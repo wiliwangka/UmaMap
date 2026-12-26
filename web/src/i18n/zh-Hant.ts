@@ -3,9 +3,9 @@
  * The other languages are typed against these keys, so a missing one fails the type check.
  */
 export const zhHant = {
-  docTitle: 'UmaMap 東京與近郊美食地圖', docDescription: '去日本，不用再做美食功課。創作者在短影音中推薦的東京與近郊餐廳，直接放在地圖上。',
+  docTitle: 'UmaMap 日本美食地圖', docDescription: '去日本，不用再做美食功課。創作者在短影音中推薦的餐廳，直接放在地圖上。目前以東京與近郊為主，正逐步擴展到全日本。',
   tagline: '去日本，不用再做美食功課。',
-  mapLabel: '東京與近郊餐廳地圖。清單提供相同的內容，可用鍵盤操作。',
+  mapLabel: '日本餐廳地圖。清單提供相同的內容，可用鍵盤操作。',
   skipToList: '跳到餐廳清單',
   close: '關閉', back: '返回清單', cancel: '取消', clear: '清除', clearAll: '全部清除', retry: '重試', undo: '復原', delete: '刪除',
   unknown: '未知',
@@ -17,7 +17,7 @@ export const zhHant = {
 
   searchPlaceholder: '搜尋餐廳、料理、車站', searchLabel: '搜尋餐廳、料理、地區或車站', searchResults: '搜尋結果',
   searchRestaurants: '餐廳', searchDishes: '料理', searchPlaces: '地區與車站', searchDishCount: '{n} 間有推薦',
-  searchNone: '找不到「{q}」', searchCoverage: 'UmaMap 收錄東京與橫濱等近郊城市，餐廳會陸續增加。其他地區不在範圍內。', searchClear: '清除搜尋',
+  searchNone: '找不到「{q}」', searchCoverage: 'UmaMap 目前以東京與橫濱等近郊城市為主，日本其他地區的餐廳會陸續增加。', searchClear: '清除搜尋',
   stationSuffix: '{name}站', searchHere: '搜尋這個區域', filterHere: '地圖範圍內',
 
   filters: '篩選', filtersActive: '篩選，已套用 {n} 項', showResults: '顯示 {n} 間餐廳', categories: '料理種類',
@@ -33,7 +33,7 @@ export const zhHant = {
   modesNotEnough: '已驗證的資料還不夠，暫時無法使用。',
 
   locate: '顯示我的位置', locating: '正在定位', locateDenied: '沒有定位權限。可在瀏覽器設定中開啟，或改為搜尋車站。',
-  locateUnavailable: '目前無法取得位置。可以改為搜尋車站或地區。', locateOutside: '你目前不在東京或近郊。地圖維持在東京，可搜尋車站來計算距離。',
+  locateUnavailable: '目前無法取得位置。可以改為搜尋車站或地區。', locateOutside: '你附近還沒有收錄的餐廳。可搜尋車站或地區，看看其他地方。',
   heatmap: '推薦熱度圖', mapControls: '地圖控制', zoomIn: '放大', zoomOut: '縮小',
   mapNoWebgl: '這個瀏覽器無法顯示地圖', mapNoWebglHint: '清單、搜尋和收藏仍可正常使用。',
   mapTilesFailed: '底圖載入失敗，餐廳位置仍可使用。', mapLoading: '正在載入地圖',
@@ -56,6 +56,7 @@ export const zhHant = {
   sources: '推薦這家店的短影音', watchOn: '在 {p} 觀看',
   publishedOn: '{d} 發布',
   allReels: '顯示全部 {n} 則短影音', moreReels: '+{n} 則短影音，打開「{name}」', reelLanguage: '{l}內容',
+  langJa: '日文', langEn: '英文', langZh: '中文', langKo: '韓文', reelLanguages: '短影音的語言', reelLanguagesHint: '顯示至少有一則該語言短影音的店家。',
   dishes: '推薦料理', info: '店家資訊', price: '價格', priceFrom: '¥{a} 起', priceRange: '¥{a}–{b}', approx: '約 {v}', priceNote: '價格條件：', pricePost: '提到價格的短影音',
   hours: '營業時間', hoursUnparsed: '營業時間（原始資料）', hoursSourceOsm: '來源：OpenStreetMap', hoursSourcePost: '來源：推薦短影音', hoursSourceOfficial: '來源：官方網站', checkedOn: '{d} 確認', today: '今天', dayClosed: '公休',
   hoursNote: '{source}，{date}',
@@ -95,7 +96,7 @@ export const zhHant = {
   areaJump: '看其他 {n} 間', areaRecommended: '創作者推薦', areaOthers: '{name}周邊其他店家', countBoth: '推薦 {n} 間，其他 {m} 間',
   areaOthersNote: '來自 OpenStreetMap（{d}），我們沒有查證。除了標示短影音的店家，目前的資料中沒有創作者推薦這些店。', areaOrder: '依與{name}的直線距離排列。',
   areaMore: '再顯示 {n} 間（還有 {rest} 間）', areaNoResults: '沒有符合條件的其他店家。',
-  unknownCategory: '另有 {n} 間料理種類未知，未列出。', areaUnjudged: '預算、觀眾和探索方式需要創作者的資料，有 {n} 間沒有這些資料，未列出。',
+  unknownCategory: '另有 {n} 間料理種類未知，未列出。', areaUnjudged: '預算、觀眾、短影音語言和探索方式需要創作者的資料，有 {n} 間沒有這些資料，未列出。',
   placeUnverified: '這家店來自 OpenStreetMap，我們沒有查證。目前的資料中沒有創作者推薦這家店。',
   placeOnlyVideos: '這家店來自 OpenStreetMap，我們沒有查證。除了下方列出的短影音，目前的資料中沒有其他創作者推薦。',
   placeDistance: '離{name}直線 {d}', osmDate: '地圖資料日期 {d}', placeVideos: '介紹這家店的短影音', placeVideosNote: '短影音只代表有人介紹過，不代表我們查證過店家資訊。', placeVideoCount: '{n} 則短影音',

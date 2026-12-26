@@ -9,6 +9,8 @@ from functools import lru_cache
 
 from rapidfuzz import fuzz
 
+from .japan import CITIES, PREFECTURES
+
 # Chinese or old form -> current Japanese form, position by position.
 _VARIANTS = str.maketrans(
     "區澀澁麵麪淺舍燒雞鷄壽豐廣惠國檯臺藏縣濱黑團櫻澤齋敍敘樓圓寳寶鐵㐂號步壹貳參賣驛關內藥榮龜瀧邊邉髙橫鹽總氣緣淸’‘`´",
@@ -189,7 +191,8 @@ class NameMatcher:
             return None, True
         if ending == "店" and head.endswith(tuple(_DISH_WORDS)):
             return None, True
-        spots = [p for place in self.places for p in (place, place + "駅") if head.endswith(p)]
+        ends = (head[start:] for start in range(len(head) - 1))
+        spots = [p for p in ends if p in self.places or p.removesuffix("駅") in self.places]
         place = max((p for p in spots if len(head) - len(p) >= 2), key=len, default="")
         before = head.removesuffix(place)
         if place and before[-1] in _PLACE_PREFIXES:
@@ -202,16 +205,14 @@ class NameMatcher:
         for ending in ("総本店", "本店"):
             if text.endswith(ending) and len(text) - len(ending) >= 2:
                 return text[: -len(ending)]
-        best = ""
-        for place in self.places:
-            for ending in (place + "店", place + "駅店"):
-                if text.endswith(ending) and len(text) - len(ending) >= 2 and len(ending) > len(best):
-                    best = ending
-        if best:
-            return text[: -len(best)]
-        for place in self.places:
-            if text.startswith(place + "駅") and len(text) - len(place) - 1 >= 2:
-                return text[len(place) + 1 :]
+        # There are thousands of places, so the parts of the name are looked up and not the places one by one.
+        if text.endswith("店"):
+            for start in range(2, len(text) - 2):
+                if text[start:-1].removesuffix("駅") in self.places or text[start:-1] in self.places:
+                    return text[:start]
+        for end in range(2, len(text) - 2):
+            if text[end] == "駅" and text[:end] in self.places:
+                return text[end + 1 :]
         return text
 
     def similarity(
@@ -277,9 +278,12 @@ class Address:
         return self.query.removeprefix("東京都").replace("ヶ", "ケ")
 
     def same_town(self, other: Address) -> bool:
-        """保土ヶ谷区 and 保土ケ谷区 are one ward."""
-        a, b = ((x.prefecture + x.municipality + x.town).replace("ヶ", "ケ") for x in (self, other))
-        return a == b
+        """保土ヶ谷区 and 保土ケ谷区 are one ward. Many people leave out the county, 大字 and 字."""
+        return self._plain_town() == other._plain_town()
+
+    def _plain_town(self) -> str:
+        city = re.sub(rf"^{_COUNTY}(?=.*[町村]$)", "", self.municipality)
+        return (self.prefecture + city + re.sub("大字|字", "", self.town)).replace("ヶ", "ケ")
 
     @property
     def display(self) -> str:
@@ -293,28 +297,45 @@ def _kanji_number(text: str) -> int:
     return (_KANJI_DIGITS[tens] if tens else 1) * 10 + (_KANJI_DIGITS[ones] if ones else 0)
 
 
-_PREFECTURES = "東京都|神奈川県|埼玉県|千葉県"
+def _to_kanji(number: str) -> str:
+    """Up to 99: the streets of Sapporo are called 南三条西 in official addresses."""
+    tens, ones = divmod(int(number), 10)
+    digits = "〇一二三四五六七八九"
+    return (digits[tens] if tens > 1 else "") + ("十" if tens else "") + (digits[ones] if ones or not tens else "")
+
+
+_PREFECTURES = "|".join(PREFECTURES)
+_COUNTY = r"(?:高市|余市|[^\d\s市区]{1,4}?)郡"
+# Names that have 市, 町, 村 or 郡 inside.
+_CITIES = "東村山|武蔵村山|羽村|田村|大村|十日町|大町|四日市|廿日市|野々市|蒲郡|小郡|大和郡山|郡山|郡上"
+# 京都市中京区寺町通三条上る桜之町 is 桜之町 in 中京区. The way to it is not part of the official address.
+_KYOTO_WAY = re.compile(r"^.*(?:[上下](?:る|ル|がる)|[東西](?:入る|入ル|入))")
 _ADDRESS = re.compile(
     rf"^(?:〒?\d{{3}}-?\d{{4}}\s*)?(?P<pref>{_PREFECTURES})(?:(?P=pref))*"
-    # Cities with wards, then cities whose name contains 村, then all others.
-    r"(?P<city>(?:横浜|川崎|相模原|さいたま|千葉)市[^\d\s]{1,4}?区|(?:東村山|武蔵村山|羽村)市|[^\d\s]+?[区市町村])"
+    # Cities with wards, then cities with another ending inside their name, then towns in a county, then all others.
+    rf"(?P<city>(?:{'|'.join(CITIES)})市[^\d\s]{{1,4}}?区|(?:{_CITIES})市"
+    rf"|{_COUNTY}(?:(?:玉村|大町)町|[^\d\s][^\d\s]{{0,6}}?[町村])|[^\d\s]+?[区市町村])"
     r"(?P<town>[^\d\s-]+?)\s*"
-    r"(?P<nums>\d+(?:(?:丁目|番地の|番の|番地|番|-|の)\d+)*(?:丁目|番地|番|号)*)(?P<rest>.*)$"
+    r"(?P<nums>\d+(?:(?:丁目|丁|番地の|番の|番地|番|-|の)\d+)*(?:丁目|番地|番|号)*)(?P<rest>.*)$"
 )
 
 
 def parse_address(raw: str) -> Address | None:
-    """Split an address in Tokyo or a neighbouring prefecture. None for any other, and without a number."""
+    """Split a Japanese address. None without a prefecture or without a number."""
     # Official addresses keep the mark: 代々木, 等々力. Chinese sources write the character twice.
     text = _japanese_spelling(raw).translate(_ADDRESS_VARIANTS).replace("代代木", "代々木").replace("等等力", "等々力")
     text = re.sub(r"\s+", " ", text).strip()
     text = re.sub(rf"({_PREFECTURES})\s*", r"\1", text)
     # Spaces between ward, town and number are layout, not content.
-    text = re.sub(r"(?<=[都県郡区市町村])\s+(?=\S)", "", text)
-    text = re.sub(r"([一二三四五六七八九十]+)(?=丁目)", lambda m: str(_kanji_number(m.group(1))), text)
+    text = re.sub(r"(?<=[都府県郡区市町村])\s+(?=\S)", "", text)
+    text = re.sub(r"(?<=[^\d\s])(\d{1,2})(?=条)", lambda m: _to_kanji(m.group(1)), text)
+    text = re.sub(r"([一二三四五六七八九十]+)(?=丁目|丁\d)", lambda m: str(_kanji_number(m.group(1))), text)
     m = _ADDRESS.match(text)
     if not m:
         return None
     numbers = tuple(int(n) for n in re.findall(r"\d+", m.group("nums")))
     rest = re.sub(r"\s+", " ", m.group("rest")).strip(" ,、-")
-    return Address(m.group("city"), m.group("town"), numbers, rest, m.group("pref"))
+    town = m.group("town")
+    if m.group("pref") == "京都府":
+        town = _KYOTO_WAY.sub("", town) or town
+    return Address(m.group("city"), town, numbers, rest, m.group("pref"))

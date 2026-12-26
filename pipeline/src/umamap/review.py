@@ -21,14 +21,16 @@ from pydantic import TypeAdapter
 
 from . import db as database
 from .config import Config
+from .geo import distance_m
 from .models import Category, Url
+from .normalize import parse_address
+from .osm import in_japan
 from .reels import reel_platform
 from .resolve import REASONS
 from .run import Busy, JsonLog, lock, resolve
 
 MAX_BODY = 20_000
-# Tokyo's mainland and the cities around it. A typing error in a coordinate should not put a restaurant in the sea.
-LAT, LNG = (35.24, 35.96), (138.90, 140.16)
+FAR_M = 5_000  # more than the size of any block of houses
 
 STYLE = """
 body{font:16px/1.5 system-ui,sans-serif;max-width:60rem;margin:0 auto;padding:1rem;color:#222;background:#fafafa}
@@ -77,14 +79,18 @@ def parse_decision(db: sqlite3.Connection, item: sqlite3.Row, form: dict[str, st
     if form.get("category") not in get_args(Category):
         raise InvalidDecision("Unknown category")
     fields["category"] = form["category"]
-    for key, (low, high) in (("lat", LAT), ("lng", LNG)):
-        try:
-            number = float(form.get(key, ""))
-        except ValueError:
-            raise InvalidDecision("Latitude and longitude must be numbers") from None
-        if not low <= number <= high:  # also refuses nan
-            raise InvalidDecision("The coordinates are outside the Tokyo region")
-        fields[key] = number
+    try:
+        fields |= {key: float(form.get(key, "")) for key in ("lat", "lng")}
+    except ValueError:
+        raise InvalidDecision("Latitude and longitude must be numbers") from None
+    # A typing error in a coordinate should not put a restaurant in the sea.
+    if not in_japan(fields["lat"], fields["lng"]):  # also refuses nan
+        raise InvalidDecision("The coordinates are outside Japan")
+    found = json.loads(item["payload"]).get("gsi") or {}
+    said, meant = parse_address(found.get("title") or ""), parse_address(fields["address"])
+    same = said and meant and said.same_town(meant)  # not when the address was corrected to another town
+    if same and distance_m(fields["lat"], fields["lng"], found["lat"], found["lng"]) > FAR_M:
+        raise InvalidDecision("The coordinates are far from the address that GSI found")
     ref = form.get("osmRef", "")
     if ref and ref != (json.loads(item["payload"])["osm"] or {}).get("ref"):
         raise InvalidDecision("Unknown OpenStreetMap place")

@@ -5,7 +5,8 @@ import { describe, expect, it } from 'vitest'
 import { indexDataset } from '../../src/data'
 import { validateDataset } from '../../src/data/validate'
 import { applyFilters, availableModes, EMPTY_FILTERS, mixedScore } from '../../src/lib/filters'
-import { circleRing, distanceM, inRegion, pinSpots } from '../../src/lib/geo'
+import { readable } from '../../src/lib/reelLang'
+import { circleRing, distanceM, isCovered, openingPlaces, pinSpots } from '../../src/lib/geo'
 import { clock, closingClock, hoursInfo, openState, tokyoWallClock, type OpenState } from '../../src/lib/hours'
 import { normalize, suggest } from '../../src/lib/search'
 import { googleWalkUrl, safeUrl } from '../../src/lib/url'
@@ -80,10 +81,16 @@ describe('distance', () => {
     for (const [lng, lat] of circleRing(shibuya, 1000)) expect(Math.abs(distanceM(shibuya, { lat, lng }) - 1000)).toBeLessThan(5)
   })
   it('knows what is outside Tokyo', () => {
-    expect(inRegion(shibuya)).toBe(true)
-    expect(inRegion({ lat: 35.4657, lng: 139.6223 })).toBe(true) // Yokohama Station
-    expect(inRegion({ lat: 35.3192, lng: 139.5505 })).toBe(true) // Kamakura Station
-    expect(inRegion({ lat: 34.6937, lng: 135.5023 })).toBe(false)
+    expect(isCovered(shibuya, fixture.branches)).toBe(true)
+    expect(isCovered({ lat: 35.4657, lng: 139.6223 }, fixture.branches)).toBe(true) // Yokohama Station
+    expect(isCovered({ lat: 34.6937, lng: 135.5023 }, fixture.branches)).toBe(false) // Osaka, until a place there is added
+    expect(isCovered({ lat: 34.6937, lng: 135.5023 }, [...fixture.branches, { lat: 34.7025, lng: 135.4959 }])).toBe(true)
+    expect(isCovered(shibuya, [])).toBe(false)
+  })
+  it('opens on Tokyo, and elsewhere only when there is nothing in Tokyo', () => {
+    const osaka = { lat: 34.7025, lng: 135.4959 }
+    expect(openingPlaces([shibuya, osaka])).toEqual([shibuya])
+    expect(openingPlaces([osaka])).toEqual([osaka])
   })
 })
 
@@ -119,6 +126,17 @@ describe('filters', () => {
     expect(results).toHaveLength(12)
     expect(unknownAudience).toBe(12)
     expect(run({ audiences: ['japan'] }).unknownAudience).toBe(0)
+  })
+  it('filters by the language of the reels, whichever way Chinese is written', () => {
+    const all = (languages: string[], kind = 'zh-Hant') => {
+      const data = { ...fixture, posts: fixture.posts.map((p) => (p.language === 'zh-Hant' ? { ...p, language: kind } : p)) }
+      return applyFilters(indexDataset(data), { ...EMPTY_FILTERS, languages }, null, null, now).results.map((r) => r.branch.id)
+    }
+    const chinese = fixture.branches.filter((b) => b.mentions.some((m) => m.postId === 'fixture-post-0')).map((b) => b.id).sort()
+    expect(chinese.length).toBeGreaterThan(0)
+    for (const kind of ['zh-Hant', 'zh-Hans', 'zh', 'yue-HK']) expect(all(['zh'], kind).sort()).toEqual(chinese)
+    expect(all(['ko'])).toEqual([])
+    expect(all(['zh', 'ja'])).toHaveLength(24)
   })
   it('sorts by distance', () => {
     const d = run({ sort: 'distance' }, shibuya).results.map((r) => r.distance ?? 0)
@@ -232,6 +250,13 @@ describe('reels of a place', () => {
     const [first, ...others] = fixture.branches
     if (!first) throw new Error('fixture')
     expect(reels({ ...fixture, branches: [{ ...first, mentions: [...first.mentions, ...first.mentions] }, ...others] })).toEqual(['fixture-post-0', 'fixture-post-1'])
+  })
+  it("come in the reader's language first, or in the one that was asked for, and keep their order otherwise", () => {
+    const list = indexDataset(reelsFixture).recommenders.get('fixture-branch-0')?.reels ?? []
+    const order = (asked: string[], lang: 'ja' | 'en' | 'zh-Hant') => readable(list, asked, lang).map((r) => r.post.id.replace('fixture-post-', ''))
+    expect(order([], 'en')).toEqual(['tt', 'reel', 'fb', 'short', '0', '1', 'tt-2'])
+    expect(order([], 'zh-Hant')).toEqual(['0', 'tt', 'reel', 'fb', 'short', '1', 'tt-2'])
+    expect(order(['ja'], 'zh-Hant')).toEqual(['1', 'tt', 'reel', 'fb', 'short', '0', 'tt-2'])
   })
   const withLink = (platform: string, url: string) =>
     validateDataset({ ...fixture, posts: fixture.posts.map((p) => (p.id === 'fixture-post-1' ? { ...p, platform, url } : p)) }, { allowFixtures: true })
