@@ -10,7 +10,7 @@ For the next coding session. Read ARCHITECTURE.md first, then this file.
 - **Collection in progress:** see COLLECTION.md for the areas left.
 - **Interface:** Traditional Chinese, English and Japanese, switched in the header. Reels are links; nothing plays in the site.
 - **Branch names read from free text are paused** after four failed reviews and wait for the owner's decision. A branch with a facility word in front (架空亭 ルミネ 仮町店) is read only partly but trusted as certain, and a branch followed by other text (架空亭 仮町店 2F) is missed. Reel entries state their branch in `branchSlug`, so they are not affected. Do not bring blogs back before this is fixed. `umamap area` uses `NameMatcher.own_branch` from this work, so keep it whatever is decided.
-- **Live** at https://umamap.pages.dev since 2026-12-23, uploaded from this Mac. Last upload: 2026-12-25 in the afternoon, deployment `33169edb`, with 2,859 places and 11,199 reels. The one before is `21b4b3e2` (1,968 places), and before that `559889e2` (1,829 places, some of them closed). Places collected after that are only local. New data goes live only after another deployment; see DEPLOY.md. Nightly schedule not installed.
+- **Live** at https://umamap.pages.dev since 2026-12-23, uploaded from this Mac. Last upload: 2026-12-26 at noon, deployment `276dabe6`, with 3,097 places and 12,648 reels, the language labels and the map of all Japan. The one before is `33169edb` (2,859 places), and before that `21b4b3e2` (1,968 places). Places collected after that are only local. New data goes live only after another deployment; see DEPLOY.md. Nightly schedule not installed.
 
 - **Shorts in bulk:** `scan-channels` and `link-shorts` read whole YouTube channels with the owner's key since 2026-12-24, see COLLECTION.md.
 
