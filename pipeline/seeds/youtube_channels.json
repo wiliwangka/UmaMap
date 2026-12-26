@@ -226389,6 +226389,4562 @@
      "address": "東京都中野区本町4-5-14"
     }
    ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/pMVN4MduiOU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCPAPNVRhq5MQxODSvQ81dgA"
+   },
+   "language": "ja",
+   "publishedAt": "2025-04-13",
+   "checkedAt": "2026-12-24T12:22:33Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-takanome",
+     "branchSlug": "meidaimae",
+     "nameJa": "鷹の目",
+     "nameZh": "鷹之目",
+     "branchJa": "明大前店",
+     "category": "ramen",
+     "address": "東京都世田谷区松原2-45-2"
+    },
+    {
+     "nameJa": "博多天神",
+     "branchJa": "渋谷南口店",
+     "category": "ramen",
+     "address": "東京都渋谷区道玄坂1-5-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ZsEUJgueIHg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSRuwx-6mBu26A0MGVk2a8A"
+   },
+   "language": "ja",
+   "publishedAt": "2024-12-11",
+   "checkedAt": "2026-12-26T09:52:20Z",
+   "candidates": [
+    {
+     "nameJa": "横浜中華そば 維新商店",
+     "branchJa": "本店",
+     "category": "ramen",
+     "address": "神奈川県横浜市西区北幸2-10-21"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bM1LVylH9C4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSRuwx-6mBu26A0MGVk2a8A"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-18",
+   "checkedAt": "2026-12-26T09:52:23Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-kaminari",
+     "branchSlug": "tokyo-honmaru",
+     "nameJa": "ラーメン 雷",
+     "nameZh": "拉麵 雷",
+     "branchJa": "東京本丸店",
+     "category": "ramen",
+     "address": "東京都千代田区丸の内1-9-1 グランスタ東京1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/oW6NXliuqco",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCHzw4Tt7Qhp3NyybPuqyBiQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-26T10:01:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "main-mano",
+     "singleBranch": true,
+     "nameJa": "ブーランジェリー&カフェ マンマーノ",
+     "nameZh": "Main Mano",
+     "category": "bakery",
+     "address": "東京都渋谷区西原3-6-5 MH代々木上原 1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/9ETD0Ut00wc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCRPYE7w_6oYDxvpqQ2MR02g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:01:15Z",
+   "candidates": [
+    {
+     "nameJa": "横濱たちばな亭",
+     "branchJa": "赤レンガ倉庫店",
+     "category": "western",
+     "address": "神奈川県横浜市中区新港1-1-2 横浜赤レンガ倉庫2号館1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/pOYtWRc9z-c",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCqXaSoefaRkf-QqC5KkPXUg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-26T10:11:08Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sushi-kourin",
+     "singleBranch": true,
+     "nameJa": "すし光琳",
+     "nameZh": "壽司光琳",
+     "category": "sushi",
+     "address": "東京都渋谷区神山町11-10 梅沢ビル B1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Gr7hM5BU3rM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCqJDc-hzXwUYFMxYguWubaA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-26T10:11:56Z",
+   "candidates": [
+    {
+     "nameJa": "鴨中華そば 楓",
+     "category": "ramen",
+     "address": "東京都八王子市明神町3-24-12 フィシオ京王八王子1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bzxyX5AhVZ8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC00iT6xLoakOjA7EmUd8J1w"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:12:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "new-tomochin-ramen",
+     "branchSlug": "nishi-ikebukuro",
+     "nameJa": "新橋ニューともちんラーメン",
+     "branchJa": "西池袋店",
+     "category": "ramen",
+     "address": "東京都豊島区西池袋1-20-2 名取ビル"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ZJOI_b6r7zA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCibGRAkCq2lgGyZSsPeeLLQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:12:24Z",
+   "candidates": [
+    {
+     "nameJa": "みらい水産",
+     "category": "other",
+     "address": "東京都杉並区和泉3-52-15"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/1PlmrICJSFY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCbLXZJkX0G8xPuwNcDa7uFg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:13:09Z",
+   "candidates": [
+    {
+     "restaurantSlug": "asahi-chonaikai",
+     "singleBranch": true,
+     "nameJa": "あさひ町内会",
+     "nameZh": "朝日町內會（味噌拉麵）",
+     "category": "ramen",
+     "address": "東京都板橋区板橋3-5-1 リビオタワー板橋 1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/usFKVDoE44o",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC3E7i362Wm8Mx6PYA1JXs-Q"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:14:58Z",
+   "candidates": [
+    {
+     "nameJa": "武蔵家　大井町店",
+     "branchJa": "大井町店",
+     "category": "ramen",
+     "address": "東京都品川区東大井5-4-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/JlRtUMZpfEw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCslKqfNw4J8fOPgOJ2bl6jA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:15:03Z",
+   "candidates": [
+    {
+     "nameJa": "ダロワイヨ",
+     "branchJa": "自由が丘本店",
+     "category": "cafe",
+     "address": "東京都目黒区自由が丘2-11-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/lMV7hmTKMkA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCslKqfNw4J8fOPgOJ2bl6jA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-26T10:15:03Z",
+   "candidates": [
+    {
+     "nameJa": "大衆しゃぶしゃぶ勝治",
+     "branchJa": "上野御徒町店",
+     "category": "other",
+     "address": "東京都千代田区外神田6-16-8 アーバンホテル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/OREsfRa_YR0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC2X_sK3P9e8ZpBPynC-EiuA"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:15:32Z",
+   "candidates": [
+    {
+     "restaurantSlug": "pinocchio-oyama",
+     "singleBranch": true,
+     "nameJa": "ピノキオ",
+     "nameZh": "Pinocchio",
+     "category": "cafe",
+     "address": "東京都板橋区大山金井町16-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Kp_10gbqlno",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCXM95-De7N3feSgXZJunMsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:15:42Z",
+   "candidates": [
+    {
+     "nameJa": "黒うどん 山長",
+     "branchJa": "原宿店",
+     "category": "udon",
+     "address": "東京都渋谷区千駄ケ谷3-52-3 サニー原宿 1階"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/cH-fZI4QWtE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCdDxwJWgItj8cqdwe0igz4g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:16:13Z",
+   "candidates": [
+    {
+     "nameJa": "SHIBUYA BURGER",
+     "category": "western",
+     "address": "東京都渋谷区渋谷2-9-10 青山台ビル地下1階"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/qEXRn1NQmrU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCQTbzts7KFru4y6VTrI3WBQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:17:31Z",
+   "candidates": [
+    {
+     "singleBranch": true,
+     "nameJa": "駄菓子屋リュウ君の店",
+     "category": "dessert",
+     "address": "千葉県船橋市本町5-11-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/osMatUpbyuQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCkRvSvhiZUWCZc-9tsuMlcw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:17:33Z",
+   "candidates": [
+    {
+     "nameJa": "WAGYU BURGER HIROKIYA",
+     "category": "western",
+     "address": "東京都港区六本木5-16-5 インペリアル六本木1号館 1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/PqE4TK7a1Ts",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCkRvSvhiZUWCZc-9tsuMlcw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-26T10:17:33Z",
+   "candidates": [
+    {
+     "nameJa": "Spontini",
+     "category": "italian",
+     "address": "東京都渋谷区神宮前1-10-37"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/FJQ6hPwFCnA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCrMep2vTNc06_yAUbJBM4GA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:21:29Z",
+   "candidates": [
+    {
+     "nameJa": "SHIBUYA BURGER",
+     "category": "western",
+     "address": "東京都渋谷区渋谷2-9-10 青山台ビル地下1階"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/G-bnPpdsIhM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCk-0tmKXpJLHdy1aiN6Vs-g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:25:15Z",
+   "candidates": [
+    {
+     "nameJa": "創始麺屋武蔵",
+     "category": "ramen",
+     "address": "東京都新宿区西新宿7-2-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/C0-3mbOzFiQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSRuwx-6mBu26A0MGVk2a8A"
+   },
+   "language": "ja",
+   "publishedAt": "2023-08-05",
+   "checkedAt": "2026-12-26T10:55:55Z",
+   "candidates": [
+    {
+     "nameJa": "珈琲道場 侍",
+     "category": "cafe",
+     "address": "東京都江東区亀戸6-57-22 サンポービル 2F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bnhjV8Qe_dc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCsJDZ9u8TIFuPO2RbK9nJsw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T11:16:36Z",
+   "candidates": [
+    {
+     "nameJa": "THE MOSQUE COFFEE",
+     "category": "cafe",
+     "address": "東京都世田谷区北沢1-45-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/_EhNH7ZOUGw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzB62B-Wy8tZY0wk87Ixrgg"
+   },
+   "language": "ja",
+   "publishedAt": "2022-02-12",
+   "checkedAt": "2026-12-26T11:33:32Z",
+   "candidates": [
+    {
+     "nameJa": "たつ屋",
+     "branchJa": "新宿店",
+     "category": "other",
+     "address": "東京都新宿区新宿3-35-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/8j5A08TFjPU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCpKq1jaov2cAOYrSYYdIzQg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T12:09:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ginza-tsukiya",
+     "singleBranch": true,
+     "nameJa": "銀座 月や",
+     "nameZh": "銀座 月屋（清湯豚骨拉麵）",
+     "category": "ramen",
+     "address": "東京都中央区銀座6-10-1 GINZA SIX 6F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/AlE0sOT5N18",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC8YqObKw60O2McgFhBV5BDg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T12:09:52Z",
+   "candidates": [
+    {
+     "nameJa": "大輝家直系家系ラーメン 大聖家",
+     "category": "ramen",
+     "address": "東京都台東区上野2-1-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/cNFsA1bgvGY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCqJDc-hzXwUYFMxYguWubaA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T13:01:47Z",
+   "candidates": [
+    {
+     "nameJa": "東京スタイルみそらーめん ど・みそ",
+     "branchJa": "京橋本店",
+     "category": "ramen",
+     "address": "東京都中央区京橋3-4-3 千成ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/03FRwnLRK6I",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-22",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "白銀亭",
+     "category": "curry",
+     "address": "大阪府大阪市中央区淡路町4-4-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/onThmVqJUvo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-12",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "お好み焼 さとみ",
+     "category": "other",
+     "address": "大阪府大阪市生野区中川西2-18-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/VY26FoIObkc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "都島 上邑",
+     "category": "sushi",
+     "address": "大阪府大阪市都島区都島本通2-16-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/nivmg6e2xNU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-08",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "揚子江ラーメン名門",
+     "category": "ramen",
+     "address": "大阪府大阪市北区堂山町17-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/jrdAyOKEIUc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-30",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "都島 上邑",
+     "category": "sushi",
+     "address": "大阪府大阪市都島区都島本通2-16-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/pcjk2-TBWaE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-26",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "とんかつマンジェ",
+     "category": "tonkatsu",
+     "address": "大阪府八尾市陽光園2-3-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/GaglcLQ_goY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-24",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/uTmRRvgEzhA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-23",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "天麩羅天",
+     "category": "tempura",
+     "address": "大阪府大阪市都島区都島本通2-8-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/dg2ohVC58us",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-22",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "辛来飯",
+     "category": "curry",
+     "address": "大阪府大阪市中央区安土町1-5-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/dOqOiHeC37U",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-20",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "天麩羅天",
+     "category": "tempura",
+     "address": "大阪府大阪市都島区都島本通2-8-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Rxg6WDiwXf8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-11",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "もなみ",
+     "category": "hamburg_steak",
+     "address": "大阪府大阪市中央区谷町6-3-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/GIKFcISElqo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-09",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "立呑パーラー",
+     "category": "izakaya",
+     "address": "大阪府大阪市北区梅田1-3-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/xR3IxMihRL0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-06",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "しゃぶ亭",
+     "category": "other",
+     "address": "大阪府大阪市北区梅田2-1-15"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/eL3IQ2ZeVG4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-23",
+   "checkedAt": "2026-12-26T09:40:51Z",
+   "candidates": [
+    {
+     "nameJa": "SANTA-LUCIA",
+     "category": "italian",
+     "address": "大阪府大阪市西区京町堀1-9-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/CAK1o4T8maw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-16",
+   "checkedAt": "2026-12-26T09:40:52Z",
+   "candidates": [
+    {
+     "nameJa": "まわり寿司",
+     "category": "sushi",
+     "address": "大阪府大阪市大正区泉尾1-27-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/lTcvuybiqTc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-03",
+   "checkedAt": "2026-12-26T09:40:52Z",
+   "candidates": [
+    {
+     "nameJa": "洋食屋カトリーナ",
+     "category": "western",
+     "address": "大阪府大阪市中央区難波千日前10-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/npel1xza_ac",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-26",
+   "checkedAt": "2026-12-26T09:40:52Z",
+   "candidates": [
+    {
+     "nameJa": "カリー・ブラウン",
+     "category": "curry",
+     "address": "大阪府吹田市豊津町29-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/76iCuoN27Mk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-17",
+   "checkedAt": "2026-12-26T09:40:52Z",
+   "candidates": [
+    {
+     "nameJa": "達屋 TAZ－YA",
+     "category": "izakaya",
+     "branchJa": "阪急梅田店",
+     "address": "大阪府大阪市北区芝田1-6-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/SJuRZKsaNQs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-29",
+   "checkedAt": "2026-12-26T09:40:52Z",
+   "candidates": [
+    {
+     "nameJa": "すし広",
+     "category": "sushi",
+     "address": "大阪府富田林市寿町3-4-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/4x7V0gN-Vz0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-18",
+   "checkedAt": "2026-12-26T09:40:52Z",
+   "candidates": [
+    {
+     "nameJa": "井筒食堂",
+     "category": "other",
+     "address": "大阪府大阪市港区弁天5-14-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/WElKoqzWoHQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-12",
+   "checkedAt": "2026-12-26T09:40:53Z",
+   "candidates": [
+    {
+     "nameJa": "元祖平壌冷麺屋 川西店",
+     "category": "other",
+     "branchJa": "川西店",
+     "address": "兵庫県神戸市長田区細田町3-1-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5aZyOZI553E",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-10",
+   "checkedAt": "2026-12-26T09:40:53Z",
+   "candidates": [
+    {
+     "nameJa": "ダイヤメゾン",
+     "category": "cafe",
+     "address": "大阪府大阪市西区南堀江4-10-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/OfoV9SBdFjk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-29",
+   "checkedAt": "2026-12-26T09:40:53Z",
+   "candidates": [
+    {
+     "nameJa": "とんかつマンジェ",
+     "category": "tonkatsu",
+     "address": "大阪府八尾市陽光園2-3-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/l0x9dAZTaLA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-24",
+   "checkedAt": "2026-12-26T09:40:53Z",
+   "candidates": [
+    {
+     "nameJa": "洋食 夢たまご",
+     "category": "western",
+     "address": "大阪府大阪市旭区大宮1-14-18"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/leVeqBK1Ago",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-19",
+   "checkedAt": "2026-12-26T09:40:53Z",
+   "candidates": [
+    {
+     "nameJa": "Pizzeria Taniguchi",
+     "category": "italian",
+     "address": "大阪府大阪市西区立売堀3-4-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/hQxUMHUiyII",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-12",
+   "checkedAt": "2026-12-26T09:40:53Z",
+   "candidates": [
+    {
+     "nameJa": "パンとエスプレッソと堺筋倶楽部",
+     "category": "bakery",
+     "address": "大阪府大阪市中央区南船場1-15-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/RkNuu5Xkup8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-29",
+   "checkedAt": "2026-12-26T09:40:53Z",
+   "candidates": [
+    {
+     "nameJa": "Oh.lala",
+     "category": "western",
+     "address": "大阪府大阪市中央区南船場4-1-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Cd17ZhzFt_E",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-23",
+   "checkedAt": "2026-12-26T09:40:53Z",
+   "candidates": [
+    {
+     "nameJa": "すし広",
+     "category": "sushi",
+     "address": "大阪府富田林市寿町3-4-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/9ihlgJE30vg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-10",
+   "checkedAt": "2026-12-26T09:40:55Z",
+   "candidates": [
+    {
+     "nameJa": "ゆうすけ",
+     "category": "udon",
+     "address": "大阪府大阪市淀川区西中島3-15-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Mmpmw0JBPiI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-30",
+   "checkedAt": "2026-12-26T09:40:56Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Mt6NZt8q51I",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-27",
+   "checkedAt": "2026-12-26T09:40:56Z",
+   "candidates": [
+    {
+     "nameJa": "SANTA-LUCIA",
+     "category": "italian",
+     "address": "大阪府大阪市西区京町堀1-9-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/I5bcGmZUHts",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-25",
+   "checkedAt": "2026-12-26T09:40:56Z",
+   "candidates": [
+    {
+     "nameJa": "だしと小麦の可能性",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区日本橋2-5-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/QhvPNsqrlLM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-18",
+   "checkedAt": "2026-12-26T09:40:56Z",
+   "candidates": [
+    {
+     "nameJa": "もなみ",
+     "category": "hamburg_steak",
+     "address": "大阪府大阪市中央区谷町6-3-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/0KQeCHaUVy8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-14",
+   "checkedAt": "2026-12-26T09:40:56Z",
+   "candidates": [
+    {
+     "nameJa": "雅しゅとうとう",
+     "category": "other",
+     "address": "大阪府大阪市北区堂島1-5-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/SzJURna3dl4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-25",
+   "checkedAt": "2026-12-26T09:40:56Z",
+   "candidates": [
+    {
+     "nameJa": "パンとエスプレッソと堺筋倶楽部",
+     "category": "bakery",
+     "address": "大阪府大阪市中央区南船場1-15-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/aFMu_s6mSGE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-22",
+   "checkedAt": "2026-12-26T09:40:56Z",
+   "candidates": [
+    {
+     "nameJa": "Pizzeria Taniguchi",
+     "category": "italian",
+     "address": "大阪府大阪市西区立売堀3-4-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/w72KrPqR4OI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-07",
+   "checkedAt": "2026-12-26T09:40:57Z",
+   "candidates": [
+    {
+     "nameJa": "雅しゅとうとう",
+     "category": "other",
+     "address": "大阪府大阪市北区堂島1-5-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/2AtnYsOU4TU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-28",
+   "checkedAt": "2026-12-26T09:40:57Z",
+   "candidates": [
+    {
+     "nameJa": "白銀亭",
+     "category": "curry",
+     "address": "大阪府大阪市中央区淡路町4-4-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/rwNXFl-lBr0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-24",
+   "checkedAt": "2026-12-26T09:40:57Z",
+   "candidates": [
+    {
+     "nameJa": "達屋 TAZ－YA",
+     "category": "izakaya",
+     "branchJa": "阪急梅田店",
+     "address": "大阪府大阪市北区芝田1-6-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/pXuzLej-A50",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCydRqiM6DTCKvGDsF9ey-Sg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-07",
+   "checkedAt": "2026-12-26T09:45:21Z",
+   "candidates": [
+    {
+     "nameJa": "結び屋",
+     "category": "other",
+     "address": "大阪府大阪市北区天神橋2-3-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/2AuG6WiFtxU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCydRqiM6DTCKvGDsF9ey-Sg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-23",
+   "checkedAt": "2026-12-26T09:45:21Z",
+   "candidates": [
+    {
+     "nameJa": "サル食堂",
+     "category": "izakaya",
+     "address": "大阪府大阪市中央区備後町4-3-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/3QCuYNvTWpU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-24",
+   "checkedAt": "2026-12-26T09:46:16Z",
+   "candidates": [
+    {
+     "nameJa": "ポプラ",
+     "category": "western",
+     "address": "兵庫県加古郡播磨町北古田1-22-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ryG3A0NQ478",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-31",
+   "checkedAt": "2026-12-26T09:46:16Z",
+   "candidates": [
+    {
+     "nameJa": "結び屋",
+     "category": "other",
+     "address": "大阪府大阪市北区天神橋2-3-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/BMi5k3cp_rI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-24",
+   "checkedAt": "2026-12-26T09:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "洋食 夢たまご",
+     "category": "western",
+     "address": "大阪府大阪市旭区大宮1-14-18"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/GqKxlLN3l0k",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-25",
+   "checkedAt": "2026-12-26T09:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉三昧 玄",
+     "category": "yakiniku",
+     "address": "大阪府大阪市浪速区塩草3-9-19"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/wBJH4aK9GBk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-14",
+   "checkedAt": "2026-12-26T09:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン作戦 レベルアップ",
+     "category": "ramen",
+     "address": "大阪府東大阪市小若江3-6-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/SuqyPGqr_IE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-26",
+   "checkedAt": "2026-12-26T09:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば 那由多",
+     "category": "ramen",
+     "address": "大阪府大阪市淀川区十三東3-28-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/MEgYSiK6hpM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-14",
+   "checkedAt": "2026-12-26T09:46:19Z",
+   "candidates": [
+    {
+     "nameJa": "歴史を刻め日本橋",
+     "category": "ramen",
+     "address": "大阪府大阪市浪速区日本橋5-14-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/8bMer84WVBk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-12",
+   "checkedAt": "2026-12-26T09:46:19Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン作戦 レベルアップ",
+     "category": "ramen",
+     "address": "大阪府東大阪市小若江3-6-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/lJP8kdxlTOk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-26",
+   "checkedAt": "2026-12-26T09:46:19Z",
+   "candidates": [
+    {
+     "nameJa": "Jessy Juicy",
+     "category": "western",
+     "address": "大阪府大阪市東淀川区東中島2-14-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/3jyrwuOVEis",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL6BWD8KQs3yxdbnQhLvnxQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-10",
+   "checkedAt": "2026-12-26T09:48:28Z",
+   "candidates": [
+    {
+     "nameJa": "麺元素",
+     "category": "ramen",
+     "address": "大阪府大阪市北区天神橋5-2-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/MBa4MbUkk1U",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL6BWD8KQs3yxdbnQhLvnxQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-05",
+   "checkedAt": "2026-12-26T09:48:28Z",
+   "candidates": [
+    {
+     "nameJa": "瓦そば すずめ",
+     "category": "soba",
+     "address": "大阪府大阪市北区太融寺町1-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/QXLOxStnu8k",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL6BWD8KQs3yxdbnQhLvnxQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-21",
+   "checkedAt": "2026-12-26T09:48:28Z",
+   "candidates": [
+    {
+     "nameJa": "天天菜館",
+     "category": "chinese",
+     "address": "大阪府大阪市此花区梅香3-28-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/T3XU5Z2EzSk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL6BWD8KQs3yxdbnQhLvnxQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-21",
+   "checkedAt": "2026-12-26T09:48:29Z",
+   "candidates": [
+    {
+     "nameJa": "チッチョ",
+     "category": "italian",
+     "address": "大阪府大阪市北区中津3-17-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/BAmwh83XrKU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL6BWD8KQs3yxdbnQhLvnxQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-23",
+   "checkedAt": "2026-12-26T09:48:30Z",
+   "candidates": [
+    {
+     "nameJa": "𰻞𰻞麺秦小天",
+     "category": "chinese",
+     "branchJa": "千鳥橋店",
+     "address": "大阪府大阪市此花区梅香3-29-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/imrpIB5wi_A",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL6BWD8KQs3yxdbnQhLvnxQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-16",
+   "checkedAt": "2026-12-26T09:48:30Z",
+   "candidates": [
+    {
+     "nameJa": "チッチョ",
+     "category": "italian",
+     "address": "大阪府大阪市北区中津3-17-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/mOJLbsd8SLw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL6BWD8KQs3yxdbnQhLvnxQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-12",
+   "checkedAt": "2026-12-26T09:48:30Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン荒畑",
+     "category": "ramen",
+     "branchJa": "中津店",
+     "address": "大阪府大阪市北区豊崎3-21-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/nYGiF6b6oxw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZs-SFmISDIUSvArOtBpgnQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-28",
+   "checkedAt": "2026-12-26T09:49:59Z",
+   "candidates": [
+    {
+     "nameJa": "千鳥文化",
+     "category": "cafe",
+     "address": "大阪府大阪市住之江区北加賀屋5-2-28"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/jfXSd9UlW60",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZs-SFmISDIUSvArOtBpgnQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-29",
+   "checkedAt": "2026-12-26T09:49:59Z",
+   "candidates": [
+    {
+     "nameJa": "タマゴのイザカヤAtama",
+     "category": "izakaya",
+     "address": "大阪府大阪市淀川区十三本町1-2-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bzwrPHHUHbc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZs-SFmISDIUSvArOtBpgnQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-23",
+   "checkedAt": "2026-12-26T09:49:59Z",
+   "candidates": [
+    {
+     "nameJa": "シーガルダイナー",
+     "category": "western",
+     "branchJa": "中之島店",
+     "address": "大阪府大阪市北区中之島3-2-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/AYYGMeYNg3c",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZs-SFmISDIUSvArOtBpgnQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-29",
+   "checkedAt": "2026-12-26T09:50:00Z",
+   "candidates": [
+    {
+     "nameJa": "ゆうすけ",
+     "category": "udon",
+     "address": "大阪府大阪市淀川区西中島3-15-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/JgCQp44QuiA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZs-SFmISDIUSvArOtBpgnQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-06",
+   "checkedAt": "2026-12-26T09:50:00Z",
+   "candidates": [
+    {
+     "nameJa": "船場虎島",
+     "category": "other",
+     "address": "大阪府大阪市中央区南船場3-1-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/dr_PJgXfLUk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZs-SFmISDIUSvArOtBpgnQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-20",
+   "checkedAt": "2026-12-26T09:50:00Z",
+   "candidates": [
+    {
+     "nameJa": "千房",
+     "category": "other",
+     "address": "大阪府大阪市中央区難波千日前11-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/gAFxyx1yTVM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSRuwx-6mBu26A0MGVk2a8A"
+   },
+   "language": "ja",
+   "publishedAt": "2023-10-14",
+   "checkedAt": "2026-12-26T09:52:24Z",
+   "candidates": [
+    {
+     "nameJa": "元祖長浜屋",
+     "category": "ramen",
+     "address": "福岡県福岡市中央区長浜2-5-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5Vr01VnljXE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-21",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "洋食屋カトリーナ",
+     "category": "western",
+     "address": "大阪府大阪市中央区難波千日前10-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5rTMFF_OiZ0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-06",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/-dMODvtCk4M",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-25",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉三昧 玄",
+     "category": "yakiniku",
+     "address": "大阪府大阪市浪速区塩草3-9-19"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ev9KmT4vVTg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-09",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "カドヤ食堂",
+     "category": "ramen",
+     "branchJa": "総本店",
+     "address": "大阪府大阪市西区新町4-16-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/bd7akHcTkb8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-07",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "中華料理大福",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区難波中3-4-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/DP_sIxA2OYc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-23",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "ひろ喜",
+     "category": "izakaya",
+     "address": "大阪府大阪市中央区平野町4-6-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/er8-qy8EPwc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-21",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "サル食堂",
+     "category": "izakaya",
+     "address": "大阪府大阪市中央区備後町4-3-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/xKSZ6JE0Iz0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-07",
+   "checkedAt": "2026-12-26T09:53:52Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば　辻󠄀",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区釣鐘町1-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/RH0zusrDI6g",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-03",
+   "checkedAt": "2026-12-26T09:53:52Z",
+   "candidates": [
+    {
+     "nameJa": "白銀亭",
+     "category": "curry",
+     "address": "大阪府大阪市中央区淡路町4-4-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/l4lNTtrNt38",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-25",
+   "checkedAt": "2026-12-26T09:53:53Z",
+   "candidates": [
+    {
+     "nameJa": "だしと小麦の可能性",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区日本橋2-5-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/PqA2-W1Q7DI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCePpca9CxMdIpf_aFFs9cAQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-25",
+   "checkedAt": "2026-12-26T09:55:38Z",
+   "candidates": [
+    {
+     "nameJa": "寿司常",
+     "category": "sushi",
+     "address": "大阪府大阪市北区天神橋2-4-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/9FArhiaaTOM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCePpca9CxMdIpf_aFFs9cAQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-09",
+   "checkedAt": "2026-12-26T09:55:38Z",
+   "candidates": [
+    {
+     "nameJa": "熱香森",
+     "category": "chinese",
+     "address": "大阪府大阪市西区京町堀1-8-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/hFgTXQvdELg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCvMWsvjmrbeFWz19E9JT73w"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-24",
+   "checkedAt": "2026-12-26T09:57:00Z",
+   "candidates": [
+    {
+     "nameJa": "ARANCIA",
+     "category": "italian",
+     "address": "愛知県名古屋市西区那古野2-10-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/dP-DYLExPRo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI2W6oV3IoWB2bDxVwCr2tw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-22",
+   "checkedAt": "2026-12-26T09:59:40Z",
+   "candidates": [
+    {
+     "nameJa": "やす田",
+     "category": "ramen",
+     "address": "大阪府大阪市東淀川区東中島1-21-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/4kfUD1zl4FA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI2W6oV3IoWB2bDxVwCr2tw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-01",
+   "checkedAt": "2026-12-26T09:59:40Z",
+   "candidates": [
+    {
+     "nameJa": "麺や天四郎",
+     "category": "ramen",
+     "address": "大阪府大阪市北区天神橋4-10-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/eZMI7eQMw_4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI2W6oV3IoWB2bDxVwCr2tw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-11",
+   "checkedAt": "2026-12-26T09:59:40Z",
+   "candidates": [
+    {
+     "nameJa": "麺ふたり",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区上本町西5-2-18"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/LhwzDVJ8fJQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI2W6oV3IoWB2bDxVwCr2tw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-01",
+   "checkedAt": "2026-12-26T09:59:40Z",
+   "candidates": [
+    {
+     "nameJa": "しぇからしか",
+     "category": "ramen",
+     "address": "大阪府大阪市北区曾根崎2-11-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/p-UgQL1DsGY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI2W6oV3IoWB2bDxVwCr2tw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-13",
+   "checkedAt": "2026-12-26T09:59:40Z",
+   "candidates": [
+    {
+     "nameJa": "㐂蕎麦司 きし元",
+     "category": "ramen",
+     "address": "大阪府大阪市淀川区西中島4-11-24"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/XE7NAw4nS5w",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL5Ve_IJhRG2Qv7HBUpjqNg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-08",
+   "checkedAt": "2026-12-26T10:01:18Z",
+   "candidates": [
+    {
+     "nameJa": "The Che Coffee",
+     "category": "cafe",
+     "address": "大阪府大阪市生野区桃谷2-16-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/sLUApnqsZJA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCit1w5GDSptVgNPqmuXv7hA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-14",
+   "checkedAt": "2026-12-26T10:01:36Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉 どて",
+     "category": "yakiniku",
+     "address": "大阪府大阪市北区西天満5-10-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/22_SpzZ4XCk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCit1w5GDSptVgNPqmuXv7hA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-25",
+   "checkedAt": "2026-12-26T10:01:36Z",
+   "candidates": [
+    {
+     "nameJa": "Lisian",
+     "category": "other",
+     "address": "大阪府大阪市中央区南久宝寺町3-2-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/2y9vVBtF1rQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCit1w5GDSptVgNPqmuXv7hA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-19",
+   "checkedAt": "2026-12-26T10:01:36Z",
+   "candidates": [
+    {
+     "nameJa": "食堂はま",
+     "category": "other",
+     "address": "大阪府大阪市北区大淀中1-17-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/jViQHxjmmRE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChIodfVPOvdtkKTg8kAM1aA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-23",
+   "checkedAt": "2026-12-26T10:01:52Z",
+   "candidates": [
+    {
+     "nameJa": "復刻西洋食堂 紅梅ダイナー",
+     "category": "western",
+     "address": "大阪府大阪市北区紅梅町4-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/qCDnhYRtHH8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChIodfVPOvdtkKTg8kAM1aA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-25",
+   "checkedAt": "2026-12-26T10:01:52Z",
+   "candidates": [
+    {
+     "nameJa": "大衆食堂よしのや",
+     "category": "other",
+     "address": "大阪府大阪市大正区三軒家西1-16-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/_kNlbrOJaBE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChIodfVPOvdtkKTg8kAM1aA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-24",
+   "checkedAt": "2026-12-26T10:01:52Z",
+   "candidates": [
+    {
+     "nameJa": "赤丸食堂",
+     "category": "other",
+     "address": "大阪府大阪市港区磯路2-6-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/rgOGc0IRR4w",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6_eyq2xEOQwfdtmSC-Eq1Q"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-29",
+   "checkedAt": "2026-12-26T10:01:59Z",
+   "candidates": [
+    {
+     "nameJa": "サル食堂",
+     "category": "izakaya",
+     "address": "大阪府大阪市中央区備後町4-3-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/csf1AuO7JBI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZHHiawMdGlBgEKRU5CfPIA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-12-26T10:02:02Z",
+   "candidates": [
+    {
+     "nameJa": "明石焼 いづも",
+     "category": "street_food",
+     "address": "兵庫県明石市本町1-2-19"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/zOhKLNRRnN8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_5mjPFiCeKdz1PZksIBpaA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-17",
+   "checkedAt": "2026-12-26T10:02:24Z",
+   "candidates": [
+    {
+     "nameJa": "スターバックス",
+     "category": "cafe",
+     "branchJa": "神戸北野異人館店",
+     "address": "兵庫県神戸市中央区北野町3-1-31"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/jn8PAGWngLw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCN6mUkWCZAgI_-p01OHTJOw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-11",
+   "checkedAt": "2026-12-26T10:03:30Z",
+   "candidates": [
+    {
+     "nameJa": "ORInAS",
+     "category": "cafe",
+     "address": "兵庫県神戸市中央区栄町通1-2-21"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/lfgTPSGtn4g",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCN6mUkWCZAgI_-p01OHTJOw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-22",
+   "checkedAt": "2026-12-26T10:03:30Z",
+   "candidates": [
+    {
+     "nameJa": "トゥーストゥースガーデンレストラン",
+     "category": "western",
+     "address": "兵庫県神戸市中央区御幸通8-1-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Hihs4W8YMFg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCNyN-c-Lq55R6Y5zrglM30w"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-11",
+   "checkedAt": "2026-12-26T10:04:00Z",
+   "candidates": [
+    {
+     "nameJa": "アンティコカフェ アルアビス",
+     "category": "cafe",
+     "branchJa": "ハービスプラザエント店",
+     "address": "大阪府大阪市北区梅田2-2-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5wpplxvnKtI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCNyN-c-Lq55R6Y5zrglM30w"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-28",
+   "checkedAt": "2026-12-26T10:04:00Z",
+   "candidates": [
+    {
+     "nameJa": "船場虎島",
+     "category": "other",
+     "address": "大阪府大阪市中央区南船場3-1-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/MCEi4CO1_ro",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC1uOoeTiO38c-3wDrt6hxSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-04",
+   "checkedAt": "2026-12-26T10:04:13Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん小金太",
+     "category": "ramen",
+     "address": "鹿児島県鹿児島市樋之口町11-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Qy114Paerj4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC-cWS8RTBGetT9amoMFZZMg"
+   },
+   "language": "en",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-26T10:04:29Z",
+   "candidates": [
+    {
+     "nameJa": "そば処 五萬石 福岡店",
+     "category": "soba",
+     "branchJa": "福岡店",
+     "address": "福岡県太宰府市吉松3-21-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/JePRz0wOICo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC-cWS8RTBGetT9amoMFZZMg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-20",
+   "checkedAt": "2026-12-26T10:04:29Z",
+   "candidates": [
+    {
+     "nameJa": "そば処 五萬石 福岡店",
+     "category": "soba",
+     "branchJa": "福岡店",
+     "address": "福岡県太宰府市吉松3-21-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/XxB5Lm_sScE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCXODMbpfJ3dwJ55ToDn4BOg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-28",
+   "checkedAt": "2026-12-26T10:05:10Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉 どて",
+     "category": "yakiniku",
+     "address": "大阪府大阪市北区西天満5-10-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/T_4eNRgozws",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCXODMbpfJ3dwJ55ToDn4BOg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-23",
+   "checkedAt": "2026-12-26T10:05:10Z",
+   "candidates": [
+    {
+     "nameJa": "Lisian",
+     "category": "other",
+     "address": "大阪府大阪市中央区南久宝寺町3-2-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/dhZPvErSIek",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCFo72lDXsTF5ln3qiniORRQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-23",
+   "checkedAt": "2026-12-26T10:06:08Z",
+   "candidates": [
+    {
+     "nameJa": "ストライク軒",
+     "category": "ramen",
+     "address": "大阪府大阪市北区池田町6-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/8zErPZ_BsN0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCyqc29gPEsdFTNvACbJwqkA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-20",
+   "checkedAt": "2026-12-26T10:06:44Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば　辻󠄀",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区釣鐘町1-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/dGuClEPRUyA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCWjWNu8yxjCbxouT73qS6kQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-08",
+   "checkedAt": "2026-12-26T10:06:56Z",
+   "candidates": [
+    {
+     "nameJa": "大阪イギー",
+     "category": "street_food",
+     "address": "大阪府大阪市淀川区十三東2-3-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Njrb17OnyPM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCM2l37BCLX0oAQrNqSdHsGQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-05",
+   "checkedAt": "2026-12-26T10:07:19Z",
+   "candidates": [
+    {
+     "nameJa": "千とせ 本店",
+     "category": "udon",
+     "branchJa": "本店",
+     "address": "大阪府大阪市中央区難波千日前8-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/0zb1kchxQSY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCC84OR-_QePpx3xkIbc9GNQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-28",
+   "checkedAt": "2026-12-26T10:07:38Z",
+   "candidates": [
+    {
+     "nameJa": "ラッキーピエロ",
+     "category": "western",
+     "address": "北海道函館市五稜郭町30-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/0RnHCXl9hpc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCiFCfSXxLvpKge_E7M6gAsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-17",
+   "checkedAt": "2026-12-26T10:07:44Z",
+   "candidates": [
+    {
+     "nameJa": "回転寿しトリトン 厚別店",
+     "category": "sushi",
+     "branchJa": "厚別店",
+     "address": "北海道札幌市厚別区厚別東四条3-3-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/hVjWNF-gsWo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCiFCfSXxLvpKge_E7M6gAsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-24",
+   "checkedAt": "2026-12-26T10:07:44Z",
+   "candidates": [
+    {
+     "nameJa": "ふる里",
+     "category": "izakaya",
+     "branchJa": "琴似本店",
+     "address": "北海道札幌市西区琴似一条1-6-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/T57r94r0Jb4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCiFCfSXxLvpKge_E7M6gAsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-11",
+   "checkedAt": "2026-12-26T10:07:44Z",
+   "candidates": [
+    {
+     "nameJa": "がんねん",
+     "category": "western",
+     "address": "北海道札幌市厚別区厚別中央三条6-1-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/I50waEUhtho",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCDjz7sVAlz9jr-1ZfsSYe7g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-29",
+   "checkedAt": "2026-12-26T10:07:51Z",
+   "candidates": [
+    {
+     "nameJa": "美々卯",
+     "category": "udon",
+     "address": "大阪府大阪市中央区本町4-6-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/wVDFmZXGysY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCwKKUVa-7z43cVTvOskMZhw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-24",
+   "checkedAt": "2026-12-26T10:07:58Z",
+   "candidates": [
+    {
+     "nameJa": "円山教授。",
+     "category": "curry",
+     "address": "北海道札幌市中央区南四条西21-1-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/CPJLsVYCgLA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC45jFdIDIm9NRQCvPT8zj9A"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-03",
+   "checkedAt": "2026-12-26T10:08:01Z",
+   "candidates": [
+    {
+     "nameJa": "なんばうどん",
+     "category": "udon",
+     "address": "大阪府大阪市中央区難波3-2-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/X0Zc0PnGCh4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCO95gxo1ighDjeyJ72owDhg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-09-27",
+   "checkedAt": "2026-12-26T10:10:29Z",
+   "candidates": [
+    {
+     "nameJa": "ARANCIA",
+     "category": "italian",
+     "address": "愛知県名古屋市西区那古野2-10-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/EKZKx_GBA64",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCrtf4Ed-lgynhzwqPRPYdpg"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-17",
+   "checkedAt": "2026-12-26T10:10:44Z",
+   "candidates": [
+    {
+     "nameJa": "ストライク軒",
+     "category": "ramen",
+     "address": "大阪府大阪市北区池田町6-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/os90aE5-lD4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCMkRltD5_ZsPSKioojn2QJA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-16",
+   "checkedAt": "2026-12-26T10:11:16Z",
+   "candidates": [
+    {
+     "nameJa": "ポプラ",
+     "category": "western",
+     "address": "兵庫県加古郡播磨町北古田1-22-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/rL9swfTl6PY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_MeLNQIjDzDycyQqXbcmsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-23",
+   "checkedAt": "2026-12-26T10:11:25Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/-qHuJrpL_rc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_MeLNQIjDzDycyQqXbcmsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-21",
+   "checkedAt": "2026-12-26T10:11:25Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん日本",
+     "category": "ramen",
+     "address": "大阪府池田市槻木町7-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/CPdbI3KXOV0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_MeLNQIjDzDycyQqXbcmsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-15",
+   "checkedAt": "2026-12-26T10:11:25Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/S0oqd9HohpA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_MeLNQIjDzDycyQqXbcmsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-07",
+   "checkedAt": "2026-12-26T10:11:25Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん日本",
+     "category": "ramen",
+     "address": "大阪府池田市槻木町7-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/E_Q1ideT3Bs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_MeLNQIjDzDycyQqXbcmsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-02",
+   "checkedAt": "2026-12-26T10:11:25Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん日本",
+     "category": "ramen",
+     "address": "大阪府池田市槻木町7-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/yEkWhwfCa-Q",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_MeLNQIjDzDycyQqXbcmsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-01",
+   "checkedAt": "2026-12-26T10:11:25Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん日本",
+     "category": "ramen",
+     "address": "大阪府池田市槻木町7-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/jQnuy7BemQQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSaTzjfZuIPdmzUP9sY5mHw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-12",
+   "checkedAt": "2026-12-26T10:11:31Z",
+   "candidates": [
+    {
+     "nameJa": "うおはる",
+     "category": "izakaya",
+     "address": "大阪府大阪市阿倍野区松崎町2-3-60"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/B9P4nf_1Nig",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSLfeeQVksv5cxCLcEKGdlw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-06",
+   "checkedAt": "2026-12-26T10:11:42Z",
+   "candidates": [
+    {
+     "nameJa": "元祖長浜屋",
+     "category": "ramen",
+     "address": "福岡県福岡市中央区長浜2-5-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/zvP7SD63E5g",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSLfeeQVksv5cxCLcEKGdlw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-08",
+   "checkedAt": "2026-12-26T10:11:42Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん小金太",
+     "category": "ramen",
+     "address": "鹿児島県鹿児島市樋之口町11-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/i-X13JPmOeU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCumy3plJD5gSQH8JPhcL8Rw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-23",
+   "checkedAt": "2026-12-26T10:13:00Z",
+   "candidates": [
+    {
+     "nameJa": "まわり寿司",
+     "category": "sushi",
+     "address": "大阪府大阪市大正区泉尾1-27-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/qGyB04_fqzc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCumy3plJD5gSQH8JPhcL8Rw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-18",
+   "checkedAt": "2026-12-26T10:13:00Z",
+   "candidates": [
+    {
+     "nameJa": "まんしゅう",
+     "category": "ramen",
+     "address": "大阪府大阪市北区中崎3-2-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/xngXrnrU5mM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCumy3plJD5gSQH8JPhcL8Rw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-07",
+   "checkedAt": "2026-12-26T10:13:00Z",
+   "candidates": [
+    {
+     "nameJa": "トラットリア ボスコ",
+     "category": "italian",
+     "address": "兵庫県尼崎市七松町3-2-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/as7pMyX4i0Q",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCumy3plJD5gSQH8JPhcL8Rw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-30",
+   "checkedAt": "2026-12-26T10:13:00Z",
+   "candidates": [
+    {
+     "nameJa": "とれぽ珈琲",
+     "category": "cafe",
+     "address": "大阪府大阪市福島区野田3-1-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/CvIpL1dtCfs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCumy3plJD5gSQH8JPhcL8Rw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-22",
+   "checkedAt": "2026-12-26T10:13:00Z",
+   "candidates": [
+    {
+     "nameJa": "白銀亭",
+     "category": "curry",
+     "address": "大阪府大阪市中央区淡路町4-4-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ztmNqof3XmY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCsGkACSxACUuRET3AwqhScA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-03",
+   "checkedAt": "2026-12-26T10:14:18Z",
+   "candidates": [
+    {
+     "nameJa": "だしと小麦の可能性",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区日本橋2-5-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/kqOSc_J2ak8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC2X_sK3P9e8ZpBPynC-EiuA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-20",
+   "checkedAt": "2026-12-26T10:15:32Z",
+   "candidates": [
+    {
+     "nameJa": "いわし屋",
+     "category": "izakaya",
+     "address": "兵庫県神戸市中央区北長狭通1-9-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/06iIGcBPC64",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC2X_sK3P9e8ZpBPynC-EiuA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-08",
+   "checkedAt": "2026-12-26T10:15:32Z",
+   "candidates": [
+    {
+     "nameJa": "いわし屋",
+     "category": "izakaya",
+     "address": "兵庫県神戸市中央区北長狭通1-9-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/AvbbGJQhw4c",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC2X_sK3P9e8ZpBPynC-EiuA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-29",
+   "checkedAt": "2026-12-26T10:15:32Z",
+   "candidates": [
+    {
+     "nameJa": "The Che Coffee",
+     "category": "cafe",
+     "address": "大阪府大阪市生野区桃谷2-16-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/EwLE4VbrsQ8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCXM95-De7N3feSgXZJunMsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-12-26T10:15:42Z",
+   "candidates": [
+    {
+     "nameJa": "上海ロンタン",
+     "category": "cafe",
+     "address": "大阪府大阪市中央区瓦屋町1-6-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/9DUGF2d_O6Q",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCdDxwJWgItj8cqdwe0igz4g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-25",
+   "checkedAt": "2026-12-26T10:16:13Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば　辻󠄀",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区釣鐘町1-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Ob25XvbTkIw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0sgVCIx3Tf2uocRIHxcqBQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-04",
+   "checkedAt": "2026-12-26T10:16:17Z",
+   "candidates": [
+    {
+     "nameJa": "大衆焼肉もっちゃん",
+     "category": "yakiniku",
+     "address": "大分県別府市駅前町13-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/_aNvy5JEnXQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0sgVCIx3Tf2uocRIHxcqBQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-17",
+   "checkedAt": "2026-12-26T10:16:17Z",
+   "candidates": [
+    {
+     "nameJa": "扇羽屋 別府本店",
+     "category": "izakaya",
+     "branchJa": "別府本店",
+     "address": "大分県別府市北浜1-3-28"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/mdDqjCZPCC0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCoze9msgqrQgODO33IkBrYg"
+   },
+   "language": "en",
+   "publishedAt": "2026-12-06",
+   "checkedAt": "2026-12-26T10:17:13Z",
+   "candidates": [
+    {
+     "nameJa": "千房",
+     "category": "other",
+     "address": "大阪府大阪市中央区難波千日前11-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/YPO3C7bFqn0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCoze9msgqrQgODO33IkBrYg"
+   },
+   "language": "en",
+   "publishedAt": "2026-11-17",
+   "checkedAt": "2026-12-26T10:17:13Z",
+   "candidates": [
+    {
+     "nameJa": "そば処 五萬石 福岡店",
+     "category": "soba",
+     "branchJa": "福岡店",
+     "address": "福岡県太宰府市吉松3-21-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/cfExyObJgqY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCgLAFCrx8v96lpbYw7XsYfA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-24",
+   "checkedAt": "2026-12-26T10:17:41Z",
+   "candidates": [
+    {
+     "nameJa": "Nooice",
+     "category": "cafe",
+     "address": "福岡県福岡市中央区今泉1-18-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/DyVqcd2GJ68",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCT8l68ezyCE52-QiWJJsDZQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-17",
+   "checkedAt": "2026-12-26T10:17:46Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば　辻󠄀",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区釣鐘町1-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5WVfHchtMt0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZPisPFSlHxfrfYbowlLWvw"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-12-13",
+   "checkedAt": "2026-12-26T10:19:42Z",
+   "candidates": [
+    {
+     "nameJa": "すきやきしゃぶしゃぶ大牧場",
+     "category": "other",
+     "address": "大阪府大阪市中央区高津1-1-41"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/2VPuufyingc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC1SCpk6zcVo4JTbM9DTPqJg"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-11-19",
+   "checkedAt": "2026-12-26T10:20:19Z",
+   "candidates": [
+    {
+     "nameJa": "福太郎本店",
+     "category": "other",
+     "branchJa": "本店",
+     "address": "大阪府大阪市中央区千日前2-3-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/VLGsovetX_A",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCJoE3RbupvoPcKRwVUcc9Jw"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-09-23",
+   "checkedAt": "2026-12-26T10:20:38Z",
+   "candidates": [
+    {
+     "nameJa": "ドラマチックカリー ゴールデン中崎",
+     "category": "curry",
+     "address": "大阪府大阪市北区中崎1-6-18"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/H2Jg8GNSpnA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChSKszRJHkkO-UL00Fx7eQw"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-12-17",
+   "checkedAt": "2026-12-26T10:20:47Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉屋大牧場",
+     "category": "yakiniku",
+     "address": "大阪府大阪市中央区道頓堀1-6-15"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/QlJhM9sD9Bc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCdd6WP_waAIL3O-U8d14Kpg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-22",
+   "checkedAt": "2026-12-26T10:22:08Z",
+   "candidates": [
+    {
+     "nameJa": "じねん",
+     "category": "sushi",
+     "address": "大阪府大阪市中央区東心斎橋1-8-26"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/0zwmXoGIgeA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSZUEx19fwCOHqub18Ag7ew"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:23:00Z",
+   "candidates": [
+    {
+     "nameJa": "珈琲屋らびっと",
+     "category": "cafe",
+     "address": "東京都板橋区徳丸3-13-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/w4bS8opZiwU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCukBaddBsi2QeeBsdM2CplQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-22",
+   "checkedAt": "2026-12-26T10:23:07Z",
+   "candidates": [
+    {
+     "nameJa": "野菜庵 スガハラ",
+     "category": "other",
+     "address": "兵庫県神戸市中央区北長狭通5-8-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/y4-Ojbl2y2c",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCukBaddBsi2QeeBsdM2CplQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-12",
+   "checkedAt": "2026-12-26T10:23:07Z",
+   "candidates": [
+    {
+     "nameJa": "新愛園",
+     "category": "chinese",
+     "address": "兵庫県神戸市中央区北長狭通3-2-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Ajw_WiT9H-A",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCukBaddBsi2QeeBsdM2CplQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-10",
+   "checkedAt": "2026-12-26T10:23:07Z",
+   "candidates": [
+    {
+     "nameJa": "麺蔵",
+     "category": "ramen",
+     "address": "兵庫県神戸市中央区加納町3-13-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/O-gBMfJ_GOc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCukBaddBsi2QeeBsdM2CplQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-26T10:23:07Z",
+   "candidates": [
+    {
+     "nameJa": "大陸",
+     "category": "chinese",
+     "address": "兵庫県神戸市中央区国香通5-1-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/IgWCwnOI8Ao",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCukBaddBsi2QeeBsdM2CplQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-26T10:23:07Z",
+   "candidates": [
+    {
+     "nameJa": "グリル一平",
+     "category": "western",
+     "branchJa": "新開地本店",
+     "address": "兵庫県神戸市兵庫区新開地2-5-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/PqSd0ctN5fo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCukBaddBsi2QeeBsdM2CplQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-18",
+   "checkedAt": "2026-12-26T10:23:07Z",
+   "candidates": [
+    {
+     "nameJa": "ZUTTO",
+     "category": "izakaya",
+     "address": "兵庫県神戸市中央区元町通2-7-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Z9iXswkYjJw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCoPOYMimcgz6PbEwUbFhwwA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-02",
+   "checkedAt": "2026-12-26T10:23:14Z",
+   "candidates": [
+    {
+     "nameJa": "喫茶Y",
+     "category": "cafe",
+     "address": "大阪府大阪市北区豊崎1-3-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/IHMCoRybIgI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCoPOYMimcgz6PbEwUbFhwwA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-22",
+   "checkedAt": "2026-12-26T10:23:14Z",
+   "candidates": [
+    {
+     "nameJa": "結び屋",
+     "category": "other",
+     "address": "大阪府大阪市北区天神橋2-3-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/FhyPvEkuOLs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCl2tWm-8EmpO7E0jgd4FtKg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-26T10:23:17Z",
+   "candidates": [
+    {
+     "nameJa": "まわり寿司",
+     "category": "sushi",
+     "address": "大阪府大阪市大正区泉尾1-27-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/1HV0emr_XEY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCl2tWm-8EmpO7E0jgd4FtKg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-24",
+   "checkedAt": "2026-12-26T10:23:17Z",
+   "candidates": [
+    {
+     "nameJa": "たわら",
+     "category": "tonkatsu",
+     "address": "大阪府大阪市天王寺区細工谷1-6-15"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/plutQEGdpgk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCl2tWm-8EmpO7E0jgd4FtKg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-14",
+   "checkedAt": "2026-12-26T10:23:17Z",
+   "candidates": [
+    {
+     "nameJa": "そばやし",
+     "category": "soba",
+     "address": "兵庫県西宮市高松町15-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/E01yPW82CAk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYWWkske6fUw7CSWZRWNJEQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-03",
+   "checkedAt": "2026-12-26T10:23:44Z",
+   "candidates": [
+    {
+     "nameJa": "カドヤ食堂",
+     "category": "ramen",
+     "branchJa": "総本店",
+     "address": "大阪府大阪市西区新町4-16-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/-qu2ZKVdEjs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCEq0c8UhgLF2rVsVllStwbg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-12",
+   "checkedAt": "2026-12-26T10:23:47Z",
+   "candidates": [
+    {
+     "nameJa": "雅しゅとうとう",
+     "category": "other",
+     "address": "大阪府大阪市北区堂島1-5-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/6v_PkaEYBCc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCEq0c8UhgLF2rVsVllStwbg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-15",
+   "checkedAt": "2026-12-26T10:23:47Z",
+   "candidates": [
+    {
+     "nameJa": "しゃぶしゃぶ きさらぎ",
+     "category": "other",
+     "address": "大阪府大阪市東淀川区淡路4-13-21"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/aGqlWacVLqw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCVsPCdLf_QpuvufqPTBxPvQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-11",
+   "checkedAt": "2026-12-26T10:24:26Z",
+   "candidates": [
+    {
+     "nameJa": "元祖長浜屋",
+     "category": "ramen",
+     "address": "福岡県福岡市中央区長浜2-5-25"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/LCkxDN8nNq8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCk-0tmKXpJLHdy1aiN6Vs-g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-16",
+   "checkedAt": "2026-12-26T10:25:15Z",
+   "candidates": [
+    {
+     "nameJa": "はこだて塩らーめん しなの",
+     "category": "ramen",
+     "address": "北海道函館市若松町20-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/C-CxaPwQkcA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCk1M40dczCn5kVR5_a6apcA"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-07-01",
+   "checkedAt": "2026-12-26T10:26:11Z",
+   "candidates": [
+    {
+     "nameJa": "とんかつマンジェ",
+     "category": "tonkatsu",
+     "address": "大阪府八尾市陽光園2-3-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/7EQTOFDIzBI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI9evYQORUAMwBxsZEAHwgg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-14",
+   "checkedAt": "2026-12-26T10:26:39Z",
+   "candidates": [
+    {
+     "nameJa": "だしと小麦の可能性",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区日本橋2-5-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/JnwNMkpH6NY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI9evYQORUAMwBxsZEAHwgg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-10",
+   "checkedAt": "2026-12-26T10:26:39Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば　辻󠄀",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区釣鐘町1-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/RTpe4ApwhDc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCRL7L7HMyHR5qNuzyJtqCVA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-10",
+   "checkedAt": "2026-12-26T10:27:28Z",
+   "candidates": [
+    {
+     "nameJa": "豚骨ラーメン 双喜紋",
+     "category": "ramen",
+     "address": "福岡県福岡市早良区城西3-21-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/DcCIBr_0G7M",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCRL7L7HMyHR5qNuzyJtqCVA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-10",
+   "checkedAt": "2026-12-26T10:27:28Z",
+   "candidates": [
+    {
+     "nameJa": "豚骨ラーメン 双喜紋",
+     "category": "ramen",
+     "address": "福岡県福岡市早良区城西3-21-27"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Ba_PlIyPaH0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCRL7L7HMyHR5qNuzyJtqCVA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-29",
+   "checkedAt": "2026-12-26T10:27:28Z",
+   "candidates": [
+    {
+     "nameJa": "博多ラーメンげんこつ",
+     "category": "ramen",
+     "address": "福岡県福岡市早良区田隈1-10-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/X6MjX4niGbg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCRL7L7HMyHR5qNuzyJtqCVA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-03",
+   "checkedAt": "2026-12-26T10:27:28Z",
+   "candidates": [
+    {
+     "nameJa": "博多ラーメンげんこつ",
+     "category": "ramen",
+     "address": "福岡県福岡市早良区田隈1-10-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/7jYBC3UKhZE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCFRN5qWS8K72t9tLjL5qm6w"
+   },
+   "language": "ko",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-26T10:27:30Z",
+   "candidates": [
+    {
+     "nameJa": "Nooice",
+     "category": "cafe",
+     "address": "福岡県福岡市中央区今泉1-18-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Hjj7n9ERphs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCslbbebWuFSMDUWc1Pd-Qbw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-29",
+   "checkedAt": "2026-12-26T10:27:54Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば　辻󠄀",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区釣鐘町1-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ZC2RCZCqxf4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCe3a3MmFKpkk3qAmrXmDwJQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-13",
+   "checkedAt": "2026-12-26T10:28:48Z",
+   "candidates": [
+    {
+     "nameJa": "天政",
+     "category": "udon",
+     "address": "大阪府大阪市中央区難波3-3-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Z7Cn24tpmUw",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCe3a3MmFKpkk3qAmrXmDwJQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-08",
+   "checkedAt": "2026-12-26T10:28:48Z",
+   "candidates": [
+    {
+     "nameJa": "たこ政",
+     "category": "street_food",
+     "address": "大阪府大阪市中央区道頓堀1-8-5"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ESdKeVQVK9o",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCwPEFhx6HYX0G5Z33uUfMJA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-16",
+   "checkedAt": "2026-12-26T10:32:19Z",
+   "candidates": [
+    {
+     "nameJa": "ぎふや",
+     "category": "izakaya",
+     "address": "大阪府大阪市中央区難波千日前12-41"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/_oK5GxpWIak",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCwPEFhx6HYX0G5Z33uUfMJA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-17",
+   "checkedAt": "2026-12-26T10:32:19Z",
+   "candidates": [
+    {
+     "nameJa": "まわり寿司",
+     "category": "sushi",
+     "address": "大阪府大阪市大正区泉尾1-27-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Lw602I_Ubjo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCwPEFhx6HYX0G5Z33uUfMJA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-12",
+   "checkedAt": "2026-12-26T10:32:19Z",
+   "candidates": [
+    {
+     "nameJa": "居酒屋 十兵衛",
+     "category": "izakaya",
+     "address": "大阪府大阪市中央区南船場3-8-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/c5byUpGysjY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCwPEFhx6HYX0G5Z33uUfMJA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-11",
+   "checkedAt": "2026-12-26T10:32:19Z",
+   "candidates": [
+    {
+     "nameJa": "夫婦善哉",
+     "category": "dessert",
+     "address": "大阪府大阪市中央区難波1-2-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/DBQpiEMlMPQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCgahNwpj1hEKJjXAD4prOIA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-14",
+   "checkedAt": "2026-12-26T10:32:32Z",
+   "candidates": [
+    {
+     "nameJa": "みわ寿司",
+     "category": "sushi",
+     "address": "兵庫県神戸市中央区元町通6-8-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ograWPgJJvM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCvQGALS24Q0A363ZZIjoxPA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-13",
+   "checkedAt": "2026-12-26T10:32:42Z",
+   "candidates": [
+    {
+     "nameJa": "ブラジル",
+     "category": "cafe",
+     "address": "兵庫県神戸市垂水区神田町4-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Gqmu4FWS4BI",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCvQGALS24Q0A363ZZIjoxPA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-30",
+   "checkedAt": "2026-12-26T10:32:42Z",
+   "candidates": [
+    {
+     "nameJa": "明石みつぼし",
+     "category": "other",
+     "address": "兵庫県明石市本町1-2-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/0gmtcF_tdM4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCvQGALS24Q0A363ZZIjoxPA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-21",
+   "checkedAt": "2026-12-26T10:32:42Z",
+   "candidates": [
+    {
+     "nameJa": "明石焼 いづも",
+     "category": "street_food",
+     "address": "兵庫県明石市本町1-2-19"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/r3pVO5hw4EQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC2YG2tDjKWe6ojmfi7YuzXw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-26T10:32:54Z",
+   "candidates": [
+    {
+     "nameJa": "蝋燭屋",
+     "category": "ramen",
+     "address": "大阪府大阪市北区芝田1-6-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/qzne3hMMPi4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC2YG2tDjKWe6ojmfi7YuzXw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-10",
+   "checkedAt": "2026-12-26T10:32:54Z",
+   "candidates": [
+    {
+     "nameJa": "シーガルダイナー",
+     "category": "western",
+     "branchJa": "中之島店",
+     "address": "大阪府大阪市北区中之島3-2-4"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/mlSgyseJ7As",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC2YG2tDjKWe6ojmfi7YuzXw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-10",
+   "checkedAt": "2026-12-26T10:32:54Z",
+   "candidates": [
+    {
+     "nameJa": "ゆうすけ",
+     "category": "udon",
+     "address": "大阪府大阪市淀川区西中島3-15-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/F5uEvmCkPIM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC_KASMGzSQlPA_tyJ0lci9A"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-17",
+   "checkedAt": "2026-12-26T10:33:47Z",
+   "candidates": [
+    {
+     "nameJa": "LIBERO",
+     "category": "italian",
+     "address": "兵庫県神戸市中央区下山手通3-6-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/NThG3Db2UzE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCBvzPBRRhaQ8fZAc2EQmJ5A"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-31",
+   "checkedAt": "2026-12-26T10:34:21Z",
+   "candidates": [
+    {
+     "nameJa": "ふく流らーめん轍",
+     "category": "ramen",
+     "address": "大阪府大阪市西区西本町1-8-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/QKmpXw-kcak",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCJOC6JZgwjpd_v9RQO--IMA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-20",
+   "checkedAt": "2026-12-26T10:34:26Z",
+   "candidates": [
+    {
+     "nameJa": "AKARENGA STEAK HOUSE",
+     "category": "western",
+     "address": "大阪府大阪市港区海岸通2-6-39"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/PK6pEnnFxME",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCJOC6JZgwjpd_v9RQO--IMA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-19",
+   "checkedAt": "2026-12-26T10:34:26Z",
+   "candidates": [
+    {
+     "nameJa": "キョロちゃん",
+     "category": "yakiniku",
+     "address": "大阪府大阪市東成区中道1-12-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/dZxUUApleGg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCJOC6JZgwjpd_v9RQO--IMA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-17",
+   "checkedAt": "2026-12-26T10:34:26Z",
+   "candidates": [
+    {
+     "nameJa": "炭イッカ",
+     "category": "izakaya",
+     "address": "大阪府大阪市中央区平野町1-8-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/PWwtl8iHxc0",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI_spwOJpUGPrYnFOmZY5Tg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-21",
+   "checkedAt": "2026-12-26T10:34:36Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉 しまだ家",
+     "category": "yakiniku",
+     "address": "大阪府大阪市淀川区宮原2-13-15"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/H-6Ww7rxYP4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCmKQ2NKKCOJviYP9rocNm4A"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T10:35:11Z",
+   "candidates": [
+    {
+     "nameJa": "中華太華",
+     "category": "chinese",
+     "address": "東京都世田谷区太子堂4-26-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/BLd_RpIq4do",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC8K-Lc9uoohWTUQvHVPTUzQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-19",
+   "checkedAt": "2026-12-26T10:35:24Z",
+   "candidates": [
+    {
+     "nameJa": "フルーツカフェ ひかり",
+     "category": "dessert",
+     "address": "大阪府大阪市中央区淡路町4-2-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/kyqmDqocmPE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCmQSWza54A2PllBQ_-M6DIA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-11",
+   "checkedAt": "2026-12-26T10:35:28Z",
+   "candidates": [
+    {
+     "nameJa": "黄色いたま葱",
+     "category": "western",
+     "address": "北海道札幌市北区北十五条西4-1-18"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/DrbypRoewIM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCmyYHzdLRpDUIo2kiZwHHOQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-02",
+   "checkedAt": "2026-12-26T10:36:42Z",
+   "candidates": [
+    {
+     "nameJa": "カリー・ブラウン",
+     "category": "curry",
+     "address": "大阪府吹田市豊津町29-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Vna_P3HbJGA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCrb8V-obR0Kzg0HtKOLEV8g"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-26T10:37:15Z",
+   "candidates": [
+    {
+     "nameJa": "豚々亭",
+     "category": "other",
+     "address": "大阪府大阪市北区梅田1-2-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/XcVXzPO4lDE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCrb8V-obR0Kzg0HtKOLEV8g"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-11-18",
+   "checkedAt": "2026-12-26T10:37:15Z",
+   "candidates": [
+    {
+     "nameJa": "カドヤ食堂",
+     "category": "ramen",
+     "branchJa": "総本店",
+     "address": "大阪府大阪市西区新町4-16-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/GLe8W-2aSkM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCrb8V-obR0Kzg0HtKOLEV8g"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-09-09",
+   "checkedAt": "2026-12-26T10:37:15Z",
+   "candidates": [
+    {
+     "nameJa": "洋食むーしゃむーしゃ",
+     "category": "western",
+     "address": "兵庫県西宮市高松町16-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/3PqReQFp4Yc",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCrb8V-obR0Kzg0HtKOLEV8g"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-09-02",
+   "checkedAt": "2026-12-26T10:37:15Z",
+   "candidates": [
+    {
+     "nameJa": "瓦そば すずめ",
+     "category": "soba",
+     "address": "大阪府大阪市北区太融寺町1-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/KrpsZBscd9s",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCrb8V-obR0Kzg0HtKOLEV8g"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-08-05",
+   "checkedAt": "2026-12-26T10:37:15Z",
+   "candidates": [
+    {
+     "nameJa": "カドヤ食堂",
+     "category": "ramen",
+     "branchJa": "総本店",
+     "address": "大阪府大阪市西区新町4-16-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/95gHO5O1cJ8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCwPEFhx6HYX0G5Z33uUfMJA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-26T11:29:12Z",
+   "candidates": [
+    {
+     "nameJa": "洋食屋カトリーナ",
+     "category": "western",
+     "address": "大阪府大阪市中央区難波千日前10-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/nkqlHX2jMtA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-03",
+   "checkedAt": "2026-12-26T09:40:56Z",
+   "candidates": [
+    {
+     "nameJa": "歴史を刻め日本橋",
+     "category": "ramen",
+     "address": "大阪府大阪市浪速区日本橋5-14-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/baiomP9wn1w",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-19",
+   "checkedAt": "2026-12-26T09:46:16Z",
+   "candidates": [
+    {
+     "nameJa": "歴史を刻め日本橋",
+     "category": "ramen",
+     "address": "大阪府大阪市浪速区日本橋5-14-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/J8CIiDUrNdA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-20",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "歴史を刻め日本橋",
+     "category": "ramen",
+     "address": "大阪府大阪市浪速区日本橋5-14-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/lGECqOr4KNQ",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZHHiawMdGlBgEKRU5CfPIA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-10",
+   "checkedAt": "2026-12-26T10:02:02Z",
+   "candidates": [
+    {
+     "nameJa": "ブラジル",
+     "category": "cafe",
+     "address": "兵庫県神戸市垂水区神田町4-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/LWsqKaReJq8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCArNqPWNejm4KnjkfNiJTBw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-15",
+   "checkedAt": "2026-12-26T10:05:22Z",
+   "candidates": [
+    {
+     "nameJa": "しぇからしか",
+     "category": "ramen",
+     "address": "大阪府大阪市北区曾根崎2-11-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/D8Yg6ZiXFfg",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSaTzjfZuIPdmzUP9sY5mHw"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-27",
+   "checkedAt": "2026-12-26T10:11:31Z",
+   "candidates": [
+    {
+     "nameJa": "うおはる",
+     "category": "izakaya",
+     "address": "大阪府大阪市阿倍野区松崎町2-3-60"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/xZquQP76J-Y",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCpT6f6LZL_EDnuaihS_z4RQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-03",
+   "checkedAt": "2026-12-26T10:27:35Z",
+   "candidates": [
+    {
+     "nameJa": "歴史を刻め日本橋",
+     "category": "ramen",
+     "address": "大阪府大阪市浪速区日本橋5-14-20"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Z7I8biQO5-s",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCYSi9qfUtFV6h99mJsJMTPQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-25",
+   "checkedAt": "2026-12-26T10:31:38Z",
+   "candidates": [
+    {
+     "nameJa": "がんねん",
+     "category": "western",
+     "address": "北海道札幌市厚別区厚別中央三条6-1-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/YXzn79DFeKk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC0SQLb4BSzq2Wxkq_072XUw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-15",
+   "checkedAt": "2026-12-26T09:40:52Z",
+   "candidates": [
+    {
+     "nameJa": "味工房まんま 別館",
+     "category": "other",
+     "branchJa": "別館",
+     "address": "大阪府東大阪市長田東1-2-28"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/yeRbzsqijDM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCydRqiM6DTCKvGDsF9ey-Sg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-18",
+   "checkedAt": "2026-12-26T09:45:21Z",
+   "candidates": [
+    {
+     "nameJa": "高槻地下酒場",
+     "category": "izakaya",
+     "address": "大阪府高槻市城北町2-3-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/MFOCwXlUolo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-25",
+   "checkedAt": "2026-12-26T09:46:16Z",
+   "candidates": [
+    {
+     "nameJa": "朱鷺 枚方店",
+     "category": "chinese",
+     "branchJa": "枚方店",
+     "address": "大阪府枚方市川原町5-13"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5x81UmdRBPM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC6U7nG5T4NFdmoWckiGsuMw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-24",
+   "checkedAt": "2026-12-26T09:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメンあっぱれ",
+     "category": "ramen",
+     "address": "大阪府東大阪市南上小阪10-67"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/w0LSHoxH9PA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL6BWD8KQs3yxdbnQhLvnxQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-22",
+   "checkedAt": "2026-12-26T09:48:29Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん大衆酒場 一富士",
+     "category": "ramen",
+     "address": "大阪府大阪市西淀川区御幣島1-9-17"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/JMhbyMQ-cXY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCZs-SFmISDIUSvArOtBpgnQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-18",
+   "checkedAt": "2026-12-26T09:49:58Z",
+   "candidates": [
+    {
+     "nameJa": "ピッツァ フォルトゥーナ",
+     "category": "italian",
+     "address": "大阪府大阪市都島区都島本通2-9-14"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/nWVyIWZG43o",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCzpY_uMTDTmjVPBCTtL-lSQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-25",
+   "checkedAt": "2026-12-26T09:53:51Z",
+   "candidates": [
+    {
+     "nameJa": "麺飯天国",
+     "category": "chinese",
+     "address": "大阪府大阪市西区阿波座1-15-15"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/cf_JnKyAkUU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCj7xqUAsFAmtu2L4QiRcIsQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-15",
+   "checkedAt": "2026-12-26T09:55:45Z",
+   "candidates": [
+    {
+     "nameJa": "水車生そば",
+     "category": "soba",
+     "address": "山形県天童市鎌田本町1-3-26"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/hbJNzN3TE9c",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCpofSx7mNoCkWpt3-rLHB_w"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-23",
+   "checkedAt": "2026-12-26T09:55:51Z",
+   "candidates": [
+    {
+     "nameJa": "天文館むじゃき",
+     "category": "dessert",
+     "address": "鹿児島県鹿児島市千日町5-8"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/8Eo4RBP8T-c",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCAz3NBZceBx2C_ey5HrlZAg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-16",
+   "checkedAt": "2026-12-26T10:00:10Z",
+   "candidates": [
+    {
+     "nameJa": "水たき長野",
+     "category": "other",
+     "address": "福岡県福岡市博多区対馬小路1-6"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Oag3muF3lE4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCL5Ve_IJhRG2Qv7HBUpjqNg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-17",
+   "checkedAt": "2026-12-26T10:01:18Z",
+   "candidates": [
+    {
+     "nameJa": "いごっそー",
+     "category": "izakaya",
+     "address": "大阪府大阪市都島区都島本通3-27-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/sBgE4s8K5HE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC45jFdIDIm9NRQCvPT8zj9A"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-05",
+   "checkedAt": "2026-12-26T10:08:01Z",
+   "candidates": [
+    {
+     "nameJa": "旭軒",
+     "category": "other",
+     "address": "岡山県岡山市北区奉還町2-9-9"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/19kDABItlLA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UChfzn_27Wa6SYD3UKM7khwQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-14",
+   "checkedAt": "2026-12-26T10:10:47Z",
+   "candidates": [
+    {
+     "nameJa": "熊本ラーメン　黒亭",
+     "category": "ramen",
+     "branchJa": "本店",
+     "address": "熊本県熊本市西区二本木2-1-23"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/Z6g9-mfPvYE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCdi1uvwClDcTCLyvoFQ2nqQ"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2026-11-22",
+   "checkedAt": "2026-12-26T10:11:00Z",
+   "candidates": [
+    {
+     "nameJa": "尾道らーめん 燈",
+     "category": "ramen",
+     "address": "岡山県岡山市北区田町2-6-26"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/lT5NyzMqUjk",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCA4QdzJ_-ErUgGJiaH-9Gxg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-22",
+   "checkedAt": "2026-12-26T10:11:22Z",
+   "candidates": [
+    {
+     "nameJa": "兵隊屋",
+     "category": "ramen",
+     "address": "岡山県倉敷市玉島阿賀崎2-3-50"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/KnMVcPSUtGA",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCSLfeeQVksv5cxCLcEKGdlw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-09",
+   "checkedAt": "2026-12-26T10:11:42Z",
+   "candidates": [
+    {
+     "nameJa": "博多ごまさば屋",
+     "category": "other",
+     "address": "福岡県福岡市中央区舞鶴1-2-11"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/j1J6t13HhNY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCXM95-De7N3feSgXZJunMsg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-01",
+   "checkedAt": "2026-12-26T10:15:42Z",
+   "candidates": [
+    {
+     "nameJa": "びっくり亭",
+     "category": "yakiniku",
+     "address": "福岡県福岡市博多区寿町2-8-12"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/EzbXZJWPsgU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCwFjafyoQnJdnruy2OdPhKw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-17",
+   "checkedAt": "2026-12-26T10:17:58Z",
+   "candidates": [
+    {
+     "nameJa": "博多元気一杯",
+     "category": "ramen",
+     "address": "福岡県福岡市博多区下呉服町4-31"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/-1x0Hge2oWY",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC__keb7-eVj8BkJ2EF28uIw"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-16",
+   "checkedAt": "2026-12-26T10:21:12Z",
+   "candidates": [
+    {
+     "nameJa": "やすだ",
+     "category": "other",
+     "address": "大阪府大阪市都島区毛馬町2-3-15"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ZkZhjnK3RKs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCk-0tmKXpJLHdy1aiN6Vs-g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-15",
+   "checkedAt": "2026-12-26T10:25:15Z",
+   "candidates": [
+    {
+     "nameJa": "こむらさき",
+     "category": "ramen",
+     "address": "熊本県熊本市中央区上通町8-16"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/79EmeZCDzn4",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI9evYQORUAMwBxsZEAHwgg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-12-26T10:26:39Z",
+   "candidates": [
+    {
+     "nameJa": "新福菜館",
+     "category": "other",
+     "address": "大阪府大阪市都島区東野田町1-6-22"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/gy_GZDZ3VU8",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCI9evYQORUAMwBxsZEAHwgg"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-24",
+   "checkedAt": "2026-12-26T10:26:39Z",
+   "candidates": [
+    {
+     "nameJa": "賢蔵辣麺",
+     "category": "ramen",
+     "address": "大阪府寝屋川市郡元町1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/199NysnZDfs",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCpT6f6LZL_EDnuaihS_z4RQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-02",
+   "checkedAt": "2026-12-26T10:27:35Z",
+   "candidates": [
+    {
+     "nameJa": "天八うどん どんでん",
+     "category": "udon",
+     "address": "大阪府大阪市都島区都島本通3-22-7"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/5opYXurl2_Q",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UCgahNwpj1hEKJjXAD4prOIA"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-23",
+   "checkedAt": "2026-12-26T10:32:32Z",
+   "candidates": [
+    {
+     "nameJa": "まぐろ問屋",
+     "category": "izakaya",
+     "address": "大阪府大阪市阿倍野区天王寺町北3-1-3"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/ae1uyqMN-GE",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC1PFXhqEuwOMvHqkyTnngRQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-18",
+   "checkedAt": "2026-12-26T10:34:07Z",
+   "candidates": [
+    {
+     "nameJa": "居酒屋 きりん",
+     "category": "izakaya",
+     "address": "宮城県仙台市青葉区立町1-10"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/K_HGXSSiPnU",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC1PFXhqEuwOMvHqkyTnngRQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-31",
+   "checkedAt": "2026-12-26T10:34:07Z",
+   "candidates": [
+    {
+     "nameJa": "麺や遊大",
+     "category": "ramen",
+     "address": "宮城県富谷市富ケ丘2-20-2"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/BVBRb4EpcXM",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC1PFXhqEuwOMvHqkyTnngRQ"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-03",
+   "checkedAt": "2026-12-26T10:34:07Z",
+   "candidates": [
+    {
+     "nameJa": "麺屋とがし 本店",
+     "category": "ramen",
+     "branchJa": "本店",
+     "address": "宮城県仙台市若林区新寺2-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "youtube",
+   "url": "https://www.youtube.com/shorts/MbsnmW03UQo",
+   "creator": {
+    "url": "https://www.youtube.com/channel/UC7xF3kwleyc0y67c8a9uG0g"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-02",
+   "checkedAt": "2026-12-26T10:35:45Z",
+   "candidates": [
+    {
+     "nameJa": "岐阜タンメン本店",
+     "category": "ramen",
+     "branchJa": "本店",
+     "address": "岐阜県岐阜市手力町38-1"
+    }
+   ]
   }
  ]
 }
