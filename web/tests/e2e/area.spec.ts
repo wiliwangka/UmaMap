@@ -211,7 +211,7 @@ test('filters apply where the data allows and say what they had to leave out', a
   await dialog.getByRole('button', { name: '全部清除' }).click()
   await dialog.getByRole('radio', { name: '¥2,000 以內' }).click()
   await page.keyboard.press('Escape')
-  await expect(others(page)).toContainText('預算、觀眾和探索方式需要創作者的資料，有 79 間沒有這些資料，未列出')
+  await expect(others(page)).toContainText('預算、觀眾、短影音語言和探索方式需要創作者的資料，有 79 間沒有這些資料，未列出')
   await expect(places(page)).toHaveCount(0)
 })
 

@@ -41,13 +41,14 @@ Added 2026-12-23, first run on real channels on 2026-12-24. The owner does not w
 - A shop that is not listed yet needs a Short from the last 180 days, or an entry in `pipeline/still_open.json`: the closure search found nothing, with the day and a page about the shop. The others are counted as `shopsNotSeenLately` and wait for that search. (ろく月 in Asakusabashi closed in October 2026, four months after its newest Short.)
 - No language model is needed: on 2026-12-24 the label rule read 114 of 115 names in the first test.
 - Delete an entry from that seed file to undo it. That Short stays out, because `data/work/channel_state.json` remembers what was written. To keep a shop out, add it to `left_out.json` too, or its next Short brings it back.
+- `data/work/tools/newshops.py` lists the new places that both sources confirm and says which still need a closure search. `hold.py` runs after `--new` and takes out the places on hold, with the reason. `byhand3.py` adds branches that a rule holds back although the search found them open (26 on 2026-12-26).
 - Before `--new`, repeat `look-up` until few Shorts are `waiting`: a newer one can show that a shop has moved. Another address for the same name keeps a shop out, unless each address was still seen 60 days after the other one first turned up and they are 500 m apart: then these are two shops. At the new address, two channels or a closure search must say so, so a search can let a chain's branch in. A second address for the same branch, or for a shop with `singleBranch`, stays out. Run `umamap run` afterwards, and `umamap area ueno` last.
 - Compare the published places before and after `umamap run`: none may disappear. The first run after a large import takes over an hour, because YouTube is asked once a second whether each new Short still exists.
 - A new shop gets its food category from OpenStreetMap's `cuisine`, its own name, OpenStreetMap's `amenity`, or two video titles or more that agree. Otherwise it stays "other": do not guess.
 - Checked on 2026-12-23 in a copy of the project, with one simulated Short for each of the 961 listed places: 936 linked, none to a wrong shop, and all 812 published places stayed.
 
 ## Progress
-2026-12-25: 2,859 places in the local data (Tokyo 2,363, Kanagawa 273, Chiba 118, Saitama 105), 150 waiting for the owner. Of these, 325 come from the list that the owner approved on 2026-12-24 and 198 from the list of 2026-12-25. The live site has 2,859 places and 11,199 reels since the afternoon of 2026-12-25.
+2026-12-26: 2,906 places in the local data (Tokyo 2,392, Kanagawa 282, Chiba 119, Saitama 107), 150 waiting for the owner. Of these, 325 come from the list that the owner approved on 2026-12-24 and 198 from the list of 2026-12-25. The live site has 2,859 places and 11,199 reels since the afternoon of 2026-12-25.
 
 The walk through the YouTube channels so far (2026-12-25): 1,126 channels known, 1,101 read to the end, 5 very large ones partly; 20 are known by their name only and give no id. No known channel is unopened. New ones turn up when the names of listed shops are searched (`--names`, 90 a day): 90 searches found 256 channels on 2026-12-25. All addresses found so far have been looked up. About 5,800 more addresses are named only in descriptions (`labelled`); nothing of them is imported. For 224 shops among them, two channels or more give the same name and address and one visit is recent (86: three channels or more; an earlier count of 405 took different shops in one building for one). A random ten were searched on the web on 2026-12-24: all ten exist at that address, none is reported closed. On 2026-12-25 all of them were searched: 170 are open (recorded in `still_open.json`), none has closed, and for the rest there is no news of 2026, or the row is a double or not a restaurant. The list for the owner is `data/work/restaurants_to_approve.md` (not in git). The owner approved it on 2026-12-25 (199 restaurants, 198 added). The owner decides whether that is proof enough for the map. `data/work/tools/labprop.py` and `offer.py` make the list.
 
@@ -120,3 +121,26 @@ The pipeline and the website cover this area since 2026-12-23.
 | Kamakura, Enoshima, Fujisawa, Yokosuka | done 2026-12-23: the last two searches found no new usable reel |
 | Omiya, Urawa, Kawaguchi, Kawagoe | in progress |
 | Chiba, Funabashi, Matsudo, Kashiwa, Urayasu | in progress |
+
+## Stage 4: the rest of Japan
+Since 2026-12-26 the owner wants the whole country. No area is searched by name yet. The channels that were read for Tokyo also show other places, and those go first.
+
+| Area | Status |
+|---|---|
+| Reels already found that give an address elsewhere | done 2026-12-26: about 2,500 reels and 487 addresses, but most are travel or street videos. OpenStreetMap confirms 11 restaurants. Seven were found open, and six of them are on the map (Sapporo, Sendai, Tendo, Suita, Nagasaki, Naha) |
+| Osaka, Kobe, Kyoto, Nara | not started |
+| Nagoya, Shizuoka | not started |
+| Fukuoka, Kumamoto, Nagasaki, Kagoshima | not started |
+| Sapporo and Hokkaido | not started |
+| Okinawa | not started |
+| Hiroshima, Okayama, Takamatsu, Matsuyama | not started |
+| Sendai and the north | not started |
+| Kanazawa, Niigata, Nagano, Gunma, Tochigi, Ibaraki, Yamanashi | not started |
+
+The channels read so far are about Tokyo, so the other cities need their own channels: search 100 names a day (`foreign.py` as a model, with "大阪 グルメ" and so on). On 2026-12-26 only "大阪 グルメ" was searched, because the 100 searches were used up.
+
+## Reels in English and Chinese
+- `data/work/tools/foreign.py` makes one day of searches in English and in Traditional and Simplified Chinese (89 on 2026-12-26, 85 new channels). `find-shorts --language en` does one.
+- These channels often give no address, or only an English name. A reel counts only when the place is certain, as always.
+- On 2026-12-26 the map had 256 reels in English (112 places), 189 in Chinese (149 places) and 34 in Korean (22 places).
+- `data/work/tools/spoken.py` asks YouTube for the language setting, and `setlang.py` writes the language of every reel again.
