@@ -17737,6 +17737,96 @@
      "address": "福岡県福岡市東区松島5-27-29"
     }
    ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaUqHyIoYsH/",
+   "creator": {
+    "name": "osaka_gourmet1",
+    "url": "https://www.instagram.com/osaka_gourmet1/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-03",
+   "checkedAt": "2026-12-28T01:46:00Z",
+   "candidates": [
+    {
+     "nameJa": "明洋軒",
+     "category": "chinese",
+     "address": "大阪府大阪市東成区大今里4-20-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgZ44WrhKz1/",
+   "creator": {
+    "name": "liboo",
+    "url": "https://www.instagram.com/liboo/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-01",
+   "checkedAt": "2026-12-28T10:46:55Z",
+   "candidates": [
+    {
+     "nameJa": "すき焼き石川",
+     "category": "other",
+     "address": "宮城県石巻市中里1-9-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DWqTw4GgfFQ/",
+   "creator": {
+    "name": "napi_okinawa",
+    "url": "https://www.instagram.com/napi_okinawa/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-03",
+   "checkedAt": "2026-12-28T10:47:41Z",
+   "candidates": [
+    {
+     "nameJa": "ABONDANCE",
+     "category": "cafe",
+     "address": "沖縄県沖縄市中央4-11-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DUmMeZpEqfY/",
+   "creator": {
+    "name": "tripcameras",
+    "url": "https://www.instagram.com/tripcameras/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-11",
+   "checkedAt": "2026-12-28T11:45:22Z",
+   "candidates": [
+    {
+     "nameJa": "かさの家",
+     "category": "dessert",
+     "address": "福岡県太宰府市宰府2-7-24"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgUerQBiCKb/",
+   "creator": {
+    "name": "pap8750",
+    "url": "https://www.instagram.com/pap8750/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-29",
+   "checkedAt": "2026-12-28T11:45:35Z",
+   "candidates": [
+    {
+     "nameJa": "博多だるま",
+     "category": "ramen",
+     "address": "福岡県福岡市中央区渡辺通1-8-25"
+    }
+   ]
   }
  ]
 }
