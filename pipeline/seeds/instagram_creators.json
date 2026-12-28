@@ -5646,6 +5646,60 @@
      "address": "東京都豊島区南池袋1-17-1 崎本ビル1F"
     }
    ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaugBZnTn6_/",
+   "creator": {
+    "name": "ramen_buntaicho",
+    "url": "https://www.instagram.com/ramen_buntaicho/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-13",
+   "checkedAt": "2026-12-28T00:44:59Z",
+   "candidates": [
+    {
+     "nameJa": "鳥の鶏次",
+     "category": "ramen",
+     "address": "大阪府堺市北区中百舌鳥町2-300"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DcqEsPVycIu/",
+   "creator": {
+    "name": "gourmetemperor",
+    "url": "https://www.instagram.com/gourmetemperor/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-30",
+   "checkedAt": "2026-12-28T01:45:25Z",
+   "candidates": [
+    {
+     "nameJa": "KATO",
+     "category": "cafe",
+     "address": "愛知県名古屋市港区辰巳町3-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DTpQ7F5kYvw/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-18",
+   "checkedAt": "2026-12-28T01:47:34Z",
+   "candidates": [
+    {
+     "nameJa": "まるい飯店",
+     "category": "chinese",
+     "address": "大阪府大阪市住吉区殿辻2-1-3"
+    }
+   ]
   }
  ]
 }
