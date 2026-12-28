@@ -198,5 +198,11 @@
   {"name": "麺屋八", "address": "宮城県名取市増田3-9-51", "checkedAt": "2026-12-28", "reason": "closed at the end of February 2026; RAMEN Bee opened at the address on 2026-05-03", "source": "https://sendaiminami-tusin.com/ramenbee260212/"},
   {"name": "大名カレー中村屋", "address": "福岡県福岡市中央区大名2-10-38", "checkedAt": "2026-12-28", "reason": "left Daimyo on 2026-05-08; reopened on Shikanoshima (福岡市東区勝馬1784-8) on 2026-08-05", "source": "https://fukuokachuo.goguynet.jp/2026/05/19/daimyocurrynakamuraya/"},
   {"name": "天ぷらまつお", "address": "福岡県福岡市西区愛宕南2-1-33", "checkedAt": "2026-12-28", "reason": "taken over and renamed 天ぷら新 at the same address", "source": "https://www.youtube.com/watch?v=Cth9e6bJTes"},
-  {"name": "YELLOW CAFE", "address": "東京都世田谷区代沢4-17-19", "checkedAt": "2026-12-28", "reason": "closed in March 2025 (building replaced)", "source": "https://san-tatsu.jp/spots/248904/"}
+  {"name": "YELLOW CAFE", "address": "東京都世田谷区代沢4-17-19", "checkedAt": "2026-12-28", "reason": "closed in March 2025 (building replaced)", "source": "https://san-tatsu.jp/spots/248904/"},
+  {"name": "サンチクジュ港川", "address": "沖縄県浦添市港川2-10-9", "checkedAt": "2026-12-28", "reason": "closes on 2026-12-30", "source": "https://kaiten-heiten.com/sanchikuju-minatogawa/"},
+  {"name": "チキンハウス515", "address": "北海道札幌市清田区北野七条3-5-15", "checkedAt": "2026-12-28", "reason": "closed on 2026-07-25", "source": "https://chamonix-cakes.com/heiten-ab4ne3iuiye1bb2bnc/"},
+  {"name": "天神旗", "address": "大阪府大阪市東淀川区上新庄3-19-87", "checkedAt": "2026-12-28", "reason": "left Kami-Shinjo on 2026-03-15 and moved to Suehirocho in Suita", "source": "https://www.osaka2.jp/archives/34161454.html"},
+  {"name": "黒兵衛", "address": "大阪府吹田市豊津町14-31", "checkedAt": "2026-12-28", "reason": "left Esaka on 2025-12-30 and moved to Tsurumi 6-10-16 in Osaka", "source": "https://toyo-2.jp/archives/post-217823.html"},
+  {"name": "パーラーREBECCA", "address": "宮城県仙台市青葉区一番町2-4-10", "checkedAt": "2026-12-28", "reason": "announced closing in late October 2026", "source": "https://sendaiminami-tusin.com/bunka260927/"},
+  {"name": "きらく", "address": "大阪府大阪市西成区萩之茶屋1-9-8", "checkedAt": "2026-12-28", "reason": "reported closed since about April 2026; no official notice found", "source": "https://zekkei-sakaba.com/open-or-close/kiraku-nishinari/"}
 ]
