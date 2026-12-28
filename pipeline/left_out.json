@@ -204,5 +204,11 @@
   {"name": "天神旗", "address": "大阪府大阪市東淀川区上新庄3-19-87", "checkedAt": "2026-12-28", "reason": "left Kami-Shinjo on 2026-03-15 and moved to Suehirocho in Suita", "source": "https://www.osaka2.jp/archives/34161454.html"},
   {"name": "黒兵衛", "address": "大阪府吹田市豊津町14-31", "checkedAt": "2026-12-28", "reason": "left Esaka on 2025-12-30 and moved to Tsurumi 6-10-16 in Osaka", "source": "https://toyo-2.jp/archives/post-217823.html"},
   {"name": "パーラーREBECCA", "address": "宮城県仙台市青葉区一番町2-4-10", "checkedAt": "2026-12-28", "reason": "announced closing in late October 2026", "source": "https://sendaiminami-tusin.com/bunka260927/"},
-  {"name": "きらく", "address": "大阪府大阪市西成区萩之茶屋1-9-8", "checkedAt": "2026-12-28", "reason": "reported closed since about April 2026; no official notice found", "source": "https://zekkei-sakaba.com/open-or-close/kiraku-nishinari/"}
+  {"name": "きらく", "address": "大阪府大阪市西成区萩之茶屋1-9-8", "checkedAt": "2026-12-28", "reason": "reported closed since about April 2026; no official notice found", "source": "https://zekkei-sakaba.com/open-or-close/kiraku-nishinari/"},
+  {"name": "Noodle create Marry", "address": "神奈川県高座郡寒川町一之宮7-7-4", "checkedAt": "2026-12-28", "reason": "reported closed on 2026-08-13", "source": "https://japanramenguide.com/closed-ramen-shops"},
+  {"name": "アモーラ ピッツァ", "address": "宮城県仙台市太白区鹿野2-14-14", "checkedAt": "2026-12-28", "reason": "left this address on 2026-07-25 to move; new address not found", "source": "https://x.com/watchinstaff/status/2072503021335118082"},
+  {"name": "ドミー", "address": "宮城県仙台市青葉区片平1-3-2", "checkedAt": "2026-12-28", "reason": "closed on 2026-06-20", "source": "https://x.com/sendai_tushin/status/2067956048418460133"},
+  {"name": "らーめん 一夢庵", "address": "大阪府茨木市舟木町15-1", "checkedAt": "2026-12-28", "reason": "moved to Futabacho in Ibaraki on 2025-12-26", "source": "https://ibaraki.goguynet.jp/2025/12/30/ichimuan/"},
+  {"name": "味の横綱", "address": "宮城県仙台市青葉区北目町5-10", "checkedAt": "2026-12-28", "reason": "closed on 2025-12-29", "source": "https://sendai-tushin.jp/2026/02/11/post-485309/"},
+  {"name": "ど29麺", "address": "岡山県岡山市北区駅前町2-6-27", "checkedAt": "2026-12-28", "reason": "replaced by another restaurant in September 2026", "source": "https://okayamanakaku-minamiku-higashiku.goguynet.jp/2026/09/07/malatang-3/"}
 ]
