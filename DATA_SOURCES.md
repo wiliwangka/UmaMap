@@ -7,7 +7,7 @@ Checked 2026-12-22 and 2026-12-23. "Search summary" means the finding came from 
 |---|---|---|
 | TikTok | web search results. **Paused for Claude since 2026-12-23:** [robots.txt](https://www.tiktok.com/robots.txt) (read directly that day, for the first time) disallows the whole site for Claude's agents by name | until then the public page was opened by Claude: caption, creator, location tag, ad and paid-partnership labels. From now on the owner opens the page |
 | YouTube Shorts | web search results. **Stopped for Claude since 2026-12-23:** the [terms](https://www.youtube.com/t/terms) (read directly that day, for the first time) forbid access "using any automated means" without written permission | until then the public page was opened by Claude for the description and paid label. From now on: the official Data API with the owner's key, or the owner opens the page. oEmbed answers with a portrait size for a Short and landscape for a normal video |
-| Instagram Reels, Facebook Reels | **not found.** About ten searches returned only profile and restaurant pages. Searching inside the platforms needs a login, and their APIs need Meta's approval | links pasted by the owner can be added once opened and read |
+| Facebook Reels (and Instagram by web search) | **not found.** About ten searches returned only profile and restaurant pages. Searching inside the platforms needs a login, and their APIs need Meta's approval | links pasted by the owner can be added once opened and read |
 
 Four places are named in a reel that gives no address. Their addresses were confirmed elsewhere: うなぎ色川 on [its own page](https://gexc200.gorp.jp/), and 牛かつ壱弐参, 浅草メンチ and みなとや from an earlier published address that OpenStreetMap agrees with. 牛かつもと村 新宿本店 was also checked on [its own page](https://www.gyukatsu-motomura.com/store/Shinjuku-Main_Store).
 
@@ -22,12 +22,13 @@ Four places are named in a reel that gives no address. Their addresses were conf
 | Instagram, Facebook, Threads oEmbed | Official endpoint | embeds a known public post | Meta announced tokenless access in June 2026, but its reference page still says a token is needed. Untested. [Announcement](https://developers.facebook.com/blog/post/2026/06/15/tokenless-access-to-meta-oembed-apis/) (search summary) |
 | Blogs | **Not used** since the switch to reels | the code is kept but not run | |
 | Creator feeds, creator JSON | Creator authorization | creator supplies the data | none signed up yet |
-| Instagram / TikTok content APIs | Creator authorization | stub adapters only | needs app review and each creator's consent |
+| Instagram Business Discovery | Official Meta API, the owner's app and key | reels, dates and captions of professional accounts, by username | In use since 2026-12-27. It cannot search. Only link, username and date are published. Facebook has no such access: reading other Pages needs Meta's review |
+| TikTok content APIs | Creator authorization | stub adapters only | needs app review and each creator's consent |
 | Xiaohongshu, private Facebook posts | Manual only | paste a link by hand | no automated collection |
 
 ## Not available
 - YouTube search pages, `/feeds/videos.xml` and `/youtubei/`: disallowed by [robots.txt](https://www.youtube.com/robots.txt) (read directly).
-- Discovering Instagram, TikTok or Xiaohongshu posts by place without authorization.
+- Discovering TikTok or Xiaohongshu posts by place without authorization.
 - letsgojp.com and bring-you.info: returned 403 to our client.
 - Google and Tabelog ratings: not collected.
 - Google Maps place data: not used. The [Google Maps Platform terms](https://cloud.google.com/maps-platform/terms) (3.2.3, read on 2026-12-25) forbid copying business names and addresses, use with a non-Google map, and listings or directory services, also through the paid Places API. The owner may look places up by hand.
@@ -48,7 +49,7 @@ The public Overpass servers were overloaded during setup (502/504). For heavier 
 ## Dataset
 `pipeline/seeds/reels.json`: 713 reels (692 TikTok, 21 YouTube Shorts). 628 of them are in the published data: 621 in Japanese, 5 in English and 2 in Traditional Chinese. The others name places that wait in the review queue.
 
-`pipeline/seeds/youtube_channels.json`: 12,836 YouTube Shorts (2026-12-25), found by `scan-channels` through the official API and written by `link-shorts`. 12,210 of them are in the local data. With both files, the local data has 3,098 places and 12,838 reels.
+`pipeline/seeds/youtube_channels.json`: 12,835 YouTube Shorts (2026-12-25), found by `scan-channels` through the official API and written by `link-shorts`. 12,209 of them are in the local data. With both files, the local data has 3,098 places and 12,934 reels.
 
 The first dataset came from two blogs and individual videos; it is retired.
 
