@@ -15570,6 +15570,1351 @@
      "address": "神奈川県横浜市西区高島2-13-12"
     }
    ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C0VYWkhPLNq/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-02",
+   "checkedAt": "2026-12-28T09:45:22Z",
+   "candidates": [
+    {
+     "restaurantSlug": "byuljan-shinokubo",
+     "singleBranch": true,
+     "nameJa": "ビョルジャン",
+     "nameZh": "Byuljan（韓國料理）",
+     "category": "other",
+     "address": "東京都新宿区大久保2-32-3 リスボンビル 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C0A0dBpPtTR/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-11-24",
+   "checkedAt": "2026-12-28T09:45:22Z",
+   "candidates": [
+    {
+     "nameJa": "タカマル鮮魚店",
+     "category": "izakaya",
+     "address": "東京都新宿区西新宿7-15-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbjsGe-TxUH/",
+   "creator": {
+    "name": "kana_tokyotrip",
+    "url": "https://www.instagram.com/kana_tokyotrip/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-03",
+   "checkedAt": "2026-12-28T09:46:36Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kugutsuso",
+     "singleBranch": true,
+     "nameJa": "COFFEE HALL くぐつ草",
+     "nameZh": "COFFEE HALL 傀儡草",
+     "category": "cafe",
+     "address": "東京都武蔵野市吉祥寺本町1-7-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZEACu9T68K/",
+   "creator": {
+    "name": "kana_tokyotrip",
+    "url": "https://www.instagram.com/kana_tokyotrip/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-01",
+   "checkedAt": "2026-12-28T09:46:39Z",
+   "candidates": [
+    {
+     "nameJa": "ひな鳥山",
+     "category": "other",
+     "address": "東京都八王子市上柚木1602-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DV7IvCUk9uY/",
+   "creator": {
+    "name": "kana_tokyotrip",
+    "url": "https://www.instagram.com/kana_tokyotrip/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-15",
+   "checkedAt": "2026-12-28T09:46:41Z",
+   "candidates": [
+    {
+     "restaurantSlug": "cafe-arles-shinjuku",
+     "singleBranch": true,
+     "nameJa": "カフェアルル",
+     "nameZh": "Café Arles（老喫茶店）",
+     "category": "cafe",
+     "address": "東京都新宿区新宿5-10-8 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DT9B7sGk4PV/",
+   "creator": {
+    "name": "kana_tokyotrip",
+    "url": "https://www.instagram.com/kana_tokyotrip/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-26",
+   "checkedAt": "2026-12-28T09:46:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "cafe-arles-shinjuku",
+     "singleBranch": true,
+     "nameJa": "カフェアルル",
+     "nameZh": "Café Arles（老喫茶店）",
+     "category": "cafe",
+     "address": "東京都新宿区新宿5-10-8 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhcmikXRx2u/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-27",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "nameJa": "マジドゥショコラ",
+     "category": "dessert",
+     "address": "東京都世田谷区奥沢6-33-14"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgZjVxeSit2/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-01",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kagurazaka-cococino",
+     "singleBranch": true,
+     "nameJa": "神楽坂ココチーノ",
+     "nameZh": "神樂坂 Cococino",
+     "category": "other",
+     "address": "東京都新宿区神楽坂3-1-15 シャトー寿寿 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgPRmCYhKaZ/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-27",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Df4aLKqhPNa/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-18",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "nameJa": "Spontini",
+     "category": "italian",
+     "address": "東京都渋谷区神宮前1-10-37"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Df1i78jh81f/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-17",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dfy0slihyBx/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-16",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "nameJa": "麻辣大学",
+     "category": "chinese",
+     "address": "東京都台東区上野2-14-31"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DeojERYBPdQ/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-18",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "nameJa": "マジドゥショコラ",
+     "category": "dessert",
+     "address": "東京都世田谷区奥沢6-33-14"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DeRCrY2B7oX/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-09",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bishin-shuka",
+     "singleBranch": true,
+     "nameJa": "美心酒家",
+     "nameZh": "美心酒家",
+     "category": "chinese",
+     "address": "神奈川県横浜市中区山下町139"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdyOnSNhnXq/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-27",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "nameJa": "麻辣大学",
+     "category": "chinese",
+     "address": "東京都台東区上野2-14-31"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdVmfhgy8I_/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-16",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "nameJa": "和菓子司 まるしん",
+     "category": "dessert",
+     "address": "埼玉県吉川市平沼316-18"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdRP2DkB-TV/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-14",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Db0FUgeBs9Y/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-09",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "nameJa": "コピ・ルアク珈琲",
+     "category": "cafe",
+     "address": "神奈川県横浜市中区山下町211-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZunZ2QBGGa/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-18",
+   "checkedAt": "2026-12-28T09:46:54Z",
+   "candidates": [
+    {
+     "nameJa": "麻辣大学",
+     "category": "chinese",
+     "address": "東京都台東区上野2-14-31"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYg4lqChTT_/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-19",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "nameJa": "コピ・ルアク珈琲",
+     "category": "cafe",
+     "address": "神奈川県横浜市中区山下町211-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYeiFxLhbcv/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-18",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "nameJa": "和菓子司 まるしん",
+     "category": "dessert",
+     "address": "埼玉県吉川市平沼316-18"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYbwbz3BtwF/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-17",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bishin-shuka",
+     "singleBranch": true,
+     "nameJa": "美心酒家",
+     "nameZh": "美心酒家",
+     "category": "chinese",
+     "address": "神奈川県横浜市中区山下町139"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYMVG0GBWtX/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-11",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "nameJa": "コピ・ルアク珈琲",
+     "category": "cafe",
+     "address": "神奈川県横浜市中区山下町211-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYJu6lLB56p/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-10",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "nameJa": "麻辣大学",
+     "category": "chinese",
+     "address": "東京都台東区上野2-14-31"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DX2zwJsBvq-/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-03",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "nameJa": "Spontini",
+     "category": "italian",
+     "address": "東京都渋谷区神宮前1-10-37"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXrAf9_gfpj/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-28",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "restaurantSlug": "benizuru-asakusa",
+     "singleBranch": true,
+     "nameJa": "紅鶴",
+     "nameZh": "紅鶴",
+     "category": "cafe",
+     "address": "東京都台東区西浅草2-1-11"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXjEWWLATm4/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-25",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXgeFoygYAk/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-24",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kagurazaka-cococino",
+     "singleBranch": true,
+     "nameJa": "神楽坂ココチーノ",
+     "nameZh": "神樂坂 Cococino",
+     "category": "other",
+     "address": "東京都新宿区神楽坂3-1-15 シャトー寿寿 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXTp6HUgf2D/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-19",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kagurazaka-cococino",
+     "singleBranch": true,
+     "nameJa": "神楽坂ココチーノ",
+     "nameZh": "神樂坂 Cococino",
+     "category": "other",
+     "address": "東京都新宿区神楽坂3-1-15 シャトー寿寿 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DW00JU1gQFi/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-07",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "nameJa": "マジドゥショコラ",
+     "category": "dessert",
+     "address": "東京都世田谷区奥沢6-33-14"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DWa9lvigeOV/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-28",
+   "checkedAt": "2026-12-28T09:46:55Z",
+   "candidates": [
+    {
+     "nameJa": "和菓子司 まるしん",
+     "category": "dessert",
+     "address": "埼玉県吉川市平沼316-18"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DVqFOgzATvm/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-09",
+   "checkedAt": "2026-12-28T09:46:57Z",
+   "candidates": [
+    {
+     "nameJa": "SUNDOWNER TOKYO OMURETSU",
+     "category": "western",
+     "address": "神奈川県逗子市逗子6-5-1 藤和5番館W&G 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DU5ZkpXASrV/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-18",
+   "checkedAt": "2026-12-28T09:46:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tabanenoshi-asakusa",
+     "branchSlug": "asakusa-honten",
+     "nameJa": "浅草茶屋 たばねのし",
+     "nameZh": "淺草茶屋 Tabanenoshi",
+     "branchJa": "浅草本店",
+     "category": "dessert",
+     "address": "東京都台東区浅草2-7-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DU0aZ_1AQ83/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-16",
+   "checkedAt": "2026-12-28T09:46:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DUfhQGOAYhn/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-08",
+   "checkedAt": "2026-12-28T09:46:57Z",
+   "candidates": [
+    {
+     "nameJa": "Spontini",
+     "category": "italian",
+     "address": "東京都渋谷区神宮前1-10-37"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DUVJnDtgaWs/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-04",
+   "checkedAt": "2026-12-28T09:46:57Z",
+   "candidates": [
+    {
+     "nameJa": "PANNARA",
+     "category": "bakery",
+     "address": "東京都新宿区百人町2-2-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DUSoHp0gQ9n/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-03",
+   "checkedAt": "2026-12-28T09:46:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "age3",
+     "branchSlug": "ginza",
+     "nameJa": "Age.3",
+     "nameZh": "Age.3 炸三明治",
+     "branchJa": "GINZA",
+     "category": "dessert",
+     "address": "東京都中央区銀座1-24-11 杉浦ビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DTUsxTGATuM/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-10",
+   "checkedAt": "2026-12-28T09:46:57Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DTFTenkAR8o/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-04",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "nameJa": "プリン研究所",
+     "branchJa": "銀座店",
+     "category": "dessert",
+     "address": "東京都中央区銀座5-7-10 EXITMELSA1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DTALjNggUhE/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-01-02",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tabanenoshi-asakusa",
+     "branchSlug": "asakusa-honten",
+     "nameJa": "浅草茶屋 たばねのし",
+     "nameZh": "淺草茶屋 Tabanenoshi",
+     "branchJa": "浅草本店",
+     "category": "dessert",
+     "address": "東京都台東区浅草2-7-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DS69m1qgUYg/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-31",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "nameJa": "ヒロキヤ六本木",
+     "branchJa": "六本木店",
+     "category": "western",
+     "address": "東京都港区六本木5-2-6 六本木TKビル3階"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DSj3om2gZs1/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-22",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "nameJa": "ARANCIA",
+     "category": "italian",
+     "address": "愛知県名古屋市西区那古野2-10-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DR4GhTbgQ5L/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-05",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DR1eFjVAZn1/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-04",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "age3",
+     "branchSlug": "ginza",
+     "nameJa": "Age.3",
+     "nameZh": "Age.3 炸三明治",
+     "branchJa": "GINZA",
+     "category": "dessert",
+     "address": "東京都中央区銀座1-24-11 杉浦ビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DRg1zfHAdQq/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-26",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DRbyfEkgRqC/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-24",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "park-store-ikejiri",
+     "singleBranch": true,
+     "nameJa": "PARK STORE",
+     "nameZh": "PARK STORE",
+     "category": "dessert",
+     "address": "東京都世田谷区池尻1-7-2"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DRUFBcwgVCl/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-21",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DRJvywcAQoH/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-17",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "park-store-ikejiri",
+     "singleBranch": true,
+     "nameJa": "PARK STORE",
+     "nameZh": "PARK STORE",
+     "category": "dessert",
+     "address": "東京都世田谷区池尻1-7-2"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DRHIaRHAbJv/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-16",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "imo-pippi",
+     "branchSlug": "asakusa",
+     "nameJa": "芋ぴっぴ。",
+     "branchJa": "浅草店",
+     "category": "dessert",
+     "address": "東京都台東区浅草2-3-24"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DQ86TCVATk0/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-12",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "nameJa": "長田本庄軒",
+     "branchJa": "メトロセンター西葛西店",
+     "category": "soba",
+     "address": "東京都江戸川区西葛西6-14-2"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DQ6XApSgZ8e/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-11",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "nameJa": "MATCHA MANIA KAMAKURA",
+     "category": "matcha",
+     "address": "神奈川県鎌倉市雪ノ下1-9-31"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DQ3osGfAVCu/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-10",
+   "checkedAt": "2026-12-28T09:46:58Z",
+   "candidates": [
+    {
+     "nameJa": "茶々工房 ふたつめ",
+     "category": "matcha",
+     "address": "東京都台東区浅草1-37-6 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DQ1LPIVAT78/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-09",
+   "checkedAt": "2026-12-28T09:47:00Z",
+   "candidates": [
+    {
+     "nameJa": "WAGYU BURGER HIROKIYA",
+     "category": "western",
+     "address": "東京都港区六本木5-16-5 インペリアル六本木1号館 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DQi9_gtgW-m/",
+   "creator": {
+    "name": "tamaran_japan",
+    "url": "https://www.instagram.com/tamaran_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-11-02",
+   "checkedAt": "2026-12-28T09:47:00Z",
+   "candidates": [
+    {
+     "nameJa": "SUNDOWNER TOKYO OMURETSU",
+     "category": "western",
+     "address": "神奈川県逗子市逗子6-5-1 藤和5番館W&G 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Deq3hbtNRGo/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-19",
+   "checkedAt": "2026-12-28T09:47:01Z",
+   "candidates": [
+    {
+     "nameJa": "大衆しゃぶしゃぶ勝治",
+     "branchJa": "上野御徒町店",
+     "category": "other",
+     "address": "東京都千代田区外神田6-16-8 アーバンホテル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dds_wY5Nl77/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-25",
+   "checkedAt": "2026-12-28T09:47:01Z",
+   "candidates": [
+    {
+     "nameJa": "生田庵",
+     "category": "ramen",
+     "address": "東京都台東区花川戸1-6-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DclH3YKNG2x/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-28",
+   "checkedAt": "2026-12-28T09:47:01Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ushimitsu-nishiazabu",
+     "singleBranch": true,
+     "nameJa": "USHIMITSU NISHIAZABU",
+     "nameZh": "USHIMITSU 西麻布",
+     "category": "yakiniku",
+     "address": "東京都港区西麻布1-4-22 PRESTIGE Nishiazabu 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DcVBFj4NiCm/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-22",
+   "checkedAt": "2026-12-28T09:47:01Z",
+   "candidates": [
+    {
+     "nameJa": "ビーフキッチンスタンド",
+     "branchJa": "アパホテル上野店",
+     "category": "izakaya",
+     "address": "東京都台東区上野6-7-21 アパホテル上野駅南 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZ1lYQPhRID/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-21",
+   "checkedAt": "2026-12-28T09:47:01Z",
+   "candidates": [
+    {
+     "nameJa": "恵比寿屋 HANARE 国分寺",
+     "category": "other",
+     "address": "東京都国分寺市本町3-7-31 深沢ビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZjTWUyt2o_/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-14",
+   "checkedAt": "2026-12-28T09:47:01Z",
+   "candidates": [
+    {
+     "nameJa": "べんてん屋",
+     "branchJa": "銀座有楽町店",
+     "category": "ramen",
+     "address": "東京都千代田区有楽町1-2-9 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZJk-GpNl54/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-04",
+   "checkedAt": "2026-12-28T09:47:01Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん小金太",
+     "category": "ramen",
+     "address": "鹿児島県鹿児島市樋之口町11-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXVsUwuhIH1/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-20",
+   "checkedAt": "2026-12-28T09:47:03Z",
+   "candidates": [
+    {
+     "restaurantSlug": "koraku-honpo",
+     "nameJa": "ラーメン王 後楽本舗",
+     "nameZh": "拉麵王 後樂本舖",
+     "category": "ramen",
+     "address": "東京都渋谷区道玄坂2-7-4 清水ビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DWvL8PDB8wu/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-05",
+   "checkedAt": "2026-12-28T09:47:03Z",
+   "candidates": [
+    {
+     "nameJa": "博多ラーメン長浜や",
+     "category": "ramen",
+     "address": "東京都台東区上野7-2-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DWdovh0BFPM/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-29",
+   "checkedAt": "2026-12-28T09:47:03Z",
+   "candidates": [
+    {
+     "nameJa": "銀座亭",
+     "category": "ramen",
+     "address": "東京都中央区銀座7-11-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DMuyXtyz8xm/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-07-30",
+   "checkedAt": "2026-12-28T09:47:03Z",
+   "candidates": [
+    {
+     "nameJa": "生田庵",
+     "category": "ramen",
+     "address": "東京都台東区花川戸1-6-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DIvuTM-zlxY/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-04-22",
+   "checkedAt": "2026-12-28T09:47:05Z",
+   "candidates": [
+    {
+     "nameJa": "蕎や 晃玄",
+     "category": "other",
+     "address": "東京都目黒区上目黒2-16-12 フレンドビル中目黒 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DEbd3mhzdmu/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-01-05",
+   "checkedAt": "2026-12-28T09:47:05Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん　弁慶",
+     "category": "ramen",
+     "address": "東京都台東区花川戸2-17-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DDOfKqzz6Do/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-12-06",
+   "checkedAt": "2026-12-28T09:47:07Z",
+   "candidates": [
+    {
+     "nameJa": "肉野菜炒めベジ郎",
+     "branchJa": "池袋東口店",
+     "category": "other",
+     "address": "東京都豊島区東池袋1-23-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DC81OCkzKC3/",
+   "creator": {
+    "name": "souta_jimaharu",
+    "url": "https://www.instagram.com/souta_jimaharu/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-11-29",
+   "checkedAt": "2026-12-28T09:47:07Z",
+   "candidates": [
+    {
+     "nameJa": "ホープ軒",
+     "category": "ramen",
+     "address": "東京都渋谷区千駄ヶ谷2-33-9"
+    }
+   ]
   }
  ]
 }
