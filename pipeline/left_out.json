@@ -210,5 +210,9 @@
   {"name": "ドミー", "address": "宮城県仙台市青葉区片平1-3-2", "checkedAt": "2026-12-28", "reason": "closed on 2026-06-20", "source": "https://x.com/sendai_tushin/status/2067956048418460133"},
   {"name": "らーめん 一夢庵", "address": "大阪府茨木市舟木町15-1", "checkedAt": "2026-12-28", "reason": "moved to Futabacho in Ibaraki on 2025-12-26", "source": "https://ibaraki.goguynet.jp/2025/12/30/ichimuan/"},
   {"name": "味の横綱", "address": "宮城県仙台市青葉区北目町5-10", "checkedAt": "2026-12-28", "reason": "closed on 2025-12-29", "source": "https://sendai-tushin.jp/2026/02/11/post-485309/"},
-  {"name": "ど29麺", "address": "岡山県岡山市北区駅前町2-6-27", "checkedAt": "2026-12-28", "reason": "replaced by another restaurant in September 2026", "source": "https://okayamanakaku-minamiku-higashiku.goguynet.jp/2026/09/07/malatang-3/"}
+  {"name": "ど29麺", "address": "岡山県岡山市北区駅前町2-6-27", "checkedAt": "2026-12-28", "reason": "replaced by another restaurant in September 2026", "source": "https://okayamanakaku-minamiku-higashiku.goguynet.jp/2026/09/07/malatang-3/"},
+  {"name": "ボス豚", "address": "大阪府大阪市淀川区西中島3-17-12", "checkedAt": "2026-12-28", "reason": "closed on 2026-10-31", "source": "https://x.com/bosston_osaka"},
+  {"name": "麺屋 白鷺", "address": "石川県金沢市安江町19-6", "checkedAt": "2026-12-28", "reason": "moved into Kanazawa Station (Kanazawa Hyakubangai) in December 2025", "source": "https://kanazawadays.com/archives/45501390.html"},
+  {"name": "JTRRD Cafe", "address": "大阪府大阪市北区天満3-4-5", "checkedAt": "2026-12-28", "reason": "a local guide of October 2026 says it has closed", "source": "https://osakalucci.jp/tenmabashi-cafe"},
+  {"name": "五橋のチキン野郎! 周平", "address": "宮城県仙台市青葉区五橋1-6-8", "checkedAt": "2026-12-28", "reason": "closed in December 2025", "source": "https://sendai-tushin.jp/2025/11/25/post-472045/"}
 ]
