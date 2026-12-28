@@ -1907,6 +1907,2357 @@
      "address": "神奈川県藤沢市藤沢110"
     }
    ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgKDUzIBCqe/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-25",
+   "checkedAt": "2026-12-28T01:45:12Z",
+   "candidates": [
+    {
+     "nameJa": "Spontini",
+     "category": "italian",
+     "address": "東京都渋谷区神宮前1-10-37"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfrJzd-hqxE/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-13",
+   "checkedAt": "2026-12-28T01:45:12Z",
+   "candidates": [
+    {
+     "nameJa": "三田製麺所",
+     "category": "ramen",
+     "address": "東京都新宿区西新宿1-13-3"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfB9EZhBld2/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-28",
+   "checkedAt": "2026-12-28T01:45:12Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-shop",
+     "branchSlug": "ishikawa",
+     "nameJa": "ラーメンショップ",
+     "nameZh": "Ramen Shop",
+     "branchJa": "石川店",
+     "category": "ramen",
+     "address": "神奈川県藤沢市石川636-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dcsm6tQmluS/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-31",
+   "checkedAt": "2026-12-28T01:45:14Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yokohama-iekei-junya",
+     "singleBranch": true,
+     "nameJa": "横浜家系ラーメン じゅん家",
+     "nameZh": "橫濱家系拉麵 Junya",
+     "category": "ramen",
+     "address": "神奈川県藤沢市稲荷520"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DcawBuCo3V4/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-24",
+   "checkedAt": "2026-12-28T01:45:14Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-shop",
+     "branchSlug": "ishikawa",
+     "nameJa": "ラーメンショップ",
+     "nameZh": "Ramen Shop",
+     "branchJa": "石川店",
+     "category": "ramen",
+     "address": "神奈川県藤沢市石川636-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbSoMJ9IV3Z/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-27",
+   "checkedAt": "2026-12-28T01:45:14Z",
+   "candidates": [
+    {
+     "nameJa": "来来亭",
+     "branchJa": "石神井店",
+     "category": "ramen",
+     "address": "東京都練馬区石神井台7-23-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DauoLqYIpo-/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-13",
+   "checkedAt": "2026-12-28T01:45:14Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-shop",
+     "branchSlug": "ishikawa",
+     "nameJa": "ラーメンショップ",
+     "nameZh": "Ramen Shop",
+     "branchJa": "石川店",
+     "category": "ramen",
+     "address": "神奈川県藤沢市石川636-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DacaYxdP7Mr/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-06",
+   "checkedAt": "2026-12-28T01:45:14Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-shop",
+     "branchSlug": "ishikawa",
+     "nameJa": "ラーメンショップ",
+     "nameZh": "Ramen Shop",
+     "branchJa": "石川店",
+     "category": "ramen",
+     "address": "神奈川県藤沢市石川636-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZ4XSKUTwHq/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-22",
+   "checkedAt": "2026-12-28T01:45:14Z",
+   "candidates": [
+    {
+     "nameJa": "自家製熟成麺 吉岡",
+     "branchJa": "目白総本店",
+     "category": "ramen",
+     "address": "東京都豊島区目白3-5-13 フジヤビル M2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DY1akAAvn1l/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-27",
+   "checkedAt": "2026-12-28T01:45:14Z",
+   "candidates": [
+    {
+     "nameJa": "丸源ラーメン",
+     "branchJa": "練馬光が丘店",
+     "category": "ramen",
+     "address": "東京都練馬区田柄5-1-17"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXtUTy6TYX_/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-29",
+   "checkedAt": "2026-12-28T01:45:16Z",
+   "candidates": [
+    {
+     "nameJa": "くら寿司",
+     "category": "sushi",
+     "address": "東京都渋谷区神宮前4-31-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXEXwtmiWGp/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-13",
+   "checkedAt": "2026-12-28T01:45:16Z",
+   "candidates": [
+    {
+     "restaurantSlug": "mens-bar-hori",
+     "singleBranch": true,
+     "nameJa": "麺's bar 堀",
+     "nameZh": "麵's bar 堀",
+     "category": "ramen",
+     "address": "埼玉県さいたま市大宮区桜木町2-351"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DWGUkgQEyaR/",
+   "creator": {
+    "name": "ebi_myochan",
+    "url": "https://www.instagram.com/ebi_myochan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-20",
+   "checkedAt": "2026-12-28T01:45:16Z",
+   "candidates": [
+    {
+     "nameJa": "Menpeki Ginger Noodles",
+     "category": "ramen",
+     "address": "東京都杉並区下井草3-39-15"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg467gLxR0E/",
+   "creator": {
+    "name": "osaka_gourmet1",
+    "url": "https://www.instagram.com/osaka_gourmet1/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-13",
+   "checkedAt": "2026-12-28T01:45:55Z",
+   "candidates": [
+    {
+     "nameJa": "みわ寿司",
+     "category": "sushi",
+     "address": "兵庫県神戸市中央区元町通6-8-16"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgCXBVLokJ4/",
+   "creator": {
+    "name": "osaka_gourmet1",
+    "url": "https://www.instagram.com/osaka_gourmet1/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-22",
+   "checkedAt": "2026-12-28T01:45:55Z",
+   "candidates": [
+    {
+     "nameJa": "まぐろ問屋",
+     "category": "izakaya",
+     "address": "大阪府大阪市阿倍野区天王寺町北3-1-3"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhFtIw8T7RB/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-18",
+   "checkedAt": "2026-12-28T01:46:15Z",
+   "candidates": [
+    {
+     "restaurantSlug": "damena-rinjin",
+     "branchSlug": "shinjuku",
+     "nameJa": "駄目な隣人",
+     "nameZh": "駄目な隣人（酸辣湯麵）",
+     "branchJa": "新宿店",
+     "category": "ramen",
+     "address": "東京都新宿区歌舞伎町1-27-2 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgpSsWxzhea/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-07",
+   "checkedAt": "2026-12-28T01:46:15Z",
+   "candidates": [
+    {
+     "restaurantSlug": "inaniwa-hannosuke",
+     "branchSlug": "coredo-muromachi",
+     "nameJa": "稲庭うどんとめし 金子半之助",
+     "nameZh": "稻庭烏龍麵 金子半之助",
+     "branchJa": "コレド室町店",
+     "category": "udon",
+     "address": "東京都中央区日本橋室町2-3-1 コレド室町2 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgFS17tvcal/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-23",
+   "checkedAt": "2026-12-28T01:46:15Z",
+   "candidates": [
+    {
+     "nameJa": "ヒロキヤ新宿",
+     "category": "hamburg_steak",
+     "address": "東京都新宿区新宿3-35-17 F.U.Assets 3F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfuMvEav4LB/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-14",
+   "checkedAt": "2026-12-28T01:46:15Z",
+   "candidates": [
+    {
+     "nameJa": "うわさのチョバンナクチ",
+     "category": "other",
+     "address": "東京都新宿区大久保2-31-16"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfUGqO-PTtH/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-04",
+   "checkedAt": "2026-12-28T01:46:15Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kagurazaka-cococino",
+     "singleBranch": true,
+     "nameJa": "神楽坂ココチーノ",
+     "nameZh": "神樂坂 Cococino",
+     "category": "other",
+     "address": "東京都新宿区神楽坂3-1-15 シャトー寿寿 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfO6zg5vQwz/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-02",
+   "checkedAt": "2026-12-28T01:46:15Z",
+   "candidates": [
+    {
+     "nameJa": "蕎麦 ふへんもの",
+     "branchJa": "神田小川町店",
+     "category": "soba",
+     "address": "東京都千代田区神田小川町2-6 大宮第2ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DeoZN3yPfSx/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-18",
+   "checkedAt": "2026-12-28T01:46:15Z",
+   "candidates": [
+    {
+     "nameJa": "TOKYO焼肉 ごぉ",
+     "category": "yakiniku",
+     "address": "東京都台東区上野5-22-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dd1SZT-PX14/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-28",
+   "checkedAt": "2026-12-28T01:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "ひもかわ桐生",
+     "branchJa": "池袋店",
+     "category": "udon",
+     "address": "東京都豊島区南池袋3-18-35"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdRMhOMyApZ/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-14",
+   "checkedAt": "2026-12-28T01:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "遷 sen",
+     "category": "ramen",
+     "address": "東京都豊島区西池袋1-24-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dc3W0p-vJqg/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-04",
+   "checkedAt": "2026-12-28T01:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "ヒロキヤ渋谷",
+     "category": "western",
+     "address": "東京都渋谷区宇田川町34-6 M&Iビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DciwAnMvMjR/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-27",
+   "checkedAt": "2026-12-28T01:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "ヒロキヤ新宿",
+     "category": "hamburg_steak",
+     "address": "東京都新宿区新宿3-35-17 F.U.Assets 3F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DcONEspvME1/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-19",
+   "checkedAt": "2026-12-28T01:46:17Z",
+   "candidates": [
+    {
+     "nameJa": "WAGYU BURGER HIROKIYA",
+     "category": "western",
+     "address": "東京都港区六本木5-16-5 インペリアル六本木1号館 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Db0TSmoP6Vy/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-09",
+   "checkedAt": "2026-12-28T01:46:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-afro-beats",
+     "singleBranch": true,
+     "nameJa": "RAMEN AFRO BEATS",
+     "nameZh": "Ramen Afro Beats",
+     "category": "ramen",
+     "address": "東京都新宿区新宿1-16-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dbfh5ZOvXBA/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-01",
+   "checkedAt": "2026-12-28T01:46:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "chermside-sandwich",
+     "branchSlug": "harajuku-takeshita",
+     "nameJa": "CHERMSIDE SANDWICH",
+     "nameZh": "CHERMSIDE SANDWICH",
+     "branchJa": "原宿竹下通り店",
+     "category": "other",
+     "address": "東京都渋谷区神宮前1-6-8 井口ビル2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbIt1Hmv2mi/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-23",
+   "checkedAt": "2026-12-28T01:46:17Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hirokiya",
+     "branchSlug": "ebisu",
+     "nameJa": "ヒロキヤ",
+     "nameZh": "ヒロキヤ",
+     "branchJa": "恵比寿",
+     "category": "other",
+     "address": "東京都渋谷区恵比寿西1-4-7 リエール恵比寿1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DafO6TjP0a2/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-07",
+   "checkedAt": "2026-12-28T01:46:18Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hirokiya",
+     "branchSlug": "ebisu",
+     "nameJa": "ヒロキヤ",
+     "nameZh": "ヒロキヤ",
+     "branchJa": "恵比寿",
+     "category": "other",
+     "address": "東京都渋谷区恵比寿西1-4-7 リエール恵比寿1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaZzojCPj--/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-05",
+   "checkedAt": "2026-12-28T01:46:18Z",
+   "candidates": [
+    {
+     "nameJa": "マジドゥショコラ",
+     "category": "dessert",
+     "address": "東京都世田谷区奥沢6-33-14"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaSvJRUvFhw/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-02",
+   "checkedAt": "2026-12-28T01:46:18Z",
+   "candidates": [
+    {
+     "restaurantSlug": "koenji-flat",
+     "singleBranch": true,
+     "nameJa": "パンとビストロ 高円寺FLAT",
+     "nameZh": "麵包與小酒館 高圓寺 FLAT",
+     "category": "bakery",
+     "address": "東京都杉並区高円寺南3-70-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZh2kzWvmKv/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-13",
+   "checkedAt": "2026-12-28T01:46:18Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉 うし幸",
+     "branchJa": "中目黒店",
+     "category": "yakiniku",
+     "address": "東京都目黒区上目黒2-13-3 GEMS中目黒 7F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DY9wuWxvv6b/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-30",
+   "checkedAt": "2026-12-28T01:46:18Z",
+   "candidates": [
+    {
+     "nameJa": "ヒロキヤ六本木",
+     "branchJa": "六本木店",
+     "category": "western",
+     "address": "東京都港区六本木5-2-6 六本木TKビル3階"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYMbLaUvTDc/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-11",
+   "checkedAt": "2026-12-28T01:46:18Z",
+   "candidates": [
+    {
+     "nameJa": "ヒロキヤ新宿",
+     "category": "hamburg_steak",
+     "address": "東京都新宿区新宿3-35-17 F.U.Assets 3F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYE5pcSP7N6/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-08",
+   "checkedAt": "2026-12-28T01:46:18Z",
+   "candidates": [
+    {
+     "nameJa": "Ramen 翡翠",
+     "category": "ramen",
+     "address": "東京都港区赤坂3-14-2 ドルミ赤坂 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DWI9eYFj7pZ/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-21",
+   "checkedAt": "2026-12-28T01:46:20Z",
+   "candidates": [
+    {
+     "nameJa": "プリン研究所",
+     "branchJa": "銀座店",
+     "category": "dessert",
+     "address": "東京都中央区銀座5-7-10 EXITMELSA1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DWBimuiDzZ9/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-18",
+   "checkedAt": "2026-12-28T01:46:20Z",
+   "candidates": [
+    {
+     "nameJa": "とびうし",
+     "category": "other",
+     "address": "東京都千代田区富士見2-2-12"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DVVjOqaD5G4/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-01",
+   "checkedAt": "2026-12-28T01:46:20Z",
+   "candidates": [
+    {
+     "nameJa": "クロック トロワ",
+     "category": "western",
+     "address": "東京都新宿区新宿3-17-20 BC 新宿3丁目 PROPERTYビル1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DU0Agy8j0ht/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-16",
+   "checkedAt": "2026-12-28T01:46:20Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hannari-inari",
+     "branchSlug": "kamakura-honten",
+     "nameJa": "鎌倉 はんなりいなり",
+     "nameZh": "鎌倉 Hannari Inari",
+     "branchJa": "鎌倉小町通り本店",
+     "category": "street_food",
+     "address": "神奈川県鎌倉市小町2-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DUYDIRiDxcS/",
+   "creator": {
+    "name": "muni_gurume_japan",
+    "url": "https://www.instagram.com/muni_gurume_japan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-05",
+   "checkedAt": "2026-12-28T01:46:20Z",
+   "candidates": [
+    {
+     "nameJa": "WAGYU BURGER HIROKIYA",
+     "category": "western",
+     "address": "東京都港区六本木5-16-5 インペリアル六本木1号館 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZ0m_TyoPLr/",
+   "creator": {
+    "name": "food.business2020",
+    "url": "https://www.instagram.com/food.business2020/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-20",
+   "checkedAt": "2026-12-28T01:46:31Z",
+   "candidates": [
+    {
+     "nameJa": "からやま",
+     "category": "other",
+     "address": "神奈川県相模原市南区上鶴間本町9-45-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYIdoj5jPkG/",
+   "creator": {
+    "name": "food.business2020",
+    "url": "https://www.instagram.com/food.business2020/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-09",
+   "checkedAt": "2026-12-28T01:46:31Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edosei",
+     "nameJa": "江戸清",
+     "nameZh": "江戶清",
+     "category": "street_food",
+     "address": "神奈川県横浜市中区山下町192"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DV4RRHlFh_f/",
+   "creator": {
+    "name": "food.business2020",
+    "url": "https://www.instagram.com/food.business2020/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-14",
+   "checkedAt": "2026-12-28T01:46:31Z",
+   "candidates": [
+    {
+     "nameJa": "コロラド",
+     "category": "cafe",
+     "address": "東京都大田区池上6-2-22"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DVrZKKoDKKV/",
+   "creator": {
+    "name": "food.business2020",
+    "url": "https://www.instagram.com/food.business2020/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-09",
+   "checkedAt": "2026-12-28T01:46:33Z",
+   "candidates": [
+    {
+     "nameJa": "いしょく",
+     "category": "izakaya",
+     "address": "東京都大田区仲六郷2-43-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DVb8bG-CTFb/",
+   "creator": {
+    "name": "food.business2020",
+    "url": "https://www.instagram.com/food.business2020/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-03",
+   "checkedAt": "2026-12-28T01:46:33Z",
+   "candidates": [
+    {
+     "nameJa": "我武者羅",
+     "category": "ramen",
+     "address": "東京都渋谷区幡ケ谷2-1-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DSnsqZ0kouR/",
+   "creator": {
+    "name": "food.business2020",
+    "url": "https://www.instagram.com/food.business2020/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-23",
+   "checkedAt": "2026-12-28T01:46:35Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gyokusentei",
+     "branchSlug": "isezakicho",
+     "nameJa": "玉泉亭",
+     "nameZh": "玉泉亭",
+     "branchJa": "伊勢佐木町本店",
+     "category": "ramen",
+     "address": "神奈川県横浜市中区伊勢佐木町5-127"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DSf-WcLge2R/",
+   "creator": {
+    "name": "food.business2020",
+    "url": "https://www.instagram.com/food.business2020/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-20",
+   "checkedAt": "2026-12-28T01:46:35Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kaerunosuke",
+     "branchSlug": "noge",
+     "nameJa": "酒呑んで飯食って 蛙之介",
+     "nameZh": "大眾酒場 蛙之介",
+     "branchJa": "野毛店",
+     "category": "izakaya",
+     "address": "神奈川県横浜市中区宮川町3-71"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhXq5B4SdTL/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-12-25",
+   "checkedAt": "2026-12-28T01:46:38Z",
+   "candidates": [
+    {
+     "nameJa": "BLACOWS",
+     "category": "western",
+     "address": "東京都渋谷区恵比寿西2-11-9 東光ホワイトビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhKtw9tSx_w/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-12-20",
+   "checkedAt": "2026-12-28T01:46:38Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-kosen",
+     "singleBranch": true,
+     "nameJa": "焼肉幸泉",
+     "nameZh": "燒肉 幸泉",
+     "category": "yakiniku",
+     "address": "東京都葛飾区立石1-18-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgMzlMxSzI1/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-11-26",
+   "checkedAt": "2026-12-28T01:46:38Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ushimatsu-nishiazabu",
+     "singleBranch": true,
+     "nameJa": "うし松",
+     "nameZh": "燒肉 うし松",
+     "category": "yakiniku",
+     "address": "東京都港区西麻布3-13-14 LA・RES西麻布 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgCjN9tyM0P/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-11-22",
+   "checkedAt": "2026-12-28T01:46:38Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edo-yakiniku",
+     "singleBranch": true,
+     "nameJa": "江戸焼肉",
+     "nameZh": "江戶燒肉",
+     "category": "yakiniku",
+     "address": "東京都中央区銀座6-6-5 HULIC &New GINZA NAMIKI6 4F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfzODK7yFuy/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-11-16",
+   "checkedAt": "2026-12-28T01:46:38Z",
+   "candidates": [
+    {
+     "nameJa": "やすだ",
+     "category": "other",
+     "address": "大阪府大阪市都島区毛馬町2-3-15"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dfwl42JSKy9/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-11-15",
+   "checkedAt": "2026-12-28T01:46:38Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edo-yakiniku",
+     "singleBranch": true,
+     "nameJa": "江戸焼肉",
+     "nameZh": "江戶燒肉",
+     "category": "yakiniku",
+     "address": "東京都中央区銀座6-6-5 HULIC &New GINZA NAMIKI6 4F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dfb5SK7SdlG/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-11-07",
+   "checkedAt": "2026-12-28T01:46:40Z",
+   "candidates": [
+    {
+     "nameJa": "BLACOWS",
+     "category": "western",
+     "address": "東京都渋谷区恵比寿西2-11-9 東光ホワイトビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfZqcMkyrgP/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-11-06",
+   "checkedAt": "2026-12-28T01:46:40Z",
+   "candidates": [
+    {
+     "nameJa": "米久本店 (Yonekyu)",
+     "branchJa": "本店",
+     "category": "other",
+     "address": "東京都台東区浅草2-17-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DeyoOsESGPS/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-10-22",
+   "checkedAt": "2026-12-28T01:46:40Z",
+   "candidates": [
+    {
+     "nameJa": "atami",
+     "category": "western",
+     "address": "東京都港区赤坂3-9-2 No.R赤坂見附 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DewSzpTS2ze/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-10-21",
+   "checkedAt": "2026-12-28T01:46:40Z",
+   "candidates": [
+    {
+     "nameJa": "やきにく やん",
+     "category": "yakiniku",
+     "address": "東京都台東区上野6-8-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DetqWdeSwZI/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-10-20",
+   "checkedAt": "2026-12-28T01:46:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ushimatsu-nishiazabu",
+     "singleBranch": true,
+     "nameJa": "うし松",
+     "nameZh": "燒肉 うし松",
+     "category": "yakiniku",
+     "address": "東京都港区西麻布3-13-14 LA・RES西麻布 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DeWX9OOSDwW/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-10-11",
+   "checkedAt": "2026-12-28T01:46:40Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉いのうえ",
+     "branchJa": "吉祥寺店",
+     "category": "yakiniku",
+     "address": "東京都武蔵野市吉祥寺本町1-8-10 Kichijoji ex 3F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DeCIGV5S92e/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-10-03",
+   "checkedAt": "2026-12-28T01:46:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "cha-note-nakameguro",
+     "singleBranch": true,
+     "nameJa": "茶ノ音",
+     "nameZh": "茶之音",
+     "category": "matcha",
+     "address": "東京都目黒区青葉台1-16-11 3F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dd_PJNsSDtt/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-10-02",
+   "checkedAt": "2026-12-28T01:46:40Z",
+   "candidates": [
+    {
+     "nameJa": "銀座うかい亭",
+     "category": "other",
+     "address": "東京都中央区銀座5-15-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dd3ei-zyb1b/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-09-29",
+   "checkedAt": "2026-12-28T01:46:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "meat-yazawa",
+     "branchSlug": "gotanda",
+     "nameJa": "ミート矢澤",
+     "nameZh": "Meat 矢澤",
+     "branchJa": "五反田本店",
+     "category": "hamburg_steak",
+     "address": "東京都品川区西五反田2-15-13 ニューハイツ西五反田 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Ddiw0I7RNeY/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-09-21",
+   "checkedAt": "2026-12-28T01:46:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "asakusa-imahan",
+     "branchSlug": "kokusai-dori",
+     "nameJa": "浅草今半",
+     "nameZh": "淺草今半壽喜燒",
+     "branchJa": "国際通り本店",
+     "category": "wagyu",
+     "address": "東京都台東区西浅草3-1-12"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdL231yS0P_/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-09-12",
+   "checkedAt": "2026-12-28T01:46:42Z",
+   "candidates": [
+    {
+     "nameJa": "atami",
+     "category": "western",
+     "address": "東京都港区赤坂3-9-2 No.R赤坂見附 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dc51IoFyUDT/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-09-05",
+   "checkedAt": "2026-12-28T01:46:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "edo-yakiniku",
+     "singleBranch": true,
+     "nameJa": "江戸焼肉",
+     "nameZh": "江戶燒肉",
+     "category": "yakiniku",
+     "address": "東京都中央区銀座6-6-5 HULIC &New GINZA NAMIKI6 4F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dcs4VlqyvQx/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-08-31",
+   "checkedAt": "2026-12-28T01:46:42Z",
+   "candidates": [
+    {
+     "nameJa": "atami",
+     "category": "western",
+     "address": "東京都港区赤坂3-9-2 No.R赤坂見附 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DcnrYM7Ryr7/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-08-29",
+   "checkedAt": "2026-12-28T01:46:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "meat-yazawa",
+     "branchSlug": "gotanda",
+     "nameJa": "ミート矢澤",
+     "nameZh": "Meat 矢澤",
+     "branchJa": "五反田本店",
+     "category": "hamburg_steak",
+     "address": "東京都品川区西五反田2-15-13 ニューハイツ西五反田 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DcTDjeRyNuC/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-08-21",
+   "checkedAt": "2026-12-28T01:46:42Z",
+   "candidates": [
+    {
+     "nameJa": "やすだ",
+     "category": "other",
+     "address": "大阪府大阪市都島区毛馬町2-3-15"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbnfL3Py3oV/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-08-04",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "horumon-ko",
+     "nameJa": "ホルモンコウ",
+     "nameZh": "Horumon Ko",
+     "category": "yakiniku",
+     "address": "東京都杉並区上荻1-8-8 興和ビル 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbX4zI8yfvu/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-29",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "the-innocent-carvery",
+     "singleBranch": true,
+     "nameJa": "The INNOCENT CARVERY",
+     "nameZh": "The INNOCENT CARVERY",
+     "category": "yakiniku",
+     "address": "東京都港区西麻布1-4-28"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbSyDsByV6N/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-27",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-jambo-hanare",
+     "singleBranch": true,
+     "nameJa": "焼肉ジャンボ はなれ",
+     "nameZh": "燒肉 Jambo Hanare",
+     "category": "yakiniku",
+     "address": "東京都文京区本郷3-27-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbK83juxPQY/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-24",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "nameJa": "atami",
+     "category": "western",
+     "address": "東京都港区赤坂3-9-2 No.R赤坂見附 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbFrOm4RtFz/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-22",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-kimura",
+     "nameJa": "焼肉木村",
+     "nameZh": "燒肉木村",
+     "category": "yakiniku",
+     "address": "東京都台東区浅草2-13-13 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbA9EqcSqUh/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-20",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ushimatsu-nishiazabu",
+     "singleBranch": true,
+     "nameJa": "うし松",
+     "nameZh": "燒肉 うし松",
+     "category": "yakiniku",
+     "address": "東京都港区西麻布3-13-14 LA・RES西麻布 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DajnvoQRbb8/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-09",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "nameJa": "BLACOWS",
+     "category": "western",
+     "address": "東京都渋谷区恵比寿西2-11-9 東光ホワイトビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DacuxNoyIAD/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-06",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "nameJa": "BLACOWS",
+     "category": "western",
+     "address": "東京都渋谷区恵比寿西2-11-9 東光ホワイトビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaaMGKVRCzO/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-05",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-kappo-note",
+     "singleBranch": true,
+     "nameJa": "焼肉割烹 ノ音",
+     "nameZh": "燒肉割烹 Note",
+     "category": "yakiniku",
+     "address": "東京都港区麻布十番2-9-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaXrTKVyimv/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-04",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "horumon-ko",
+     "nameJa": "ホルモンコウ",
+     "nameZh": "Horumon Ko",
+     "category": "yakiniku",
+     "address": "東京都杉並区上荻1-8-8 興和ビル 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaSWVRnxYbi/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-07-02",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ushimatsu-nishiazabu",
+     "singleBranch": true,
+     "nameJa": "うし松",
+     "nameZh": "燒肉 うし松",
+     "category": "yakiniku",
+     "address": "東京都港区西麻布3-13-14 LA・RES西麻布 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaH5wPcxM5y/",
+   "creator": {
+    "name": "wagyu_journal",
+    "url": "https://www.instagram.com/wagyu_journal/"
+   },
+   "language": "en",
+   "publishedAt": "2026-06-28",
+   "checkedAt": "2026-12-28T01:46:43Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yakiniku-jambo-hanare",
+     "singleBranch": true,
+     "nameJa": "焼肉ジャンボ はなれ",
+     "nameZh": "燒肉 Jambo Hanare",
+     "category": "yakiniku",
+     "address": "東京都文京区本郷3-27-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhAJbEzIeex/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-16",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "サンドイッチ専門店ポポー",
+     "category": "other",
+     "address": "東京都荒川区西日暮里3-6-12"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DguL_w-I576/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-09",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "濱之家",
+     "category": "ramen",
+     "address": "東京都足立区入谷2-1-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgKLqK4oPij/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-25",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "ラーメン富士丸",
+     "branchJa": "神谷本店",
+     "category": "ramen",
+     "address": "東京都北区神谷3-29-11"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfrPJT7om9g/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-13",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "花は咲く",
+     "category": "udon",
+     "address": "東京都中野区中央4-6-12"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfonqS1Iiam/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-12",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "夏海",
+     "category": "ramen",
+     "address": "東京都北区赤羽1-18-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DfcELQNI_Y7/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-11-07",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "煮干そば 流。",
+     "category": "soba",
+     "address": "東京都北区上十条1-13-2"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DebbyesIAA9/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-13",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hakata-ramen-kazu",
+     "singleBranch": true,
+     "nameJa": "博多ラーメン和",
+     "nameZh": "博多拉麵 和",
+     "category": "ramen",
+     "address": "東京都港区赤坂5-1-36 すずふりビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DeEDD44I695/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-04",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gyozakan-kamikitazawa",
+     "singleBranch": true,
+     "nameJa": "餃子館",
+     "nameZh": "餃子館",
+     "category": "gyoza",
+     "address": "東京都世田谷区上北沢4-29-19"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdvrgB6IqpA/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-26",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "restaurantSlug": "jikaseimen-no11",
+     "singleBranch": true,
+     "nameJa": "自家製麺 No11",
+     "nameZh": "自家製麵 No11",
+     "category": "ramen",
+     "address": "東京都板橋区大山金井町14-12"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdTSVUEohrn/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-15",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "ファイト餃子",
+     "category": "gyoza",
+     "address": "東京都豊島区巣鴨4-23-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdD3xtuIZCm/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-09",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "ちんとう",
+     "category": "chinese",
+     "address": "東京都杉並区松庵3-31-17"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dc0Xr2CIyBi/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-03",
+   "checkedAt": "2026-12-28T01:46:51Z",
+   "candidates": [
+    {
+     "nameJa": "文殊",
+     "branchJa": "大山店",
+     "category": "soba",
+     "address": "東京都板橋区大山町4-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DcncaZjzmdq/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-29",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "らぁめん 葉月",
+     "category": "ramen",
+     "address": "東京都大田区雪谷大塚町11-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbpvU5nz9o7/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-08-05",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "横濱ラーメン あさが家",
+     "category": "ramen",
+     "address": "東京都杉並区阿佐谷北1-26-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dbc2YwVzrIc/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-31",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "とんかつ やす平",
+     "category": "tonkatsu",
+     "address": "東京都北区東十条4-1-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DbXwvlTTDlb/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-29",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "ビスク",
+     "category": "other",
+     "address": "東京都北区東十条4-10-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Da2Qd5Dzgvn/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-16",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "土鍋・大餃子",
+     "branchJa": "東十条店",
+     "category": "gyoza",
+     "address": "東京都北区東十条3-1-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DazqVW1TNmK/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-15",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "丸亀飯店",
+     "category": "ramen",
+     "address": "東京都板橋区富士見町16-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DakLJ5VzCU9/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-09",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "キング製麺",
+     "category": "ramen",
+     "address": "東京都北区王子本町1-14-1 高崎ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DafDyIMzoqk/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-07",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "長男、おかわしゅん",
+     "category": "ramen",
+     "address": "東京都墨田区錦糸1-8-12"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZj6wMPzqCe/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-14",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "みのや",
+     "category": "tonkatsu",
+     "address": "東京都北区中十条3-17-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DY6oD2UT4be/",
+   "creator": {
+    "name": "umaimise_gyuchan",
+    "url": "https://www.instagram.com/umaimise_gyuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-29",
+   "checkedAt": "2026-12-28T01:46:53Z",
+   "candidates": [
+    {
+     "nameJa": "寿々㐂家",
+     "category": "ramen",
+     "address": "神奈川県横浜市保土ケ谷区上星川2-3-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C26-WQ3RbA0/",
+   "creator": {
+    "name": "tastemadejapan_sweets",
+    "url": "https://www.instagram.com/tastemadejapan_sweets/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-04",
+   "checkedAt": "2026-12-28T01:47:06Z",
+   "candidates": [
+    {
+     "nameJa": "Bubó",
+     "category": "cafe",
+     "address": "東京都渋谷区神宮前5-6-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CyA74-iSdVx/",
+   "creator": {
+    "name": "tastemadejapan_sweets",
+    "url": "https://www.instagram.com/tastemadejapan_sweets/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-10-05",
+   "checkedAt": "2026-12-28T01:47:10Z",
+   "candidates": [
+    {
+     "restaurantSlug": "daco",
+     "branchSlug": "sakurashinmachi",
+     "nameJa": "dacō",
+     "nameZh": "dacō",
+     "branchJa": "桜新町",
+     "category": "bakery",
+     "address": "東京都世田谷区桜新町2-10-17 日平会館1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Crnc9gLpFaj/",
+   "creator": {
+    "name": "travel_220309",
+    "url": "https://www.instagram.com/travel_220309/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-04-29",
+   "checkedAt": "2026-12-28T01:47:15Z",
+   "candidates": [
+    {
+     "nameJa": "麺尊 RAGE",
+     "category": "ramen",
+     "address": "東京都杉並区松庵3-37-22 レンツェン松庵 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CrGZOvGJ1BX/",
+   "creator": {
+    "name": "travel_220309",
+    "url": "https://www.instagram.com/travel_220309/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-04-16",
+   "checkedAt": "2026-12-28T01:47:15Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kichijoji-satou",
+     "singleBranch": true,
+     "nameJa": "吉祥寺さとう",
+     "nameZh": "吉祥寺 Satou",
+     "category": "street_food",
+     "address": "東京都武蔵野市吉祥寺本町1-1-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CqP82O_JDtV/",
+   "creator": {
+    "name": "travel_220309",
+    "url": "https://www.instagram.com/travel_220309/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-03-26",
+   "checkedAt": "2026-12-28T01:47:15Z",
+   "candidates": [
+    {
+     "nameJa": "銀座 天龍 本店",
+     "branchJa": "本店",
+     "category": "chinese",
+     "address": "東京都中央区銀座2-5-19"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CqOBORpJ0Mn/",
+   "creator": {
+    "name": "travel_220309",
+    "url": "https://www.instagram.com/travel_220309/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-03-25",
+   "checkedAt": "2026-12-28T01:47:15Z",
+   "candidates": [
+    {
+     "restaurantSlug": "shinamen-hashigo",
+     "branchSlug": "ginza-honten",
+     "nameJa": "支那麺 はしご",
+     "branchJa": "本店",
+     "category": "ramen",
+     "address": "東京都中央区銀座6-3-5 第二ソワレ・ド・ビル"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhSHZGXt_TV/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-23",
+   "checkedAt": "2026-12-28T01:47:30Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhM_s76O1Cb/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-21",
+   "checkedAt": "2026-12-28T01:47:30Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん日本",
+     "category": "ramen",
+     "address": "大阪府池田市槻木町7-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg9j6QrNWkv/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-15",
+   "checkedAt": "2026-12-28T01:47:30Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgo9Q_DP4SQ/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-07",
+   "checkedAt": "2026-12-28T01:47:30Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん日本",
+     "category": "ramen",
+     "address": "大阪府池田市槻木町7-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgcDKzwhj1q/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-02",
+   "checkedAt": "2026-12-28T01:47:30Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん日本",
+     "category": "ramen",
+     "address": "大阪府池田市槻木町7-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgZgwfGMfav/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-01",
+   "checkedAt": "2026-12-28T01:47:30Z",
+   "candidates": [
+    {
+     "nameJa": "らーめん日本",
+     "category": "ramen",
+     "address": "大阪府池田市槻木町7-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DelqAaEhUXQ/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-17",
+   "checkedAt": "2026-12-28T01:47:31Z",
+   "candidates": [
+    {
+     "nameJa": "揚子江ラーメン名門",
+     "category": "ramen",
+     "address": "大阪府大阪市北区堂山町17-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DdivgAkNqmG/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-21",
+   "checkedAt": "2026-12-28T01:47:31Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Da2Qj9-ukLm/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-16",
+   "checkedAt": "2026-12-28T01:47:31Z",
+   "candidates": [
+    {
+     "nameJa": "麺ふたり",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区上本町西5-2-18"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DafAnVRPNj-/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-07",
+   "checkedAt": "2026-12-28T01:47:31Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば　辻󠄀",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区釣鐘町1-1-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaHyoEwxuYw/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-28",
+   "checkedAt": "2026-12-28T01:47:31Z",
+   "candidates": [
+    {
+     "nameJa": "松屋食堂",
+     "category": "chinese",
+     "address": "大阪府大阪市浪速区日本橋西1-8-25"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DSUR0qhET08/",
+   "creator": {
+    "name": "yomeshiku_higuchan",
+    "url": "https://www.instagram.com/yomeshiku_higuchan/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-12-16",
+   "checkedAt": "2026-12-28T01:47:34Z",
+   "candidates": [
+    {
+     "nameJa": "麺ふたり",
+     "category": "ramen",
+     "address": "大阪府大阪市中央区上本町西5-2-18"
+    }
+   ]
   }
  ]
 }

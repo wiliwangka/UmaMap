@@ -150,5 +150,5 @@ The channels read so far are about Tokyo, so the other cities need their own cha
 ## Instagram (since 2026-12-27)
 - `data/work/tools/igread.py <count>` reads creators through Meta's official Business Discovery and stops at 75% of Meta's limit, so run it again later. The usernames come from the YouTube creators' own descriptions (203). It needs `INSTAGRAM_ACCESS_TOKEN` in `.env`; error 190 means that the key has expired.
 - `igmatch.py <address lookups>` leaves out ads and matches with the same checks as for YouTube. With `--write` the reels of listed restaurants go to `pipeline/seeds/instagram_creators.json`. New restaurants need a closure search first.
-- First round: 100 reels written, 97 of them on the map. 35 of the 203 usernames were tried.
+- 2026-12-27: 222 reels written, 208 of them on the map. 79 of the 203 usernames were tried. 52 confirmed new restaurants wait for a closure search.
 - `igextend.py` exchanges the key for one of about 60 days. It needs `META_APP_SECRET` in `.env`.
