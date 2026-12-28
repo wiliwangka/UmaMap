@@ -7996,6 +7996,1498 @@
      "address": "東京都江東区常盤1-4-7"
     }
    ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DCBe_h4JaLk/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-11-06",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "nameJa": "森の茶屋",
+     "category": "hamburg_steak",
+     "address": "東京都台東区上野6-11-19"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DBvhTG4p35H/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-10-30",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "nameJa": "海玄",
+     "category": "other",
+     "address": "東京都中央区築地4-13-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DBnv9inpmnO/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-10-27",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "nameJa": "菜来軒",
+     "category": "chinese",
+     "address": "東京都墨田区石原4-19-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DA2xd3ppQbB/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-10-08",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "nameJa": "よし梅",
+     "category": "other",
+     "address": "東京都中央区日本橋人形町1-18-3"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DAxjxouplGR/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-10-06",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tokyo-kotobuki-hanare",
+     "branchSlug": "marunouchi-center-building",
+     "nameJa": "東京コトブキ はなれ",
+     "nameZh": "東京 Kotobuki Hanare",
+     "branchJa": "丸の内センタービル店",
+     "category": "izakaya",
+     "address": "東京都千代田区丸の内1-6-1 丸の内センタービル B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DAnU-lGJGa1/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-10-02",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "nameJa": "和鮮 しんま",
+     "category": "other",
+     "address": "東京都江東区木場2-20-3"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DAagO8VpuX1/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-09-27",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "nameJa": "切麦や 甚六",
+     "category": "udon",
+     "address": "東京都新宿区新宿1-17-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C_z1QWApiOl/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-09-12",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "miura-misaki-ko",
+     "branchSlug": "ueno",
+     "nameJa": "三浦三崎港",
+     "nameZh": "三浦三崎港（迴轉壽司）",
+     "branchJa": "上野店",
+     "category": "sushi",
+     "address": "東京都台東区上野6-12-14"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C_sQUAopYZ5/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-09-09",
+   "checkedAt": "2026-12-28T07:45:42Z",
+   "candidates": [
+    {
+     "restaurantSlug": "okei",
+     "singleBranch": true,
+     "nameJa": "おけ以",
+     "nameZh": "Okei 餃子",
+     "category": "gyoza",
+     "address": "東京都千代田区富士見2-12-16"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C-zjKx-JUmH/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-08-18",
+   "checkedAt": "2026-12-28T07:45:44Z",
+   "candidates": [
+    {
+     "nameJa": "中華そば 喜富",
+     "category": "ramen",
+     "address": "東京都豊島区北大塚2-14-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C9wj56Sp0_v/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-23",
+   "checkedAt": "2026-12-28T07:45:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sato-yosuke",
+     "branchSlug": "ginza",
+     "nameJa": "佐藤養助",
+     "nameZh": "佐藤養助",
+     "branchJa": "銀座店",
+     "category": "udon",
+     "address": "東京都中央区銀座6-4-17 出井本館1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C9mLer8JRad/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-19",
+   "checkedAt": "2026-12-28T07:45:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "akasaka-minmin",
+     "singleBranch": true,
+     "nameJa": "赤坂珉珉",
+     "nameZh": "赤坂珉珉",
+     "category": "gyoza",
+     "address": "東京都港区赤坂8-7-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C9b5yIeJqmR/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-15",
+   "checkedAt": "2026-12-28T07:45:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ginza-yoshizawa",
+     "singleBranch": true,
+     "nameJa": "銀座吉澤",
+     "nameZh": "銀座吉澤（壽喜燒）",
+     "category": "wagyu",
+     "address": "東京都中央区銀座1-20-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C9ExHRNSavF/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-06",
+   "checkedAt": "2026-12-28T07:45:44Z",
+   "candidates": [
+    {
+     "nameJa": "萬福",
+     "category": "ramen",
+     "address": "東京都中央区銀座2-13-13"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C86joN4SwUo/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-07-02",
+   "checkedAt": "2026-12-28T07:45:44Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉ホルモン たけ田",
+     "branchJa": "池袋店",
+     "category": "yakiniku",
+     "address": "東京都豊島区南池袋1-19-2 後藤ビル B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C8ywYAnyQbu/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-29",
+   "checkedAt": "2026-12-28T07:45:44Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sushiyoko",
+     "branchSlug": "yaechika",
+     "nameJa": "立鮨 すし横",
+     "nameZh": "立食壽司 Sushiyoko",
+     "branchJa": "ヤエチカ店",
+     "category": "sushi",
+     "address": "東京都中央区八重洲2-1 八重洲地下街北1号"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C8olcBCyDkn/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-25",
+   "checkedAt": "2026-12-28T07:45:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "marushin-nishishinjuku",
+     "branchSlug": "honten",
+     "nameJa": "まるしん",
+     "nameZh": "中華 Marushin",
+     "branchJa": "本店",
+     "category": "chinese",
+     "address": "東京都新宿区西新宿7-22-46"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C8JiKl4yUxT/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-13",
+   "checkedAt": "2026-12-28T07:45:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tonkatsu-maruhichi",
+     "branchSlug": "ginza",
+     "nameJa": "とんかつ丸七",
+     "nameZh": "炸豬排 丸七",
+     "branchJa": "銀座店",
+     "category": "tonkatsu",
+     "address": "東京都中央区銀座4-13-3"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C76GBwMylG8/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-07",
+   "checkedAt": "2026-12-28T07:45:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "inaniwa-hannosuke",
+     "branchSlug": "coredo-muromachi",
+     "nameJa": "稲庭うどんとめし 金子半之助",
+     "nameZh": "稻庭烏龍麵 金子半之助",
+     "branchJa": "コレド室町店",
+     "category": "udon",
+     "address": "東京都中央区日本橋室町2-3-1 コレド室町2 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C7qpxzbyf5O/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-06-01",
+   "checkedAt": "2026-12-28T07:45:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hajime-sengyoten",
+     "singleBranch": true,
+     "nameJa": "はじめ鮮魚店",
+     "nameZh": "Hajime 鮮魚店",
+     "category": "kaisendon",
+     "address": "東京都中央区築地7-16-14"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C7JM1GoS_b1/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-05-19",
+   "checkedAt": "2026-12-28T07:45:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "saien-kameido",
+     "nameJa": "菜苑",
+     "nameZh": "菜苑（中華料理）",
+     "category": "ramen",
+     "address": "東京都江東区亀戸3-1-8 飯沼ビル"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C6x_QMayBh1/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-05-10",
+   "checkedAt": "2026-12-28T07:45:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "miura-misaki-ko",
+     "branchSlug": "ueno",
+     "nameJa": "三浦三崎港",
+     "nameZh": "三浦三崎港（迴轉壽司）",
+     "branchJa": "上野店",
+     "category": "sushi",
+     "address": "東京都台東区上野6-12-14"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C6s3CFXyRzQ/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-05-08",
+   "checkedAt": "2026-12-28T07:45:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "akasaka-minmin",
+     "singleBranch": true,
+     "nameJa": "赤坂珉珉",
+     "nameZh": "赤坂珉珉",
+     "category": "gyoza",
+     "address": "東京都港区赤坂8-7-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C6f_ERFS_nA/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-05-03",
+   "checkedAt": "2026-12-28T07:45:46Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tempura-makino",
+     "branchSlug": "musashi-koyama",
+     "nameJa": "天ぷら定食まきの",
+     "nameZh": "天婦羅定食 Makino",
+     "branchJa": "武蔵小山店",
+     "category": "tempura",
+     "address": "東京都品川区荏原3-8-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C5iJCaLy630/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-04-09",
+   "checkedAt": "2026-12-28T07:45:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "uminosachi-sho",
+     "nameJa": "海の幸 翔",
+     "nameZh": "海之幸 翔",
+     "category": "kaisendon",
+     "address": "東京都千代田区神田東松下町12 宮川ビル東棟1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C5LCd18SkOh/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-03-31",
+   "checkedAt": "2026-12-28T07:45:48Z",
+   "candidates": [
+    {
+     "nameJa": "まぐろ人",
+     "branchJa": "御徒町店出張所",
+     "category": "sushi",
+     "address": "東京都台東区上野6-3-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C4sOeUbyLFR/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-03-19",
+   "checkedAt": "2026-12-28T07:45:48Z",
+   "candidates": [
+    {
+     "nameJa": "中園亭",
+     "category": "chinese",
+     "address": "東京都千代田区有楽町2-8-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C32BT--Sqh7/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-27",
+   "checkedAt": "2026-12-28T07:45:48Z",
+   "candidates": [
+    {
+     "nameJa": "ステーキライスとカレーの店",
+     "branchJa": "西新宿店",
+     "category": "curry",
+     "address": "東京都新宿区西新宿8-14-19"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C3uTDPXShzu/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-24",
+   "checkedAt": "2026-12-28T07:45:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "chiechan-ramen",
+     "singleBranch": true,
+     "nameJa": "ちえちゃんラーメン",
+     "nameZh": "Chiechan 拉麵",
+     "category": "ramen",
+     "address": "東京都千代田区鍛冶町2-13-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C3cQpqeSvRh/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-17",
+   "checkedAt": "2026-12-28T07:45:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gogi-iyagi",
+     "singleBranch": true,
+     "nameJa": "肉の物語",
+     "nameZh": "肉的故事 GOGI IYAGI",
+     "category": "other",
+     "address": "東京都新宿区大久保1-16-24 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C3PZ_xJSvIM/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-12",
+   "checkedAt": "2026-12-28T07:45:48Z",
+   "candidates": [
+    {
+     "nameJa": "二代目 谷瀬家",
+     "category": "ramen",
+     "address": "東京都千代田区内神田3-8-6"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C21uqeVyvZ-/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-02-02",
+   "checkedAt": "2026-12-28T07:45:48Z",
+   "candidates": [
+    {
+     "restaurantSlug": "tokyo-kotobuki-hanare",
+     "branchSlug": "marunouchi-center-building",
+     "nameJa": "東京コトブキ はなれ",
+     "nameZh": "東京 Kotobuki Hanare",
+     "branchJa": "丸の内センタービル店",
+     "category": "izakaya",
+     "address": "東京都千代田区丸の内1-6-1 丸の内センタービル B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C2t9NB4SPv8/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-01-30",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "nameJa": "回転寿司江戸ッ子",
+     "category": "sushi",
+     "address": "東京都千代田区内神田3-19-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C2oyKMoySPB/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-01-28",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "nameJa": "ふくてい 有楽町本店",
+     "branchJa": "有楽町本店",
+     "category": "curry",
+     "address": "東京都千代田区丸の内3-6-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C2UWOAry93n/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-01-20",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sapporo-ushitei",
+     "branchSlug": "minami-ikebukuro",
+     "nameJa": "札幌牛亭",
+     "nameZh": "札幌牛亭",
+     "branchJa": "南池袋店",
+     "category": "hamburg_steak",
+     "address": "東京都豊島区南池袋2-14-5 鈴木ビル B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C1oaQEhyhRf/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-01-03",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "nameJa": "銀座元楽",
+     "category": "other",
+     "address": "東京都中央区銀座4-10-12"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C1eKTgGyXzM/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-30",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "nameJa": "紫金飯店",
+     "category": "chinese",
+     "address": "東京都渋谷区神宮前2-35-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C1Y_AdUS_Gd/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-28",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "nameJa": "銀座 天龍 本店",
+     "branchJa": "本店",
+     "category": "chinese",
+     "address": "東京都中央区銀座2-5-19"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C1EYs4Gy5ED/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-20",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "nameJa": "は満寿司",
+     "category": "sushi",
+     "address": "東京都千代田区鍛冶町2-12-10"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C0063ENyMOx/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-14",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "restaurantSlug": "aidaya",
+     "nameJa": "あいだや",
+     "category": "ramen",
+     "address": "東京都台東区上野6-1-6 御徒町グリーンハイツ"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C0oEiZQy4Gv/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-12-09",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "restaurantSlug": "haruchan-ramen",
+     "branchSlug": "shimbashi",
+     "nameJa": "はるちゃんラーメン",
+     "nameZh": "Haruchan 拉麵",
+     "branchJa": "新橋店",
+     "category": "ramen",
+     "address": "東京都港区新橋2-20-15 新橋駅前ビル1号館 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cz-11tvSVHn/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-11-23",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ume-to-hoshi",
+     "singleBranch": true,
+     "nameJa": "梅と星",
+     "nameZh": "梅與星",
+     "category": "cafe",
+     "address": "東京都台東区浅草2-2-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Czx-bg_y2PN/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-11-18",
+   "checkedAt": "2026-12-28T07:45:50Z",
+   "candidates": [
+    {
+     "nameJa": "桂林",
+     "category": "chinese",
+     "address": "東京都墨田区太平4-2-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CzdXS35SWq0/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-11-10",
+   "checkedAt": "2026-12-28T07:45:53Z",
+   "candidates": [
+    {
+     "nameJa": "お多幸本店",
+     "branchJa": "本店",
+     "category": "other",
+     "address": "東京都中央区日本橋2-2-3"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CzVrt2-St6f/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-11-07",
+   "checkedAt": "2026-12-28T07:45:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "maruka-udon",
+     "singleBranch": true,
+     "nameJa": "丸香",
+     "nameZh": "丸香（讚岐烏龍麵）",
+     "category": "udon",
+     "address": "東京都千代田区神田小川町3-16-1 ニュー駿河台ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CyDNG6hSCT2/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-10-06",
+   "checkedAt": "2026-12-28T07:45:53Z",
+   "candidates": [
+    {
+     "nameJa": "しゃぶらく亭 歌舞伎町店",
+     "branchJa": "歌舞伎町店",
+     "category": "other",
+     "address": "東京都新宿区歌舞伎町1-9-5"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CxsG0Rhy2XZ/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-09-27",
+   "checkedAt": "2026-12-28T07:45:53Z",
+   "candidates": [
+    {
+     "restaurantSlug": "uohide",
+     "branchSlug": "udagawacho",
+     "nameJa": "魚秀",
+     "nameZh": "魚秀（海鮮）",
+     "branchJa": "宇田川町店",
+     "category": "kaisendon",
+     "address": "東京都渋谷区宇田川町35-6 下田ビル B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CxkWYfqy1KZ/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-09-24",
+   "checkedAt": "2026-12-28T07:45:56Z",
+   "candidates": [
+    {
+     "nameJa": "新宿焼肉 牛たんの檸檬",
+     "category": "yakiniku",
+     "address": "東京都新宿区西新宿7-16-12"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cxcq1vUSuM1/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-09-21",
+   "checkedAt": "2026-12-28T07:45:56Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kisaburo-nojo",
+     "singleBranch": true,
+     "nameJa": "喜三郎農場",
+     "nameZh": "喜三郎農場",
+     "category": "other",
+     "address": "東京都文京区千石1-23-11"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CxFbyCiSvko/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-09-12",
+   "checkedAt": "2026-12-28T07:45:56Z",
+   "candidates": [
+    {
+     "nameJa": "中国名菜処 悟空",
+     "category": "chinese",
+     "address": "東京都中央区銀座1-15-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cvb83LkguVx/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-08-02",
+   "checkedAt": "2026-12-28T07:45:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "menchirashi",
+     "singleBranch": true,
+     "nameJa": "麺散",
+     "nameZh": "麵散",
+     "category": "udon",
+     "address": "東京都渋谷区神宮前6-13-7 グランドオム 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cu_6kIdgZDa/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-07-22",
+   "checkedAt": "2026-12-28T07:45:58Z",
+   "candidates": [
+    {
+     "nameJa": "BY THE WAY",
+     "category": "hamburg_steak",
+     "address": "東京都目黒区自由が丘1-26-20 笹川ビル 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cu35QLvgyHe/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-07-19",
+   "checkedAt": "2026-12-28T07:45:58Z",
+   "candidates": [
+    {
+     "restaurantSlug": "gogi-iyagi",
+     "singleBranch": true,
+     "nameJa": "肉の物語",
+     "nameZh": "肉的故事 GOGI IYAGI",
+     "category": "other",
+     "address": "東京都新宿区大久保1-16-24 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Ctlegrygas5/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-06-17",
+   "checkedAt": "2026-12-28T07:45:58Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉・韓国料理YAKU・YAKU食堂",
+     "category": "yakiniku",
+     "address": "東京都新宿区歌舞伎町1-19-3 歌舞伎町商店街振興組合ビル 6F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cr2uoazAUlz/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-05-05",
+   "checkedAt": "2026-12-28T07:46:00Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bantetsu-shiodome",
+     "singleBranch": true,
+     "nameJa": "萬鉄",
+     "nameZh": "萬鐵（鐵板燒）",
+     "category": "hamburg_steak",
+     "address": "東京都港区東新橋1-8-2 カレッタ汐留 46F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CrIgamBgQ5O/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-04-17",
+   "checkedAt": "2026-12-28T07:46:03Z",
+   "candidates": [
+    {
+     "nameJa": "ふくてい 有楽町本店",
+     "branchJa": "有楽町本店",
+     "category": "curry",
+     "address": "東京都千代田区丸の内3-6-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cqm8GVAAvaM/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-04-04",
+   "checkedAt": "2026-12-28T07:46:03Z",
+   "candidates": [
+    {
+     "nameJa": "焼肉ホルモン たけ田",
+     "branchJa": "池袋店",
+     "category": "yakiniku",
+     "address": "東京都豊島区南池袋1-19-2 後藤ビル B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cp2I0tBgD76/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-03-16",
+   "checkedAt": "2026-12-28T07:46:03Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sukiya-burg",
+     "branchSlug": "ginza",
+     "nameJa": "数寄屋バーグ",
+     "nameZh": "數寄屋漢堡排",
+     "branchJa": "銀座本店",
+     "category": "hamburg_steak",
+     "address": "東京都中央区銀座4-2-12 銀座クリスタルビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CpmrKtvgc77/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-03-10",
+   "checkedAt": "2026-12-28T07:46:03Z",
+   "candidates": [
+    {
+     "nameJa": "麺や 七彩",
+     "category": "ramen",
+     "address": "東京都中央区八丁堀2-13-2"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CowlbMmABq0/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-02-17",
+   "checkedAt": "2026-12-28T07:46:05Z",
+   "candidates": [
+    {
+     "restaurantSlug": "inaniwa-hannosuke",
+     "branchSlug": "coredo-muromachi",
+     "nameJa": "稲庭うどんとめし 金子半之助",
+     "nameZh": "稻庭烏龍麵 金子半之助",
+     "branchJa": "コレド室町店",
+     "category": "udon",
+     "address": "東京都中央区日本橋室町2-3-1 コレド室町2 B1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Coo1b7MAmwZ/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-02-14",
+   "checkedAt": "2026-12-28T07:46:05Z",
+   "candidates": [
+    {
+     "restaurantSlug": "negiya-heikichi",
+     "branchSlug": "shibuya-udagawacho",
+     "nameJa": "葱や平吉",
+     "nameZh": "蔥屋平吉",
+     "branchJa": "渋谷宇田川町店",
+     "category": "izakaya",
+     "address": "東京都渋谷区宇田川町36-18"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CoRsxPngWFg/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-02-05",
+   "checkedAt": "2026-12-28T07:46:05Z",
+   "candidates": [
+    {
+     "nameJa": "Rahmen Eddie",
+     "category": "ramen",
+     "address": "東京都新宿区新宿1-11-7"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CnRRCxmy0Fq/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-01-11",
+   "checkedAt": "2026-12-28T07:46:05Z",
+   "candidates": [
+    {
+     "restaurantSlug": "hanayama-udon",
+     "branchSlug": "ginza",
+     "nameJa": "花山うどん",
+     "nameZh": "花山烏龍麵",
+     "branchJa": "銀座店",
+     "category": "udon",
+     "address": "東京都中央区銀座3-14-13 第一厚生館ビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Ck-d009AphC/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-11-15",
+   "checkedAt": "2026-12-28T07:46:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "udonya-shinbori",
+     "singleBranch": true,
+     "nameJa": "新堀",
+     "nameZh": "烏龍麵屋 新堀",
+     "category": "udon",
+     "address": "東京都渋谷区千駄ヶ谷5-23-9 モルフォ1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Ckkwg6agiib/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-11-05",
+   "checkedAt": "2026-12-28T07:46:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "sakurasaku-asakusa",
+     "branchSlug": "asakusa",
+     "nameJa": "サクラ咲",
+     "nameZh": "Sakurasaku",
+     "branchJa": "浅草店",
+     "category": "dessert",
+     "address": "東京都台東区雷門1-9-2 雷門ウェストビル 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Ckc_c64gBFI/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-11-02",
+   "checkedAt": "2026-12-28T07:46:11Z",
+   "candidates": [
+    {
+     "nameJa": "つじ半",
+     "branchJa": "日本橋本店",
+     "category": "other",
+     "address": "東京都中央区日本橋3-1-15"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CkF5Gdcgukg/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-10-24",
+   "checkedAt": "2026-12-28T07:46:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "unagi-watomo",
+     "singleBranch": true,
+     "nameJa": "うなぎ 和友",
+     "nameZh": "鰻魚 和友",
+     "category": "unagi",
+     "address": "東京都江戸川区中央1-3-20"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CjxSsxjAn_r/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-10-16",
+   "checkedAt": "2026-12-28T07:46:11Z",
+   "candidates": [
+    {
+     "restaurantSlug": "ramen-kamo-to-negi",
+     "nameJa": "らーめん 鴨to葱",
+     "nameZh": "鴨to蔥",
+     "category": "ramen",
+     "address": "東京都台東区上野6-4-15"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CjNPHbVgV8a/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-10-02",
+   "checkedAt": "2026-12-28T07:46:13Z",
+   "candidates": [
+    {
+     "restaurantSlug": "egg-baby-cafe",
+     "singleBranch": true,
+     "nameJa": "エッグベイビーカフェ",
+     "nameZh": "egg baby cafe",
+     "category": "cafe",
+     "address": "東京都台東区上野5-10-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/ChZWjX8gOQv/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-08-18",
+   "checkedAt": "2026-12-28T07:46:13Z",
+   "candidates": [
+    {
+     "nameJa": "海玄",
+     "category": "other",
+     "address": "東京都中央区築地4-13-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Cgyv97Zg1j1/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-08-03",
+   "checkedAt": "2026-12-28T07:46:16Z",
+   "candidates": [
+    {
+     "nameJa": "CAMERA",
+     "category": "cafe",
+     "address": "東京都台東区蔵前4-21-8"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CcsFbYAALjo/",
+   "creator": {
+    "name": "tokyo._gourmet",
+    "url": "https://www.instagram.com/tokyo._gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-04-23",
+   "checkedAt": "2026-12-28T07:46:19Z",
+   "candidates": [
+    {
+     "nameJa": "3丁目のカレー屋さん",
+     "category": "curry",
+     "address": "東京都中央区京橋3-9-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DQY2bc6gVsT/",
+   "creator": {
+    "name": "minmin.lifesharing",
+    "url": "https://www.instagram.com/minmin.lifesharing/"
+   },
+   "language": "zh-Hant",
+   "publishedAt": "2025-10-29",
+   "checkedAt": "2026-12-28T07:47:01Z",
+   "candidates": [
+    {
+     "nameJa": "福太郎本店",
+     "branchJa": "本店",
+     "category": "other",
+     "address": "大阪府大阪市中央区千日前2-3-17"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/C_IQnUmv6q3/",
+   "creator": {
+    "name": "minmin.lifesharing",
+    "url": "https://www.instagram.com/minmin.lifesharing/"
+   },
+   "language": "ja",
+   "publishedAt": "2024-08-26",
+   "checkedAt": "2026-12-28T07:47:03Z",
+   "candidates": [
+    {
+     "restaurantSlug": "yoroniku-tokyo",
+     "branchSlug": "azabudai-hills",
+     "nameJa": "YORONIKU TOKYO",
+     "nameZh": "YORONIKU TOKYO",
+     "branchJa": "麻布台ヒルズ",
+     "category": "yakiniku",
+     "address": "東京都港区麻布台1-3-1 麻布台ヒルズ タワープラザ 3F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhZ4-6xTuYS/",
+   "creator": {
+    "name": "shibuya.sakaba",
+    "url": "https://www.instagram.com/shibuya.sakaba/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-26",
+   "checkedAt": "2026-12-28T07:47:19Z",
+   "candidates": [
+    {
+     "nameJa": "高良食堂",
+     "category": "other",
+     "address": "沖縄県那覇市若狭1-7-10"
+    }
+   ]
   }
  ]
 }
