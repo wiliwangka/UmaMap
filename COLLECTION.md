@@ -50,7 +50,7 @@ Added 2026-12-23, first run on real channels on 2026-12-24. The owner does not w
 - Checked on 2026-12-23 in a copy of the project, with one simulated Short for each of the 961 listed places: 936 linked, none to a wrong shop, and all 812 published places stayed.
 
 ## Progress
-2026-12-26: 3,201 places in the local data (Tokyo 2,395, Kanagawa 285, Chiba 120, Saitama 108), 150 waiting for the owner. Of these, 325 come from the list that the owner approved on 2026-12-24 and 198 from the list of 2026-12-25. The live site has 3,097 places and 12,648 reels since noon on 2026-12-26.
+2026-12-26: 3,314 places in the local data (Tokyo 2,396, Kanagawa 286, Chiba 120, Saitama 108), 150 waiting for the owner. Of these, 325 come from the list that the owner approved on 2026-12-24 and 198 from the list of 2026-12-25. The live site has 3,097 places and 12,648 reels since noon on 2026-12-26.
 
 The walk through the YouTube channels so far (2026-12-25): 1,126 channels known, 1,101 read to the end, 5 very large ones partly; 20 are known by their name only and give no id. No known channel is unopened. New ones turn up when the names of listed shops are searched (`--names`, 90 a day): 90 searches found 256 channels on 2026-12-25. All addresses found so far have been looked up. About 5,800 more addresses are named only in descriptions (`labelled`); nothing of them is imported. For 224 shops among them, two channels or more give the same name and address and one visit is recent (86: three channels or more; an earlier count of 405 took different shops in one building for one). A random ten were searched on the web on 2026-12-24: all ten exist at that address, none is reported closed. On 2026-12-25 all of them were searched: 170 are open (recorded in `still_open.json`), none has closed, and for the rest there is no news of 2026, or the row is a double or not a restaurant. The list for the owner is `data/work/restaurants_to_approve.md` (not in git). The owner approved it on 2026-12-25 (199 restaurants, 198 added). The owner decides whether that is proof enough for the map. `data/work/tools/labprop.py` and `offer.py` make the list.
 
@@ -131,13 +131,13 @@ Since 2026-12-26 the owner wants the whole country. No area is searched by name 
 |---|---|
 | Reels already found that give an address elsewhere | done 2026-12-26: about 2,500 reels and 487 addresses, but most are travel or street videos. OpenStreetMap confirms 11 restaurants. Seven were found open, and six of them are on the map (Sapporo, Sendai, Tendo, Suita, Nagasaki, Naha) |
 | Osaka, Kobe, Kyoto, Nara | in progress: the one search "大阪 グルメ" on 2026-12-26 led to channels with 239 confirmed places outside Greater Tokyo that have a Short of the last 180 days, 140 of them in Osaka. All but five were searched for closures that day (the results are in `data/work/far_checked.json`): two had closed, about a dozen are unclear, and 190 are on the map. Not searched: ねぎし, バケット, 天ぷら寿し米福 and スナックパーク (several shops at one address) and スシロー. 104 older places wait for a closure search. Kyoto and Nara have no channel yet |
-| Nagoya, Shizuoka | not started by search |
-| Fukuoka, Kumamoto, Nagasaki, Kagoshima | not started |
-| Sapporo and Hokkaido | not started |
-| Okinawa | not started |
-| Hiroshima, Okayama, Takamatsu, Matsuyama | not started |
-| Sendai and the north | not started |
-| Kanazawa, Niigata, Nagano, Gunma, Tochigi, Ibaraki, Yamanashi | not started |
+| Nagoya, Shizuoka | in progress: city searches on 2026-12-27 and 28; the 252 recent places found before are checked and imported on 2026-12-28 (24 in Aichi, 10 in Shizuoka on the map) |
+| Fukuoka, Kumamoto, Nagasaki, Kagoshima | in progress, the same (40 in Fukuoka, 6 in Kumamoto) |
+| Sapporo and Hokkaido | in progress, the same (18) |
+| Okinawa | in progress, the same (10) |
+| Hiroshima, Okayama, Takamatsu, Matsuyama | in progress, the same (30 in Hiroshima, 7 in Okayama) |
+| Sendai and the north | in progress, the same (40 in Miyagi) |
+| Kanazawa, Niigata, Nagano, Gunma, Tochigi, Ibaraki, Yamanashi | in progress, the same (9 in Niigata, 5 in Ishikawa) |
 
 The channels read so far are about Tokyo, so the other cities need their own channels: search 100 names a day (`foreign.py` as a model, with "大阪 グルメ" and so on). On 2026-12-26 only "大阪 グルメ" was searched, because the 100 searches were used up.
 
@@ -154,3 +154,9 @@ The channels read so far are about Tokyo, so the other cities need their own cha
 - `igextend.py` exchanges the key for one of about 60 days. It needs `META_APP_SECRET` in `.env`.
 - Usernames that the owner gives go into `data/work/ig_extra.json`; igread.py takes them first and reads all their reels (up to 1,500). 2026-12-28: `tokyo._gourmet` (1,441 posts) gave 97 reels of listed restaurants from its newest 686; the rest is still to read.
 - 2026-12-28: the owner sent screenshots of creators' Facebook pages; their Instagram usernames were found by web search and are in `ig_extra.json`. `salty_gourmets` alone gave 298 reels of listed restaurants. eatmo (日本餐廳代訂服務) sells bookings, so it is left out. No username found for WanderMate TOKYO.
+
+## Kumamoto
+There was a strong earthquake in late July 2026. A restaurant in Kumamoto prefecture needs a sign that it opened again: a reel, review or notice from after that.
+
+## City searches
+On 2026-12-28, 90 searches found 262 new channels; 1,763 of 1,770 channels are read to the end. The new places from there need `newshops.py`, closure searches, and then `link-shorts --new`, `hold.py`, `fixnew.py`.
