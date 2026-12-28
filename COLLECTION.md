@@ -160,3 +160,4 @@ There was a strong earthquake in late July 2026. A restaurant in Kumamoto prefec
 
 ## City searches
 On 2026-12-28, 90 searches found 262 new channels; 1,763 of 1,770 channels are read to the end. The new places from there need `newshops.py`, closure searches, and then `link-shorts --new`, `hold.py`, `fixnew.py`.
+- New restaurants from Instagram: the ones whose closure search was fine are under `ig` in `far_checked.json`, and `igmatch.py --write` adds their reels. 29 on 2026-12-28.
