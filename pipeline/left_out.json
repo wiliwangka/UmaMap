@@ -214,5 +214,8 @@
   {"name": "ボス豚", "address": "大阪府大阪市淀川区西中島3-17-12", "checkedAt": "2026-12-28", "reason": "closed on 2026-10-31", "source": "https://x.com/bosston_osaka"},
   {"name": "麺屋 白鷺", "address": "石川県金沢市安江町19-6", "checkedAt": "2026-12-28", "reason": "moved into Kanazawa Station (Kanazawa Hyakubangai) in December 2025", "source": "https://kanazawadays.com/archives/45501390.html"},
   {"name": "JTRRD Cafe", "address": "大阪府大阪市北区天満3-4-5", "checkedAt": "2026-12-28", "reason": "a local guide of October 2026 says it has closed", "source": "https://osakalucci.jp/tenmabashi-cafe"},
-  {"name": "五橋のチキン野郎! 周平", "address": "宮城県仙台市青葉区五橋1-6-8", "checkedAt": "2026-12-28", "reason": "closed in December 2025", "source": "https://sendai-tushin.jp/2025/11/25/post-472045/"}
+  {"name": "五橋のチキン野郎! 周平", "address": "宮城県仙台市青葉区五橋1-6-8", "checkedAt": "2026-12-28", "reason": "closed in December 2025", "source": "https://sendai-tushin.jp/2025/11/25/post-472045/"},
+  {"name": "はなび", "address": "千代田区東神田2-10-14", "checkedAt": "2026-12-28", "reason": "became はなび 東神田はなれ at Higashi-Kanda 2-6-9", "source": "https://map.yahoo.co.jp/v3/place/MeroIknZGH6"},
+  {"name": "たかや", "address": "大阪府大阪市住之江区中加賀屋2-1-15", "checkedAt": "2026-12-28", "reason": "a list of closures names it for October 2026", "source": "https://kansai-kaiten.com/kaitenheiten2026_osaka/"},
+  {"name": "魚や　どんぶり次郎", "address": "兵庫県神戸市中央区小野柄通5-1-10", "checkedAt": "2026-12-28", "reason": "closed on 2026-05-08", "source": "https://donburi-jiro.com/blog/i20260502183135/"}
 ]
