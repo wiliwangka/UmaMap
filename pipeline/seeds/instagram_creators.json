@@ -5700,6 +5700,215 @@
      "address": "大阪府大阪市住吉区殿辻2-1-3"
     }
    ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Ddi1-keI8xQ/",
+   "creator": {
+    "name": "mabo_holic",
+    "url": "https://www.instagram.com/mabo_holic/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-09-21",
+   "checkedAt": "2026-12-28T06:45:55Z",
+   "candidates": [
+    {
+     "nameJa": "四川厨房 随苑",
+     "category": "chinese",
+     "address": "東京都千代田区内神田2-10-2"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Da3xfQBSi1K/",
+   "creator": {
+    "name": "mabo_holic",
+    "url": "https://www.instagram.com/mabo_holic/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-07-16",
+   "checkedAt": "2026-12-28T06:45:55Z",
+   "candidates": [
+    {
+     "nameJa": "陳家私菜",
+     "category": "chinese",
+     "address": "東京都渋谷区代々木2-15-9"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYDhMLcS0j7/",
+   "creator": {
+    "name": "mabo_holic",
+    "url": "https://www.instagram.com/mabo_holic/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-07",
+   "checkedAt": "2026-12-28T06:45:55Z",
+   "candidates": [
+    {
+     "restaurantSlug": "bishin-shuka",
+     "singleBranch": true,
+     "nameJa": "美心酒家",
+     "nameZh": "美心酒家",
+     "category": "chinese",
+     "address": "神奈川県横浜市中区山下町139"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DW4nIpUEkMQ/",
+   "creator": {
+    "name": "mabo_holic",
+    "url": "https://www.instagram.com/mabo_holic/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-08",
+   "checkedAt": "2026-12-28T06:45:55Z",
+   "candidates": [
+    {
+     "nameJa": "餃子の王将",
+     "branchJa": "赤羽駅南口店",
+     "category": "gyoza",
+     "address": "東京都北区赤羽1-1-26"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Co1zOrnOl3S/",
+   "creator": {
+    "name": "tabigurumeee",
+    "url": "https://www.instagram.com/tabigurumeee/"
+   },
+   "language": "ja",
+   "publishedAt": "2023-02-19",
+   "checkedAt": "2026-12-28T06:46:05Z",
+   "candidates": [
+    {
+     "restaurantSlug": "aoshima-shokudo",
+     "branchSlug": "akihabara",
+     "nameJa": "青島食堂",
+     "nameZh": "青島食堂",
+     "branchJa": "秋葉原店",
+     "category": "ramen",
+     "address": "東京都千代田区神田佐久間町3-20-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CjU5f92rbj8/",
+   "creator": {
+    "name": "tabigurumeee",
+    "url": "https://www.instagram.com/tabigurumeee/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-10-05",
+   "checkedAt": "2026-12-28T06:46:07Z",
+   "candidates": [
+    {
+     "restaurantSlug": "byuljan-shinokubo",
+     "singleBranch": true,
+     "nameJa": "ビョルジャン",
+     "nameZh": "Byuljan（韓國料理）",
+     "category": "other",
+     "address": "東京都新宿区大久保2-32-3 リスボンビル 2F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/CgmcZbbFgBO/",
+   "creator": {
+    "name": "tabigurumeee",
+    "url": "https://www.instagram.com/tabigurumeee/"
+   },
+   "language": "ja",
+   "publishedAt": "2022-07-29",
+   "checkedAt": "2026-12-28T06:46:08Z",
+   "candidates": [
+    {
+     "nameJa": "タカマル鮮魚店",
+     "category": "izakaya",
+     "address": "東京都新宿区西新宿7-15-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DetyJFkPSti/",
+   "creator": {
+    "name": "tonchan_travel",
+    "url": "https://www.instagram.com/tonchan_travel/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-10-22",
+   "checkedAt": "2026-12-28T06:46:41Z",
+   "candidates": [
+    {
+     "nameJa": "Plancha L",
+     "category": "other",
+     "address": "神奈川県横浜市神奈川区鶴屋町1-41 THE YOKOHAMA FRONT 4F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dhb2-Qzhuh2/",
+   "creator": {
+    "name": "buffet_tokyo",
+    "url": "https://www.instagram.com/buffet_tokyo/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-27",
+   "checkedAt": "2026-12-28T06:47:17Z",
+   "candidates": [
+    {
+     "nameJa": "Blue Note Place",
+     "category": "other",
+     "address": "東京都渋谷区恵比寿4-20-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhCHCxoB8oR/",
+   "creator": {
+    "name": "buffet_tokyo",
+    "url": "https://www.instagram.com/buffet_tokyo/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-17",
+   "checkedAt": "2026-12-28T06:47:17Z",
+   "candidates": [
+    {
+     "nameJa": "割烹 栗吉",
+     "category": "other",
+     "address": "東京都新宿区西新宿8-4-16"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg1PEcOhEuJ/",
+   "creator": {
+    "name": "buffet_tokyo",
+    "url": "https://www.instagram.com/buffet_tokyo/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-12-12",
+   "checkedAt": "2026-12-28T06:47:17Z",
+   "candidates": [
+    {
+     "nameJa": "日本料理 雲海",
+     "category": "other",
+     "address": "東京都港区赤坂1-12-33 ANAインターコンチネンタル東京 3F"
+    }
+   ]
   }
  ]
 }
