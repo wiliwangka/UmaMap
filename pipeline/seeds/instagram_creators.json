@@ -15359,6 +15359,217 @@
      "address": "東京都新宿区歌舞伎町2-21-5"
     }
    ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZSP-luTCnC/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-07",
+   "checkedAt": "2026-12-28T08:46:36Z",
+   "candidates": [
+    {
+     "nameJa": "Frites Bruges",
+     "category": "western",
+     "address": "東京都台東区浅草1-14-1"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZSPlFeTGtC/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-07",
+   "checkedAt": "2026-12-28T08:46:36Z",
+   "candidates": [
+    {
+     "nameJa": "ハッピードーナッツ HAPPY DONUT",
+     "branchJa": "茂原店",
+     "category": "dessert",
+     "address": "千葉県茂原市東部台3-7-13"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DZSPE1DTB-9/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-07",
+   "checkedAt": "2026-12-28T08:46:36Z",
+   "candidates": [
+    {
+     "nameJa": "喫茶デン",
+     "category": "cafe",
+     "address": "東京都台東区根岸3-3-18 メゾン根岸 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DYjd6v_TIMV/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-05-20",
+   "checkedAt": "2026-12-28T08:46:38Z",
+   "candidates": [
+    {
+     "nameJa": "コピ・ルアク珈琲",
+     "category": "cafe",
+     "address": "神奈川県横浜市中区山下町211-4"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXv7mkvTZrZ/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-30",
+   "checkedAt": "2026-12-28T08:46:40Z",
+   "candidates": [
+    {
+     "nameJa": "玉善",
+     "category": "izakaya",
+     "address": "東京都文京区湯島3-38-11"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXgz26ATkiC/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-24",
+   "checkedAt": "2026-12-28T08:46:40Z",
+   "candidates": [
+    {
+     "nameJa": "ヒャ/とろり。",
+     "branchJa": "池袋店",
+     "category": "other",
+     "address": "東京都豊島区西池袋3-19-11"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXgfKB9TXID/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-24",
+   "checkedAt": "2026-12-28T08:46:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "latte-shimokitazawa",
+     "singleBranch": true,
+     "nameJa": "latte",
+     "nameZh": "latte",
+     "category": "cafe",
+     "address": "東京都世田谷区代田5-10-6 イーストコート代田 1F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DXgeoLuTcRV/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-04-24",
+   "checkedAt": "2026-12-28T08:46:40Z",
+   "candidates": [
+    {
+     "restaurantSlug": "mamonaku-busan-eki",
+     "singleBranch": true,
+     "nameJa": "まもなく釜山駅",
+     "nameZh": "即將抵達釜山站（韓國料理吃到飽）",
+     "category": "other",
+     "address": "東京都新宿区百人町2-3-20 3F"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DWTS1OSE0U8/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-03-25",
+   "checkedAt": "2026-12-28T08:46:42Z",
+   "candidates": [
+    {
+     "nameJa": "ハッピードーナッツ HAPPY DONUT",
+     "branchJa": "茂原店",
+     "category": "dessert",
+     "address": "千葉県茂原市東部台3-7-13"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DVA0N8vk5tk/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-02-21",
+   "checkedAt": "2026-12-28T08:46:42Z",
+   "candidates": [
+    {
+     "nameJa": "ダロワイヨ",
+     "branchJa": "自由が丘本店",
+     "category": "cafe",
+     "address": "東京都目黒区自由が丘2-11-2"
+    }
+   ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DMKSTsUzLwB/",
+   "creator": {
+    "name": "tamaran_gourmet",
+    "url": "https://www.instagram.com/tamaran_gourmet/"
+   },
+   "language": "ja",
+   "publishedAt": "2025-07-16",
+   "checkedAt": "2026-12-28T08:46:50Z",
+   "candidates": [
+    {
+     "restaurantSlug": "kiyoken-alibaba",
+     "singleBranch": true,
+     "nameJa": "崎陽軒本店 亜利巴\"巴\"",
+     "nameZh": "崎陽軒本店 Alibaba（啤酒餐廳）",
+     "category": "other",
+     "address": "神奈川県横浜市西区高島2-13-12"
+    }
+   ]
   }
  ]
 }
