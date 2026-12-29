@@ -225,5 +225,9 @@
   {"name": "ちゃんぽん亭コシキ", "address": "福岡県福岡市中央区今泉2-4-4", "checkedAt": "2026-12-28", "reason": "closed for now since 2026, until a new owner is found", "source": "https://pukutoco.com/kosiki-imaizumi-closed/"},
   {"name": "馬力キング", "address": "福岡県福岡市中央区赤坂1-5-21", "checkedAt": "2026-12-28", "reason": "泡と生ラムとわたし。 opened in its place on 2026-12-07", "source": "https://pukutoco.com/awatonamaramutowatashi-1207open/"},
   {"name": "一やのごはん　春吉店", "address": "福岡県福岡市中央区春吉2-6-8", "checkedAt": "2026-12-28", "reason": "closed in July 2025", "source": "https://rkb.jp/contents/202601/200038/"},
-  {"name": "天神わっぱ定食堂", "address": "福岡県福岡市中央区今泉1-11-4", "checkedAt": "2026-12-28", "reason": "moved to the park in Imaizumi on 2026-02-22", "source": "https://meinohama.fukuoka.jp/tenjinwappa-teishokudo-open/"}
+  {"name": "天神わっぱ定食堂", "address": "福岡県福岡市中央区今泉1-11-4", "checkedAt": "2026-12-28", "reason": "moved to the park in Imaizumi on 2026-02-22", "source": "https://meinohama.fukuoka.jp/tenjinwappa-teishokudo-open/"},
+  {"name": "スタンド油そばロマン", "address": "大阪府大阪市淀川区十三本町1-4-24", "checkedAt": "2026-12-28", "reason": "closed on 2026-01-31", "source": "https://yodogawaku.goguynet.jp/2026/02/18/roman_jusou/"},
+  {"name": "1代目猿肉亭", "address": "大阪府大阪市淀川区十三本町1-2-23", "checkedAt": "2026-12-28", "reason": "not open since the end of 2024", "source": "https://yodogawaku.goguynet.jp/2025/02/11/sarunikutei/"},
+  {"name": "焼肉 あわ座", "address": "愛知県名古屋市東区東桜2-15-9", "checkedAt": "2026-12-28", "reason": "closing on September 20 announced, closed on Yahoo Maps", "source": "https://www.hotpepper.jp/strJ003737434/"},
+  {"name": "アダプト", "address": "宮城県仙台市青葉区一番町2-11-12", "checkedAt": "2026-12-28", "reason": "closed on 2026-05-31", "source": "https://sendaiminami-tusin.com/cafe260530/"}
 ]
