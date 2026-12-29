@@ -19811,6 +19811,24 @@
      "address": "石川県金沢市広坂1-2-13"
     }
    ]
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DaHRxdehoHt/",
+   "creator": {
+    "name": "minmin.lifesharing",
+    "url": "https://www.instagram.com/minmin.lifesharing/"
+   },
+   "language": "ja",
+   "publishedAt": "2026-06-28",
+   "checkedAt": "2026-12-28T07:46:59Z",
+   "candidates": [
+    {
+     "nameJa": "琉球の牛",
+     "category": "yakiniku",
+     "address": "沖縄県那覇市牧志3-2-3"
+    }
+   ]
   }
  ]
 }
