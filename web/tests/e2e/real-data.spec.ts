@@ -103,6 +103,7 @@ test.describe('published dataset', () => {
     const rows = page.locator('#places [data-place]')
     // Not by role: with thousands of rows, each such lookup takes a second.
     const more = page.locator('button', { hasText: /^再顯示/ })
+    const back = page.locator('button:text-is("返回清單")')
     while (await more.count()) await more.click()
     await expect(rows).toHaveCount(expected)
     await expect(page.locator('#places')).not.toContainText(/undefined|null|NaN/)
@@ -110,7 +111,7 @@ test.describe('published dataset', () => {
       await rows.nth(i).click()
       await expect(page.getByRole('article').getByRole('note')).toBeVisible()
       await expect(page.getByRole('article')).not.toContainText(/undefined|null|NaN|Invalid Date/)
-      await page.getByRole('button', { name: '返回清單' }).click()
+      await back.click()
     }
     expect(errors).toEqual([])
   })
