@@ -229,5 +229,6 @@
   {"name": "スタンド油そばロマン", "address": "大阪府大阪市淀川区十三本町1-4-24", "checkedAt": "2026-12-28", "reason": "closed on 2026-01-31", "source": "https://yodogawaku.goguynet.jp/2026/02/18/roman_jusou/"},
   {"name": "1代目猿肉亭", "address": "大阪府大阪市淀川区十三本町1-2-23", "checkedAt": "2026-12-28", "reason": "not open since the end of 2024", "source": "https://yodogawaku.goguynet.jp/2025/02/11/sarunikutei/"},
   {"name": "焼肉 あわ座", "address": "愛知県名古屋市東区東桜2-15-9", "checkedAt": "2026-12-28", "reason": "closing on September 20 announced, closed on Yahoo Maps", "source": "https://www.hotpepper.jp/strJ003737434/"},
-  {"name": "アダプト", "address": "宮城県仙台市青葉区一番町2-11-12", "checkedAt": "2026-12-28", "reason": "closed on 2026-05-31", "source": "https://sendaiminami-tusin.com/cafe260530/"}
+  {"name": "アダプト", "address": "宮城県仙台市青葉区一番町2-11-12", "checkedAt": "2026-12-28", "reason": "closed on 2026-05-31", "source": "https://sendaiminami-tusin.com/cafe260530/"},
+  {"name": "パパパピッピーズ", "address": "兵庫県神戸市須磨区行幸町3-7-24", "checkedAt": "2026-12-28", "reason": "closed on 2024-09-16", "source": "https://kobetarumi.goguynet.jp/2024/09/18/post-32708/"}
 ]
