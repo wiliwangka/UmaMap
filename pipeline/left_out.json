@@ -219,5 +219,11 @@
   {"name": "たかや", "address": "大阪府大阪市住之江区中加賀屋2-1-15", "checkedAt": "2026-12-28", "reason": "a list of closures names it for October 2026", "source": "https://kansai-kaiten.com/kaitenheiten2026_osaka/"},
   {"name": "魚や　どんぶり次郎", "address": "兵庫県神戸市中央区小野柄通5-1-10", "checkedAt": "2026-12-28", "reason": "closed on 2026-05-08", "source": "https://donburi-jiro.com/blog/i20260502183135/"},
   {"name": "らーめん家　和玄　寺尾台店", "address": "新潟県新潟市西区寺尾台2-4-46", "checkedAt": "2026-12-28", "reason": "closed on 2026-11-23; ラーメンショップ○化 is there now", "source": "https://gata21.jp/archives/97999831.html"},
-  {"name": "成金屋食堂", "address": "大阪府大阪市西区南堀江4-20-10", "checkedAt": "2026-12-28", "reason": "closed in summer 2025", "source": "https://x.com/jazgra/status/1962387891533094989"}
+  {"name": "成金屋食堂", "address": "大阪府大阪市西区南堀江4-20-10", "checkedAt": "2026-12-28", "reason": "closed in summer 2025", "source": "https://x.com/jazgra/status/1962387891533094989"},
+  {"name": "ちゃんぽん亭　コシキ　大橋店", "address": "福岡県福岡市南区大橋2-13-9", "checkedAt": "2026-12-28", "reason": "closed on 2026-09-30", "source": "https://pukutoco.com/coshiki-oohashi-closed/"},
+  {"name": "地鶏食堂 大名店", "address": "福岡県福岡市中央区大名2-9-13", "checkedAt": "2026-12-28", "reason": "moved to Yagiyama in Iizuka in 2026", "source": "https://lunch.news-vouge.com/jidorisyokudo-2/"},
+  {"name": "ちゃんぽん亭コシキ", "address": "福岡県福岡市中央区今泉2-4-4", "checkedAt": "2026-12-28", "reason": "closed for now since 2026, until a new owner is found", "source": "https://pukutoco.com/kosiki-imaizumi-closed/"},
+  {"name": "馬力キング", "address": "福岡県福岡市中央区赤坂1-5-21", "checkedAt": "2026-12-28", "reason": "泡と生ラムとわたし。 opened in its place on 2026-12-07", "source": "https://pukutoco.com/awatonamaramutowatashi-1207open/"},
+  {"name": "一やのごはん　春吉店", "address": "福岡県福岡市中央区春吉2-6-8", "checkedAt": "2026-12-28", "reason": "closed in July 2025", "source": "https://rkb.jp/contents/202601/200038/"},
+  {"name": "天神わっぱ定食堂", "address": "福岡県福岡市中央区今泉1-11-4", "checkedAt": "2026-12-28", "reason": "moved to the park in Imaizumi on 2026-02-22", "source": "https://meinohama.fukuoka.jp/tenjinwappa-teishokudo-open/"}
 ]
