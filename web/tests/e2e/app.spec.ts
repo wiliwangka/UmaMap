@@ -343,6 +343,23 @@ for (const how of ['mouse', 'keyboard'] as const) {
   })
 }
 
+test('hides the phone list while a place is open, and goes back to the same spot', async ({ page }) => {
+  await open(page)
+  test.skip(!isPhone(page), 'the wide layout shows the list and the place side by side')
+  const row = page.locator('#places [data-branch="fixture-branch-15"]')
+  const top = () => page.locator('#places').evaluate((el) => el.closest('[data-scroller]')?.scrollTop ?? -1)
+  await row.scrollIntoViewIfNeeded()
+  await expect.poll(top).toBeGreaterThan(0)
+  const before = await top()
+  await row.click()
+  await expect(page.getByRole('article')).toBeVisible()
+  await expect(row).toBeHidden()
+  expect(await top()).toBe(0)
+  await page.getByRole('button', { name: '返回清單' }).click()
+  await expect(row).toBeFocused()
+  expect(Math.abs((await top()) - before)).toBeLessThan(2)
+})
+
 test('falls back to plain labels when YouTube names are blank', async ({ page }) => {
   const [first, ...others] = fixture.creators
   const [post, ...posts] = fixture.posts

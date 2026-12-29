@@ -246,7 +246,11 @@ export function App() {
 
         {!desktop && (
           <Sheet label={t('placesPanel')} header={opened ? <DetailBar branch={branch} /> : <Tabs />}>
-            <div id="places" ref={main} tabIndex={-1} className="focus:outline-none">{details ?? list}</div>
+            <div id="places" ref={main} tabIndex={-1} className="focus:outline-none">
+              {details}
+              {/* Hidden, not taken out: building thousands of rows again made going back slow. */}
+              <div hidden={!!details}>{list}</div>
+            </div>
           </Sheet>
         )}
         {!desktop && !opened && app.snap === 'full' && !mapFailed && (

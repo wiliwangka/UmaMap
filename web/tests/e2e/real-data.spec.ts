@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test'
+import { expect, test, type Page } from '@playwright/test'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Dataset } from '../../src/types'
@@ -8,6 +8,12 @@ const publishedArea = join(import.meta.dirname, '../../public/data/areas/ueno.js
 
 /** Written out here on purpose, so that a mistake in the page's own rules shows. */
 const REEL = /^https:\/\/www\.(tiktok\.com\/@[\w.-]+\/video\/\d+|youtube\.com\/shorts\/[\w-]{11}|instagram\.com\/reel\/[\w-]+\/|facebook\.com\/(reel\/\d+|share\/r\/[\w-]+\/))$/
+/** The file the site serves. Asked for on its own: the browser's tools do not hand back a response of more than 10 MB. */
+const served = async (page: Page) => {
+  const response = await page.request.get('/data/umamap.json')
+  expect(response.ok()).toBe(true)
+  return (await response.json()) as Dataset
+}
 const notReels = (links: (string | null)[]) => links.filter((l) => !l || !REEL.test(l))
 
 test.describe('published dataset', () => {
@@ -16,9 +22,8 @@ test.describe('published dataset', () => {
 
   // The pipeline rewrites this file, so only properties that hold for every run are checked.
   test('shows every published place, each with a reel, and skips none', async ({ page }) => {
-    const response = page.waitForResponse('**/data/umamap.json')
     await page.goto('/')
-    const { branches, posts, creators, stations, areas } = (await (await response).json()) as Dataset
+    const { branches, posts, creators, stations, areas } = await served(page)
     expect(branches.length).toBeGreaterThan(0)
     const ids = [branches, posts, creators, stations, areas].flat().map((x) => x.id)
     expect(ids.filter((id) => id.startsWith('fixture-'))).toEqual([])
@@ -37,9 +42,8 @@ test.describe('published dataset', () => {
   test('opens the detail of every place without a blank or broken field', async ({ page }) => {
     const errors: string[] = []
     page.on('pageerror', (e) => errors.push(e.message))
-    const response = page.waitForResponse('**/data/umamap.json')
     await page.goto('/')
-    const { branches } = (await (await response).json()) as Dataset
+    const { branches } = await served(page)
     await expect(page.locator('#places [data-branch]')).toHaveCount(branches.length)
     test.setTimeout(60_000 + branches.length * 300)
     // The page itself opens place after place. With a message to the browser for each step, 1,300 places take 12 minutes.

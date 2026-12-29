@@ -258,5 +258,9 @@
   {"name": "中華そば　いっけんめ", "address": "茨城県水戸市袴塚3-11-2", "checkedAt": "2026-12-28", "reason": "closed in July 2023", "source": "https://news.yahoo.co.jp/articles/ec297810614aa6217364a189866d4c2e760b8335"},
   {"name": "EATALY", "address": "東京都渋谷区神宮前1-14-30", "checkedAt": "2026-12-28", "reason": "closes on 2026-12-29", "source": "https://withharajuku.jp/"},
   {"name": "味楽", "address": "東京都杉並区高円寺南3-59-10", "checkedAt": "2026-12-28", "reason": "closed in March 2025", "source": "https://soba-machichuka-1010.com/machichuka/machichuka-suginami/miraku-koenji/"},
-  {"name": "トントン畑", "address": "埼玉県春日部市梅田2-5-9", "checkedAt": "2026-12-28", "reason": "closed on 2022-02-10", "source": "https://kasukabe.goguynet.jp/2022/01/30/tonton_andes_hum_heiten/"}
+  {"name": "トントン畑", "address": "埼玉県春日部市梅田2-5-9", "checkedAt": "2026-12-28", "reason": "closed on 2022-02-10", "source": "https://kasukabe.goguynet.jp/2022/01/30/tonton_andes_hum_heiten/"},
+  {"name": "点勝園", "address": "兵庫県神戸市兵庫区浜山通2-3-4", "checkedAt": "2026-12-28", "reason": "closed on 2026-09-30", "source": "https://kobe-journal.com/archives/8264524265.html"},
+  {"name": "dieci", "address": "大阪府大阪市北区天神橋1-1-11", "checkedAt": "2026-12-28", "reason": "the cafe closed on 2026-04-05, the shop below stayed", "source": "https://dieci-cafe.com/cafe/"},
+  {"name": "たから", "address": "兵庫県神戸市中央区琴ノ緒町5-4-11", "checkedAt": "2026-12-28", "reason": "closes on 2026-12-30", "source": "https://higashinada-journal.com/spot/other/122627/"},
+  {"name": "洋食の赤ちゃん", "address": "兵庫県神戸市東灘区御影塚町4-7-5", "checkedAt": "2026-12-28", "reason": "closed on 2025-12-14", "source": "https://higashinada-journal.com/spot/107696/"}
 ]
