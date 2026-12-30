@@ -286,5 +286,7 @@
   {"name": "ふじ亭", "address": "北海道室蘭市東町2-27-19", "checkedAt": "2026-12-28", "reason": "closed on 2023-04-25", "source": "https://tetsuhako.hatenablog.com/entry/muroran-fujitei"},
   {"name": "WAVY", "address": "宮城県仙台市青葉区本町2-16-15", "checkedAt": "2026-12-28", "reason": "closed on 2023-08-31", "source": "https://sendaiminami-tusin.com/wavy-close2308/"},
   {"name": "愛とうなぎ", "address": "福岡県福岡市中央区大手門3-9-10", "checkedAt": "2026-12-28", "reason": "closed on 2026-05-10", "source": "https://pukutoco.com/sushi-deshibeya-0709open/"},
-  {"name": "唐木屋", "address": "福岡県福岡市城南区七隈4-8-10", "checkedAt": "2026-12-28", "reason": "closed, the building is gone (noted 2026-06-23)", "source": "https://senior-knowledge.com/hakata-ramen-01/"}
+  {"name": "唐木屋", "address": "福岡県福岡市城南区七隈4-8-10", "checkedAt": "2026-12-28", "reason": "closed, the building is gone (noted 2026-06-23)", "source": "https://senior-knowledge.com/hakata-ramen-01/"},
+  {"name": "たんろん 本店", "address": "兵庫県西宮市城ケ堀町2-13", "checkedAt": "2026-12-30", "reason": "closed on 2026-09-30", "source": "https://harimap.com/tanron-nishinomiya-close-20260930/"},
+  {"name": "KENzo cafe&bar", "address": "長野県長野市若里2-8-20", "checkedAt": "2026-12-30", "reason": "closed on 2026-12-30", "source": "https://kaiten-heiten.com/kenzo-cafebar"}
 ]
