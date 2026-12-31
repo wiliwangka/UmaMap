@@ -288,5 +288,18 @@
   {"name": "愛とうなぎ", "address": "福岡県福岡市中央区大手門3-9-10", "checkedAt": "2026-12-28", "reason": "closed on 2026-05-10", "source": "https://pukutoco.com/sushi-deshibeya-0709open/"},
   {"name": "唐木屋", "address": "福岡県福岡市城南区七隈4-8-10", "checkedAt": "2026-12-28", "reason": "closed, the building is gone (noted 2026-06-23)", "source": "https://senior-knowledge.com/hakata-ramen-01/"},
   {"name": "たんろん 本店", "address": "兵庫県西宮市城ケ堀町2-13", "checkedAt": "2026-12-30", "reason": "closed on 2026-09-30", "source": "https://harimap.com/tanron-nishinomiya-close-20260930/"},
-  {"name": "KENzo cafe&bar", "address": "長野県長野市若里2-8-20", "checkedAt": "2026-12-30", "reason": "closed on 2026-12-30", "source": "https://kaiten-heiten.com/kenzo-cafebar"}
+  {"name": "KENzo cafe&bar", "address": "長野県長野市若里2-8-20", "checkedAt": "2026-12-30", "reason": "closed on 2026-12-30", "source": "https://kaiten-heiten.com/kenzo-cafebar"},
+  {"name": "ポコバーグ", "address": "兵庫県西宮市山口町下山口2-1-7", "checkedAt": "2026-12-31", "reason": "closed on 03-31, reported by a local news site", "source": "https://nishi2.jp/325371/"},
+  {"name": "ベイエリア81", "address": "兵庫県西宮市城ケ堀町2-22", "checkedAt": "2026-12-31", "reason": "closed on 2026-03-14", "source": "https://nishi2.jp/en/317273/"},
+  {"name": "平凡くじら屋", "address": "北海道札幌市南区真駒内上町3-2-11", "checkedAt": "2026-12-31", "reason": "closed on 2026-08-31", "source": "https://makomanai.blog/archives/heibonkujiraya-closed/"},
+  {"name": "ラーメンきずな", "address": "岡山県岡山市北区野田屋町1-2-16", "checkedAt": "2026-12-31", "reason": "closed on 2026-08-16, moved to Gakunancho 2-6-19", "source": "https://onisanpo.com/open/107355/"},
+  {"name": "鶏っぷ別邸", "address": "福井県鯖江市有定町2-3-2", "checkedAt": "2026-12-31", "reason": "closed in December 2025, merged with the main shop in Echizen", "source": "https://x.com/menya_torip"},
+  {"name": "レストランとと", "address": "北海道札幌市中央区南四条西22-2-2", "checkedAt": "2026-12-31", "reason": "closed in November 2026", "source": "https://sapporochuo.goguynet.jp/2026/11/10/post-50187/"},
+  {"name": "とんかつ　八千代", "address": "三重県鈴鹿市白子4-6-16", "checkedAt": "2026-12-31", "reason": "closed in February 2026", "source": "https://suzuka-kameyama.goguynet.jp/2026/02/27/tonkatsuyachiyo/"},
+  {"name": "肉のよいち", "address": "愛知県稲沢市小池3-13-2", "checkedAt": "2026-12-31", "reason": "closed in early 2026", "source": "https://x.com/Lv1730/status/2031648823647297998?lang=ja"},
+  {"name": "びわこラーメン挑", "address": "滋賀県草津市西渋川1-23-3", "checkedAt": "2026-12-31", "reason": "closes on 2026-12-31", "source": "https://kusatsuritto.goguynet.jp/2026/11/28/chonaruse/"},
+  {"name": "わだや", "address": "長野県長野市西和田1-27-12", "checkedAt": "2026-12-31", "reason": "closed on 2025-08-01", "source": "https://nagano.goguynet.jp/2025/08/11/wadayanagano-2/"},
+  {"name": "山とも庵", "address": "長野県長野市三輪9-49-28", "checkedAt": "2026-12-31", "reason": "closed in October 2024", "source": "https://nagano.goguynet.jp/2024/10/31/yamatomoannagano/"},
+  {"name": "ハイマウント", "address": "栃木県小山市八幡町1-1-18", "checkedAt": "2026-12-31", "reason": "burnt down in April 2024, moved to Nishijonan 4-20-7", "source": "https://ramendb.supleks.jp/s/163952.html"},
+  {"name": "スープカレーハウス しっぽ", "address": "岩手県花巻市一日市6-1", "checkedAt": "2026-12-31", "reason": "closed on 2025-03-30", "source": "https://map.yahoo.co.jp/v3/place/ZSPQMaoJHOY/review"}
 ]
