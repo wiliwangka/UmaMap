@@ -4,7 +4,7 @@
 
 A map of Tokyo restaurants that food creators show in short videos: TikTok, YouTube Shorts, Instagram Reels and Facebook Reels. It is already filled in when you open it, in Traditional Chinese, English and Japanese. Every place links to its reels, and its address is matched with a place on OpenStreetMap or approved by the owner. No account, no ads, no ratings copied from other sites.
 
-**Status:** live at https://umamap.pages.dev. It has 3,897 restaurants (2026-12-28), about two thirds of them in Tokyo.
+**Status:** live at https://umamap.pages.dev. It has 5,240 restaurants (2026-12-30), about half of them in Tokyo.
 
 ## Run the site
 ```bash
