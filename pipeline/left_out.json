@@ -301,5 +301,16 @@
   {"name": "わだや", "address": "長野県長野市西和田1-27-12", "checkedAt": "2026-12-31", "reason": "closed on 2025-08-01", "source": "https://nagano.goguynet.jp/2025/08/11/wadayanagano-2/"},
   {"name": "山とも庵", "address": "長野県長野市三輪9-49-28", "checkedAt": "2026-12-31", "reason": "closed in October 2024", "source": "https://nagano.goguynet.jp/2024/10/31/yamatomoannagano/"},
   {"name": "ハイマウント", "address": "栃木県小山市八幡町1-1-18", "checkedAt": "2026-12-31", "reason": "burnt down in April 2024, moved to Nishijonan 4-20-7", "source": "https://ramendb.supleks.jp/s/163952.html"},
-  {"name": "スープカレーハウス しっぽ", "address": "岩手県花巻市一日市6-1", "checkedAt": "2026-12-31", "reason": "closed on 2025-03-30", "source": "https://map.yahoo.co.jp/v3/place/ZSPQMaoJHOY/review"}
+  {"name": "スープカレーハウス しっぽ", "address": "岩手県花巻市一日市6-1", "checkedAt": "2026-12-31", "reason": "closed on 2025-03-30", "source": "https://map.yahoo.co.jp/v3/place/ZSPQMaoJHOY/review"},
+  {"name": "山神山人 仙台店", "address": "宮城県仙台市若林区六丁の目東町1-63", "checkedAt": "2026-12-31", "reason": "closed on 2026-09-30, moving", "source": "https://sendai-tushin.jp/2026/09/23/post-530825/"},
+  {"name": "手打ちそば　中むら", "address": "埼玉県さいたま市中央区本町東3-8-12", "checkedAt": "2026-12-31", "reason": "closed on 03-28, now another soba shop, Tsumugi", "source": "https://omiya.keizai.biz/headline/2259"},
+  {"name": "麺ゃ！サンポルコ", "address": "大阪府岸和田市藤井町1-16-33", "checkedAt": "2026-12-31", "reason": "renamed, and moved to Gokenyamachi 2-2 in April 2026", "source": "https://map.yahoo.co.jp/v3/place/PLhQKv_BwFQ"},
+  {"name": "麺匠ぼんてん", "address": "宮城県仙台市宮城野区榴岡4-4-7", "checkedAt": "2026-12-31", "reason": "closed on 2025-07-31, moved to Okura", "source": "https://sendaiminami-tusin.com/ramen250701/"},
+  {"name": "カフェ kinmokusei", "address": "大阪府大阪市北区中崎西3-1-5", "checkedAt": "2026-12-31", "reason": "closed in October 2026", "source": "https://osakalucci.jp/nakazakityou-cafe"},
+  {"name": "TABLES", "address": "大阪府大阪市西区南堀江2-9-10", "checkedAt": "2026-12-31", "reason": "closed on 2026-07-31", "source": "https://www.openrice.com/en/osaka-kobe/r-tables-coffee-bakery-diner-awaza-nishinagahori-r607614"},
+  {"name": "中華料理 麒麟", "address": "秋田県横手市条里3-12-17", "checkedAt": "2026-12-31", "reason": "closed on 2025-11-20", "source": "https://dochaku.com/yokotekirin-close"},
+  {"name": "ラーメン ギタギタ", "address": "栃木県宇都宮市西川田本町3-9-8", "checkedAt": "2026-12-31", "reason": "closed without an end date since 2026-05-31", "source": "https://utsunomiya.goguynet.jp/2026/05/09/gitagita-2/"},
+  {"name": "にしのみや", "address": "富山県富山市西宮町7-54", "checkedAt": "2026-12-31", "reason": "closed 2026-05-20", "source": "https://toyamadays.com/archives/48465470.html"},
+  {"name": "ファミリーレストラン 堀井", "address": "富山県高岡市内免3-7-15", "checkedAt": "2026-12-31", "reason": "closed June 2025", "source": "https://takaoka.goguynet.jp/2025/06/17/horii/"},
+  {"name": "麺家秀吉", "address": "秋田県横手市朝日が丘3-6-1", "checkedAt": "2026-12-31", "reason": "closed 2024-12-18", "source": "https://note.com/kaneyan_akita/n/n4ffb1b323e58"}
 ]
