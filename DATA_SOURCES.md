@@ -35,7 +35,7 @@ Four places are named in a reel that gives no address. Their addresses were conf
 - Tabelog listings: its [terms](https://tabelog.com/help/rules/) (articles 8 and 9, read directly) prohibit copying or storing them without consent, and its site shows a bot check. We never contact it. A few places link to their Tabelog page because OpenStreetMap lists it as their website.
 - Instagram, Facebook and TikTok search: needs a login, so nothing is collected from it. The site only offers visitors a search link.
 
-YouTube policy also requires API data to be refreshed or deleted within 30 days and restricts combining its metrics with other data ([developer policies](https://developers.google.com/youtube/terms/developer-policies), search summary). UmaMap stores no view or like counts.
+YouTube policy also requires API data to be refreshed or deleted within 30 days and forbids new metrics made from it ([developer policies](https://developers.google.com/youtube/terms/developer-policies), III.E.4, read on 2027-01-01). `umamap popularity` renews titles, channel names, views and likes: one unit for 50 Shorts, so about 330 units for all. Instagram gives views and likes through Business Discovery in the same command. Meta sets no number of days, but data that is no longer needed has to go. Run it every week, then `umamap run`.
 
 ## Location data
 | Source | Use | Terms |
@@ -49,7 +49,7 @@ The public Overpass servers were overloaded during setup (502/504). For heavier 
 ## Dataset
 `pipeline/seeds/reels.json`: 713 reels (692 TikTok, 21 YouTube Shorts). 628 of them are in the published data: 621 in Japanese, 5 in English and 2 in Traditional Chinese. The others name places that wait in the review queue.
 
-`pipeline/seeds/youtube_channels.json`: 16,835 YouTube Shorts (2026-12-25), found by `scan-channels` through the official API and written by `link-shorts`. 16,171 of them are in the local data. With both files, the local data has 5,589 places and 17,783 reels.
+`pipeline/seeds/youtube_channels.json`: 17,062 YouTube Shorts (2026-12-25), found by `scan-channels` through the official API and written by `link-shorts`. 16,396 of them are in the local data. With both files, the local data has 5,703 places and 18,008 reels.
 
 The first dataset came from two blogs and individual videos; it is retired.
 

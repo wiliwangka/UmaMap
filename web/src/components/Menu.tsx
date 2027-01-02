@@ -1,6 +1,6 @@
 import { useId, useState } from 'react'
 import { formatDate, type Key } from '../i18n'
-import { AREA } from '../config'
+import { AREA, CONTACT_EMAIL, DATA_URL, LEGAL_DATE } from '../config'
 import { useApp } from '../store/app'
 import { CURRENCIES, THEMES, usePrefs, useT, type Currency, type Theme } from '../store/prefs'
 import { Dialog } from './Dialog'
@@ -50,6 +50,54 @@ export function MenuDialog() {
       <button type="button" className="btn mt-6 w-full justify-between!" onClick={() => set({ dialog: 'about' })}>
         {t('about')}<span className="-rotate-90"><Icon name="down" size={18} /></span>
       </button>
+      <LegalButton />
+    </Dialog>
+  )
+}
+
+function LegalButton() {
+  const { t } = useT()
+  return (
+    <button type="button" className="btn mt-3 w-full justify-between!" onClick={() => useApp.getState().set({ dialog: 'legal' })}>
+      {t('legal')}<span className="-rotate-90"><Icon name="down" size={18} /></span>
+    </button>
+  )
+}
+
+/** YouTube's developer policies ask for its terms, Google's privacy policy and a privacy policy of our own. */
+export function LegalDialog() {
+  const { t, lang } = useT()
+  const link = (href: string, name: string) => <p><a className="link inline-block py-2.5" href={href} target="_blank" rel="noopener noreferrer">{name}</a></p>
+  return (
+    <Dialog title={t('legal')} onClose={() => useApp.getState().set({ dialog: null })}>
+      <p className="text-[13px] text-ink2">{t('legalUpdated', { d: formatDate(LEGAL_DATE, lang) })}</p>
+      <section className="mt-3 space-y-2">
+        <h3 className="h-sec">{t('termsTitle')}</h3>
+        <p>{t('termsText')}</p>
+        <p>{t('termsYoutube')}</p>
+        {link('https://www.youtube.com/t/terms', 'YouTube Terms of Service')}
+      </section>
+      <section className="mt-4 space-y-2">
+        <h3 className="h-sec">{t('privacyTitle')}</h3>
+        <p>{t('privacyText')}</p>
+        <p>{t('privacyOthers')}</p>
+        <p>{t('privacyYoutube')}</p>
+        {link('https://www.google.com/policies/privacy', 'Google Privacy Policy')}
+        <p>{t('privacyInstagram')}</p>
+      </section>
+      {CONTACT_EMAIL && (
+        <section className="mt-4">
+          <h3 className="h-sec">{t('removalTitle')}</h3>
+          <p className="mt-1">{t('removalText')}</p>
+          <p><a className="link inline-block py-2.5 break-all" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+        </section>
+      )}
+      <section className="mt-4 space-y-2">
+        <h3 className="h-sec">{t('licenceTitle')}</h3>
+        <p>{t('licenceText')}</p>
+        {link('https://opendatacommons.org/licenses/odbl/1-0/', 'Open Database License (ODbL) 1.0')}
+        <p><a className="link inline-block py-2.5" href={DATA_URL} download="umamap.json">{t('licenceDownload')}</a></p>
+      </section>
     </Dialog>
   )
 }
@@ -87,6 +135,7 @@ export function AboutDialog() {
         </div>
       )}
       {sections.map(([h, p]) => <section key={h} className="mt-4"><h3 className="h-sec">{t(h)}</h3><p className="mt-1">{t(p, { name: AREA.names[lang] })}</p></section>)}
+      <LegalButton />
       <section className="mt-4">
         <h3 className="h-sec">{t('aboutAttribution')}</h3>
         <ul className="mt-1">

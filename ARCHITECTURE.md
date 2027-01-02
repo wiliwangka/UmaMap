@@ -38,7 +38,7 @@ Recommendations come only from reels: TikTok videos, Instagram Reels, YouTube Sh
 1. **Nothing invented.** Unknown is `null` and is displayed as unknown. Every non-null fact about a branch has a provenance row.
 2. **Publishing gate.** A branch is published only when a real source mentions it AND its location is confirmed: the source's address geocodes to building-number level (GSI) AND a similarly named OSM food POI lies within 150 m; or a human approved it in the review queue. Everything else goes to the queue with a reason.
 3. **Branches never merge on name alone.** Two mentions merge only if normalized names are similar AND the location agrees (same address, or within 80 m) or the branch name agrees. A mention naming a multi-branch chain without a branch goes to review.
-4. **No third-party ratings.** Google, Tabelog, view and like counts are never stored or shown.
+4. **No third-party ratings.** Google and Tabelog ratings are never stored or shown. Views and likes from YouTube and Instagram are kept for at most 30 days in `reel_popularity`. They only order the reels of one place, each platform by its own views, and are never published, added up or put in backups. `popularityCheckedAt` in the data is the age of the oldest one used: after 30 days the site puts the newest reels first again, and hides YouTube titles and channel names.
 5. **No copied content.** Store facts, links, creator names and permitted oEmbed metadata. No article prose, photos, thumbnails or video files.
 6. YouTube metadata (title, channel name) has `metadata_checked_at`, is refreshed before 30 days, and is blanked if it cannot be refreshed.
 7. Synthetic fixtures live only under test folders, have ids starting `fixture-`, and the exporter rejects such ids.

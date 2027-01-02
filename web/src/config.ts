@@ -2,6 +2,11 @@ import type { Category, Lang } from './types'
 
 export const DATA_URL = '/data/umamap.json'
 
+/** Where creators and restaurants can ask for a removal. Public, so never a personal address. */
+export const CONTACT_EMAIL = 'Umamap.jp@gmail.com'
+/** When the terms or the privacy policy last changed. Visitors who agreed before that are told again. */
+export const LEGAL_DATE = '2027-01-02'
+
 /** The area with a list of every food place. Its file loads only when the visitor asks for it. */
 export const AREA: { id: string; names: Record<Lang, string>; searchName: string } = {
   id: 'ueno', names: { 'zh-Hant': '上野站', en: 'Ueno Station', ja: '上野駅' }, searchName: '上野',

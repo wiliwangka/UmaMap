@@ -901,6 +901,17 @@
       "title": "Generatedat",
       "type": "string"
     },
+    "popularityCheckedAt": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Popularitycheckedat"
+    },
     "attributions": {
       "items": {
         "$ref": "#/$defs/Attribution"
@@ -947,6 +958,7 @@
   "required": [
     "schemaVersion",
     "generatedAt",
+    "popularityCheckedAt",
     "attributions",
     "areas",
     "stations",

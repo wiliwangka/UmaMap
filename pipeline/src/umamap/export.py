@@ -18,6 +18,7 @@ from .reels import is_reel, reel_platform
 from .store import waits_for_youtube
 
 ATTRIBUTIONS = [
+    {"name": "UmaMap restaurant list", "url": "https://opendatacommons.org/licenses/odbl/1-0/", "license": "ODbL 1.0"},
     {"name": "© OpenStreetMap contributors", "url": "https://www.openstreetmap.org/copyright", "license": "ODbL 1.0"},
     {"name": "国土地理院 (GSI) address search", "url": "https://maps.gsi.go.jp/development/ichiran.html",
      "license": "GSI website terms of use"},
@@ -26,6 +27,8 @@ ATTRIBUTIONS = [
 ]  # fmt: skip
 FIXTURE_PREFIX = "fixture-"
 STATION_RADIUS_M = 30_000  # the app calls a visitor "near" up to this distance too (COVERED_M)
+POPULARITY_DAYS = 20  # the site may use them until they are 30 days old, so every export is good for 10 days or more
+PLATFORM_ORDER = ("youtube", "instagram", "tiktok", "facebook")
 BLANK_CREATOR = "YouTube"  # shown when a channel name had to be removed (rule 6)
 
 # Dataset field -> provenance field. Every non-null value must have a row.
@@ -73,6 +76,16 @@ def _creators_to_publish(db: sqlite3.Connection) -> dict[str, str]:
     return publish
 
 
+def _popular_first(mention: sqlite3.Row, numbers: sqlite3.Row | None) -> tuple[int, int, int]:
+    """Platform by platform, each by its own views. Likes only decide between equal or unknown views."""
+    views, likes = (numbers["views"], numbers["likes"]) if numbers else (None, None)
+    return (
+        PLATFORM_ORDER.index(reel_platform(mention["url"])),
+        -(-1 if views is None else views),
+        -(-1 if likes is None else likes),
+    )
+
+
 def build(db: sqlite3.Connection, cfg: Config) -> dict:
     now = cfg.now()
     expired_before = (now - timedelta(days=EXPIRE_AFTER_DAYS)).isoformat().replace("+00:00", "Z")
@@ -92,7 +105,10 @@ def build(db: sqlite3.Connection, cfg: Config) -> dict:
             f"{gone['entity_id']}: {gone['field']} comes from {gone['source']}, which is no longer stored. "
             "Run `umamap resolve` first, or `umamap run`"
         )
+    numbers_from = (now - timedelta(days=POPULARITY_DAYS)).isoformat().replace("+00:00", "Z")
     publish = _creators_to_publish(db)
+    popular = {r["url"]: r for r in db.execute("SELECT * FROM reel_popularity WHERE checked_at >= ?", (numbers_from,))}
+    used_numbers: list[str] = []
     branches, used_posts, used_areas = [], set(), set()
     rows = db.execute(
         """SELECT b.*, h.osm AS hours, h.source AS hours_source, h.checked_at AS hours_checked, h.last_order,
@@ -103,13 +119,16 @@ def build(db: sqlite3.Connection, cfg: Config) -> dict:
     ).fetchall()
     for b in rows:
         mentions = db.execute(
-            """SELECT m.post_id, m.timestamp_seconds, p.creator_id, p.platform, p.published_at
+            """SELECT m.post_id, m.timestamp_seconds, p.creator_id, p.platform, p.published_at, p.url
                FROM mentions m JOIN posts p ON p.id = m.post_id
                WHERE m.branch_id = ? AND p.available = 1 ORDER BY p.published_at DESC, m.post_id, m.id""",
             (b["id"],),
         ).fetchall()
         if not mentions:
             continue
+        if popular:
+            mentions.sort(key=lambda m: _popular_first(m, popular.get(m["url"])))  # equal ones stay newest first
+            used_numbers += [popular[m["url"]]["checked_at"] for m in mentions if m["url"] in popular]
         used_posts |= {m["post_id"] for m in mentions}
         used_areas.add(b["area_id"])
         score, reasons = rank(
@@ -160,6 +179,7 @@ def build(db: sqlite3.Connection, cfg: Config) -> dict:
     return {
         "schemaVersion": 1,
         "generatedAt": cfg.now_iso(),
+        "popularityCheckedAt": min(used_numbers, default=None),
         "attributions": ATTRIBUTIONS,
         "areas": [
             {"id": a["id"], "names": {"zh-Hant": a["name_zh"], "en": a["name_en"], "ja": a["name_ja"]},

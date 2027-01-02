@@ -71,6 +71,8 @@ export interface Branch {
 export interface Dataset {
   schemaVersion: 1
   generatedAt: string
+  /** Set while the reels of a place are in order of popularity. Without it, the newest come first. */
+  popularityCheckedAt: string | null
   attributions: { name: string; url: string; license: string }[]
   areas: Area[]
   stations: Station[]

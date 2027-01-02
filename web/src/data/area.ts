@@ -2,14 +2,15 @@ import { distanceM } from '../lib/geo'
 import { creatorUrl, reelKey, safeUrl, siteUrl } from '../lib/url'
 import { CATEGORIES, KINDS, type AreaData, type AreaPlace, type AreaVideo, type Branch, type Category, type LatLng, type Post } from '../types'
 import {
-  arr, Bad, collect, DatasetError, date, dateOrNull, isObj, lat, lng, num, numOrNull, obj, oneOfOrNull, reel, str, strOrNull, type ValidationOptions,
+  arr, Bad, collect, DatasetError, date, dateOrNull, isCurrent, isObj, lat, lng, num, numOrNull, obj, oneOfOrNull, reel, str, strOrNull, type ValidationOptions,
 } from './parse'
 
 function parseVideo(v: unknown): AreaVideo {
   const o = obj(v)
   const link = reel(o)
+  const show = link.platform !== 'youtube' || isCurrent(date(o.checkedAt))
   return {
-    ...link, title: strOrNull(o.title), creator: strOrNull(o.creator), creatorUrl: creatorUrl(link.platform, o.creatorUrl), checkedAt: date(o.checkedAt),
+    ...link, title: show ? strOrNull(o.title) : null, creator: show ? strOrNull(o.creator) : null, creatorUrl: creatorUrl(link.platform, o.creatorUrl), checkedAt: date(o.checkedAt),
   }
 }
 function videoOrNothing(v: unknown): AreaVideo[] {

@@ -78,6 +78,12 @@ def backup(cfg: Config, db: sqlite3.Connection, label: str = "") -> Path:
     dest = sqlite3.connect(partial)
     try:
         db.backup(dest)
+        # Copies are kept for longer than the 30 days that YouTube allows for its data. A refresh fills it in again.
+        if dest.execute("SELECT 1 FROM sqlite_master WHERE name = 'reel_popularity'").fetchone():
+            dest.execute("DELETE FROM reel_popularity")
+            dest.execute("UPDATE posts SET title = NULL, metadata_checked_at = NULL WHERE platform = 'youtube'")
+            dest.execute("UPDATE creators SET name = NULL, metadata_checked_at = NULL WHERE platform = 'youtube'")
+            dest.commit()
     finally:
         dest.close()
     partial.replace(target)

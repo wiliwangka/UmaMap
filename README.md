@@ -4,13 +4,16 @@
 
 A map of Tokyo restaurants that food creators show in short videos: TikTok, YouTube Shorts, Instagram Reels and Facebook Reels. It is already filled in when you open it, in Traditional Chinese, English and Japanese. Every place links to its reels, and its address is matched with a place on OpenStreetMap or approved by the owner. No account, no ads, no ratings copied from other sites.
 
-**Status:** live at https://umamap.pages.dev. It has 5,240 restaurants (2026-12-30), about half of them in Tokyo.
+**Status:** live at https://umamap.pages.dev. It has 5,703 restaurants (2027-01-02), about half of them in Tokyo.
 
 ## Run the site
 ```bash
+curl --compressed -o web/public/data/umamap.json https://umamap.pages.dev/data/umamap.json  # a new clone only
 cd web && npm install && npm run dev
 ```
 Open http://localhost:5178.
+
+The map data (`web/public/data/umamap.json`) is no longer tracked here since 2027-01-02, because it holds YouTube titles that may only be kept for 30 days. Take it from the live site as above, or make it with the pipeline below. Without it, the browser tests of the real data are skipped.
 
 ## Update the data
 Needs [uv](https://docs.astral.sh/uv/). The first line is needed once.
@@ -19,6 +22,12 @@ cd pipeline && sh scripts/setup_env.sh
 uv run umamap run
 ```
 `uv run umamap review` opens a page on this computer for approving or rejecting places the pipeline could not confirm. Run `uv run umamap export` afterwards to update the site's data.
+
+### Every week
+```bash
+uv run --env-file ../.env umamap popularity && uv run umamap run && uv run umamap area ueno
+```
+This renews views, likes, titles and channel names, which may be kept for 30 days. If it is missed, the site hides YouTube's titles and names and puts the newest reels first.
 
 ### Every food place around a station
 ```bash
@@ -45,3 +54,6 @@ Optional keys go in `.env`, copied from `.env.example`. Nothing requires one.
 [Collecting reels](COLLECTION.md) · [Deployment](DEPLOY.md) · [Architecture](ARCHITECTURE.md) · [Data sources](DATA_SOURCES.md) · [Decisions](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Handover](HANDOVER.md)
 
 Contains data © OpenStreetMap contributors, available under the ODbL.
+
+## Licence of the data
+The restaurant list (`web/public/data/`) contains data from OpenStreetMap and is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Credit "UmaMap" and "© OpenStreetMap contributors", and share changed versions under the same licence. It does not cover reels, their titles or creator names, which belong to others.

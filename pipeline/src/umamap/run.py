@@ -16,6 +16,7 @@ from .extract import choose
 from .gsi import Gsi
 from .http import FetchError, Http
 from .oembed import refresh_youtube
+from .popularity import forget_old
 from .report import write_report
 from .resolve import Resolver, Summary
 from .shorts import purge
@@ -87,6 +88,7 @@ def run(cfg: Config, http: Http, force: bool = False, only=None) -> dict:
                     channels.purge(cfg)
                 except FetchError as exc:
                     out["shorts"] = str(exc)
+                forget_old(db, cfg)
                 out["adapters"] = ingest(db, cfg, http, log, only)
                 out["youtube_metadata"] = refresh_youtube(db, http, cfg)
                 log("youtube_metadata", **out["youtube_metadata"])

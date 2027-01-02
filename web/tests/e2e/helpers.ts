@@ -14,6 +14,10 @@ export const test = base.extend<{ errors: string[] }>({
     page.on('console', (m) => {
       if (/Content Security Policy/i.test(m.text())) errors.push(m.text())
     })
+    // Visitors who have agreed to the terms before. The test of that notice clears this.
+    await page.addInitScript(() => {
+      if (!localStorage.getItem('umamap.prefs')) localStorage.setItem('umamap.prefs', JSON.stringify({ agreed: '2999-01-01' }))
+    })
     await use(errors)
     expect(errors).toEqual([])
   }, { auto: true }],
@@ -29,6 +33,7 @@ export const rows = (page: Page) => page.locator('#places [data-branch]')
 /** A whole list entry: the button that opens the place, the save button and the reel links. */
 export const entry = (page: Page, n: number) => page.locator('#places li').filter({ has: page.locator(`[data-branch="fixture-branch-${n}"]`) })
 export const useLang = (page: Page, lang: string) => page.addInitScript((l) => {
-  if (!localStorage.getItem('umamap.prefs')) localStorage.setItem('umamap.prefs', JSON.stringify({ lang: l }))
+  const prefs = JSON.parse(localStorage.getItem('umamap.prefs') ?? '{}') as Record<string, unknown>
+  if (!prefs.lang) localStorage.setItem('umamap.prefs', JSON.stringify({ ...prefs, lang: l }))
 }, lang)
 export const mapReady = (page: Page) => expect(page.getByTestId('map')).toHaveAttribute('data-ready', 'true')

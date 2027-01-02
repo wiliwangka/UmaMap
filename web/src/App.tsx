@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { AboutDialog, MenuDialog } from './components/Menu'
+import { AboutDialog, LegalDialog, MenuDialog } from './components/Menu'
 import { Detail, DetailBar } from './components/Detail'
 import { Discover } from './components/Discover'
 import { FilterDialog } from './components/FilterDialog'
@@ -11,12 +11,13 @@ import { QuickChips } from './components/Chips'
 import { Saved } from './components/Saved'
 import { SearchBox } from './components/SearchBox'
 import { Sheet } from './components/Sheet'
+import { LEGAL_DATE } from './config'
 import { placeName, type Key } from './i18n'
 import { applyFilters, filterPlaces, type Outcome } from './lib/filters'
 import { useDark, useDesktop, useHours, useNow } from './lib/hooks'
 import { openStates } from './lib/hours'
 import { originPoint, useApp, type GeoStatus, type Tab } from './store/app'
-import { useT } from './store/prefs'
+import { usePrefs, useT } from './store/prefs'
 import { useSaved } from './store/saved'
 
 const NOTHING: Outcome = { results: [], unknownHours: 0, unknownPrice: 0, unknownAudience: 0 }
@@ -77,6 +78,7 @@ export function App() {
   const [mapFailed, setMapFailed] = useState(false)
   const [tilesFailed, setTilesFailed] = useState(false)
   const [geoSeen, setGeoSeen] = useState<GeoStatus | null>(null)
+  const agreed = usePrefs((s) => s.agreed)
   const hours = useHours(filters.openNow)
   const main = useRef<HTMLDivElement>(null)
 
@@ -174,6 +176,13 @@ export function App() {
   const geoKey = GEO_NOTICE[geo]
   const notices = (
     <>
+      {(!agreed || agreed < LEGAL_DATE) && (
+        <Notice>
+          {t('legalNotice')}{' '}
+          <button type="button" className="link -my-2.5 min-h-11 font-semibold" onClick={(e) => { e.currentTarget.focus(); app.set({ dialog: 'legal' }) }}>{t('legalRead')}</button>{' '}
+          <button type="button" className="-my-2.5 ml-3 min-h-11 min-w-11 font-bold underline underline-offset-4" onClick={() => usePrefs.getState().set({ agreed: LEGAL_DATE })}>{t('legalAgree')}</button>
+        </Notice>
+      )}
       {!app.online && <Notice>{t('offline')}</Notice>}
       {app.link === 'checking' && <Notice>{t('linkChecking')}</Notice>}
       {app.link === 'missing' && <Notice onClose={() => app.set({ link: null })}>{t('linkMissing')}</Notice>}
@@ -272,6 +281,7 @@ export function App() {
       {dialog === 'filters' && <FilterDialog outcome={outcome} others={others} />}
       {dialog === 'menu' && <MenuDialog />}
       {dialog === 'about' && <AboutDialog />}
+      {dialog === 'legal' && <LegalDialog />}
 
       <div aria-live="polite" className="pointer-events-none absolute inset-x-3 bottom-[max(20px,env(safe-area-inset-bottom))] z-50 flex justify-center">
         {toast && (

@@ -319,3 +319,33 @@ describe('pins at one address', () => {
     expect(places[0]).toEqual(at('a')) // the saved position is untouched
   })
 })
+
+describe('numbers and names from YouTube', () => {
+  const DAY = 86_400_000
+  const ago = (days: number) => new Date(Date.now() - days * DAY).toISOString()
+  const load = (patch: object) => validateDataset({ ...reelsFixture, ...patch }, { allowFixtures: true }).dataset
+  const dated = reelsFixture.posts.map((p, i) => ({ ...p, publishedAt: `2026-0${i + 1}-01` }))
+  const first = (data: ReturnType<typeof load>) => indexDataset(data).recommenders.get('fixture-branch-0')
+  const ids = (list?: { post: { id: string } }[]) => list?.map((r) => r.post.id.replace('fixture-post-', ''))
+  const given = ['tt', 'tt-2', 'reel', 'fb', 'short', '0', '1']
+
+  it('keep the order of popularity in an opened place, and mix the platforms in the list', () => {
+    const found = first(load({ posts: dated, popularityCheckedAt: ago(1) }))
+    expect(ids(found?.reels)).toEqual(given)
+    expect(ids(found?.listed)?.slice(0, 2)).toEqual(['tt', 'reel'])
+  })
+  it('stop deciding the order after 30 days, and the newest come first', () => {
+    const data = load({ posts: dated, popularityCheckedAt: ago(31) })
+    expect(data.popularityCheckedAt).toBeNull()
+    const days = data.branches[0]?.mentions.map((m) => data.posts.find((p) => p.id === m.postId)?.publishedAt ?? '') ?? []
+    expect(days).toHaveLength(given.length)
+    expect(days).toEqual([...days].sort().reverse())
+  })
+  it('hide titles and channel names after 30 days, but only those from YouTube', () => {
+    const posts = reelsFixture.posts.map((p) => ({ ...p, title: 'T', checkedAt: ago(31) }))
+    const data = load({ posts })
+    for (const p of data.posts) expect(p.title).toBe(p.platform === 'youtube' ? null : 'T')
+    for (const c of data.creators) expect(c.name === '').toBe(c.platform === 'youtube')
+    expect(load({}).creators.every((c) => c.name !== '')).toBe(true)
+  })
+})

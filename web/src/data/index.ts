@@ -15,19 +15,19 @@ export interface Indexed {
   posts: Map<string, Post>
   creators: Map<string, Creator>
   /** Distinct facts about who recommended a branch. */
-  recommenders: Map<string, { creators: Creator[]; audiences: Set<Audience>; platforms: Set<ReelPlatform>; languages: Set<string>; reels: Reel[]; newest: string | null }>
+  recommenders: Map<string, { creators: Creator[]; audiences: Set<Audience>; platforms: Set<ReelPlatform>; languages: Set<string>; reels: Reel[]; listed: Reel[]; newest: string | null }>
 }
 
 const byId = <T extends { id: string }>(items: T[]) => new Map(items.map((i) => [i.id, i]))
 
-/** The data has the newest first. One from each platform and then one from each creator come before anybody's second. */
-function mixed(newest: Reel[]): Reel[] {
+/** One from each platform and then one from each creator come before anybody's second. */
+function mixed(ordered: Reel[]): Reel[] {
   const seen = new Set<string>()
-  const first = newest.filter(({ post }) => !seen.has(post.platform) && seen.add(post.platform))
+  const first = ordered.filter(({ post }) => !seen.has(post.platform) && seen.add(post.platform))
   first.forEach(({ creator }) => seen.add(creator.id))
-  const second = newest.filter((r) => !seen.has(r.creator.id) && seen.add(r.creator.id))
+  const second = ordered.filter((r) => !seen.has(r.creator.id) && seen.add(r.creator.id))
   const used = new Set([...first, ...second])
-  return [...used, ...newest.filter((r) => !used.has(r))]
+  return [...used, ...ordered.filter((r) => !used.has(r))]
 }
 
 export function indexDataset(data: Dataset): Indexed {
@@ -49,12 +49,16 @@ export function indexDataset(data: Dataset): Indexed {
       if (post.publishedAt && (!newest || Date.parse(post.publishedAt) > Date.parse(newest))) newest = post.publishedAt
     }
     const list = [...found.values()]
+    const ordered = [...reels.values()]
+    const listed = mixed(ordered)
     recommenders.set(b.id, {
       creators: list,
       audiences: new Set(list.flatMap((c) => c.audience ?? [])),
       platforms,
       languages: new Set([...reels.values()].flatMap(({ post }) => reelGroup(post.language) ?? [])),
-      reels: mixed([...reels.values()]),
+      // An opened place shows the most popular first. A list entry has room for two, so it shows two platforms.
+      reels: data.popularityCheckedAt ? ordered : listed,
+      listed,
       newest,
     })
   }

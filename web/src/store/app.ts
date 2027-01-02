@@ -37,7 +37,7 @@ interface AppState {
   selected: string | null
   hovered: string | null
   snap: Snap
-  dialog: 'filters' | 'menu' | 'about' | null
+  dialog: 'filters' | 'menu' | 'about' | 'legal' | null
   heatmap: boolean
   toast: Toast | null
   /** State of a shared link whose place is not in the data on screen. */

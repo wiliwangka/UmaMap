@@ -15,3 +15,5 @@ data/logs/
 web/dev-dist/
 web/test-results/
 web/playwright-report/
+# Holds YouTube titles, which may be kept for 30 days. Git would keep them for good.
+web/public/data/umamap.json

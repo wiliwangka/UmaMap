@@ -91,8 +91,8 @@ describe('names', () => {
 
 describe('preferences', () => {
   it('start with no chosen language and no exchange rate', () => {
-    expect(parsePrefs(null)).toEqual({ lang: null, theme: 'system', rates: {} })
-    expect(parsePrefs('{broken')).toEqual({ lang: null, theme: 'system', rates: {} })
+    expect(parsePrefs(null)).toEqual({ lang: null, theme: 'system', rates: {}, agreed: null })
+    expect(parsePrefs('{broken')).toEqual({ lang: null, theme: 'system', rates: {}, agreed: null })
     expect(parsePrefs('{"lang":"ja"}').lang).toBe('ja')
   })
   it.each([
@@ -102,6 +102,6 @@ describe('preferences', () => {
     expect(pickLang(wanted)).toBe(lang)
   })
   it('ignores values that make no sense', () => {
-    expect(parsePrefs('{"lang":"fr","theme":"dark","rates":{"TWD":-1,"CAD":0.95,"USD":3}}')).toEqual({ lang: null, theme: 'dark', rates: { CAD: 0.95 } })
+    expect(parsePrefs('{"lang":"fr","theme":"dark","rates":{"TWD":-1,"CAD":0.95,"USD":3}}')).toEqual({ lang: null, theme: 'dark', rates: { CAD: 0.95 }, agreed: null })
   })
 })

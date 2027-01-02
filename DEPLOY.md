@@ -60,10 +60,12 @@ Wrangler has no rollback command for Pages, so use the [dashboard](https://devel
 
 This needs at least two production deployments. Cloudflare deletes a deployment once it is older than 30 days and no longer among the newest 100.
 
-To do it from the terminal instead, rebuild an earlier commit and deploy it. Start in the repository's root folder:
+To go back to earlier code from the terminal, rebuild an earlier commit and deploy it. This keeps today's map data, which git does not hold since 2027-01-02. To go back to earlier data, use the dashboard. Start in the repository's root folder:
 ```bash
+DATA="$PWD/umamap/web/public/data/umamap.json"
 OLD="$(mktemp -d)"
 git archive COMMIT umamap/web | tar -x -C "$OLD"
+cp "$DATA" "$OLD/umamap/web/public/data/"
 cd "$OLD/umamap/web" && npm ci && npm run build
 DIST="$OLD/umamap/web/dist"
 ```
@@ -139,7 +141,7 @@ Then open the site on a phone and a computer. The map must draw, the list must f
 Visitors get the new version on their next visit.
 
 ## 7. Automatic deployments from GitHub
-Not in use. On 2026-12-23 the dashboard said the project was disconnected from the Git account. The linked repository now holds this folder. To use it, reconnect it in the dashboard and first set the root directory to `web`, the build command to `npm run build` and the output directory to `dist`. A push to the production branch would then replace the live site. This has not been tried.
+Not in use. On 2026-12-23 the dashboard said the project was disconnected from the Git account. The linked repository now holds this folder. To use it, reconnect it in the dashboard and first set the root directory to `web`, the build command to `npm run build` and the output directory to `dist`. A push to the production branch would then replace the live site. This has not been tried. Since 2027-01-02 the repository leaves out the map data (`web/public/data/umamap.json`), so a build from GitHub would go live without restaurants and show a loading error. Keep uploading from this Mac.
 
 ## 8. History
 - 2026-12-23: first deployment, by direct upload from commit `c08a04f`, approved by the owner. 29 places and 35 reels. The checks in section 5 passed, and the site was tried in Chrome's and Safari's engines at phone size.

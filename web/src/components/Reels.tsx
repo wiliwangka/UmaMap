@@ -12,9 +12,9 @@ import { Icon } from './Icon'
 
 const NONE: Reel[] = []
 /** In the order in which the reader can use them. */
-function useReels(branch: Branch): Reel[] {
+function useReels(branch: Branch, which: 'reels' | 'listed'): Reel[] {
   const { lang } = useT()
-  const reels = useApp((s) => s.ix?.recommenders.get(branch.id)?.reels) ?? NONE
+  const reels = useApp((s) => s.ix?.recommenders.get(branch.id)?.[which]) ?? NONE
   const asked = useApp((s) => s.filters.languages)
   return useMemo(() => readable(reels, asked, lang), [reels, asked, lang])
 }
@@ -27,7 +27,7 @@ const LISTED = 2
 /** Goes beside the entry's button, never inside it: each link opens the reel, not the place. */
 export function ReelLinks({ branch }: { branch: Branch }) {
   const { t, lang } = useT()
-  const reels = useReels(branch)
+  const reels = useReels(branch, 'listed')
   const shown = reels.slice(0, LISTED)
   const more = reels.length - shown.length
   return (
@@ -98,7 +98,7 @@ const AT_FIRST = 8
 export function Reels({ branch }: { branch: Branch }) {
   const { t } = useT()
   const [all, setAll] = useState(false)
-  const reels = useReels(branch)
+  const reels = useReels(branch, 'reels')
   const list = useRef<HTMLUListElement>(null)
   const showAll = () => {
     flushSync(() => setAll(true))

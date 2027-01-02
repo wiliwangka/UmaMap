@@ -40,6 +40,10 @@ export const dateOrNull = (v: unknown) => (typeof v === 'string' && !Number.isNa
 export const lat = (v: unknown) => num(v, -90, 90)
 export const lng = (v: unknown) => num(v, -180, 180)
 
+const KEEP_MS = 30 * 86_400_000
+/** YouTube lets us show its titles, names and numbers for 30 days. An old copy of the data can be opened later than that. */
+export const isCurrent = (checkedAt: string) => Date.now() - Date.parse(checkedAt) < KEEP_MS
+
 /** The reel an entry links to. Links sent in by visitors say "user"; every other entry has to name the platform of its link. */
 export function reel(o: Obj) {
   const found = reelLink(o.url)

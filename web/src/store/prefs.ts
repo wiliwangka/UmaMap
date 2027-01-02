@@ -10,9 +10,10 @@ export const CURRENCIES: readonly Currency[] = ['TWD', 'CAD']
 export type Rates = Partial<Record<Currency, number>>
 
 /** `lang` is null until the visitor chooses one. Until then their browser decides. */
-interface Prefs { lang: Lang | null; theme: Theme; rates: Rates }
+/** `agreed` is the date of the terms that the visitor has accepted. */
+interface Prefs { lang: Lang | null; theme: Theme; rates: Rates; agreed: string | null }
 const KEY = 'umamap.prefs'
-const defaults: Prefs = { lang: null, theme: 'system', rates: {} }
+const defaults: Prefs = { lang: null, theme: 'system', rates: {}, agreed: null }
 
 /** The first of the visitor's languages that we have, in their order. */
 export function pickLang(wanted: readonly string[]): Lang {
@@ -38,6 +39,7 @@ export function parsePrefs(raw: string | null): Prefs {
       lang: LANGS.includes(v?.lang as Lang) ? (v?.lang as Lang) : defaults.lang,
       theme: THEMES.includes(v?.theme as Theme) ? (v?.theme as Theme) : defaults.theme,
       rates,
+      agreed: typeof v?.agreed === 'string' ? v.agreed : defaults.agreed,
     }
   } catch {
     return defaults
@@ -60,9 +62,9 @@ export const usePrefs = create<PrefsState>((set, get) => ({
   ...read(),
   set: (patch) => {
     set(patch)
-    const { lang, theme, rates } = get()
+    const { lang, theme, rates, agreed } = get()
     try {
-      localStorage.setItem(KEY, JSON.stringify({ lang, theme, rates }))
+      localStorage.setItem(KEY, JSON.stringify({ lang, theme, rates, agreed }))
     } catch {
       // Private browsing can refuse storage. The choice still applies to this visit.
     }

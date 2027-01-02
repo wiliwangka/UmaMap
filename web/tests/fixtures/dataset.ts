@@ -5,6 +5,8 @@ import type { Branch, Category, Dataset, Post, ReelPlatform } from '../../src/ty
  * with `fixture-`, which production builds refuse to load.
  */
 const NOW = '2026-12-20T03:00:00Z'
+/** Yesterday: titles and names from YouTube are hidden after 30 days. */
+const CHECKED = new Date(Date.now() - 86_400_000).toISOString()
 
 const spots: [string, string, number, number][] = [
   ['shibuya', '渋谷', 35.6595, 139.7005], ['shinjuku', '新宿', 35.6909, 139.7003], ['asakusa', '浅草', 35.7119, 139.7967], ['ginza', '銀座', 35.6717, 139.765],
@@ -41,7 +43,7 @@ function branch(i: number): Branch {
 
 export const fixture: Dataset = {
   schemaVersion: 1,
-  generatedAt: NOW,
+  generatedAt: NOW, popularityCheckedAt: null,
   attributions: [{ name: 'Fixture data', url: 'https://example.com/', license: 'none' }],
   areas: spots.map(([id, ja, lat, lng]) => ({ id: `fixture-${id}`, names: { 'zh-Hant': zh[id] ?? ja, en: en[id] ?? id, ja }, lat, lng, zoom: 14 })),
   stations: spots.map(([id, ja, lat, lng]) => ({ id: `fixture-st-${id}`, nameJa: ja, nameEn: en[id] ?? null, nameZh: zh[id] ?? null, lat, lng })),
@@ -50,14 +52,14 @@ export const fixture: Dataset = {
     { id: 'fixture-creator-1', name: 'Fixture Creator B', platform: 'instagram', url: null, audience: 'japan' },
   ],
   posts: [
-    { id: 'fixture-post-0', platform: 'youtube', url: 'https://www.youtube.com/shorts/AAAAAAAAAAA', title: 'Fixture reel', creatorId: 'fixture-creator-0', language: 'zh-Hant', publishedAt: '2026-11-01T00:00:00Z', checkedAt: NOW, embeddable: true },
-    { id: 'fixture-post-1', platform: 'instagram', url: 'https://www.instagram.com/reel/BBBBBBBBBBB/', title: null, creatorId: 'fixture-creator-1', language: 'ja', publishedAt: null, checkedAt: NOW, embeddable: false },
+    { id: 'fixture-post-0', platform: 'youtube', url: 'https://www.youtube.com/shorts/AAAAAAAAAAA', title: 'Fixture reel', creatorId: 'fixture-creator-0', language: 'zh-Hant', publishedAt: '2026-11-01T00:00:00Z', checkedAt: CHECKED, embeddable: true },
+    { id: 'fixture-post-1', platform: 'instagram', url: 'https://www.instagram.com/reel/BBBBBBBBBBB/', title: null, creatorId: 'fixture-creator-1', language: 'ja', publishedAt: null, checkedAt: CHECKED, embeddable: false },
   ],
   branches: Array.from({ length: 24 }, (_, i) => branch(i)),
 }
 
 const source = (id: string, platform: ReelPlatform, url: string): Post => ({
-  id: `fixture-post-${id}`, platform, url, title: null, creatorId: `fixture-creator-${platform}`, language: null, publishedAt: null, checkedAt: NOW, embeddable: false,
+  id: `fixture-post-${id}`, platform, url, title: null, creatorId: `fixture-creator-${platform}`, language: null, publishedAt: null, checkedAt: CHECKED, embeddable: false,
 })
 /** The same synthetic data, with a first place that has seven reels on four platforms. The ids are made up. */
 export const reelsFixture: Dataset = {
@@ -115,8 +117,8 @@ export function areaFixture(count = 40) {
     Object.assign(filmed, {
       distanceM: 2,
       videos: [
-        { platform: 'tiktok', url: 'https://www.tiktok.com/@fixture/video/1234567890123456789', title: null, creator: 'Fixture Creator T', creatorUrl: 'https://www.tiktok.com/@fixture', checkedAt: NOW },
-        { platform: 'instagram', url: 'https://www.instagram.com/reel/AAAAAAAAAAA/', title: null, creator: null, creatorUrl: null, checkedAt: NOW },
+        { platform: 'tiktok', url: 'https://www.tiktok.com/@fixture/video/1234567890123456789', title: null, creator: 'Fixture Creator T', creatorUrl: 'https://www.tiktok.com/@fixture', checkedAt: CHECKED },
+        { platform: 'instagram', url: 'https://www.instagram.com/reel/AAAAAAAAAAA/', title: null, creator: null, creatorUrl: null, checkedAt: CHECKED },
       ],
     })
     Object.assign(twin, { branchId: 'fixture-branch-0', nameJa: '試験食堂 0号', distanceM: 3 })

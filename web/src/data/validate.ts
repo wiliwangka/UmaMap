@@ -4,7 +4,7 @@ import {
   type Area, type Branch, type Creator, type Dataset, type Dish, type Payment, type Post, type Station,
 } from '../types'
 import {
-  arr, Bad, boolOrNull, collect, DatasetError, date, dateOrNull, isObj, lat, lng, num, numOrNull, obj, oneOf, oneOfOrNull, reel, str, strOrNull,
+  arr, Bad, boolOrNull, collect, DatasetError, date, dateOrNull, isCurrent, isObj, lat, lng, num, numOrNull, obj, oneOf, oneOfOrNull, reel, str, strOrNull,
   type ValidationOptions,
 } from './parse'
 
@@ -34,8 +34,9 @@ const parseCreator = (v: unknown): Creator => {
 }
 const parsePost = (v: unknown): Post => {
   const p = obj(v)
+  const link = reel(p)
   return {
-    id: str(p.id), ...reel(p), title: strOrNull(p.title), creatorId: str(p.creatorId),
+    id: str(p.id), ...link, title: link.platform !== 'youtube' || isCurrent(date(p.checkedAt)) ? strOrNull(p.title) : null, creatorId: str(p.creatorId),
     language: strOrNull(p.language), publishedAt: dateOrNull(p.publishedAt), checkedAt: date(p.checkedAt),
     embeddable: p.embeddable === true,
   }
@@ -136,21 +137,31 @@ export function validateDataset(input: unknown, opts: ValidationOptions = {}): {
     if (!creatorIds.has(p.creatorId)) throw new Bad('creator')
     return p
   })
+  const named = new Set(posts.filter((p) => isCurrent(p.checkedAt)).map((p) => p.creatorId))
   const postIds = new Set(posts.map((p) => p.id))
   const stationIds = new Set(stations.map((s) => s.id))
   const areaIds = new Set(areas.map((a) => a.id))
   const branches = take(input.branches, (v) => parseBranch(v, postIds, stationIds, areaIds))
 
+  const popularity = dateOrNull(input.popularityCheckedAt)
+  if (popularity && !isCurrent(popularity)) {
+    // The numbers behind the order are too old to be used, so the newest come first.
+    const day = new Map(posts.map((p) => [p.id, Date.parse(p.publishedAt ?? '1970-01-01')]))
+    for (const b of branches) b.mentions.sort((x, y) => (day.get(y.postId) ?? 0) - (day.get(x.postId) ?? 0))
+  }
+
   return {
     dataset: {
       schemaVersion: 1,
       generatedAt: dateOrNull(input.generatedAt) ?? '',
+      popularityCheckedAt: popularity && isCurrent(popularity) ? popularity : null,
       attributions: arr(input.attributions).filter(isObj).flatMap((a) => {
         const url = safeUrl(a.url)
         const name = strOrNull(a.name)
         return url && name ? [{ name, url, license: strOrNull(a.license) ?? '' }] : []
       }),
-      areas, stations, creators, posts, branches,
+      areas, stations, posts, branches,
+      creators: creators.map((c) => (c.platform !== 'youtube' || named.has(c.id) ? c : { ...c, name: '' })),
     },
     skipped,
   }

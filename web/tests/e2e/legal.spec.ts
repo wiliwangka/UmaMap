@@ -1,0 +1,35 @@
+import { expect, open, test } from './helpers'
+
+test('a first visitor is told about the terms, can read them, and is not told again', async ({ page }) => {
+  await page.addInitScript(() => {
+    if (!sessionStorage.getItem('started')) localStorage.setItem('umamap.prefs', JSON.stringify({ lang: 'en' }))
+    sessionStorage.setItem('started', '1')
+  })
+  await open(page)
+  const notice = page.getByRole('status').filter({ hasText: 'By using UmaMap you agree' })
+  await expect(notice).toBeVisible()
+  await notice.getByRole('button', { name: 'Read them' }).click()
+  const dialog = page.getByRole('dialog', { name: 'Terms and privacy' })
+  await expect(dialog.getByRole('link', { name: 'YouTube Terms of Service' })).toHaveAttribute('href', 'https://www.youtube.com/t/terms')
+  await expect(dialog.getByRole('link', { name: 'Google Privacy Policy' })).toHaveAttribute('href', 'https://www.google.com/policies/privacy')
+  await expect(dialog.getByRole('link', { name: /Open Database License/ })).toBeVisible()
+  await expect(dialog.getByRole('link', { name: 'Umamap.jp@gmail.com' })).toHaveAttribute('href', 'mailto:Umamap.jp@gmail.com')
+  await dialog.getByRole('button', { name: 'Close' }).click()
+  await notice.getByRole('button', { name: 'OK' }).click()
+  await expect(notice).toBeHidden()
+  await page.reload()
+  await expect(page.locator('#places [data-branch]').first()).toBeVisible()
+  await expect(notice).toBeHidden()
+})
+
+test('the terms can be opened from the menu and from the about text', async ({ page }) => {
+  await open(page)
+  await page.getByRole('button', { name: '選單' }).click()
+  await page.getByRole('button', { name: '使用條款與隱私權' }).click()
+  await expect(page.getByRole('heading', { name: '隱私權政策' })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await page.getByRole('button', { name: '選單' }).click()
+  await page.getByRole('button', { name: '關於 UmaMap' }).click()
+  await page.getByRole('button', { name: '使用條款與隱私權' }).click()
+  await expect(page.getByRole('heading', { name: '隱私權政策' })).toBeVisible()
+})

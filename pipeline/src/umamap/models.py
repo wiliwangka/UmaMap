@@ -262,6 +262,8 @@ class Branch(Model):
 class Dataset(Model):
     schema_version: Literal[1]
     generated_at: str
+    # The oldest of the numbers that ordered the reels, or None if the newest come first. They may be used for 30 days.
+    popularity_checked_at: str | None
     attributions: list[Attribution]
     areas: list[Area]
     stations: list[Station]

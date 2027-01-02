@@ -13,6 +13,7 @@ from .channels import LOOKUPS, PAGES, link_shorts, look_up, scan
 from .config import Config
 from .export import ExportRefused, export
 from .http import FetchError, Http, SourceBlocked
+from .popularity import update as update_popularity
 from .report import write_report
 from .run import Busy, JsonLog, ingest, lock, resolve, run
 from .shorts import find_shorts
@@ -50,6 +51,9 @@ def _parser() -> argparse.ArgumentParser:
         action="store_true",
         help="also shops that only the description names. They wait in the review queue",
     )
+    sub.add_parser(
+        "popularity", help="renew views, likes and YouTube titles, which may be kept for 30 days (needs keys)"
+    )
     review = sub.add_parser("review", help="open the local review page")
     review.add_argument("--port", type=int, default=8765)
     review.add_argument("--reviewer", help="name stored with your decisions (default: your login name)")
@@ -58,7 +62,7 @@ def _parser() -> argparse.ArgumentParser:
 
 def _step(cfg: Config, args: argparse.Namespace) -> object:
     # A failed search may still count against YouTube's daily limit, so it is not repeated.
-    http = Http(retries=0) if args.command in ("find-shorts", "scan-channels") else Http()
+    http = Http(retries=0) if args.command in ("find-shorts", "scan-channels", "popularity") else Http()
     if args.command == "refresh-osm":
         with lock(cfg):
             return osm.refresh(cfg.osm_dir, http)
@@ -86,6 +90,8 @@ def _step(cfg: Config, args: argparse.Namespace) -> object:
                     return find_shorts(db, cfg, http, args.query, args.language)
                 case "scan-channels":
                     return scan(db, cfg, http, Http(), args.pages, args.searches, args.names)
+                case "popularity":
+                    return update_popularity(db, cfg, http)
                 case "report":
                     return str(write_report(db, cfg))
                 case "backup":
